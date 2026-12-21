@@ -1,6 +1,7 @@
 # SC (Supercomputing) 1999 (SC99)
 # source: https://dblp.org/db/conf/sc/ (conf/sc/1999)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# source: OpenAlex https://api.openalex.org/ (read 2026-12-21): 1 works of the proceedings that dblp lacks (data/sources/openalex-extra.tsv)
 # All papers of the proceedings, in the order of their first pages (record numbers).
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 Compiler-Supported Simulation of Highly Scalable Parallel Applications | Vikram S. Adve {Vikram S. Adve Dblphixeedi}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Thomas Phan {Thomas Phan Dblphexfjff}; Rizos Sakellariou {Rizos Sakellariou Dblpeixc}
@@ -68,6 +69,7 @@ Numerical Simulation and Immersive Visualization of Hairpin Vortices | Henry M. 
 Papyrus: A System for Data Mining over Local and Wide Area Clusters and Super-Clusters | Stuart Bailey {Stuart Bailey Dblpgfxgab}; Robert L. Grossman {Robert L. Grossman Dblpgxrobertlgrossman}; Harimath Sivakumar {Harimath Sivakumar Dblpdhxegjf}; Andrei L. Turinsky {Andrei L. Turinsky Dblpecxgabj}
 The Diesel Combustion Collaboratory: Combustion Researchers Collaborating over the Internet | Carmen M. Pancerella {Carmen M. Pancerella Dblpjjxbajh}; Larry A. Rahn {Larry A. Rahn Dblpiexggag}; Christine L. Yang {Christine L. Yang Dblpcdxfibc}
 DeepView: A Channel for Distributed Microscopy and Informatics | Bahram Parvin {Bahram Parvin Dblpaaxcahh}; John R. Taylor {John R. Taylor Dblpgjxfefb}; Ge Cong {Ge Cong Dblpdhxhdj}; M. A. O'Keefe {M. A. O'Keefe Dblpcfxceaa}; Mary Helen Barcellos-Hoff {Mary Helen Barcellos-Hoff Dblpecxchj}
+@invited Multiscale computational cosmology with adaptive mesh refinement (Fernbach Award lecture) | Michael L. Norman {Michael L. Norman Dblpijxddag}
 $7.0/Mflops Astrophysical N-Body Simulation with Treecode on GRAPE-5 | Atsushi Kawai {Atsushi Kawai Dblpaixgfac}; Toshiyuki Fukushige {Toshiyuki Fukushige Dblpbaxbdag}; Junichiro Makino {Junichiro Makino Dblpbdxedb}
 Terascale Spectral Element Algorithms and Implementations | Henry M. Tufo {Henry M. Tufo Dblptxhenrymtufo}; Paul F. Fischer {Paul F. Fischer Dblphbxcjja}
 Achieving High Sustained Performance in an Unstructured Mesh CFD Application | W. K. Anderson {W. K. Anderson Dblpbbgxhjij}; William D. Gropp {William Gropp Dblpgxwilliamgropp}; Dinesh K. Kaushik {Dinesh K. Kaushik Dblpgdxdijc}; David E. Keyes {David E. Keyes Dblpchxife}; Barry F. Smith {Barry F. Smith Dblpsxbarryfsmith}

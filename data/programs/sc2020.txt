@@ -25,7 +25,7 @@
 @invited Quantum Futures: Quantum Computing in the NISQ Era | Goeran Wendin
 @invited Building Google's Quantum Computer | Marissa Giustina {Marissa Giustina Dblpcdhxajee}
 @session More Than HPC Plenary | 
-@invited Advanced Computing and COVID-19: It's More Than HPC | David Abramson {David Abramson Dblpajxgcad}; Antonio Peña {Antonio J. Peña Dblpjbxicdj}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}; Rommie Amaro; Rick Stevens {Rick Stevens Dblpsxricklstevens}; Alessandro Vespignani {Alessandro Vespignani Dblpgfxbffa}
+@invited Advanced Computing and COVID-19: It's More Than HPC | David Abramson {David Abramson Dblpajxgcad}; Antonio Peña {Antonio J. Peña Dblpjbxicdj}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}; Rommie Amaro {Rommie E. Amaro Dblpdixbafbj}; Rick Stevens {Rick Stevens Dblpsxricklstevens}; Alessandro Vespignani {Alessandro Vespignani Dblpgfxbffa}
 @session ACM and IEEE-CS Award Presentations | 
 @invited 2020 ACM/IEEE-CS Ken Kennedy Award | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
 @invited 2020 IEEE Sidney Fernbach Award | Salman Habib
@@ -66,7 +66,7 @@ Scalable knowledge graph analytics at 136 petaflop/s | Ramakrishnan Kannan {Rama
 @talk Interactivity, Engagement and Community Building in Online HPC Education and Training | Julia Mullen {Julia Mullen Dblpdbixbgie}; Weronika Filinger {Weronika Filinger Dblpcgixhcfa}; Ann Backhaus {Ann Backhaus Dblpdiaxjbca}; Mozhgan K. Chimeh {Mozhgan K. Chimeh Dblpbhbxbcba}
 @session State of the Practice Talks: Responding to Pandemic Driven Change | Ashley Barker {Ashley Barker Dblpchcxijcb}
 @talk Working Remotely: Onboarding and Mentoring | Rajesh Sankaran {Rajesh Sankaran Dblpbcxcgjh}
-@talk Toward a Seamless Transition to Virtual Teams | Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}; Katherine Wolf {Katherine Wolf Dblpeecxhagg}; Elaine Raybourn
+@talk Toward a Seamless Transition to Virtual Teams | Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}; Katherine Wolf {Katherine Wolf Dblpeecxhagg}; Elaine Raybourn {Elaine M. Raybourn Dblpfcxffjd}
 @talk Why We Need Strategies for Working Remotely: the Exascale Computing Project (ECP) Panel Series | Elaine M. Raybourn {Elaine M. Raybourn Dblpfcxffjd}
 @session Panels | 
 @panel The oneAPI Software Abstraction for Heterogeneous Computing | Sujata Tibrewala {Sujata Tibrewala Dblpcgdxhjea} [moderator]; Rafael Asenjo {Rafael Asenjo Dblpibxfbjj}; Erik Lindahl {Erik Lindahl Dblpiaxdefc}; Xiaozhu Meng {Xiaozhu Meng Dblpbdhxijhj}; Michael Wong {Michael Wong Dblpggxbeaj}; David Hardy {David Hardy Dblpdexehg}; Maria Garzaran {Maria Garzaran Dblpjfxgefb}

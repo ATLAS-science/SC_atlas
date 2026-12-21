@@ -54,4 +54,4 @@
 - {n: 36, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023.html", program: "sc2023.txt", checked: true}
 - {n: 37, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024.html", program: "sc2024.txt", checked: true}
 - {n: 38, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025.html", program: "sc2025.txt", checked: true}
-- {n: 39, year: 2026, dates: "November 15-20, 2026", place: "Chicago, Illinois, USA", web: "https://sc26.supercomputing.org/", program: "", checked: false}
+- {n: 39, year: 2026, dates: "November 15-20, 2026", place: "Chicago, Illinois, USA", web: "https://sc26.supercomputing.org/", program: "sc2026.txt", checked: false}

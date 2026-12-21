@@ -1,6 +1,7 @@
 # SC (Supercomputing) 2011 (SC11)
 # source: https://dblp.org/db/conf/sc/ (conf/sc/2011, conf/sc/2011c, conf/sc/2011s)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# source: OpenAlex https://api.openalex.org/ (read 2026-12-21): 2 works of the proceedings that dblp lacks (data/sources/openalex-extra.tsv)
 # All papers of the proceedings, in the order of their first pages (record numbers).
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 First-principles calculations of electron states of a silicon nanowire with 100, 000 atoms on the K computer | Yukihiro Hasegawa {Yukihiro Hasegawa Dblpeixgcef}; Jun-ichi Iwata {Jun-ichi Iwata Dblpdhxjhaf}; Miwako Tsuji {Miwako Tsuji Dblpiaxfggd}; Daisuke Takahashi {Daisuke Takahashi Dblpiixccgg}; Atsushi Oshiyama {Atsushi Oshiyama Dblpcfxjhaf}; Kazuo Minami {Kazuo Minami Dblpdbxbffe}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Fumiyoshi Shoji {Fumiyoshi Shoji Dblpbgxjjci}; Atsuya Uno {Atsuya Uno Dblpfbxcfcj}; Motoyoshi Kurokawa {Motoyoshi Kurokawa Dblpdixgfgf}; Hikaru Inoue {Hikaru Inoue Dblpajxbaeeb}; Ikuo Miyoshi {Ikuo Miyoshi Dblpdaxbaeeb}; Mitsuo Yokokawa {Mitsuo Yokokawa Dblpdhxfff}
@@ -80,6 +81,8 @@ Optimizing the Barnes-Hut algorithm in UPC | Junchao Zhang {Junchao Zhang Dblpad
 Avoiding hot-spots on two-level direct networks | Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}; Nikhil Jain {Nikhil Jain Dblpeexccid}; William D. Gropp {William Gropp Dblpgxwilliamgropp}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
 Improving communication performance in dense linear algebra via topology aware collectives | Edgar Solomonik {Edgar Solomonik Dblpfjxijgf}; Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}; James Demmel {James Demmel Dblpdxjdemmel}
 Multithreaded global address space communication techniques for gyrokinetic fusion applications on ultra-scale platforms | Robert Preissl {Robert Preissl Dblpcixfdjc}; Nathan Wichmann {Nathan Wichmann Dblpgdxjcdc}; Bill Long {Bill Long Dblpejxbaeeb}; John Shalf {John Shalf Dblpeaxcbjh}; Stéphane Ethier {Stéphane Ethier Dblpgcxdbbd}; Alice E. Koniges {Alice E. Koniges Dblpbcxejba}
+@keynote SC 2011 Keynote | Jen-Hsun Huang
+@panel Analyst Crossfire | Peter J. Ungaro {Peter J. Ungaro Dblpbbixijei}; Donald J. Becker {Donald J. Becker Dblpjgxbffg}; Earl Dodd; Keith Gray {Keith Gray Dblpcjaxjjce}
 @session Posters |
 mini-applications: vehicles for co-design | Richard F. Barrett {Richard F. Barrett Dblpddxehje}; Michael A. Heroux {Michael A. Heroux Dblpcbxbace}; Paul T. Lin {Paul T. Lin Dblpfdxjahd}; Courtenay T. Vaughan {Courtenay T. Vaughan Dblphjxhijb}; Alan B. Williams {Alan B. Williams Dblpagxcffa}
 new features of the PAPI hardware counter library | Shirley Moore {Shirley Moore Dblpcbxeggb}; Daniel Terpstra {Daniel Terpstra Dblpgaxbdej}; Vincent M. Weaver {Vincent M. Weaver Dblphixdfb}; Heike Jagode {Heike Jagode Dblpghxfafd}; James Ralph {James Ralph Dblpjixjgdf}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}

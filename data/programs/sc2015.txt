@@ -1,6 +1,7 @@
 # SC (Supercomputing) 2015 (SC15)
 # source: https://dblp.org/db/conf/sc/ (conf/sc/2015)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# source: OpenAlex https://api.openalex.org/ (read 2026-12-21): 9 works of the proceedings that dblp lacks (data/sources/openalex-extra.tsv)
 # All papers of the proceedings, in the order of their first pages (record numbers).
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 Massively parallel models of the human circulatory system | Amanda Randles {Amanda Randles Dblpbcixbibe}; Erik W. Draeger {Erik W. Draeger Dblpabxhaeh}; Tomas Oppelstrup {Tomas Oppelstrup Dblpehxjheh}; Liam Krauss {Liam Krauss Dblpbgjxbhda}; John A. Gunnels {John A. Gunnels Dblpdbxbdaf}
@@ -86,3 +87,12 @@ Dynamic power sharing for higher job throughput | Daniel A. Ellsworth {Daniel A.
 Regent: a high-productivity programming language for HPC with logical regions | Elliott Slaughter {Elliott Slaughter Dblpbcbxccdc}; Wonchan Lee {Wonchan Lee Dblpbbxbihh}; Sean Treichler {Sean Treichler Dblpcaxjjbi}; Michael Bauer {Michael Bauer Dblpaexcaafyb}; Alex Aiken {Alex Aiken Dblpaxaaiken}
 Bridging OpenCL and CUDA: a comparative analysis and translation | Junghyun Kim {Junghyun Kim Dblpdjxcjab}; Thanh Tuan Dao {Thanh Tuan Dao Dblpadxjbbi}; Jaehoon Jung {Jaehoon Jung Dblphcxccfe}; Jinyoung Joo {Jinyoung Joo Dblpbgjxbhfh}; Jaejin Lee {Jaejin Lee Dblpdaxiia}
 CilkSpec: optimistic concurrency for Cilk | Shaizeen Aga {Shaizeen Aga Dblpbgdxdfba}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}; Satish Narayanasamy {Satish Narayanasamy Dblpchxdica}
+@invited Superscalar programming models: making applications platform agnostic | Rosa M. Badia {Rosa M. Badia Dblpiixjcj}
+@invited The National Strategic Computing Initiative | Randal E. Bryant {Randal E. Bryant Dblpbxrebryant}; William T. Polk {William T. Polk Dblpjexdfd}
+@invited Revealing the Hidden Universe with Supercomputer Simulations of Black Hole Mergers | Manuela Campanelli
+@invited Fast and robust communication avoiding algorithms: current status and future prospects | Laura Grigori {Laura Grigori Dblpiexhhi}
+@invited System Software in Post K Supercomputer | Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+@invited Societal Impact of Earthquake Simulations at Extreme Scale | Thomas H. Jordan {Thomas H. Jordan Dblpbdgxhjfa}
+@invited 2015 Quadrennial Technology Review | Franklin M. Orr
+@invited Reproducibility in High Performance Computing | Victoria C. Stodden {Victoria C. Stodden Dblpedxeghf}
+@invited LIQUi/> and SoLi/>: Simulation and Compilation of Quantum Algorithms | Dave Wecker {Dave Wecker Dblpbecxcifg}

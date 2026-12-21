@@ -36,6 +36,12 @@ lectures and "(abstract)" texts are invited talks, a "mini symposium" is a talk.
 "Reproducibility Report for SC25 Paper ..." texts of 2025 are counted as posters (they are not papers of
 the technical programme).
 
+Works that dblp lacks: data/sources/openalex-extra.tsv has the same columns plus a ninth one, the kind
+("" paper, "keynote", "invited", "panel"); its key column is "openalex:<doi>". These are works of the
+proceedings found by the check of every year against OpenAlex (https://api.openalex.org/, all works whose
+DOI belongs to the proceedings of the year; read 2026-12-21): authors are joined to dblp people by name
+(pid empty when no single dblp person fits).
+
 Run:  python3 tools/import_dblp.py --dblp dblp-sc-all.tsv
 It writes data/programs/sc<year>.txt and the dblp ids of all people at the end of data/people.yaml
 (after the line "# dblp ids, written by tools/import_dblp.py").
@@ -139,6 +145,8 @@ def classify(f):
     kind "poster" = a poster, "" = a paper, "@..." = a talk, keynote, panel ..."""
     year, book, title, pages = int(f[0]), f[7], clean_title(f[3]), f[5]
     first = pages_of(pages)[0]
+    if len(f) > 8 and f[8]:
+        return "@" + f[8] + " ", None, title
     if book == "conf/sc/2012c":
         kind, session = part(SC12C, first)
         if kind == "poster":
@@ -178,7 +186,11 @@ def main():
     ap.add_argument("--dblp", required=True)
     args = ap.parse_args()
     lines = []
-    for f in read_tsv(args.dblp):
+    extra = DATA / "sources" / "openalex-extra.tsv"
+    added = collections.Counter()
+    for f in read_tsv(extra) if extra.exists() else []:
+        added[int(f[0])] += 1
+    for f in read_tsv(args.dblp) + (read_tsv(extra) if extra.exists() else []):
         f = f + [""] * (8 - len(f))
         if BOOK.match(f[7]):
             lines.append(f)
@@ -210,7 +222,11 @@ def main():
         old = "Supercomputing '" + str(year)[2:] if year <= 1996 else "SC" + str(year)[2:]
         head = [f"# {SHORT} {year} ({old})",
                 "# source: https://dblp.org/db/conf/sc/ (" + ", ".join(books) + ")",
-                "#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)",
+                "#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)"]
+        if added[year]:
+            head.append(f"# source: OpenAlex https://api.openalex.org/ (read 2026-12-21): {added[year]} works of the"
+                        " proceedings that dblp lacks (data/sources/openalex-extra.tsv)")
+        head += [
                 "# All papers of the proceedings, in the order of their first pages (record numbers)."]
         if year == 2006:
             head.append("# The proceedings of 2006 hold the whole programme; its parts are told apart by record"

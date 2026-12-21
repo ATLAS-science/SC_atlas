@@ -287,7 +287,7 @@
      "kind": "talk",
      "title": "#COVIDisAirborne: AI-Enabled Multiscale Computational Microscopy of Delta SARS-CoV-2 in a Respiratory Aerosol",
      "authors": [
-      "Rommie Amaro",
+      "Rommie Amaro {Rommie E. Amaro Dblpdixbafbj}",
       "John Stone {John Stone Dblpfdxgebd}",
       "Tom Miller {Tom Miller Dblphdxbfie}",
       "Lillian Chong",
@@ -452,7 +452,7 @@
      "authors": [
       "Eric Stahlberg {Eric Stahlberg Dblphdxfgfa} [moderator]",
       "Patricia Kovatch",
-      "Martha Head",
+      "Martha Head {Martha S. Head Dblpdcxbebb}",
       "Erin Crowgey",
       "Sean Davis",
       "David Jaffray",
@@ -489,7 +489,7 @@
      "kind": "panel",
      "title": "Strategies for Working Remotely: Sustainable Hybrid Approaches for HPC",
      "authors": [
-      "Elaine Raybourn [moderator]",
+      "Elaine Raybourn {Elaine M. Raybourn Dblpfcxffjd} [moderator]",
       "Sadaf Alam {Sadaf R. Alam Dblpgcxdhhd}",
       "Christian Bischof {Christian H. Bischof Dblpbxchristianhbischof}",
       "Helen Cademartori",
@@ -1814,6 +1814,7 @@
   "Dblpdgcxggcd": "362/6623",
   "Dblpdhixgcjc": "378/6292",
   "Dblpdhxjgdh": "37/9637",
+  "Dblpdixbafbj": "38/10519",
   "Dblpdjhxhdcf": "397/7325",
   "Dblpdjxefji": "39/4598",
   "Dblpdjxghab": "39/6701",
@@ -1840,6 +1841,7 @@
   "Dblpfbxgaag": "51/6006",
   "Dblpfcxbdgc": "52/1362",
   "Dblpfcxeeah": "52/4407",
+  "Dblpfcxffjd": "52/5593",
   "Dblpfcxjjb": "52/991",
   "Dblpfdxebgf": "53/4165",
   "Dblpfdxgebd": "53/6413",

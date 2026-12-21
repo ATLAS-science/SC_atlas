@@ -21,8 +21,8 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  The papers of SC26 (2026) are not in dblp yet. Sessions and session chairs are not shown yet. The
-  workshops held with SC are atlases of their own (see the README of the repository).
+  The papers of SC26 (2026) come from its programme (the proceedings are not in dblp yet). Sessions and
+  session chairs are shown from 2018 on only. The workshops held with SC are atlases of their own.
 talks_note: >-
   The keynotes, invited talks, tutorials, panels and Birds of a Feather sessions printed in the
   proceedings are shown with a label and counted apart from the papers; turn them off with the box

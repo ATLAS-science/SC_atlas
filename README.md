@@ -25,7 +25,8 @@ is the 39th. So the atlas shows it as one conference, labelled "SC (Supercomputi
 
 ## What is inside
 
-The papers of every SC from 1988 to 2025 (SC26 of 2026 is not in dblp yet).
+The papers of every SC from 1988 to 2026. The papers of SC26 (2026) are taken from its programme, because
+the proceedings are not yet in dblp, Crossref or OpenAlex.
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
 - **Papers**: the papers of the proceedings, with the Gordon Bell Prize finalists and (2011) the State of
@@ -39,9 +40,15 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 - **Workshops**: dblp keeps many workshops held together with SC (PDSW, PMBS, WORKS, ...) under the name SC
   too. They have their own organizers and programme committees, so they are not counted as SC papers here:
   every such workshop gets an atlas of its own.
+- **Programmes** (2018-2026): keynotes, invited and award talks, panels (moderator marked), tutorials and the
+  paper sessions with their chairs, from the programme pages of each conference.
 
 ## Where the data come from
 
+- [OpenAlex](https://openalex.org/): every year of dblp was compared with all works whose DOI belongs to
+  the proceedings of that year (2026-12-21); 51 works that dblp lacks (most of them the second volume of
+  Supercomputing '88) are added from `data/sources/openalex-extra.tsv`.
+- Programme pages: sc18-sc23.supercomputing.org and sc24-sc26.conference-program.com.
 - [dblp](https://dblp.org/db/conf/sc/), the computer science bibliography (its XML dump of 2026-12-04):
   every paper with its authors, and a person id for every author, so two people with the same name stay two
   circles. `tools/import_dblp.py` writes `data/programs/sc<year>.txt` from it.

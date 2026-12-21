@@ -5,7 +5,7 @@
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 @panel Issues in applying high performance computing to real-time systems | Milissa M. Benincasa {Milissa M. Benincasa Dblpbgxgcai}
 Issues in undergraduate education in computational science and high performance computing | Thomas L. Marchioro II {Thomas L. Marchioro II Dblpigxeaeg}; David M. Martin Jr. {David M. Martin Jr. Dblpcgxeecc}
-@panel Selecting "best" MPP: do benchmarks really tell the whole story? | Myron Ginsberg {Myron Ginsberg Dblpbixbdd}
+@panel Selecting "best" MPP: do benchmarks really tell the whole story? | Myron Ginsberg {Myron D. Ginsberg Dblpbixbdd}
 @panel Computer modeling in science education: toward a research and planning agenda | Wallace Feurzeig {Wallace Feurzeig Dblpiexcebg}; Nancy Roberts {Nancy Roberts Dblpjfxcdcj}
 Integration of numerical and experimental wind tunnels (IofNEWT) | F. Ron Bailey {F. Ron Bailey Dblpdjxfddh}; Mike George {Mike George Dblpdhxehjd}; Dennis Koga {Dennis Koga Dblpbaxhaee}; Pieter Buning {Pieter Buning Dblpfdxgfa}; Paul Delzio {Paul Delzio Dblpddxgigb}; Robert Kulfan {Robert Kulfan Dblpbdxdcg}
 A scalable high-performance environment for fluid flow analysis on unstructured grids | Deb Banerjee {Deb Banerjee Dblpfixdceh}; Thomas Tysinger {Thomas Tysinger Dblpfdxbhcd}; Wayne Smith {Wayne Smith Dblpgdxeihc}

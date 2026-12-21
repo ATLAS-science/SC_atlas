@@ -1,6 +1,7 @@
 # SC (Supercomputing) 1990 (Supercomputing '90)
 # source: https://dblp.org/db/conf/sc/ (conf/sc/1990)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# source: OpenAlex https://api.openalex.org/ (read 2026-12-21): 1 works of the proceedings that dblp lacks (data/sources/openalex-extra.tsv)
 # All papers of the proceedings, in the order of their first pages (record numbers).
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 LAPACK: a portable linear algebra library for high-performance computers | Edward C. Anderson {Edward C. Anderson Dblpdccxaihc}; Zhaojun Bai {Zhaojun Bai Dblpaixcghd}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Anne Greenbaum {Anne Greenbaum Dblpbdcxajfg}; A. McKenney {A. McKenney Dblpgaxfgih}; Jeremy Du Croz {Jeremy Du Croz Dblpcbxedbi}; Sven Hammarling {Sven Hammarling Dblpdfxggei}; James Demmel {James Demmel Dblpdxjdemmel}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}; Danny C. Sorensen {Danny C. Sorensen Dblpbexdjgg}
@@ -49,6 +50,7 @@ Application of sequential staging of tasks to petroleum reservoir modeling | Fre
 A vectorized 3-D finite element model for transient simulation of two-phase heat transport with phase transformation and a moving interface | Mark Christon {Mark Christon Dblpijxgihd}
 Parallelization of a radiation transport simulation code on the BBN TC2000 parallel computer | William Celmaster {William Celmaster Dblpfbxbdaa}; Edward N. May {Edward N. May Dblpcixdchc}
 Perfect Benchmarks decomposition and performance on VAX multiprocessors | Zarka Cvetanovic {Zarka Cvetanovic Dblpecxcbfj}; Edward G. Freedman {Edward G. Freedman Dblphdxfhaj}; Charles Nofsinger {Charles Nofsinger Dblpeaxcjfb}
+Efficient decomposition and performance of parallel PDE, FFT, Monte Carlo simulations, simplex, and sparse solvers | Zarka Cvetanovic {Zarka Cvetanovic Dblpecxcbfj}; Edward G. Freedman {Edward G. Freedman Dblphdxfhaj}; Charles Nofsinger {Charles Nofsinger Dblpeaxcjfb}
 Embedding meshes on the star graph | Sanjay Ranka {Sanjay Ranka Dblprxsanjayranka}; Jhy-Chun Wang {Jhy-Chun Wang Dblpfcxeeee}; Nangkang Yeh {Nangkang Yeh Dblpdgxbeae}
 Logarithmic time cost optimal parallel sorting is not yet fast in practice! | Lasse Natvig {Lasse Natvig Dblpnxlassenatvig}
 A simple and correct shared-queue algorithm using compare-and-swap | Janice M. Stone {Janice M. Stone Dblpebxdagd}
