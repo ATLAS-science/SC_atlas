@@ -1,0 +1,57 @@
+# All SC conferences: the International Conference for High Performance Computing, Networking, Storage
+# and Analysis, held every November (December in 1995) by ACM and IEEE since 1988.
+# Names: "Supercomputing '88" ... "Supercomputing '96"; from 1997 "SC97", "SC98", ... (the ACM/IEEE Conference
+# on Supercomputing); from 2003 "SC2003 Conference on High Performance Networking and Computing"; from 2010
+# "Conference for High Performance Computing, Networking, Storage and Analysis". The count runs on:
+# n = year - 1987 (the 1st conference was Supercomputing '88, the 39th is SC26). The old name is written in
+# brackets after the place (until 1996).
+# Dates and places: the dblp records of the proceedings (https://dblp.org/db/conf/sc/) and the conference
+#          web sites (https://supercomputing.org/ and scNN.supercomputing.org).
+#
+# n        number of the conference
+# year     year it took place
+# dates    dates of the conference
+# place    city and country
+# web      the dblp page of the proceedings (the conference site for 2026)
+# program  the file in data/programs/ with its papers ("" when no paper list is known yet)
+# checked  true when dates and place were read on the proceedings' record
+
+- {n: 1, year: 1988, dates: "November 12-17, 1988", place: "Orlando, Florida, USA (as Supercomputing '88)", web: "https://dblp.org/db/conf/sc/sc1988.html", program: "sc1988.txt", checked: true}
+- {n: 2, year: 1989, dates: "November 12-17, 1989", place: "Reno, Nevada, USA (as Supercomputing '89)", web: "https://dblp.org/db/conf/sc/sc1989.html", program: "sc1989.txt", checked: true}
+- {n: 3, year: 1990, dates: "November 12-16, 1990", place: "New York, New York, USA (as Supercomputing '90)", web: "https://dblp.org/db/conf/sc/sc1990.html", program: "sc1990.txt", checked: true}
+- {n: 4, year: 1991, dates: "November 18-22, 1991", place: "Albuquerque, New Mexico, USA (as Supercomputing '91)", web: "https://dblp.org/db/conf/sc/sc1991.html", program: "sc1991.txt", checked: true}
+- {n: 5, year: 1992, dates: "November 16-20, 1992", place: "Minneapolis, Minnesota, USA (as Supercomputing '92)", web: "https://dblp.org/db/conf/sc/sc1992.html", program: "sc1992.txt", checked: true}
+- {n: 6, year: 1993, dates: "November 15-19, 1993", place: "Portland, Oregon, USA (as Supercomputing '93)", web: "https://dblp.org/db/conf/sc/sc1993.html", program: "sc1993.txt", checked: true}
+- {n: 7, year: 1994, dates: "November 14-18, 1994", place: "Washington, DC, USA (as Supercomputing '94)", web: "https://dblp.org/db/conf/sc/sc1994.html", program: "sc1994.txt", checked: true}
+- {n: 8, year: 1995, dates: "December 4-8, 1995", place: "San Diego, California, USA (as Supercomputing '95)", web: "https://dblp.org/db/conf/sc/sc1995.html", program: "sc1995.txt", checked: true}
+- {n: 9, year: 1996, dates: "November 17-22, 1996", place: "Pittsburgh, Pennsylvania, USA (as Supercomputing '96)", web: "https://dblp.org/db/conf/sc/sc1996.html", program: "sc1996.txt", checked: true}
+- {n: 10, year: 1997, dates: "November 15-21, 1997", place: "San Jose, California, USA", web: "https://dblp.org/db/conf/sc/sc1997.html", program: "sc1997.txt", checked: true}
+- {n: 11, year: 1998, dates: "November 7-13, 1998", place: "Orlando, Florida, USA", web: "https://dblp.org/db/conf/sc/sc1998.html", program: "sc1998.txt", checked: true}
+- {n: 12, year: 1999, dates: "November 13-19, 1999", place: "Portland, Oregon, USA", web: "https://dblp.org/db/conf/sc/sc1999.html", program: "sc1999.txt", checked: true}
+- {n: 13, year: 2000, dates: "November 4-10, 2000", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/sc2000.html", program: "sc2000.txt", checked: true}
+- {n: 14, year: 2001, dates: "November 10-16, 2001", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2001.html", program: "sc2001.txt", checked: true}
+- {n: 15, year: 2002, dates: "November 16-22, 2002", place: "Baltimore, Maryland, USA", web: "https://dblp.org/db/conf/sc/sc2002.html", program: "sc2002.txt", checked: true}
+- {n: 16, year: 2003, dates: "November 15-21, 2003", place: "Phoenix, Arizona, USA", web: "https://dblp.org/db/conf/sc/sc2003.html", program: "sc2003.txt", checked: true}
+- {n: 17, year: 2004, dates: "November 6-12, 2004", place: "Pittsburgh, Pennsylvania, USA", web: "https://dblp.org/db/conf/sc/sc2004.html", program: "sc2004.txt", checked: true}
+- {n: 18, year: 2005, dates: "November 12-18, 2005", place: "Seattle, Washington, USA", web: "https://dblp.org/db/conf/sc/sc2005.html", program: "sc2005.txt", checked: true}
+- {n: 19, year: 2006, dates: "November 11-17, 2006", place: "Tampa, Florida, USA", web: "https://dblp.org/db/conf/sc/sc2006.html", program: "sc2006.txt", checked: true}
+- {n: 20, year: 2007, dates: "November 10-16, 2007", place: "Reno, Nevada, USA", web: "https://dblp.org/db/conf/sc/sc2007.html", program: "sc2007.txt", checked: true}
+- {n: 21, year: 2008, dates: "November 15-21, 2008", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/sc2008.html", program: "sc2008.txt", checked: true}
+- {n: 22, year: 2009, dates: "November 14-20, 2009", place: "Portland, Oregon, USA", web: "https://dblp.org/db/conf/sc/sc2009.html", program: "sc2009.txt", checked: true}
+- {n: 23, year: 2010, dates: "November 13-19, 2010", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/sc2010.html", program: "sc2010.txt", checked: true}
+- {n: 24, year: 2011, dates: "November 12-18, 2011", place: "Seattle, Washington, USA", web: "https://dblp.org/db/conf/sc/sc2011.html", program: "sc2011.txt", checked: true}
+- {n: 25, year: 2012, dates: "November 11-15, 2012", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/sc2012.html", program: "sc2012.txt", checked: true}
+- {n: 26, year: 2013, dates: "November 17-21, 2013", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2013.html", program: "sc2013.txt", checked: true}
+- {n: 27, year: 2014, dates: "November 16-21, 2014", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/sc2014.html", program: "sc2014.txt", checked: true}
+- {n: 28, year: 2015, dates: "November 15-20, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/sc2015.html", program: "sc2015.txt", checked: true}
+- {n: 29, year: 2016, dates: "November 13-18, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/sc2016.html", program: "sc2016.txt", checked: true}
+- {n: 30, year: 2017, dates: "November 12-17, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2017.html", program: "sc2017.txt", checked: true}
+- {n: 31, year: 2018, dates: "November 11-16, 2018", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/sc2018.html", program: "sc2018.txt", checked: true}
+- {n: 32, year: 2019, dates: "November 17-22, 2019", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2019.html", program: "sc2019.txt", checked: true}
+- {n: 33, year: 2020, dates: "November 9-19, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/sc2020.html", program: "sc2020.txt", checked: true}
+- {n: 34, year: 2021, dates: "November 14-19, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2021.html", program: "sc2021.txt", checked: true}
+- {n: 35, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/sc2022.html", program: "sc2022.txt", checked: true}
+- {n: 36, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023.html", program: "sc2023.txt", checked: true}
+- {n: 37, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024.html", program: "sc2024.txt", checked: true}
+- {n: 38, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025.html", program: "sc2025.txt", checked: true}
+- {n: 39, year: 2026, dates: "November 15-20, 2026", place: "Chicago, Illinois, USA", web: "https://sc26.supercomputing.org/", program: "", checked: false}
