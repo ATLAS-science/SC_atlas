@@ -5,7 +5,7 @@
  "note": "",
  "sessions": [
   {
-   "title": "SC25 Keynote Address ||",
+   "title": "SC25 Keynote Address",
    "chairs": [],
    "items": [
     {
@@ -1569,7 +1569,7 @@
      "kind": "talk",
      "title": "Performance Engineering for Sparse Linear Solvers",
      "authors": [
-      "Christie Alappat",
+      "Christie Alappat {Christie Louis Alappat Dblpceexccba}",
       "Jonas Thies {Jonas Thies Dblpgexjhee}",
       "Georg Hager {Georg Hager Dblpidxgcac}",
       "Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}"
@@ -1965,6 +1965,7 @@
   "Dblpcebxedfc": "241/4352",
   "Dblpcecxfaaa": "242/5000",
   "Dblpcecxjbbc": "242/9112",
+  "Dblpceexccba": "244/2210",
   "Dblpceexjbch": "244/9127",
   "Dblpcfcxegbd": "252/4613",
   "Dblpcfexhiij": "254/7889",

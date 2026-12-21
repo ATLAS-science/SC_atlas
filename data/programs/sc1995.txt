@@ -1,6 +1,7 @@
 # SC (Supercomputing) 1995 (Supercomputing '95)
 # source: https://dblp.org/db/conf/sc/ (conf/sc/1995)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# source: OpenAlex https://api.openalex.org/ (read 2026-12-21): 7 works of the proceedings that dblp lacks (data/sources/openalex-extra.tsv)
 # All papers of the proceedings, in the order of their first pages (record numbers).
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 # no authors, left out: Careers for Women in Computer Science and Engineering
@@ -88,13 +89,20 @@ Performance of a Parallel Global Atmospheric Chemical Tracer Model | James Demme
 Where is the Supercomputer Software Revolution? | Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}; Larry Smarr {Larry Smarr Dblpgaxbgei}; Vincent Schuster {Vincent Schuster Dblpedxefee}
 @panel Mayors' | Jack Donegan {Jack Donegan Dblpcexdbhg}
 Community Networking I - Applications | John P. Ziebarth {John P. Ziebarth Dblphcxcdfe}
+What are the communities doing on-line? | Alaina Kanfer {Alaina Kanfer Dblpceexbdae}; Christopher G. Kolar
+Human and technical infrastructure: the Ohio Valley community health information experience | Roger Guard; Doris Haag {Doris Haag Dblpbbgxcbif}; Birsen Kaya {Birsen Kaya Dblpbbgxcaga}
+GENESIS project: government education network educating students through interactive simulation project | Holley Woelber; Douglas Blanchette; Roseanne Marsett; Jerry Karels
+Legal implications of community networks | Juliet M. Oberding {Juliet M. Oberding Dblpfcxeedf}
 Community Networking II - Technology | John P. Ziebarth {John P. Ziebarth Dblphcxcdfe}
 Embedded Applications for High Performance Computing | Craig Lund {Craig Lund Dblpgbxbahh}; José Muñoz {José Muñoz Dblpbhxj}
 HPF: A User's Perspective | Brian T. Smith {Brian T. Smith Dblpebxdgcj}
 EUROPORT Activities | Francis Wray {Francis Wray Dblpdhxjba}; Owen Thomas {Owen Thomas Dblpcixbjhh}
 Object Oriented Parallel Programming | Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+Wireless Networking and Communities: The Potential of the Wireless NII Band | Dewayne Hendricks {Dewayne Hendricks Dblpfjxdaba}; Jim Lovette
 System Software and Tools for High-Performance Computing Environments | Paul Messina {Paul Messina Dblphdxfeci}; James C. T. Pool {James C. T. Pool Dblpbbxcbjd}; Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}
+Scaling Issues in Community Networks | Ken Klingenstein {Ken Klingenstein Dblpcdxhjig}
 Research Issues in Scalable I/O | James C. T. Pool {James C. T. Pool Dblpbbxcbjd}
+CCNet: Bringing the Information Superhighway to a Community | Scott A. Lathrop {Scott Lathrop Dblpbgxdghf}
 Goldilocks and the Three Bears Confront the Future of Supercomputing | Robert Borchers {Robert Borchers Dblpaaxdjjb}; Tom Anderson {Tom Anderson Dblpcaxhcf}; Burton J. Smith {Burton J. Smith Dblpdgxgbae}; Steven J. Wallach {Steven J. Wallach Dblpchxgefa}
 Information Superhighway or Road to Ruin? | Becky Bace {Becky Bace Dblpjfxficb}; Gary Christoph {Gary Christoph Dblpjdxefdb}; Tsutomu Shimomura {Tsutomu Shimomura Dblpifxbhge}; Eugene H. Spafford {Eugene H. Spafford Dblpsxeugenehspafford}
 Are Tereflops Commercial Flops? | Norris Parker Smith {Norris Parker Smith Dblpiaxbdae}; Forest Baskett {Forest Baskett Dblpdcxeiii}; Irving Wladawski {Irving Wladawski Dblpbjxddef}

@@ -94,7 +94,7 @@ Some results in memory conflict analysis | Donald A. Calahan {Donald A. Calahan 
 Vector performance analysis of three supercomputers: Cray 2, Cray Y-MP, and ETA 10-Q | Rod A. Fatoohi {Rod Fatoohi Dblpjexgcgj}
 Implementing parallel sorting algorithms on a linear array of transputers | Walter Parks Goodwin {Walter Parks Goodwin Dblpbcfxceab}; Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}
 Performance analysis of high-speed computers | Jukka Helin {Jukka Helin Dblpjhxgegh}; Kimmo Kaski {Kimmo Kaski Dblpefxgdej}
-A radix-2 FFT on connection machine | S. Lennart Johnsson {S. Lennart Johnsson Dblpjgxbgbb}; Robert L. Krawitz {Robert L. Krawitz Dblphgxfcjh}; Roger Frye {Roger Frye Dblpbcfxcebb}; Douglas MacDonald {Douglas MacDonald Dblpbcfxcdjj}
+A radix-2 FFT on connection machine | S. Lennart Johnsson {S. Lennart Johnsson Dblpjgxbgbb}; Robert L. Krawitz {Robert L. Krawitz Dblphgxfcjh}; Roger Frye {R.E. Frye Dblpbcfxcebb}; Douglas MacDonald {Douglas MacDonald Dblpbcfxcdjj}
 A comparison study of automatically vectorizing Fortran compilers | Hiromu Nobayashi {Hiromu Nobayashi Dblpbcfxcdjc}; Christopher Eoyang {Christopher Eoyang Dblpecxbggd}
 Memory conflicts and machine performance | Peixiong Tang {Peixiong Tang Dblpbcfxcebi}; Raul Mendez {Raul Mendez Dblphhxbecg}
 Measuring the scalability of parallel computer systems | J. R. Zirbas {J. R. Zirbas Dblpbcfxcdia}; D. J. Reble {D. J. Reble Dblpbcfxceah}; R. E. vanKooten {R. E. vanKooten Dblpbcfxcdif}

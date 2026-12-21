@@ -5,7 +5,7 @@
 # listed twice, kept once: Reproducibility Report for SC25 Paper lsCOMP: Efficient Light Source Compression
 # programme: https://sc25.conference-program.com/ (full programme: keynote, invited talks, awards, panels, papers, tutorials) (read 2026-12-21)
 #   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 144 papers of the proceedings placed in their sessions, 68 talks only in the programme, 36 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-@session SC25 Keynote Address // | 
+@session SC25 Keynote Address | 
 @keynote SC25 Keynote Address | Thomas Koulopoulos
 @session HPC Ignites Plenary | Ralph A. McEldowney
 @panel HPC Ignites Plenary: Why Should I Care About Quantum Computing? | Charles Tahan {Charles Tahan Dblphdxbebe} [moderator]; Rick Muller {Rick Muller Dblpdjexidcc}; Kristel Michielsen {Kristel Michielsen Dblphgxddhf}; Antonio Córcoles; Hongbin Liu {Hongbin Liu Dblpicxgbeb}
@@ -238,7 +238,7 @@ Make Updates Faster: A Fast Multi-Stripe Updates Framework in Erasure-Coded Stor
 @talk Mastering OpenMP Tasking: From Start to Free-Agent Tasks | Christian Terboven {Christian Terboven Dblpjjxgjbj}; Michael Klemm {Michael Klemm Dblpaexfcca}; Stephen L. Olivier {Stephen L. Olivier Dblpcaxcgbj}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}
 @talk Modern High Performance I/O: Leveraging Object Stores | Robert Latham {Robert Latham Dblpejxcdif}; Adrian Jackson {Adrian Jackson Dblpibxcjhe}; Mohamad Chaarawi {Mohamad Chaarawi Dblpjhxdjgc}; Glenn Lockwood {Glenn K. Lockwood Dblpbeixbccj}
 @talk Parallel Computing 101 | Quentin Stout {Quentin F. Stout Dblpsxquentinfstout}; Christiane Jablonowski {Christiane Jablonowski Dblpdjxefji}
-@talk Performance Engineering for Sparse Linear Solvers | Christie Alappat; Jonas Thies {Jonas Thies Dblpgexjhee}; Georg Hager {Georg Hager Dblpidxgcac}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}
+@talk Performance Engineering for Sparse Linear Solvers | Christie Alappat {Christie Louis Alappat Dblpceexccba}; Jonas Thies {Jonas Thies Dblpgexjhee}; Georg Hager {Georg Hager Dblpidxgcac}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}
 @talk Principles and Practice of High-Performance Deep/Machine Learning Training and Inference | Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; Hari Subramoni {Hari Subramoni Dblpgfxbjfi}; Nawras Alnaasan {Nawras Alnaasan Dblpdadxehcc}; Jinghan Yao {Jinghan Yao Dblpcdjxfajc}; Chen-Chun Chen {Chen Chen Dblpgfxeecdygh}; Lang Xu {Lang Xu Dblpdexfjgd}
 @talk Tools To Detect and Diagnose Floating-Point Errors in Heterogeneous Computing Hardware and Software | Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Cindy Rubio González {Cindy Rubio-González Dblpgjxejf}
 @talk Using Containers To Accelerate HPC | Shane Canon {Shane Canon Dblphhxbhge}; Sameer Shende {Sameer Shende Dblpfhxgedb}; Adam Lavely {Adam Lavely Dblpeaexfcch}; Sylvain Bernard {Sylvain Bernard Dblpbfxgggf}; Andrew Younge {Andrew J. Younge Dblpgdxhgie}

@@ -1,6 +1,7 @@
 # SC (Supercomputing) 1996 (Supercomputing '96)
 # source: https://dblp.org/db/conf/sc/ (conf/sc/1996)
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# source: OpenAlex https://api.openalex.org/ (read 2026-12-21): 7 works of the proceedings that dblp lacks (data/sources/openalex-extra.tsv)
 # All papers of the proceedings, in the order of their first pages (record numbers).
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 Parallel Hierarchical Molecular Structure Estimation | Cheng Che Chen {Cheng Che Chen Dblpjfxbgcj}; Jaswinder Pal Singh {Jaswinder Pal Singh Dblpsxjaswinderpalsingh}; Russ B. Altman {Russ B. Altman Dblpehxcaib}
@@ -13,7 +14,9 @@ Scalable Parallel Algorithms for Interactive Visualization of Cuved Surfaces | S
 STREN: A Highly Scalable Parallel Stereo Terrain Renderer for Planetary Mission Simulations | A. Teng {A. Teng Dblpbbgxjhfb}; S. Whitman {S. Whitman Dblpbbgxjhff}; M. Lee {M. Lee Dblpdfxghce}
 Education in High Performance Computing via the WWW: Designing and Using Technical Materials Effectively | Susan Mehringer {Susan Mehringer Dblpagxbfhe}
 Compiler-directed Shared-Memory Communication for Iterative Parallel Applications | Guhan Viswanathan {Guhan Viswanathan Dblpacxejjd}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Dynamic data distribution with control flow analysis | Jordi García {Jordi Garcia Dblpahxcjfayb}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Jesús Labarta {Jesús Labarta Dblpihxejde}
 Transformations for Imperfectly Nested Loops | Induprakas Kodukula {Induprakas Kodukula Dblpedxeid}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}
+Earthquake ground motion modeling on parallel computers | Hesheng Bao; Jacobo Bielak {Jacobo Bielak Dblpaixejfi}; Omar N. Ghattas {Omar Ghattas Dblpdbxcfce}; Loukas F. Kallivokas {Loukas F. Kallivokas Dblpgaxcdfe}; David Richard O'Hallaron {David R. O'Hallaron Dblpcjxbgga}; Jonathan Richard Shewchuk {Jonathan Richard Shewchuk Dblpgcxgcid}; Jifeng Xu {Jifeng Xu Dblpdexhhec}
 Performance Analysis and Optimization on the UCLA Parallel Atmospheric General Circulation Model Code | John Z. Lou {John Z. Lou Dblpjjxfdh}; John D. Farrara {John D. Farrara Dblpjixfcei}
 Climate Data Assimilation on a Massively Parallel Supercomputer | Hong Q. Ding {Chris H. Q. Ding Dblpdxchqding}; Robert D. Ferraro {Robert D. Ferraro Dblpdixcafc}
 Performance Analysis Using the MIPS R10000 Performance Counters | M. Zagha {M. Zagha Dblpbbgxjhgh}; B. Larson {B. Larson Dblpbbgxjhgb}; S. Turner {S. Turner Dblpbbgxjhfj}; M. Itzkowitz {M. Itzkowitz Dblphhxbcce}
@@ -21,11 +24,15 @@ Profiling a Parallel Language Based on Fine-Grained Communication | Bjoern Haake
 Modeling, Evaluation, and Testing of Paradyn Instrumentation System | Abdul Waheed {Abdul Waheed Dblpbhxbecd}; Diane T. Rover {Diane T. Rover Dblpjaxdjii}; Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}
 An Analytical Model of the HINT Performance Metric | Quinn Snell {Quinn Snell Dblpjexgdbf}; John L. Gustafson {John L. Gustafson Dblpeexegag}
 Communication Performance Models in Prism : A Spectral Element-Fourier Parallel Navier-Stokes Solver | Constantinos Evangelinos {Constantinos Evangelinos Dblpdixejif}; George E. Karniadakis {George E. Karniadakis Dblpbgxbbfd}
+The C3I parallel benchmark suite - introduction and preliminary results | Rakesh Mohan Jha; Richard C. Metzger {Richard C. Metzger Dblpgexgcdb}; Brian VanVoorst; Luiz S. Pires; Wing Au {Wing Au Dblpbhxfaiayb}; Minesh B. Amin {Minesh B. Amin Dblpebxhgf}; David A. Castañón {David A. Castañón Dblpeaxedhh}; Vipin Kumar {Vipin Kumar Dblpkxvipinkumaryb}
 Architecture and Application: The Performance of the NEC SX-4 on the NCAR Benchmark Suite | Steven W. Hammond {Steven W. Hammond Dblpeixbgdi}; Richard D. Loft {Richard D. Loft Dblpefxdjbb}; P. D. Tannenbaum {P. D. Tannenbaum Dblpbbgxjhfc}
+Minimal adaptive routing with limited injection on Toroidal k-ary n-cubes | Fabrizio Petrini {Fabrizio Petrini Dblpibxfbcd}; Marco Vanneschi {Marco Vanneschi Dblpeaxebfh}
 Low-Latency Communication on the IBM RISC System/6000 SP | Chi-Chao Chang {Chi-Chao Chang Dblpbfxeaid}; Grzegorz Czajkowski {Grzegorz Czajkowski Dblpibxfgdf}; Chris Hawblitzel {Chris Hawblitzel Dblpccxdafd}; Thorsten von Eicken {Thorsten von Eicken Dblphgxfcai}
 Compiled Communication for All-Optical TDM Networks | Xin Yuan {Xin Yuan Dblphixhbdyb}; Rami G. Melhem {Rami G. Melhem Dblpmxramigmelhem}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
 Increasing the Effective Bandwidth of Complex Memory Systems in Multivector Processors | Anna M. del Corral {Anna M. del Corral Dblpeexecac}; José María Llabería {José María Llabería Dblplxjmllaberia}
 A Parallel Cosmological Hydrodynamics Code | Renyue Cen {Renyue Cen Dblpbbgxjhhb}; Guohong Xu {Guohong Xu Dblpbbgxjhgg}; P. W. Bode {P. W. Bode Dblpbbgxjhfa}
+Transient dynamics simulations: parallel algorithms for contact detection and smoothed particle hydrodynamics | Steven James Plimpton {Steve Plimpton Dblppxsjplimpton}; Bruce Hendrickson {Bruce Hendrickson Dblphxbrucehendrickson}; Steve Attaway; J. W. Swegle; Courtenay Thomas Vaughan {Courtenay T. Vaughan Dblphjxhijb}; Dave Gardner
+Performance of a computational fluid dynamics code on NEC and Cray supercomputers: beyond 10 gigaflops | Ferhat F. Hatay {Ferhat F. Hatay Dblpbbgxjche}
 Parallel Preconditioners for Elliptic PDEs | Vivek Sarin {Vivek Sarin Dblpecxdjhj}; Ahmed H. Sameh {Ahmed H. Sameh Dblpegxcehd}
 Sparse LU Factorization with Partial Pivoting on Distributed Memory Machines | Cong Fu {Cong Fu Dblpefxdjjayc}; Tao Yang {Tao Yang Dblpghxbbcayj}
 Implementation of Strassen's Algorithm for Matrix Multiplication | Steven Huss-Lederman {Steven Huss-Lederman Dblpibxciai}; Elaine M. Jacobson {Elaine M. Jacobson Dblpagxegdj}; J. R. Johnson {J. R. Johnson Dblpbbgxjhfi}; Anna Tsao {Anna Tsao Dblpbcxegba}; Thomas Turnbull {Thomas Turnbull Dblpebxegaf}
@@ -43,6 +50,7 @@ Parallel Data Mining for Association Rules on Shared-Memory Multi-Processors | M
 Dynamic Computation Migration in DSM Systems | Wilson C. Hsieh {Wilson C. Hsieh Dblpdbxbhge}; M. Frans Kaashoek {M. Frans Kaashoek Dblpkxmfranskaashoek}; William E. Weihl {William E. Weihl Dblpbgxgcdh}
 Performance Modeling for the Panda Array I/O Library | Ying Chen {Ying Chen Dblpcbxffcbyb}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}; Szu-Wen Kuo {Szu-Wen Kuo Dblpcfxfee}; Yong Cho {Yong Cho Dblpgexcajc}; Mahesh Subramaniam {Mahesh Subramaniam Dblpdjxfcec}; Kent E. Seamons {Kent E. Seamons Dblpsxkenteseamons}
 Striping in Disk Array RM2 Enabling the Tolerance of Double Disk Failures | Chan-Ik Park {Chan-Ik Park Dblphbxebic}; Tae-Young Choe {Tae-Young Choe Dblpidxcffh}
+Simulation of the 3 dimensional cascade flow with numerical wind tunnel (NWT) | Takashi Nakamura {Takashi Nakamura Dblpibxbebc}; Toshiyuki Iwamiya {T. Iwamiya Dblpjfxccac}; Masahiro Yoshida {Masahiro Yoshida Dblpidxfgdi}; Yuichi Matsuo {Y. Matsuo Dblpbcxbddc}; Masahiro Fukuda {Masahiro Fukuda Dblpjbxgcfa}
 N-Boday Simulation of Galaxy Formation on GRAPE-4 Special-Purpose Computer | Toshiyuki Fukushige {Toshiyuki Fukushige Dblpbaxbdag}; Junichiro Makino {Junichiro Makino Dblpbdxedb}
 Electronic Structure of Materials using Self-Interaction Corrected Density Functional Theory | Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}; Stefan Goedecker {Stefan Goedecker Dblpjbxecjh}; J. Hutter {J. Hutter Dblpbbgxjheh}
 Lightweight Computational Steering of Very Large Scale Molecular Dynamics Simulations | David M. Beazley {David M. Beazley Dblpjbxddja}; Peter S. Lomdahl {Peter S. Lomdahl Dblpdgxbhah}
