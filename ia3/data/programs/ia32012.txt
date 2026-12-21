@@ -1,0 +1,10 @@
+# IA3 2012, held with SC 2012
+# source: https://dblp.org/ (conf/sc/2012c; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: IA3 2012 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+CHOMP: A Framework and Instruction Set for Latency Tolerant, Massively Multithreaded Processors | John D. Leidel {John D. Leidel Dblpbcjxffdb}; Kevin Wadleigh {Kevin Wadleigh Dblpgbxcaf}; Joe Bolding {Joe Bolding Dblpbcjxfedj}; Tony M. Brewer {Tony M. Brewer Dblpcixiaaa}; Dean Walker {Dean Walker Dblpbcjxfgii}
+Exploiting Coarse-Grained Parallelism in B+ Tree Searches on an APU | Mayank Daga {Mayank Daga Dblphdxjihd}; Mark Nutter {Mark Nutter Dblpifxeecc}
+Breadth First Search on APEnet+ | Massimo Bernaschi {Massimo Bernaschi Dblpibxbgae}; Mauro Bisson {Mauro Bisson Dblpbhxiahi}; Enrico Mastrostefano {Enrico Mastrostefano Dblpbcjxffba}; Davide Rossetti {Davide Rossetti Dblpefxbigj}
+An Irregular Approach to Large-Scale Computed Tomography on Multiple Graphics Processors Improves Voxel Processing Throughput | Edward S. Jimenez {Edward S. Jimenez Dblpbcjxfgaj}; Laurel J. Orr {Laurel J. Orr Dblpbfbxdcgd}; Kyle R. Thompson {Kyle R. Thompson Dblpbcjxfgbj}
+Executing Optimized Irregular Applications Using Task Graphs within Existing Parallel Models | Christopher D. Krieger {Christopher D. Krieger Dblphdxjjjf}; Michelle Mills Strout {Michelle Mills Strout Dblpagxcj}; Jonathan Roelofs {Jonathan Roelofs Dblpbcjxfgjf}; Amanreet Bajwa {Amanreet Bajwa Dblpbcjxffha}
+Position Paper: Logic Programming for Parallel Irregular Applications | Jeremiah Willcock {Jeremiah Willcock Dblpdexdgga}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}

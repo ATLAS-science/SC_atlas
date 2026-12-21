@@ -1,0 +1,10 @@
+# WHPCF 2012, held with SC 2012
+# source: https://dblp.org/ (conf/sc/2012c; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: WHPCF 2012 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+High Performance Implementation of an Econometrics and Financial Application on GPUs | Michael Creel {Michael Creel Dblpbcjxfeef}; Mohammad Zubair {Mohammad Zubair Dblpcixejgf}
+Analysis and Optimization of Financial Analytics Benchmark on Modern Multi- and Many-core IA-Based Architectures | Mikhail Smelyanskiy {Mikhail Smelyanskiy Dblpccxeaja}; Jason Sewall {Jason Sewall Dblpjbxbace}; Dhiraj D. Kalamkar {Dhiraj D. Kalamkar Dblpjfxebff}; Nadathur Satish {Nadathur Satish Dblpcjxbajb}; Pradeep Dubey {Pradeep Dubey Dblpehxeedi}; Nikita Astafiev {Nikita Astafiev Dblpbcjxfgdc}; Ilya Burylov {Ilya Burylov Dblpbcjxfebd}; Andrey Nikolaev {Andrey Nikolaev Dblpabxbafeh}; Sergey Maidanov {Sergey Maidanov Dblpecxfibi}; Shuo Li {Shuo Li Dblpejxfjf}; Sunil Kulkarni {Sunil Kulkarni Dblphhxhgij}; Charles H. Finan {Charles H. Finan Dblpbcjxfejd}; Ekaterina Gonina {Ekaterina Gonina Dblpfjxibbg}
+The Application of High Performance Computing to Solvency and Profitability Calculations for Life Assurance Contracts | Mark Tucker {Mark Tucker Dblpbcjxffdj}; J. Mark Bull {J. Mark Bull Dblpdaxeifa}
+End-User Driven Technology Benchmarks Based on Market-Risk Workloads | Peter Lankford {Peter Lankford Dblpbcjxfeib}; Lars Ericson {Lars Ericson Dblpbcjxffdi}; Andrey Nikolaev {Andrey Nikolaev Dblpabxbafeh}
+Parallel Simulations for Analysing Portfolios of Catastrophic Event Risk | Aman Kumar Bahl {Aman Kumar Bahl Dblpbbixfehf}; Oliver Baltzer {Oliver Baltzer Dblpiixeebg}; Andrew Rau-Chaplin {Andrew Rau-Chaplin Dblprxarauchaplin}; Blesson Varghese {Blesson Varghese Dblpdcxhhig}
+Many-Core Accelerated LIBOR Swaption Portfolio Pricing | Jorg Lotze {Jorg Lotze Dblpdaxhjba}; Paul D. Sutton {Paul D. Sutton Dblpefxfbbj}; Hicham Lahlou {Hicham Lahlou Dblpchxbajce}

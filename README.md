@@ -48,7 +48,7 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 Every workshop with its own organizers and programme committee that was held only together with SC has a
 small atlas of its own, in a folder of this repository (data in `<folder>/data/`, page in `docs/<folder>/`,
 built with `ATLAS_SUB=<folder> python3 tools/build_atlas.py`). The data are written by
-`tools/import_workshops.py` from dblp: the workshop books of 2007-2022 (three books that hold more than one
+`tools/import_workshops.py` from dblp: the workshop books of 2007-2022 (books that hold more than one, such as the SC12 Companion,
 workshop are split by their pages) and the books of all SC Workshops of 2023-2025, whose papers are given to
 their workshops by the workshop pages of the SC programmes (`data/sources/sc-w-workshops.tsv`). In the joint
 atlas of all conferences each workshop is a galaxy of its own inside the SC galaxy.

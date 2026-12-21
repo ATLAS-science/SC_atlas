@@ -13,16 +13,17 @@
 #          lies inside the SC galaxy
 
 - {n: 1, year: 2011, dates: "November 13, 2011", place: "Seattle, Washington, USA", web: "https://dblp.org/db/conf/sc/ia32011.html", program: "ia32011.txt", checked: true, host: sc}   # 1st IA3
-- {n: 2, year: 2013, dates: "November 17-22, 2013", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ia32013.html", program: "ia32013.txt", checked: true, host: sc}   # 3rd IA3
-- {n: 3, year: 2014, dates: "November 16-21, 2014", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/ia32014.html", program: "ia32014.txt", checked: true, host: sc}   # 4th IA3
-- {n: 4, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/ia32015.html", program: "ia32015.txt", checked: true, host: sc}   # 5th IA3
-- {n: 5, year: 2016, dates: "November 13, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/ia32016.html", program: "ia32016.txt", checked: true, host: sc}   # 6th IA3
-- {n: 6, year: 2017, dates: "November 12 - 17, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ia32017.html", program: "ia32017.txt", checked: true, host: sc}   # 7th IA3
-- {n: 7, year: 2018, dates: "November 12, 2018", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/ia32018.html", program: "ia32018.txt", checked: true, host: sc}   # 8th IA3
-- {n: 8, year: 2019, dates: "November 18, 2019", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ia32019.html", program: "ia32019.txt", checked: true, host: sc}   # 9th IA3
-- {n: 9, year: 2020, dates: "November 11, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/ia32020.html", program: "ia32020.txt", checked: true, host: sc}   # 10th IA3
-- {n: 10, year: 2021, dates: "November 15, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc-iaaa/index.html", program: "ia32021.txt", checked: true, host: sc}   # 11th IA3
-- {n: 11, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc-iaaa/index.html", program: "ia32022.txt", checked: true, host: sc}   # 12th IA3
-- {n: 12, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "ia32023.txt", checked: true, host: sc}
-- {n: 13, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "ia32024.txt", checked: true, host: sc}
-- {n: 14, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "ia32025.txt", checked: true, host: sc}
+- {n: 2, year: 2012, dates: "November 10-16, 2012", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/c2012.html", program: "ia32012.txt", checked: true, host: sc}
+- {n: 3, year: 2013, dates: "November 17-22, 2013", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ia32013.html", program: "ia32013.txt", checked: true, host: sc}   # 3rd IA3
+- {n: 4, year: 2014, dates: "November 16-21, 2014", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/ia32014.html", program: "ia32014.txt", checked: true, host: sc}   # 4th IA3
+- {n: 5, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/ia32015.html", program: "ia32015.txt", checked: true, host: sc}   # 5th IA3
+- {n: 6, year: 2016, dates: "November 13, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/ia32016.html", program: "ia32016.txt", checked: true, host: sc}   # 6th IA3
+- {n: 7, year: 2017, dates: "November 12 - 17, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ia32017.html", program: "ia32017.txt", checked: true, host: sc}   # 7th IA3
+- {n: 8, year: 2018, dates: "November 12, 2018", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/ia32018.html", program: "ia32018.txt", checked: true, host: sc}   # 8th IA3
+- {n: 9, year: 2019, dates: "November 18, 2019", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ia32019.html", program: "ia32019.txt", checked: true, host: sc}   # 9th IA3
+- {n: 10, year: 2020, dates: "November 11, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/ia32020.html", program: "ia32020.txt", checked: true, host: sc}   # 10th IA3
+- {n: 11, year: 2021, dates: "November 15, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc-iaaa/index.html", program: "ia32021.txt", checked: true, host: sc}   # 11th IA3
+- {n: 12, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc-iaaa/index.html", program: "ia32022.txt", checked: true, host: sc}   # 12th IA3
+- {n: 13, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "ia32023.txt", checked: true, host: sc}
+- {n: 14, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "ia32024.txt", checked: true, host: sc}
+- {n: 15, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "ia32025.txt", checked: true, host: sc}

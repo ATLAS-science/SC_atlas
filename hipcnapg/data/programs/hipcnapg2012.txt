@@ -1,0 +1,14 @@
+# HiPCNA-PG 2012, held with SC 2012
+# source: https://dblp.org/ (conf/sc/2012c; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: HiPCNA-PG 2012 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Towards Efficient N-x Contingency Selection Using Group betweenness Centrality | Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}; Yousu Chen {Yousu Chen Dblpgcxjaid}; Robert Adolf {Robert Adolf Dblpaixjjgc}; David Haglin {David Haglin Dblphxdavidjhaglin}; Zhenyu Huang {Zhenyu Huang Dblpfhxdcah}; Mark Rice {Mark Rice Dblpjbxedbjyc}
+Real-Time Simulation Using Transient Stability, ElectroMagnetic Transient and FPGA-Based High-Resolution Solvers | Christian Dufour {Christian Dufour Dblpdixgacd}; Vahid Jalili-Marandi {Vahid Jalili-Marandi Dblpbfxbbefj}; Jean Bélanger {Jean Bélanger Dblpjgxeaie}
+EmPower: An Efficient Load Balancing Approach for Massive Dynamic Contingency Analysis in Power Systems | Siddhartha Kumar Khaitan {Siddhartha Kumar Khaitan Dblpfdxhfde}; James D. McCalley {James D. McCalley Dblpghxdegc}
+Real-Time Power System Dynamics Simulation Using a Parallel Block-Jacobi Preconditioned Newton-GMRES Scheme | Shrirang Abhyankar {Shrirang Abhyankar Dblpbcjxfhfi}; Alexander J. Flueck {Alexander J. Flueck Dblpafxbbeha}
+Towards Real-Time High Performance Computing for Power Grid Analysis | Peter Hui {Peter Hui Dblpfixcjbd}; Barry Lee {Barry Lee Dblpbgxghai}; Satish Chikkagoudar {Satish Chikkagoudar Dblpfcxbfjb}
+A High Performance Computing Network and System Simulator for the Power Grid: NGNS^2 | Oreste Villa {Oreste Villa Dblpaixddia}; Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}; Selim Ciraci {Selim Ciraci Dblpgcxdag}; Jeff A. Daily {Jeff A. Daily Dblpgjxhgdj}; Jason C. Fuller {Jason C. Fuller Dblpjexjbii}
+TDPSS: A Scalable Time Domain Power System Simulator for Dynamic Security Assessment | Siddhartha Kumar Khaitan {Siddhartha Kumar Khaitan Dblpfdxhfde}; James D. McCalley {James D. McCalley Dblpghxdegc}
+Improved Real-Time Computation Engine for a Dispatcher Training Center of the European Transmission Network | Bertrand Haut {Bertrand Haut Dblpgaxjbge}; Francois-Xavier Bouchez {Francois-Xavier Bouchez Dblpbcjxfecc}; Fortunato Villella {Fortunato Villella Dblpbcjxfgje}
+Evaluation of Counter-Based Dynamic Load Balancing Schemes for Massive Contingency Analysis on over 10, 000 Cores | Yousu Chen {Yousu Chen Dblpgcxjaid}; Zhenyu Huang {Zhenyu Huang Dblpfhxdcah}; Mark Rice {Mark Rice Dblpjbxedbjyc}
+Predictive Dynamic Simulation for Large-Scale Power Systems through High-Performance Computing | Zhenyu Huang {Zhenyu Huang Dblpfhxdcah}; Shuangshuang Jin {Shuangshuang Jin Dblpbexdgia}; Ruisheng Diao {Ruisheng Diao Dblpbcjxfeii}

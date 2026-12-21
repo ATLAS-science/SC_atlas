@@ -21,5 +21,5 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
-- Matthew Curry (2019) / Matthew L. Curry (2013)
+- Matthew L. Curry (2012, 2013) / Matthew Curry (2019)
 - Jingwang Zhang (2015) / Jingyuan Zhang (2019)

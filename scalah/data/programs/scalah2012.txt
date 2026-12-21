@@ -1,0 +1,8 @@
+# ScalAH 2012, held with SC 2012
+# source: https://dblp.org/ (conf/sc/2012c; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: ScalA 2012 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A Task Parallel Implementation of Fast Multipole Methods | Kenjiro Taura {Kenjiro Taura Dblpecxbhig}; Jun Nakashima {Jun Nakashima Dblpbcexeabb}; Rio Yokota {Rio Yokota Dblpgbxhebd}; Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}
+Performance and Power Characteristics of Matrix Multiplication Algorithms on Multicore and Shared Memory Machines | Yonghong Yan {Yonghong Yan Dblpjgxcfhayb}; Jeremy Kemp {Jeremy Kemp Dblpjexjagh}; Xiaonan Tian {Xiaonan Tian Dblpbbixijhg}; Abid Muslim Malik {Abid Muslim Malik Dblphfxffj}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+GPU-Based Parallelization of Kernel Polynomial Method for Solving LDOS | Shixun Zhang {Shixun Zhang Dblphixjghb}; Shinichi Yamagiwa {Shinichi Yamagiwa Dblpjexbfce}; Seiji Yunoki {Seiji Yunoki Dblpdexjdc}
+Improving Fault Tolerance and Accuracy of a Distributed Reduction Algorithm | Gerhard Niederbrucker {Gerhard Niederbrucker Dblpecxjgdg}; Hana Straková {Hana Straková Dblpbbgxfddf}; Wilfried N. Gansterer {Wilfried N. Gansterer Dblphdxdadh}

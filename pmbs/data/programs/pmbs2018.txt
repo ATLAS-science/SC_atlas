@@ -2,7 +2,7 @@
 # source: https://dblp.org/ (conf/sc/2018pmbs; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
 # GAP: no sessions, session chairs or keynotes yet (programme not read).
 Improving MPI Reduction Performance for Manycore Architectures with OpenMP and Data Compression | Hongzhang Shan {Hongzhang Shan Dblpdhxdhbi}; Samuel Williams {Samuel Williams Dblpfhxec}; Calvin W. Johnson {Calvin W. Johnson Dblpbdexicig}
-Exploring and Quantifying How Communication Behaviors in Proxies Relate to Real Applications | Omar Aaziz {Omar Aaziz Dblpbhaxcagj}; Jeanine E. Cook {Jeanine E. Cook Dblpebxeeda}; Jonathan E. Cook {Jonathan E. Cook Dblpfcxeacb}; Courtenay Vaughan {Courtenay Vaughan Dblphjxhijb}
+Exploring and Quantifying How Communication Behaviors in Proxies Relate to Real Applications | Omar Aaziz {Omar Aaziz Dblpbhaxcagj}; Jeanine E. Cook {Jeanine E. Cook Dblpebxeeda}; Jonathan E. Cook {Jonathan E. Cook Dblpfcxeacb}; Courtenay Vaughan {Courtenay T. Vaughan Dblphjxhijb}
 Deep Learning at Scale on NVIDIA V100 Accelerators | Rengan Xu {Rengan Xu Dblpbdhxagdh}; Frank Han {Frank Han Dblpcdfxhfic}; Quy Ta {Quy Ta Dblpcdfxhfhi}
 Benchmarking Machine Learning Methods for Performance Modeling of Scientific Applications | Preeti Malakar {Preeti Malakar Dblpafxjbdf}; Prasanna Balaprakash {Prasanna Balaprakash Dblpfbxdgjg}; Venkatram Vishwanath {Venkatram Vishwanath Dblpdaxgdgj}; Vitali A. Morozov {Vitali A. Morozov Dblpbfxbaeeb}; Kalyan Kumaran {Kalyan Kumaran Dblpeaxhijd}
 Algorithm Selection of MPI Collectives Using Machine Learning Techniques | Sascha Hunold {Sascha Hunold Dblphxsaschahunold}; Alexandra Carpen-Amarie {Alexandra Carpen-Amarie Dblpcgxfhch}

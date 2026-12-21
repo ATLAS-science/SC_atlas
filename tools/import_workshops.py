@@ -18,8 +18,11 @@ Not made here:
 
 Where the papers come from (all from dblp, like the SC atlas itself, see tools/import_dblp.py):
 - 2007-2022: dblp keeps the workshop books under conf/sc/ with the workshop's name after the year
-  (conf/sc/2013pmbs, conf/sc/2014llvm ...); three books hold more than one workshop and are split by
+  (conf/sc/2013pmbs, conf/sc/2014llvm ...); four books hold more than one workshop and are split by
   their pages (the tables of contents of the books, read 2026-12-21):
+  conf/sc/2012c (SC12 Companion, IEEE): the workshops in pages 1-1329, split by the headings of its table of
+  contents (PDSW 1-53, UltraVis 166-231, IA3 232-272, HiPCNA-PG 273-354, PMBS 355-482, NDM 506-571,
+  PyHPC 572-608, ScalA 609-651, DISCS 731-810, WHPCF 1147-1192 ...);
   conf/sc/2018espt (Springer LNCS 11027): ESPT 2017 pages 3-121, ESPT 2018 125-197, VPA 2017 201-230,
   VPA 2018 233-283; conf/sc/2019hust (Springer CCIS 1190): HUST 2019 pages 3-86 (then SE-HER and the
   Workshop on Interactive HPC, not here); conf/sc/2020hust (HUST/ProTools 2020): HUST pages 1-37,
@@ -72,6 +75,31 @@ IN_BOOK = {
     # LLVM-HPC and the last three (74-103, parallel platforms and overlays) are HiPar (not here)
     ("conf/llvmhpc/2020", 1, 73): ("llvmhpc", 2020, "LLVM-HPC 2020"),
     ("conf/llvmhpc/2020", 74, 103): (None, 2020, "HiPar 2020"),
+    # SC12 Companion (IEEE): the workshop papers are pages 1-1329, one workshop after another; the parts below
+    # are the workshop headings of its table of contents (front matter pages v-xxxiv, read in IEEE Xplore
+    # 2026-12-21). None = a workshop not shown here (WORKS and WOLFHPC have atlases of their own; the others
+    # are not classified yet)
+    ("conf/sc/2012c", 1, 53): ("pdsw", 2012, "PDSW 2012"),
+    ("conf/sc/2012c", 54, 165): (None, 2012, "WORKS 2012"),
+    ("conf/sc/2012c", 166, 231): ("ultravis", 2012, "UltraVis 2012"),
+    ("conf/sc/2012c", 232, 272): ("ia3", 2012, "IA3 2012"),
+    ("conf/sc/2012c", 273, 354): ("hipcnapg", 2012, "HiPCNA-PG 2012"),
+    ("conf/sc/2012c", 355, 482): ("pmbs", 2012, "PMBS 2012"),
+    ("conf/sc/2012c", 483, 505): (None, 2012, "Climate Knowledge Discovery Workshop 2012"),
+    ("conf/sc/2012c", 506, 571): ("ndm", 2012, "NDM 2012"),
+    ("conf/sc/2012c", 572, 608): ("pyhpc", 2012, "PyHPC 2012"),
+    ("conf/sc/2012c", 609, 651): ("scalah", 2012, "ScalA 2012"),
+    ("conf/sc/2012c", 652, 674): (None, 2012, "Preparing Applications for Exascale through Co-design 2012"),
+    ("conf/sc/2012c", 675, 730): (None, 2012, "MuCoCoS 2012"),
+    ("conf/sc/2012c", 731, 810): ("pdsw", 2012, "DISCS 2012"),
+    ("conf/sc/2012c", 811, 847): (None, 2012, "Petascale Data Analytics 2012"),
+    ("conf/sc/2012c", 848, 1050): (None, 2012, "Energy Efficient HPC (EE HPC WG) 2012"),
+    ("conf/sc/2012c", 1051, 1115): (None, 2012, "DataCloud 2012"),
+    ("conf/sc/2012c", 1116, 1146): (None, 2012, "WOLFHPC 2012"),
+    ("conf/sc/2012c", 1147, 1192): ("whpcf", 2012, "WHPCF 2012"),
+    ("conf/sc/2012c", 1193, 1243): (None, 2012, "Sustainable HPC Cloud 2012"),
+    ("conf/sc/2012c", 1244, 1291): (None, 2012, "MTAGS 2012"),
+    ("conf/sc/2012c", 1292, 1329): (None, 2012, "HPC Meets Databases 2012"),
 }
 # 2018-2022: some workshop books are kept by dblp outside conf/sc/, under the workshop's own name
 # (conf/pmbs-ws/2021, conf/sc-iaaa/2022 ...): dblp venue -> workshop id (found 2026-12-21 by the titles
