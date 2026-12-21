@@ -1,0 +1,363 @@
+# SC (Supercomputing) 2006 (SC06)
+# source: https://dblp.org/db/conf/sc/ (conf/sc/2006)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-20)
+# All papers of the proceedings, in the order of their first pages (record numbers).
+# The proceedings of 2006 hold the whole programme; its parts are told apart by record number (see tools/import_dblp.py). The workshop texts are left out here.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# listed twice, kept once: Employing peer-to-peer services for robust grid computing
+# listed twice, kept once: Statistical inference for efficient microarchitectural and application analysis
+# listed twice, kept once: HPCBugBase: an experience base for HPC defects
+# no authors, left out: Scatter/gather
+# no authors, left out: Scatter/gather
+# not SC itself (a workshop or an event), left out: GCE06 - Grid computing environments 2006
+# not SC itself (a workshop or an event), left out: International workshop on performance analysis and optimization of high-end computing systems
+# not SC itself (a workshop or an event), left out: Best practice in HPC procurements
+# not SC itself (a workshop or an event), left out: TeraGrid Institute
+# not SC itself (a workshop or an event), left out: GCE06 - Grid computing environments 2006
+# not SC itself (a workshop or an event), left out: General-purpose GPU computing: practice and experience
+# not SC itself (a workshop or an event), left out: 2nd IEEE/ACM international workshop on high performance computing for nano-science and technology
+# not SC itself (a workshop or an event), left out: Workshop on ultra-scale visualization
+# not SC itself (a workshop or an event), left out: Petascale data storage
+# not SC itself (a workshop or an event), left out: 1st IEEE/ACM international workshop on virtualization technologies in distributed computing
+# no authors, left out: parade of nations - Opening address
+# not SC itself (a workshop or an event), left out: Exhibitor party
+# not SC itself (a workshop or an event), left out: Opening gala
+# not SC itself (a workshop or an event), left out: Conference reception
+Sequoia: programming the memory hierarchy | Kayvon Fatahalian {Kayvon Fatahalian Dblpbbxdcbb}; Daniel Reiter Horn {Daniel Reiter Horn Dblphxdrhorn}; Timothy J. Knight {Timothy J. Knight Dblpgjxfgh}; Larkhoon Leem {Larkhoon Leem Dblpfbxjjc}; Mike Houston {Mike Houston Dblpegxddif}; Ji Young Park {Ji Young Park Dblpjfxbha}; Mattan Erez {Mattan Erez Dblpjfxcaei}; Manman Ren {Manman Ren Dblpegxbejf}; Alex Aiken {Alex Aiken Dblpaxaaiken}; William J. Dally {William J. Dally Dblpdxwjdally}; Pat Hanrahan {Pat Hanrahan Dblphxpathanrahan}
+@session Keynote |
+@keynote Raymond Kurzweil | Raymond Kurzweil {Raymond Kurzweil Dblpghxgjgj}
+@keynote The coming merger of biological and non biological intelligence | Raymond Kurzweil {Raymond Kurzweil Dblpghxgjgj}
+@session Birds of a Feather |
+@talk Compframe: developement of component frameworks for high performance computing | Robert Armstrong {Robert Armstrong Dblpeixfcji}
+@talk Dynamic data-driven applications systems | Frederica Darema {Frederica Darema Dblpgfxfcbd}; Mario Rotea {Mario Rotea Dblpahxddjg}
+@talk GHPN/GLIF: delivery of network services across heterogeneous optical domains | Dimitra Simeonidou {Dimitra Simeonidou Dblpcdxfedc}; Gigi Karmous-Edwards {Gigi Karmous-Edwards Dblpeaxbbdh}
+@talk The 2006 HPC challenge awards | Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Jeremy Kepner {Jeremy Kepner Dblpcfxgfid}
+@talk Open MPI community meeting | Jeffrey M. Squyres {Jeffrey M. Squyres Dblphjxdjci}; Brian Barrett {Brian Barrett Dblpccxhedd}
+@talk OSCAR community meeting | Stephen L. Scott {Stephen L. Scott Dblpifxfffc}; Thomas J. Naughton {Thomas J. Naughton Dblpaexbdee}; Geoffroy Vallée {Geoffroy R. Vallée Dblpacxgbie}
+@talk Performance tools for large-scale clusters | Zarka Cvetanovic {Zarka Cvetanovic Dblpecxcbfj}
+@talk TORQUE resource manager | Garrick Staples {Garrick Staples Dblpjdxidj}
+@talk TotalView tips and tricks | Christopher Gottbrath {Christopher Gottbrath Dblpeexhdd}; Peter Thompson {Peter Thompson Dblpbjxbbih}
+@talk Cell BE software programming and toolkits | Michael P. Perrone {Michael P. Perrone Dblpbcxgfgj}; Tanaz Sowadagar {Tanaz Sowadagar Dblphcxefjb}
+@talk HPC's role in global automotive design | Christian Tanasescu {Christian Tanasescu Dblpfbxcjbh}; Sharan Kalwani {Sharan Kalwani Dblpghxdffj}
+@talk InfiniBand routing and switching: improving fabric scalability, distance, and fault isolation | Shawn Hansen {Shawn Hansen Dblpbexgcch}; Ted Wilcox {Ted Wilcox Dblpbixfhag}; Dan Stanzione {Dan Stanzione Dblpiixgjac}
+@talk OpenMP | Sanjiv Shah {Sanjiv Shah Dblpbcxggic}; Mark Bull {Mark Bull Dblpgexdce}
+@talk The pathway to petascale science | Thom H. Dunning {Thom H. Dunning Dblpbhxcebd}; Francine Berman {Francine Berman Dblpbxfberman}; John R. Boisseau {John R. Boisseau Dblpibxbijg}
+@talk Science gateway, portal and other community interfaces to high end resources | Nancy Wilkins-Diehr {Nancy Wilkins-Diehr Dblpjcxggbe}; Thomas Soddemann {Thomas Soddemann Dblpjjxfejf}
+@talk SPEC HPG benchmarks | Kumaran Kalyanasundaram {Kumaran Kalyanasundaram Dblpidxebih}
+@talk TOP500 supercomputer | Erich Strohmaier {Erich Strohmaier Dblpgdxecgf}
+@talk Approaching petascale computing | Grant Miller {Grant Miller Dblpedxede}
+@talk CyberBridges: a model collaboration infrastructure for e-science | Heidi L. Alvarez {Heidi L. Alvarez Dblpjgxbbci}; Julio Ibarra {Julio Ibarra Dblpjgxdgeg}
+@talk Cyberinfrastructure and education | John Connolly {John Connolly Dblpgaxeijd}; Elaine Landwehr {Elaine Landwehr Dblpbcxbggj}
+@talk Extreme application scalability | Wilfried Oed {Wilfried Oed Dblpjhxbigg}
+@talk Fabric-agnostic RDMA with OpenFabrics enterprise distribution: promises, challenges, and future direction | Shawn Hansen {Shawn Hansen Dblpbexgcch}; Sujal Das {Sujal Das Dblpgaxcedc}
+@talk The open trace format (OTF) and open tracing for HPC | Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Wolfgang E. Nagel {Wolfgang E. Nagel Dblpggxeabd}
+@talk Programming FPGAs: challenges and successes | Mark I. Parsons {Mark I. Parsons Dblpjgxdade}; Francis W. Wray {Francis W. Wray Dblphgxeca}
+@talk Rocks clusters | Steve Jones {Steve Jones Dblpjaxbaic}; Greg Bruno {Greg Bruno Dblpjaxfcec}; Tim McIntire {Tim McIntire Dblpcfxeifd}
+@talk UPC: unified parallel C | Tarek A. El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}; Lauren Smith {Lauren Smith Dblpabxdgh}
+@talk Altair's PBS professional update | Michael Humphrey {Michael Humphrey Dblpjgxjei}
+@talk Best practices in cluster management | Rick Friedman {Rick Friedman Dblpcbxgaeb}
+@talk Cray XT3 users | Neil Pundit {Neil Pundit Dblpidxgga}; Rolf Riesen {Rolf Riesen Dblprxrolfriesen}
+@talk Evaluating petascale infrastructure systems: benchmarks, models, and applications | Robert J. Fowler {Robert J. Fowler Dblpicxdcea}; Allan Snavely {Allan Snavely Dblpffxbbde}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+@talk Monitoring trix | Christopher D. Maestas {Christopher D. Maestas Dblpdaxgghj}
+@talk Multi-core clusters usage model | Gilad Shainer {Gilad Shainer Dblpfcxgfib}
+@talk PVFS: a parallel file system | Robert B. Ross {Robert B. Ross Dblprxrbross}; Robert Latham {Robert Latham Dblpejxcdif}
+@talk User experiences with the SGI Altix | Horst-D. Steinhoefer {Horst-D. Steinhoefer Dblpidxdbac}; Gary Jensen {Gary Jensen Dblpbhxdceg}
+@talk Visualization using Linux clusters | Glenn Lupton {Glenn Lupton Dblpfbxdjbd}
+@talk Is 99% utilization of a supercomputer a good thing? | Allan Snavely {Allan Snavely Dblpffxbbde}; Jeremy Kepner {Jeremy Kepner Dblpcfxgfid}
+@talk Beyond MPI: community experience with emerging parallel languages | Ronald W. Green {Ronald W. Green Dblpcjxgbaj}
+@talk FAST-OS: forum to address scalable technology for runtime and operating systems | Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}
+@talk Exploring the importance of high availability MPIs | Hakon O. Bugge {Hakon O. Bugge Dblpffxehj}
+@talk InfiniBand and OpenFabrics at SC06 | Troy Benjegerdes {Troy Benjegerdes Dblpdgxedgj}
+@talk Internships and mentoring in high performance computing environments | Laura F. McGinnis {Laura F. McGinnis Dblpgfxebge}
+@talk PAPI users group | Philip Mucci {Philip Mucci Dblphfxhabh}; Shirley Moore {Shirley Moore Dblpcbxeggb}
+@talk TeraGrid outreach and campus partnerships | Scott Lathrop {Scott Lathrop Dblpbgxdghf}; Gary R. Bertoline {Gary R. Bertoline Dblphjxfhh}
+@session Gordon Bell Prize finalists |
+Large-scale electronic structure calculations of high-Z metals on the BlueGene/L platform | François Gygi {François Gygi Dblpgcxcecj}; Erik W. Draeger {Erik W. Draeger Dblpabxhaeh}; Martin Schulz {Martin Schulz Dblpahxgffj}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}; John A. Gunnels {John A. Gunnels Dblpdbxbdaf}; Vernon Austel {Vernon Austel Dblphjxbbjc}; James C. Sexton {James C. Sexton Dblpgixfbi}; Franz Franchetti {Franz Franchetti Dblpfdxgeff}; Stefan Kral {Stefan Kral Dblpbaxegg}; Christoph W. Ueberhuber {Christoph W. Ueberhuber Dblpedxdcej}; Juergen Lorenz {Juergen Lorenz Dblpaaxbaef}
+Large scale drop impact analysis of mobile phone using ADVC on Blue Gene/L | Hiroshi Akiba {Hiroshi Akiba Dblpihxcfcc}; Tomonobu Ohyama {Tomonobu Ohyama Dblpdfxdiai}; Yoshinoir Shibata {Yoshinoir Shibata Dblphgxcbfi}; Kiyoshi Yuyama {Kiyoshi Yuyama Dblpgfxbhai}; Yoshikazu Katai {Yoshikazu Katai Dblphjxgiif}; Ryuichi Takeuchi {Ryuichi Takeuchi Dblpaaxehgc}; Takeshi Hoshino {Takeshi Hoshino Dblpegxbehh}; Shinobu Yoshimura {Shinobu Yoshimura Dblpbbxdfcg}; Hirohisa Noguchi {Hirohisa Noguchi Dblpfaxffa}; Manish Gupta {Manish Gupta Dblpgxmanishguptac}; John A. Gunnels {John A. Gunnels Dblpdbxbdaf}; Vernon Austel {Vernon Austel Dblphjxbbjc}; Yogish Sabharwal {Yogish Sabharwal Dblpfhxdgif}; Rahul Garg {Rahul Garg Dblpffxbcei}; Shoji Kato {Shoji Kato Dblpgcxbfci}; Takashi Kawakami {Takashi Kawakami Dblpgixbffj}; Satoru Todokoro {Satoru Todokoro Dblpbixbeec}; Junko Ikeda {Junko Ikeda Dblpbfxdgja}
+High-performance computing for exact numerical approaches to quantum many-body problems on the earth simulator | Susumu Yamada {Susumu Yamada Dblpijxbgbh}; Toshiyuki Imamura {Toshiyuki Imamura Dblpfgxecif}; Takuma Kano {Takuma Kano Dblpaixdhff}; Masahiko Machida {Masahiko Machida Dblpijxie}
+$158/GFLOPS astrophysical N-body simulation with reconfigurable add-in card and hierarchical tree algorithm | Atsushi Kawai {Atsushi Kawai Dblpaixgfac}; Toshiyuki Fukushige {Toshiyuki Fukushige Dblpbaxbdag}
+A 55 TFLOPS simulation of amyloid-forming peptides from yeast prion Sup35 with the special-purpose computer system MDGRAPE-3 | Tetsu Narumi {Tetsu Narumi Dblpgexefja}; Yousuke Ohno {Yousuke Ohno Dblpeexcddd}; Noriaki Okimoto {Noriaki Okimoto Dblpcbxdddi}; Takahiro Koishi {Takahiro Koishi Dblpcjxfabb}; Atsushi Suenaga {Atsushi Suenaga Dblpjbxdccd}; Noriyuki Futatsugi {Noriyuki Futatsugi Dblpiixbdad}; Ryoko Yanai {Ryoko Yanai Dblpdfxebcg}; Ryutaro Himeno {Ryutaro Himeno Dblpfaxdcgg}; Shigenori Fujikawa {Shigenori Fujikawa Dblpbjxbabb}; Makoto Taiji {Makoto Taiji Dblphaxcgbb}; Mitsuru Ikei {Mitsuru Ikei Dblpidxgja}
+The BlueGene/L supercomputer and quantum ChromoDynamics | Pavlos Vranas {Pavlos Vranas Dblpdgxbhje}; Gyan Bhanot {Gyan Bhanot Dblpjdxbhda}; Matthias A. Blumrich {Matthias A. Blumrich Dblpifxcdid}; Dong Chen {Dong Chen Dblpeexddhbyf}; Alan Gara {Alan Gara Dblpibxgag}; Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}; Valentina Salapura {Valentina Salapura Dblpafxdehi}; James C. Sexton {James C. Sexton Dblpgixfbi}
+@session Masterworks |
+@invited The cosmic simulator | Michael L. Norman {Michael L. Norman Dblpijxddag}
+@invited Understanding our cosmic origin through petascale computing | Anthony Mezzacappa {Anthony Mezzacappa Dblpebxbbii}
+@invited The blue brain project | Henry Markram {Henry Markram Dblpfbxgee}
+@invited Elucidating laws of the unruly jungle with computational approaches to complex ecological networks | Neo D. Martinez {Neo D. Martinez Dblpafxdcfe}
+@invited Terascale direct numerical simulations of turbulent combustion | Jacqueline Chen {Jacqueline Chen Dblpgfxgddi}
+@invited High performance computing for combustion applications | Gabriel Staffelbach {Gabriel Staffelbach Dblpjjxbdef}
+@invited Kinetic simulation of fusion plasmas | W. W. Lee {W. W. Lee Dblpdbxehbb}
+@invited High performance computing in magnetic fusion energy research | Donald B. Batchelor {Donald B. Batchelor Dblpiixeigh}
+@invited Search for higgs boson diphoton decay with CMS at LHC | Harvey B. Newman {Harvey B. Newman Dblpdexhaa}
+@invited 25 years of accelerator modeling | Robert D. Ryne {Robert D. Ryne Dblpdcxeifc}
+@invited Science at the petascale: tools in the toolbox | Robert J. Harrison {Robert J. Harrison Dblphaxdgeg}
+@invited Ab initio nuclear structure determination | David J. Dean {David J. Dean Dblpjaxgfhj}
+@invited Toward material-specific simulations of high temperature superconductivity | Thomas C. Schulthess {Thomas C. Schulthess Dblpjixcgec}
+@invited Atomic scale design of nanostructures | Jerry Bernholc {Jerry Bernholc Dblpjfxcagc}
+@invited architecture - Re-inventing the x86 architecture: quad-core and beyond | Rich Oehler {Rich Oehler Dblpadxcgfd}
+@invited architecture - Beyond the beyond and the extremes of computing | Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}
+@session Panels |
+@panel High productivity computing and usable petascale systems | Jeremy Kepner {Jeremy Kepner Dblpcfxgfid}; Bob Lucas {Bob Lucas Dblpjdxcicc}; Mootaz Elnozahy {Mootaz Elnozahy Dblpiexdagi}; Jim Mitchell {Jim Mitchell Dblphdxgece}; Steve Scott {Steve Scott Dblpjcxhbj}
+@panel High performance NFS: facts and fictions | Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}; Steve Kleiman {Steve Kleiman Dblpiixcdff}; Spencer Shepler {Spencer Shepler Dblpebxbhba}; Harriet Covertson {Harriet Covertson Dblpacxige}; Peter Honeyman {Peter Honeyman Dblphxpeterhoneyman}; David Black {David Black Dblpebxehed}; Roger L. Haskin {Roger L. Haskin Dblpedxdebg}; Rob Kelley {Rob Kelley Dblpaexbiai}; Michael Callahan {Michael Callahan Dblpihxdfha}; Sujal Patel {Sujal Patel Dblphdxejce}; Shmuel Shottan {Shmuel Shottan Dblpafxddcb}
+@panel Panel: Data intensive computing | Leslie S. Perkins {Leslie S. Perkins Dblpijxbhce}; Phil Andrews {Phil Andrews Dblpcfxccgg}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; Dave Morton {Dave Morton Dblpahxdddj}; Ron Bonica {Ron Bonica Dblpdaxfibe}; Nick Henry Werstiuk {Nick Henry Werstiuk Dblpijxdjhd}; Randy Kreiser {Randy Kreiser Dblphaxgfie}
+@panel What's inside the grid? a discussion of standards and the future of computing | Gary Tyreman {Gary Tyreman Dblpjaxfigj}; Mark Linesch {Mark Linesch Dblphixficd}; Stephen Wheat {Stephen Wheat Dblpcexffff}; Andre Hill {Andre Hill Dblphfxbhhb}
+@panel Is high-performance reconfigurable computing the next supercomputing paradigm? | Tarek A. El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}; Dave Bennett {Dave Bennett Dblpcixeiba}; Daniel S. Poznanovic {Daniel S. Poznanovic Dblpiixbagg}; Allan Cantle {Allan Cantle Dblphcxfejf}; Keith D. Underwood {Keith D. Underwood Dblpfcxfaec}; Rob Pennington {Rob Pennington Dblpiexbbde}; Duncan A. Buell {Duncan A. Buell Dblpbxduncanabuell}; Alan D. George {Alan D. George Dblpgxalandgeorge}; Volodymyr V. Kindratenko {Volodymyr V. Kindratenko Dblphaxfdg}
+@panel 100 years of digital data | Francine Berman {Francine Berman Dblpbxfberman}; Robert Chadduck {Robert Chadduck Dblphdxfgfb}; William G. LeFurgy {William G. LeFurgy Dblpbcxbcjh}; Daniel E. Atkins {Daniel E. Atkins Dblpcjxfdfh}; Tony Hey {Tony Hey Dblphxanthonyjghey}
+@panel Multi-Core for HPC: breakthrough or breakdown? | Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}; William J. Dally {William J. Dally Dblpdxwjdally}; Steve Scott {Steve Scott Dblpjcxhbj}; William Gropp {William Gropp Dblpgxwilliamgropp}; David E. Keyes {David E. Keyes Dblpchxife}; Peter H. Beckman {Peter H. Beckman Dblphfxcjii}
+@session Architecture |
+A performance comparison through benchmarking and modeling of three leading supercomputers: blue Gene/L, Red Storm, and Purple | Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}; Greg Johnson {Greg Johnson Dblpafxdedd}; Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}; Michael Lang {Michael Lang Dblpaaxbghj}; Scott Pakin {Scott Pakin Dblpabxdjh}
+The potential energy efficiency of vector acceleration | Christophe Lemuet {Christophe Lemuet Dblpcjxfijg}; Jack Sampson {Jack Sampson Dblpbbxcbjc}; Jean-Francois Collard {Jean-Francois Collard Dblpbaxffb}; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}
+The design space of data-parallel memory systems | Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}; Mattan Erez {Mattan Erez Dblpjfxcaei}; William J. Dally {William J. Dally Dblpdxwjdally}
+@session Biology |
+PBPI: a high performance implementation of Bayesian phylogenetic inference | Xizhou Feng {Xizhou Feng Dblpihxdja}; Kirk W. Cameron {Kirk W. Cameron Dblpfgxdabj}; Duncan A. Buell {Duncan A. Buell Dblpbxduncanabuell}
+Locality and parallelism optimization for dynamic programming algorithm in bioinformatics | Guangming Tan {Guangming Tan Dblpiaxcchc}; Shengzhong Feng {Shengzhong Feng Dblpjgxgajj}; Ninghui Sun {Ninghui Sun Dblpcdxgdce}
+Computing large sparse multivariate optimization problems with an application in biophysics | Emre H. Brookes {Emre H. Brookes Dblpigxejah}; Rajendra V. Boppana {Rajendra V. Boppana Dblpaexchbi}; Borries Demeler {Borries Demeler Dblpaixbde}
+@session Imaging and visual analysis |
+Toward real-time image guided neurosurgery using distributed and grid computing | Nikos Chrisochoides {Nikos Chrisochoides Dblpebxfccc}; Andriy Fedorov {Andriy Fedorov Dblpcixegaf}; Andriy Kot {Andriy Kot Dblpbgxeihi}; Neculai Archip {Neculai Archip Dblpgexgcfj}; Peter M. Black {Peter M. Black Dblphdxfjdc}; Olivier Clatz {Olivier Clatz Dblpfhxeffg}; Alexandra J. Golby {Alexandra J. Golby Dblpajxebcj}; Ron Kikinis {Ron Kikinis Dblpkxronkikinis}; Simon K. Warfield {Simon K. Warfield Dblpgixcgac}
+Large image correction and warping in a cluster environment | Vijay S. Kumar {Vijay S. Kumar Dblpccxdeaa}; Benjamin Rutt {Benjamin Rutt Dblpfdxgeic}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}; Sunny K. Chow {Sunny K. Chow Dblpbcxgicf}; Stephan Lamont {Stephan Lamont Dblpdfxhaea}; Maryann E. Martone {Maryann E. Martone Dblpgcxcccb}
+Detecting distributed scans using high-performance query-driven visualization | Kurt Stockinger {Kurt Stockinger Dblpdixfbef}; E. Wes Bethel {E. Wes Bethel Dblpbxewesbethel}; Scott Campbell {Scott Campbell Dblphhxecdd}; Eli Dart {Eli Dart Dblpacxdajj}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+@session Molecular dynamics |
+Scalable algorithms for molecular dynamics simulations on commodity clusters | Kevin J. Bowers {Kevin J. Bowers Dblpifxcecb}; Edmond Chow {Edmond Chow Dblpjgxcfac}; Huafeng Xu {Huafeng Xu Dblpdexgdbi}; Ron O. Dror {Ron O. Dror Dblpcdxcfg}; Michael P. Eastwood {Michael P. Eastwood Dblpecxdiid}; Brent A. Gregersen {Brent A. Gregersen Dblphaxbdjh}; John L. Klepeis {John L. Klepeis Dblpihxgabi}; István Kolossváry {István Kolossváry Dblpggxeibh}; Mark A. Moraes {Mark A. Moraes Dblpfexcgci}; Federico D. Sacerdoti {Federico D. Sacerdoti Dblpagxddei}; John K. Salmon {John K. Salmon Dblpbaxchdj}; Yibing Shan {Yibing Shan Dblpedxbcaa}; David E. Shaw {David E. Shaw Dblphaxggc}
+Blue matter: approaching the limits of concurrency for classical molecular dynamics | Blake G. Fitch {Blake G. Fitch Dblpddxdeed}; Aleksandr Rayshubskiy {Aleksandr Rayshubskiy Dblpgexbfbe}; Maria Eleftheriou {Maria Eleftheriou Dblpegxddag}; T. J. Christopher Ward {T. J. Christopher Ward Dblpbfxbbij}; Mark Giampapa {Mark Giampapa Dblpcbxddig}; Michael Pitman {Michael Pitman Dblpfhxbie}; Robert S. Germain {Robert S. Germain Dblpijxdedh}
+Preliminary investigation of advanced electrostatics in molecular dynamics on reconfigurable computers | Ronald Scrofano {Ronald Scrofano Dblpefxgfad}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+@session Scalable systems software |
+A software based approach for providing network fault tolerance in clusters with uDAPL interface: MPI level design and performance evaluation | Abhinav Vishnu {Abhinav Vishnu Dblpjcxcfib}; Prachi Gupta {Prachi Gupta Dblphcxejea}; Amith R. Mamidala {Amith R. Mamidala Dblpgaxhd}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+Problem diagnosis in large-scale computing environments | Alexander V. Mirgorodskiy {Alexander V. Mirgorodskiy Dblpbgxbgi}; Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
+From mesh generation to scientific visualization: an end-to-end approach to parallel supercomputing | Tiankai Tu {Tiankai Tu Dblpcfxgf}; Hongfeng Yu {Hongfeng Yu Dblpghxfaahyb}; Leonardo Ramírez-Guzmán {Leonardo Ramírez-Guzmán Dblpahxfccf}; Jacobo Bielak {Jacobo Bielak Dblpaixejfi}; Omar Ghattas {Omar Ghattas Dblpdbxcfce}; Kwan-Liu Ma {Kwan-Liu Ma Dblpjdxfidi}; David R. O'Hallaron {David R. O'Hallaron Dblpcjxbgga}
+@session Memory |
+CellSs: a programming model for the cell BE architecture | Pieter Bellens {Pieter Bellens Dblpggxgefe}; Josep M. Pérez {Josep M. Pérez Dblpbjxedd}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}; Jesús Labarta {Jesús Labarta Dblpihxejde}
+A memory model for scientific algorithms on graphics processors | Naga K. Govindaraju {Naga K. Govindaraju Dblpecxfigf}; Scott Larsen {Scott Larsen Dblpefxejgf}; Jim Gray {Jim Gray Dblpgxjimgray}; Dinesh Manocha {Dinesh Manocha Dblpmxdineshmanocha}
+@session Interconnect routing and scheduling |
+Adaptive routing in high-radix clos network | John Kim {John Kim Dblpdjxgjefyb}; William J. Dally {William J. Dally Dblpdxwjdally}; Dennis Abts {Dennis Abts Dblpfixcjij}
+A near-optimal real-time hardware scheduler for large cardinality crossbar switches | Raymond R. Hoare {Raymond R. Hoare Dblphxrrhoare}; Zhu Ding {Zhu Ding Dblpidxfgbj}; Alex K. Jones {Alex K. Jones Dblpjxakjones}
+Level-wise scheduling algorithm for fat tree interconnection networks | Zhu Ding {Zhu Ding Dblpidxfgbj}; Raymond R. Hoare {Raymond R. Hoare Dblphxrrhoare}; Alex K. Jones {Alex K. Jones Dblpjxakjones}; Rami G. Melhem {Rami G. Melhem Dblpmxramigmelhem}
+@session Particles and contiuum |
+Nested OpenMP for efficient computation of 3D critical points in multi-block CFD datasets | Andreas Gerndt {Andreas Gerndt Dblpdhxegha}; Samuel Sarholz {Samuel Sarholz Dblpijxcaid}; Marc Wolter {Marc Wolter Dblphfxcbdf}; Dieter an Mey {Dieter an Mey Dblphexgbh}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}; Torsten W. Kuhlen {Torsten W. Kuhlen Dblpkxtorstenkuhlen}
+Modeling pulse propagation and scattering in a dispersive medium: performance of MPI/OpenMP hybrid code | Robert Rosenberg {Robert Rosenberg Dblpdhxeahg}; Guy Norton {Guy Norton Dblpacxchaj}; Jorge C. Novarini {Jorge C. Novarini Dblphfxcchf}; Wendell Anderson {Wendell Anderson Dblphjxbgha}; Marco Lanzagorta {Marco Lanzagorta Dblpffxbfdi}
+Performance modeling and optimization of a high energy colliding beam simulation code | Hongzhang Shan {Hongzhang Shan Dblpdhxdhbi}; Erich Strohmaier {Erich Strohmaier Dblpgdxecgf}; Ji Qiang {Ji Qiang Dblpgaxhed}; David H. Bailey {David H. Bailey Dblphexcjcf}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+@session Data management and query |
+Hypergraph partitioning for automatic memory hierarchy management | Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}; Jarek Nieplocha {Jarek Nieplocha Dblpfdxbibc}; Atanas Rountev {Atanas Rountev Dblpidxbebc}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Multiple range query optimization with distributed cache indexing | Beomseok Nam {Beomseok Nam Dblpdjxgejb}; Henrique Andrade {Henrique Andrade Dblpaxhandrade}; Alan Sussman {Alan Sussman Dblpsxalansussman}
+Estimating query result sizes for proxy caching in scientific database federations | Tanu Malik {Tanu Malik Dblpmxtanumalik}; Randal C. Burns {Randal C. Burns Dblpbxrandalcburns}; Nitesh V. Chawla {Nitesh V. Chawla Dblpcxniteshvchawla}; Alexander S. Szalay {Alexander S. Szalay Dblpsxalexandersszalay}
+@session Grid allocation and reservation |
+Improving grid resource allocation via integrated selection and binding | Yang-Suk Kee {Yang-Suk Kee Dblpibxfihb}; Ken Yocum {Ken Yocum Dblpabxfd}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}; Henri Casanova {Henri Casanova Dblpcfxggag}
+Toward a doctrine of containment: grid hosting with adaptive resource control | Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}; David Irwin {David Irwin Dblpcixhgayb}; Laura E. Grit {Laura E. Grit Dblphhxbdib}; Aydan R. Yumerefendi {Aydan R. Yumerefendi Dblphfxgfeb}; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}
+Grid capacity planning with negotiation-based advance reservation for optimized QoS | Mumtaz Siddiqui {Mumtaz Siddiqui Dblpffxfiaa}; Alex Villazón {Alex Villazón Dblphdxcida}; Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}
+@session Grid applications |
+Parallel genomic sequence-searching on an ad-hoc grid: experiences, lessons learned, and implications | Mark K. Gardner {Mark K. Gardner Dblpdbxecca}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Jeremy S. Archuleta {Jeremy S. Archuleta Dblpfexefda}; Heshan Lin {Heshan Lin Dblpjfxbeif}; Xiaosong Ma {Xiaosong Ma Dblpmxxiaosongma}
+Sustainable adaptive grid supercomputing: multiscale simulation of semiconductor processing across the pacific | Hiroshi Takemiya {Hiroshi Takemiya Dblpbbxgc}; Yoshio Tanaka {Yoshio Tanaka Dblpbhxhadd}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}; Shuji Ogata {Shuji Ogata Dblpcaxdeg}; Rajiv K. Kalia {Rajiv K. Kalia Dblpdcxecge}; Aiichiro Nakano {Aiichiro Nakano Dblphexbbea}; Priya Vashishta {Priya Vashishta Dblpfhxgabe}
+High-performance dynamic graphics streaming for scalable adaptive graphics environment | Byungil Jeong {Byungil Jeong Dblpiixdeha}; Luc Renambot {Luc Renambot Dblpbjxgcfc}; Ratko Jagodic {Ratko Jagodic Dblpfjxia}; Rajvikram Singh {Rajvikram Singh Dblpcjxgede}; Julieta Aguilera {Julieta Aguilera Dblpabxbbfc}; Andrew E. Johnson {Andrew E. Johnson Dblpjxandrewejohnson}; Jason Leigh {Jason Leigh Dblpcjxfdc}
+@session MPI and communication |
+High-performance and scalable MPI over InfiniBand with reduced memory usage: an in-depth performance analysis | Sayantan Sur {Sayantan Sur Dblpebxfjb}; Matthew J. Koop {Matthew J. Koop Dblpdexeidb}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+Adaptive, transparent frequency and voltage scaling of communication phases in MPI programs | Min Yeol Lim {Min Yeol Lim Dblpegxccjj}; Vincent W. Freeh {Vincent W. Freeh Dblpjaxicj}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}
+Software routing and aggregation of messages to optimize the performance of HPCC randomaccess benchmark | Rahul Garg {Rahul Garg Dblpffxbcei}; Yogish Sabharwal {Yogish Sabharwal Dblpfhxdgif}
+@session Grid networks and portals |
+Revisiting web server workload invariants in the context of scientific web sites | Anne M. Faber {Anne M. Faber Dblpbexdefj}; Minaxi Gupta {Minaxi Gupta Dblpfjxcadi}; Camilo H. Viecco {Camilo H. Viecco Dblphixegff}
+End-system aware, rate-adaptive protocol for network transport in LambdaGrid environments | Pallab Datta {Pallab Datta Dblpcdxghcj}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}; Sushant Sharma {Sushant Sharma Dblpaixfjga}
+Evaluating grid portal security | David Del Vecchio {David Del Vecchio Dblpdgxedaa}; Victor Hazlewood {Victor Hazlewood Dblpaexeebi}; Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}
+@session Tools and techniques for performance |
+Architectures and APIs: assessing requirements for delivering FPGA performance to applications | Keith D. Underwood {Keith D. Underwood Dblpfcxfaec}; K. Scott Hemmert {K. Scott Hemmert Dblpejxeebj}; Craig D. Ulmer {Craig D. Ulmer Dblpjaxcdej}
+Exploiting the performance of 32 bit floating point arithmetic in obtaining 64 bit accuracy (revisiting iterative refinement for linear systems) | Julie Langou {Julie Langou Dblplxjulielangou}; Julien Langou {Julien Langou Dblplxjulienlangou}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Jakub Kurzak {Jakub Kurzak Dblpidxfcej}; Alfredo Buttari {Alfredo Buttari Dblpifxedfc}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+FFT program generation for shared memory: SMP and multicore | Franz Franchetti {Franz Franchetti Dblpfdxgeff}; Yevgen Voronenko {Yevgen Voronenko Dblphexgbca}; Markus Püschel {Markus Püschel Dblpdhxgdff}
+@session Blue Gene system software |
+Topology mapping for Blue Gene/L supercomputer | Hao Yu {Hao Yu Dblpgexeidcyi}; I-Hsin Chung {I-Hsin Chung Dblphexbhcd}; José E. Moreira {José E. Moreira Dblpbcxbfjd}
+Designing a highly-scalable operating system: the Blue Gene/L story | José E. Moreira {José E. Moreira Dblpbcxbfjd}; Michael Brutman {Michael Brutman Dblpacxegfi}; José G. Castaños {José G. Castaños Dblphexcdje}; Thomas Engelsiepen {Thomas Engelsiepen Dblphgxecf}; Mark Giampapa {Mark Giampapa Dblpcbxddig}; Tom Gooding {Tom Gooding Dblpghxbiah}; Roger L. Haskin {Roger L. Haskin Dblpedxdebg}; Todd Inglett {Todd Inglett Dblpiexfebb}; Derek Lieber {Derek Lieber Dblpgjxebgh}; Patrick McCarthy {Patrick McCarthy Dblpaixfggg}; Michael B. Mundy {Michael B. Mundy Dblpbffxdgga}; Jeff Parker {Jeffrey J. Parker Dblpdhxfede}; Brian P. Wallenfelt {Brian P. Wallenfelt Dblpihxefad}
+Design and implementation of a one-sided communication interface for the IBM eServer Blue Gene® supercomputer | Michael Blocksome {Michael Blocksome Dblpbfxhj}; Charles Archer {Charles Archer Dblpaexbcca}; Todd Inglett {Todd Inglett Dblpiexfebb}; Patrick McCarthy {Patrick McCarthy Dblpaixfggg}; Michael B. Mundy {Michael B. Mundy Dblpbffxdgga}; Joe Ratterman {Joe Ratterman Dblpjaxcchf}; A. Sidelnik {A. Sidelnik Dblpacxfgcf}; Brian E. Smith {Brian E. Smith Dblpfhxfdec}; George Almási {George Almási Dblpaxgeorgealmasi}; José G. Castaños {José G. Castaños Dblphexcdje}; Derek Lieber {Derek Lieber Dblpgjxebgh}; José E. Moreira {José E. Moreira Dblpbcxbfjd}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}; Vinod Tipparaju {Vinod Tipparaju Dblpegxbcea}; Jarek Nieplocha {Jarek Nieplocha Dblpfdxbibc}
+@session Grid scheduling and protocols |
+Supporting dynamic migration in tightly coupled grid applications | Liang Chen {Liang Chen Dblpabxfdjeybj}; Qian Zhu {Qian Zhu Dblpacxfgcyb}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+Evaluation of a workflow scheduler using integrated performance modelling and batch queue wait time prediction | Daniel Nurmi {Daniel Nurmi Dblpbexbeij}; Anirban Mandal {Anirban Mandal Dblpdbxghfh}; John Brevik {John Brevik Dblpijxefde}; Chuck Koelbel {Charles Koelbel Dblpcxcharleskoelbel}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Benchmarking XML processors for applications in grid web services | Michael R. Head {Michael R. Head Dblpiexcgbf}; Madhusudhan Govindaraju {Madhusudhan Govindaraju Dblpacxhadi}; Robert van Engelen {Robert van Engelen Dblpvxrobertavanengelen}; Wei Zhang {Wei Zhang Dblpbaxeggbyca}
+@session Grid resource management |
+CRUSH: controlled, scalable, decentralized placement of replicated data | Sage A. Weil {Sage A. Weil Dblpbggxjffg}; Scott A. Brandt {Scott A. Brandt Dblpbxscottabrandt}; Ethan L. Miller {Ethan L. Miller Dblpmxethanlmiller}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}
+CycleMeter: detecting fraudulent peers in internet cycle sharing | Zheng Zhang {Zheng Zhang Dblpbibxcgcbyj}; Y. Charlie Hu {Y. Charlie Hu Dblpjdxij}; Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}
+Designing a runtime system for volunteer computing | David P. Anderson {David P. Anderson Dblpaaxeajb}; Carl Christensen {Carl Christensen Dblpcjxgiab}; Bruce Allen {Bruce Allen Dblpdhxfa}
+@session MPI tools and performance studies |
+MPI performance analysis tools on Blue Gene/L | I-Hsin Chung {I-Hsin Chung Dblphexbhcd}; Robert Walkup {Robert Walkup Dblphcxcddb}; Hui-Fang Wen {Hui-Fang Wen Dblpcfxfdeg}; Hao Yu {Hao Yu Dblpgexeidcyi}
+Quantifying the potential benefit of overlapping communication and computation in large-scale scientific applications | José Carlos Sancho {José Carlos Sancho Dblpdjxbfja}; Kevin J. Barker {Kevin J. Barker Dblpcdxgfdd}; Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}; Kei Davis {Kei Davis Dblpejxecjf}
+Blocking vs. non-blocking coordinated checkpointing for large-scale fault tolerant MPI | Camille Coti {Camille Coti Dblphixehai}; Thomas Hérault {Thomas Hérault Dblphixdfdc}; Pierre Lemarinier {Pierre Lemarinier Dblpebxehgi}; Laurence Pilard {Laurence Pilard Dblpacxdeef}; Ala Rezmerita {Ala Rezmerita Dblpacxdhj}; Eric Rodriguez {Eric Rodriguez Dblphfxhabf}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+@session Posters and ACM Student Research Competition |
+HPCBugBase: an experience base for HPC defects | Taiga Nakamura {Taiga Nakamura Dblpiexghbf}
+Employing peer-to-peer services for robust grid computing | Jik-Soo Kim {Jik-Soo Kim Dblpbhxchcf}
+Statistical inference for efficient microarchitectural and application analysis | Benjamin C. Lee {Benjamin C. Lee Dblplxbenjaminclee}
+CCA-LISI: on designing a common component architecture parallel sparse linear solver interface | Fang Liu {Fang Liu Dblpghxfiah}
+Adaptive coarsening: simple, effective floating-point compression | Christopher R. Schroeder {Christopher R. Schroeder Dblphaxbeij}
+A middleware approach in facilitating Web-Mobile-Desktop (WMD) application communication in distributed systems | Long Tang {Long Tang Dblpcgxbfc}
+Zero-Force MPI: toward tractable toolkits for high performance computing | Magdalena Slawiñska {Magdalena Slawiñska Dblpfjxbefc}; Dawid Kurzyniec {Dawid Kurzyniec Dblpjixddf}; Jaroslaw Slawinski {Jaroslaw Slawinski Dblpcaxefgj}; Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}
+Charm++ simplifies coding for the cell processor | David M. Kunzman {David M. Kunzman Dblpjexcdaf}; Gengbin Zheng {Gengbin Zheng Dblpihxgjhb}; Eric J. Bohm {Eric J. Bohm Dblpfaxgahj}; James C. Phillips {James C. Phillips Dblpeaxeihg}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+A meta-provenance service to infer context from provenance data of distributed entities | Nithya N. Vijayakumar {Nithya N. Vijayakumar Dblpdixbjcf}; Beth Plale {Beth Plale Dblpfexgedh}
+Component architectures for quantum chemistry: forging new capabilities and insights | Joseph P. Kenny {Joseph P. Kenny Dblpcdxdcec}; Curtis L. Janssen {Curtis L. Janssen Dblpfhxeied}; Ida M. B. Nielsen {Ida M. B. Nielsen Dblpdgxdeae}; Manojkumar Krishnan {Manojkumar Krishnan Dblpegxghhj}; Vidhya Gurumoorthi {Vidhya Gurumoorthi Dblpgexffeg}; Edward F. Valeev {Edward F. Valeev Dblpegxcbej}; Theresa L. Windus {Theresa L. Windus Dblpjcxdihe}
+Energy/performance modeling for collective communication in 3-D torus cluster networks | S. Conner {S. Conner Dblpadxddgc}; Greg M. Link {Greg M. Link Dblpjexfdag}; S. Tobita {S. Tobita Dblphixefhj}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; Padma Raghavan {Padma Raghavan Dblpjgxgbde}
+Accelerating web protocols using RDMA | Dennis Dalessandro {Dennis Dalessandro Dblpdjxbjbb}; Pete Wyckoff {Pete Wyckoff Dblpbfjxbeid}
+Scalable software infrastructure project | Akira Nishida {Akira Nishida Dblpafxdfai}; Hisashi Kotakemori {Hisashi Kotakemori Dblpffxfaie}; Tamito Kajiyama {Tamito Kajiyama Dblpjcxdfgg}; Akira Nukada {Akira Nukada Dblphexbjjg}
+ASTEX: a hot path based thread extractor for distributed memory system on a chip | Eric Petit {Eric Petit Dblpifxbjhyd}; François Bodin {François Bodin Dblpgcxbbgg}; Guillaume Papaure {Guillaume Papaure Dblpbhxedgi}; Florence Dru {Florence Dru Dblpgdxfifa}
+A study of process arrival patterns for MPI collective operations | Ahmad Faraj {Ahmad Faraj Dblpgfxbhha}; Pitch Patarasuk {Pitch Patarasuk Dblpgjxdije}; Xin Yuan {Xin Yuan Dblphixhbdyb}
+Optimized collectives for PGAS languages with one-sided communication | Dan Bonachea {Dan Bonachea Dblpaixfafd}; Paul Hargrove {Paul Hargrove Dblpabxbhad}; Rajesh Nishtala {Rajesh Nishtala Dblphixfcjg}; Michael L. Welcome {Michael L. Welcome Dblpidxcfdj}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+Scalable compression and replay of communication traces in massively parallel environments | Michael Noeth {Michael Noeth Dblphixdjea}; Jaydeep Marathe {Jaydeep Marathe Dblpjjxbfdj}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Martin Schulz {Martin Schulz Dblpahxgffj}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}
+Collective operations using low level interfaces on BG/L | Aleksandr Rayshubskiy {Aleksandr Rayshubskiy Dblpgexbfbe}; Blake G. Fitch {Blake G. Fitch Dblpddxdeed}
+Toward a power efficient computer architecture for Barnes-Hut N-body simulations | Konrad Malkowski {Konrad Malkowski Dblpjaxcggf}; Padma Raghavan {Padma Raghavan Dblpjgxgbde}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+Fast binary serialization for grid systems with XBS | Tharaka Devadithya {Tharaka Devadithya Dblpjbxeijc}; Kenneth Chiu {Kenneth Chiu Dblpgfxecdi}
+Data-driven time parallelization | Lei Ji {Lei Ji Dblpecxchcb}; Yanan Yu {Yanan Yu Dblpchxcfae}; Namas Chandra {Namas Chandra Dblpabxffic}; Hugh Nymeyer {Hugh Nymeyer Dblpdjxgjcd}; Ashok Srinivasan {Ashok Srinivasan Dblpjfxiaj}
+Improving the performance of parallel backprojection on a reconfigurable supercomputer | Ben Cordes {Ben Cordes Dblpdjxjih}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}; Eric L. Miller {Eric L. Miller Dblpdaxdcaj}; Richard W. Linderman {Richard W. Linderman Dblpghxgfce}
+Harnessing grid resources to enable the dynamic analysis of large astronomy datasets | Ioan Raicu {Ioan Raicu Dblpjexdcfe}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Alexander S. Szalay {Alexander S. Szalay Dblpsxalexandersszalay}
+Utilizing grid computing technologies for advanced reservoir studies | Zhou Lei {Zhou Lei Dblpjaxdgghyb}; Gabrielle Allen {Gabrielle Allen Dblphaxehff}; Dayong Huang {Dayong Huang Dblpfaxffbi}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; Xin Li {Xin Li Dblpajxbdgf}; Christopher D. White {Christopher D. White Dblpifxeagi}
+Human arterial tree simulation on TeraGrid | Leopold Grinberg {Leopold Grinberg Dblpajxfajj}; Suchuan Dong {Suchuan Dong Dblpbbxbicg}; James Noble {James Noble Dblpgfxgiij}; Alexander Yakhot {Alexander Yakhot Dblpbgxji}; George E. Karniadakis {George E. Karniadakis Dblpbgxbbfd}; Nicholas T. Karonis {Nicholas T. Karonis Dblpjhxfjcj}
+Implementing algorithms on FPGAs using high-level languages and low-level libraries | Robin J. Bruce {Robin J. Bruce Dblphhxdgja}; Richard Chamberlain {Richard Chamberlain Dblpbbxgheb}; Malachy Devlin {Malachy Devlin Dblpgfxig}; Stephen Marshall {Stephen Marshall Dblpjexbhhi}
+The Computer Failure Data Repository (CFDR): collecting, sharing and analyzing failure data | Bianca Schroeder {Bianca Schroeder Dblpsxbiancaschroeder}; Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}
+Improving fault resilience of high performance applications | Yawei Li {Yawei Li Dblpdcxghea}; Zhiling Lan {Zhiling Lan Dblpahxcaah}
+Digital Sherpa | Ronald C. Price {Ronald C. Price Dblpadxdjeg}; Victor E. Bazterra {Victor E. Bazterra Dblpdcxfabc}; Wayne B. Bradford {Wayne B. Bradford Dblpdbxbgje}; Julio C. Facelli {Julio C. Facelli Dblpaexcgec}
+The structural simulation toolkit: exploring novel architectures | Arun Rodrigues {Arun F. Rodrigues Dblpicxbdaa}; Richard C. Murphy {Richard C. Murphy Dblpigxfjdc}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}; Keith D. Underwood {Keith D. Underwood Dblpfcxfaec}
+DejaVu: transparent user-level checkpointing, migration and recovery for distributed systems | Joseph F. Ruscio {Joseph F. Ruscio Dblpdjxhaac}; Michael A. Heffner {Michael A. Heffner Dblpggxcfcd}; Srinidhi Varadarajan {Srinidhi Varadarajan Dblpdjxceji}
+Asynchronous programming with Tarragon | Pietro Cicotti {Pietro Cicotti Dblpgjxebbb}; Scott B. Baden {Scott B. Baden Dblphexbcec}
+Parallel massive scale-free graph generators | Andy Yoo {Andy Yoo Dblpafxbcbc}; Keith W. Henderson {Keith W. Henderson Dblpaexbaf}
+NCSA environmental cyberinfrastructure demonstration project: creating cyberenvironments for environmental engineering and hydrological science communities | Barbara S. Minsker {Barbara S. Minsker Dblpadxegig}; Jim Myers {Jim Myers Dblpaaxfegh}; Mark Marikos {Mark Marikos Dblpijxcbhe}; Tim Wentling {Tim Wentling Dblpebxbjdf}; Steve Downey {Steve Downey Dblpchxcbaf}; Yong Liu {Yong Liu Dblpcjxeighyb}; Peter Bajcsy {Peter Bajcsy Dblpeaxbcfa}; Rob Kooper {Rob Kooper Dblpjgxbhjb}; Luigi Marini {Luigi Marini Dblpgexbiac}; Noshir S. Contractor {Noshir S. Contractor Dblpiexebbe}; Harold D. Green {Harold D. Green Dblpgjxeggg}; Joe Futrelle {Joe Futrelle Dblpjfxdaac}
+Targeting multi-core architectures for linear algebra applications | Alfredo Buttari {Alfredo Buttari Dblpifxedfc}; Jakub Kurzak {Jakub Kurzak Dblpidxfcej}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Powerful new research computing system available via the TeraGrid | D. Scott McCaulay {D. Scott McCaulay Dblpjgxgfjd}; Matthew R. Link {Matthew R. Link Dblpehxjf}; George W. Turner {George W. Turner Dblpdhxffba}; David Y. Hancock {David Y. Hancock Dblpaexfbab}; Maria Morris {Maria Morris Dblpfbxceag}; Craig A. Stewart {Craig A. Stewart Dblpefxcadj}
+Engineering the 100 terabyte turbulence database (or how to track particles at home) | Eric A. Perlman {Eric A. Perlman Dblpjdxchid}; Randal C. Burns {Randal C. Burns Dblpbxrandalcburns}
+High resolution, high throughput protein structure prediction using IBM Blue Gene supercomputers: predicting CASP targets in record time | Ross C. Walker {Ross C. Walker Dblphexfebi}; Srivatsan Raman {Srivatsan Raman Dblpbgxgdbg}; David Baker {David Baker Dblpihxddfc}
+Optimized large file access in storage clusters using common TCP/IP-based file transfer protocols | Stijn Eeckhaut {Stijn Eeckhaut Dblpafxbfjg}; Michiel Mertens {Michiel Mertens Dblpegxcgch}; Stijn De Smet {Stijn De Smet Dblpiaxdjf}; Brecht Vermeulen {Brecht Vermeulen Dblpibxbdef}; Luc Andries {Luc Andries Dblpdbxbdgg}; Mira Peltomäki {Mira Peltomäki Dblpggxehab}
+To bid or not to bid: a hybrid market-based resource allocation framework | Elizeu Santos-Neto {Elizeu Santos-Neto Dblpagxbicd}; Kate Keahey {Katarzyna Keahey Dblpkxkatarzynakeahey}
+SimBA: a discrete event simulator for performance prediction of volunteer computing projects | David A. Flores {David A. Flores Dblpfgxbcgi}; Trilce Estrada {Trilce Estrada Dblpcaxgchc}; Michela Taufer {Michela Taufer Dblpfcxeade}; Patricia J. Teller {Patricia J. Teller Dblpadxbjjh}; Andre Kerstens {Andre Kerstens Dblpdbxgeeb}
+A reconfigurable supercomputing library for accelerated parallel lagged-Fibonacci pseudorandom number generation | Yu Bi {Yu Bi Dblpihxebib}; Gregory D. Peterson {Gregory D. Peterson Dblpcgxedcd}; G. Lee Warren {G. Lee Warren Dblpgbxecaa}; Robert J. Harrison {Robert J. Harrison Dblphaxdgeg}
+Parallel I/O advancements in air quality modeling systems | Todd Kordenbrock {Todd Kordenbrock Dblpcaxghjd}; Ron A. Oldfield {Ron A. Oldfield Dblpbeexcehg}; Jeffrey S. Young {Jeffrey S. Young Dblpbjixiggb}
+Pairwise alignments on the cell processor | Vipin Sachdeva {Vipin Sachdeva Dblpcfxecga}; Michael Kistler {Michael Kistler Dblpghxbede}; Evan Speight {Evan Speight Dblpsxwespeight}
+IANUS: scientific computing on an FPGA-based architecture | Filippo Mantovani {Filippo Mantovani Dblpiixfjfc}
+The finite-volume dynamical core on the cubed-sphere | William Putman {William Putman Dblpabxgjf}
+Optimizing EUDOC for the IBM eServer Blue Gene supercomputer | Yuan-Ping Pang {Yuan-Ping Pang Dblpjaxdffh}; Brent A. Swartz {Brent A. Swartz Dblpjaxgffe}; Brian E. Smith {Brian E. Smith Dblpfhxfdec}; Timothy J. Mullins {Timothy J. Mullins Dblphdxccie}; Amanda E. Peters {Amanda Randles Dblpbcixbibe}; Roy G. Musselman {Roy G. Musselman Dblpefxfejb}
+Network performance impact of a lightweight Linux for Cray XT3 compute nodes | Trammell Hudson {Trammell Hudson Dblphdxgjed}; Ron Brightwell {Ron Brightwell Dblphixged}
+Patterns in parallel programs: toward high-level understanding of large-scale traces | Bernhard Aichinger {Bernhard Aichinger Dblpfbxfij}; Martin Schulz {Martin Schulz Dblpahxgffj}; Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}; Thomas Köckerbauer {Thomas Köckerbauer Dblpdhxfhjh}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}
+Reconfigurable accelerator for quantum Monte Carlo simulations in N-body systems | Akila Gothandaraman {Akila Gothandaraman Dblpbhxfgdi}; G. Lee Warren {G. Lee Warren Dblpgbxecaa}; Gregory D. Peterson {Gregory D. Peterson Dblpcgxedcd}; Robert J. Harrison {Robert J. Harrison Dblphaxdgeg}
+Application controlled parallel asynchronous IO | Shujia Zhou {Shujia Zhou Dblpgjxfdh}; Amidu Oloso {Amidu Oloso Dblpaaxfjdb}; Megan Damon {Megan Damon Dblpbfxfjii}; Tom Clune {Tom Clune Dblpifxjaee}
+Alef parallel SAT solver for HPC hardware | James R. Ezick {James R. Ezick Dblpgdxghdd}; Samuel B. Luckenbill {Samuel B. Luckenbill Dblpjfxcbga}; Donald Nguyen {Donald Nguyen Dblpeixehab}; Péter Szilágyi {Péter Szilágyi Dblpafxccae}; John Starks {John Starks Dblpaaxjbd}; Richard A. Lethin {Richard A. Lethin Dblpaaxeahi}
+Bringing instruments into the grid | Francesco Lelli {Francesco Lelli Dblpiixbeeb}
+Performance evaluation of GPUs using the RapidMind development platform | Michael D. McCool {Michael D. McCool Dblpidxffbf}; Kevin Wadleigh {Kevin Wadleigh Dblpgbxcaf}; Brent Henderson {Brent Henderson Dblpdhxbecc}; Hsin-Ying Lin {Hsin-Ying Lin Dblpjixched}
+Semantics for hybrid networks using the network description language | Jeroen van der Ham {Jeroen van der Ham Dblpdaxeedd}; Paola Grosso {Paola Grosso Dblpfaxdcbi}; Freek Dijkstra {Freek Dijkstra Dblpdaxdhgg}; Cees T. A. M. de Laat {Cees de Laat Dblpdxceestamdelaat}
+Cosmological simulations on supercomputers | Filippo Gioachin {Filippo Gioachin Dblpigxcjhj}; Celso L. Mendes {Celso L. Mendes Dblpdgxejeb}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}; Thomas R. Quinn {Thomas R. Quinn Dblpdgxdifi}
+The SAGA C++ reference implementation: a milestone toward new high-level grid applications | Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; André Merzky {André Merzky Dblpfixdjib}; Stephan Hirmer {Stephan Hirmer Dblpgdxbdac}; Gabrielle Allen {Gabrielle Allen Dblphaxehff}; Edward Seidel {Edward Seidel Dblpffxegac}
+Designing a collaborative cyberinfrastructure for event-driven coastal modeling | Philip Bogden {Philip Bogden Dblphfxcjch}; Gabrielle Allen {Gabrielle Allen Dblphaxehff}; Gerry Creager {Gerry Creager Dblpaaxhabc}; Sara J. Graves {Sara J. Graves Dblpahxddia}; Rick A. Luettich {Rick A. Luettich Dblpchxjdig}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+Parallel performance wizard: a performance analysis tool for partitioned global-address-space programming models | Adam Leko {Adam Leko Dblpfcxgbfi}; Hung-Hsun Su {Hung-Hsun Su Dblphgxfih}; Dan Bonachea {Dan Bonachea Dblpaixfafd}; Bryan Golden {Bryan Golden Dblphbxbfbc}; Max Billingsley {Max Billingsley Dblpgdxeeba}; Alan D. George {Alan D. George Dblpgxalandgeorge}
+Visualization of storage controller performance data | Amit P. Sawant {Amit P. Sawant Dblpjaxgbge}; Matti Vanninen {Matti Vanninen Dblphhxdccd}
+N-Body simulation on GPUs | Erich Elsen {Erich Elsen Dblpjexdgag}; Mike Houston {Mike Houston Dblpegxddif}; Vaidyanathan Vishal {Vaidyanathan Vishal Dblpgixeceb}; Eric Darve {Eric Darve Dblpddxgccb}; Pat Hanrahan {Pat Hanrahan Dblphxpathanrahan}; Vijay S. Pande {Vijay S. Pande Dblpibxcbjh}
+Portable performance optimizations based on a performance history of the fusion microturbulence code GYRO | Mark R. Fahey {Mark R. Fahey Dblpddxegac}
+@session Invited speakers and awards lectures |
+@invited Sidney Fernbach award lecture: solving Einstein's equations through computational science | Edward Seidel {Edward Seidel Dblpffxegac}
+@invited Navy and Marine Corps high performance computing | Delores M. Etter {Delores M. Etter Dblpjdxgggg}
+@invited Open source software: a powerful model for inspiring imagination | Matthew J. Szulik {Matthew J. Szulik Dblphixhda}
+@invited Real-time supercomputing and technology for games and entertainment | H. Peter Hofstee {H. Peter Hofstee Dblpghxbagh}
+@invited Chip innovations and computer revolution | Tsugio Makimoto {Tsugio Makimoto Dblpbgxggbh}
+@invited Seymour Cray award lecture | Tadashi Watanabe {Tadashi Watanabe Dblpjbxbcjg}
+@session Tutorials |
+@talk Advanced MPI: I/O and one-sided communication | William Gropp {William Gropp Dblpgxwilliamgropp}; Ewing L. Lusk {Ewing L. Lusk Dblplxewingllusk}; Rajeev Thakur {Rajeev Thakur Dblpbjxfdfb}; Robert B. Ross {Robert B. Ross Dblprxrbross}
+@talk Parallel computing 101 | Quentin F. Stout {Quentin F. Stout Dblpsxquentinfstout}; Christiane Jablonowski {Christiane Jablonowski Dblpdjxefji}
+@talk Application development using eclipse and the parallel tools platform | Gregory R. Watson {Gregory R. Watson Dblpabxeiai}; Craig Edward Rasmussen {Craig Edward Rasmussen Dblpibxeeji}; Beth Tibbitts {Beth Tibbitts Dblpihxcihh}
+@talk Introduction to scientific workflow management and the Kepler system | Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}; Bertram Ludäscher {Bertram Ludäscher Dblplxbertramludascher}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Mladen A. Vouk {Mladen A. Vouk Dblpvxmladenavouk}
+@talk A practical approach to performance analysis and modeling of large-scale systems | Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}; Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}
+@talk Computing protection in open HPC environments | Stephen Lau {Stephen Lau Dblphcxcbdg}; Scott Campbell {Scott Campbell Dblphhxecdd}; William T. Kramer {William Kramer Dblpcixfcae}; Brian Tierney {Brian Tierney Dblpgaxghjf}
+@talk GPGPU: general-purpose computation on graphics hardware | David P. Luebke {David P. Luebke Dblpbhxedib}; Mark J. Harris {Mark J. Harris Dblpefxgbdc}; Naga K. Govindaraju {Naga K. Govindaraju Dblpecxfigf}; Aaron E. Lefohn {Aaron E. Lefohn Dblpbgxdb}; Mike Houston {Mike Houston Dblpegxddif}; John D. Owens {John D. Owens Dblpjhxbdgh}; Mark Segal {Mark Segal Dblpjgxfegj}; Matthew Papakipos {Matthew Papakipos Dblpchxfgj}; Ian Buck {Ian Buck Dblpdcxcdbe}
+@talk Introduction to OpenMP | Tim Mattson {Timothy G. Mattson Dblpfgxhje}
+@talk Eliminating parallel application memory bugs with TotalView | Christopher Gottbrath {Christopher Gottbrath Dblpeexhdd}
+@talk Principles and practice of experimental performance measurement and analysis of parallel applications | Luiz De Rose {Luiz De Rose Dblpjbxdfh}; Bernd Mohr {Bernd Mohr Dblpmxberndmohr}
+@talk The HPC Challenge (HPCC) benchmark suite | Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; David H. Bailey {David H. Bailey Dblphexcjcf}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Jeremy Kepner {Jeremy Kepner Dblpcfxgfid}; Robert F. Lucas {Robert F. Lucas Dblphdxbgei}; Rolf Rabenseifner {Rolf Rabenseifner Dblpijxciig}; Daisuke Takahashi {Daisuke Takahashi Dblpiixccgg}
+@talk Cluster storage and file system technologies | Brent Welch {Brent Welch Dblpdjxghab}; Marc Unangst {Marc Unangst Dblphgxfbhd}
+@talk Application supercomputing and multiscale simulation techniques | Alice E. Koniges {Alice E. Koniges Dblpbcxejba}; William Gropp {William Gropp Dblpgxwilliamgropp}; Ewing L. Lusk {Ewing L. Lusk Dblplxewingllusk}; David C. Eder {David C. Eder Dblpifxbbea}
+@talk Parallel I/O in practice | Robert B. Ross {Robert B. Ross Dblprxrbross}; Rajeev Thakur {Rajeev Thakur Dblpbjxfdfb}; William Loewe {William Loewe Dblpjbxchch}; Robert Latham {Robert Latham Dblpejxcdif}
+@talk Reconfigurable supercomputing | Tarek A. El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}; Duncan A. Buell {Duncan A. Buell Dblpbxduncanabuell}; Volodymyr V. Kindratenko {Volodymyr V. Kindratenko Dblphaxfdg}; Kris Gaj {Kris Gaj Dblpacxbcig}
+@talk Introduction to grid computing: the first steps | David Gehrig {David Gehrig Dblpfjxddbj}; D. Michael Freemon {D. Michael Freemon Dblpibxeefh}; Jaime Frey {Jaime Frey Dblpcdxfefe}
+@talk Application performance on the Blue Gene architecture | Lorna Smith {Lorna Smith Dblpgfxfahe}; Mark Bull {Mark Bull Dblpgexdce}; Alan Gray {Alan Gray Dblpbexggbb}; Joachim Hein {Joachim Hein Dblpfbxeaig}
+@talk Issues for the future of supercomputing: impact of Moore's law and architecture on application performance | Erik DeBenedictis {Erik DeBenedictis Dblpfaxfahc}; David E. Keyes {David E. Keyes Dblpchxife}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+@talk High performance data transfer | Phillip Dykstra {Phillip Dykstra Dblphbxcigi}
+@talk Programming using RapidMind on the Cell BE | Michael D. McCool {Michael D. McCool Dblpidxffbf}; Bruce D'Amora {Bruce D'Amora Dblpbexffag}
+@talk Program analysis tools for massively parallel applications: how to achieve highest performance | Andreas Knüpfer {Andreas Knüpfer Dblpdcxggei}; Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}; Bernd Mohr {Bernd Mohr Dblpmxberndmohr}; Wolfgang E. Nagel {Wolfgang E. Nagel Dblpggxeabd}
+@talk Realistic visualization for large-scale simulations | Voicu Popescu {Voicu Popescu Dblppxvoicupopescu}; Christoph M. Hoffmann {Christoph M. Hoffmann Dblphxchristophmhoffmann}
+@talk High-performance computing methods for computational genomics | Srinivas Aluru {Srinivas Aluru Dblpaxsaluru}; David A. Bader {David A. Bader Dblpebxdaaf}; Anantharaman Kalyanaraman {Ananth Kalyanaraman Dblpkxanantharamankalyanaraman}
+@talk Overview of the global arrays parallel software development toolkit | Jarek Nieplocha {Jarek Nieplocha Dblpfdxbibc}; Bruce J. Palmer {Bruce J. Palmer Dblpigxghfg}; Manojkumar Krishnan {Manojkumar Krishnan Dblpegxghhj}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+@talk HPC meets IT | Sharan Kalwani {Sharan Kalwani Dblpghxdffj}
+@session Awards video |
+@talk Awards session | Daniel A. Reed {Daniel A. Reed Dblpihxcbab}; Bill Gropp {William Gropp Dblpgxwilliamgropp}; Allan Sussman {Allan Sussman Dblpjexdibj}; Jeffrey J. Evans {Jeffrey J. Evans Dblpcbxecgf}; Paul Fussell {Paul Fussell Dblphbxfghg}; Debbie Montano {Debbie Montano Dblpecxfgac}; Raymond L. Paden {Raymond L. Paden Dblpaexcjfc}
+@talk SC06 video: powerful beyond imagination | Wilfred Pinfold {Wilfred Pinfold Dblpcdxgcid}
+@session Bandwidth Challenge |
+@talk Secure file sharing | Naoyuki Fujita {Naoyuki Fujita Dblpacxbjic}; Hirofumi Ohkawa {Hirofumi Ohkawa Dblphaxfcic}
+@talk High speed data gathering, distribution and analysis for physics discoveries at the large Hadron collider | Julian J. Bunn {Julian J. Bunn Dblpifxbfjf}; Harvey B. Newman {Harvey B. Newman Dblpdexhaa}; Shawn McKee {Shawn McKee Dblpiixfbga}; David G. Foster {David G. Foster Dblpicxhde}; Richard Cavanaugh {Richard Cavanaugh Dblpahxjig}; Richard Hughes-Jones {Richard Hughes-Jones Dblpjcxecae}
+@talk Transporting sloan digital sky survey data using SECTOR | Robert L. Grossman {Robert L. Grossman Dblpgxrobertlgrossman}; Yunhong Gu {Yunhong Gu Dblpidxgfce}; Michal Sabala {Michal Sabala Dblpfhxdbgb}; Shirley Connelly {Shirley Connelly Dblpfdxdbbd}; David Hanley {David Hanley Dblpjexdgef}; Joe Mambretti {Joe Mambretti Dblpbcxgia}; Alexander S. Szalay {Alexander S. Szalay Dblpsxalexandersszalay}; Ani Thakar {Ani Thakar Dblptxanithakar}; Jan vandenBerg {Jan vandenBerg Dblpbgxbffi}; Alainna Wonders {Alainna Wonders Dblpacxbchh}
+@talk High throughput feature-matching analysis of biological spectral data | Christopher S. Oehmen {Christopher S. Oehmen Dblpcjxccec}; Douglas J. Baxter {Douglas J. Baxter Dblpgbxbeej}; Ryan W. Mooney {Ryan W. Mooney Dblpidxfbgi}; Shaun O'Leary {Shaun O'Leary Dblphaxcgjf}; Tim Carlson {Tim Carlson Dblpcdxfhfd}
+@talk All in a day's work: advancing data-intensive research with the data capacitor | Stephen C. Simms {Stephen C. Simms Dblpijxdda}; Matt Davy {Matt Davy Dblpaixefja}; Bret Hammond {Bret Hammond Dblpffxcbgd}; Matthew R. Link {Matthew R. Link Dblpehxjf}; Craig A. Stewart {Craig A. Stewart Dblpefxcadj}; Randall Bramley {Randall Bramley Dblpfexfhjh}; Beth A. Plale {Beth Plale Dblpfexgedh}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}; Mu-Hyun Baik {Mu-Hyun Baik Dblpadxfedc}; Scott Teige {Scott Teige Dblpjexffei}; John C. Huffman {John C. Huffman Dblpbcxedi}; Rick McMullen {Rick McMullen Dblpbhxghdh}; Doug Balog {Doug Balog Dblpfexhdb}; Greg Pike {Greg Pike Dblpcdxejie}
+@talk Streaming uncompressed 4K scientific media | Laura L. Arns {Laura L. Arns Dblpgixgcee}; Ryan Pedela {Ryan Pedela Dblpfexdffi}; Michael Shuey {Michael Shuey Dblphaxcbce}; Preston M. Smith {Preston M. Smith Dblpcgxcghc}; Jenett Tillotson {Jenett Tillotson Dblpdjxbaib}
+@talk VFER: high-performance transport in user space | Stanislav Shalunov {Stanislav Shalunov Dblpbgxfdd}; Ivan Beschastnikh {Ivan Beschastnikh Dblpjixfdce}
+@talk Phoebus | Guy Almes {Guy Almes Dblpbaxbhdh}; D. Martin Swany {D. Martin Swany Dblpeexdibb}; Aaron Brown {Aaron Brown Dblpdcxchge}
+@session Exhibitor Forum |
+@talk Addressing high performance and grid challenges: Intel and CERN | Stephen Wheat {Stephen Wheat Dblpcexffff}; Bob Jones {Bob Jones Dblpfaxgebf}
+@talk Unleash the power of stream processors with a new software platform for commodity hardware | Matthew Papakipos {Matthew Papakipos Dblpchxfgj}
+@talk Grid for business information: extracting maximum value from information | Ian Baird {Ian Baird Dblpacxebje}
+@talk Using FPGAs in supercomputers: breaking with reconfigurable computing | Stefan Mohl {Stefan Mohl Dblpcexbgbd}
+@talk gridMathematica: overview and new developments | Roman Maeder {Roman Maeder Dblpiixefde}
+@talk Applying scalable acalis field programmable multi-cores to HPC | Gail A. Walters {Gail A. Walters Dblpahxfbjh}
+@talk Dynamic ethernet lightpaths: on-demand 10GbE and GbE connections for research networks | Jeff Verrant {Jeff Verrant Dblpaixgdcc}
+@talk Advances in RAID and HPC storage reliability | Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}
+@talk Low-latency ethernet: the ubiquitous datacenter interconnect | Uri Cummings {Uri Cummings Dblpaaxchci}
+@talk Paradigm shift in the data storage industry | Sujal M. Patel {Sujal M. Patel Dblpjexicd}
+@talk iWARP ethernet: key to driving ethernet into high performance environments | Charles R. (Rick) Maule {Charles R. (Rick) Maule Dblpgbxhfh}
+@talk Future of storage and commodity clusters | Dave Fellinger {Dave Fellinger Dblpibxccja}
+@talk High performance networks for the future | Duncan Roweth {Duncan Roweth Dblphixcb}; Moray McLaren {Moray McLaren Dblpbfxeadf}
+@talk Global data sharing: addressing the challenge of data locality | Wayne Karpoff {Wayne Karpoff Dblpcdxgfdg}
+@talk Network topologies for high performance computing: ethernet, InfiniBand and storage | Nikhil Kelshikar {Nikhil Kelshikar Dblpagxbgcc}
+@talk Accelerating data for compute clusters and grids | Benoit Marchand {Benoit Marchand Dblpbcxddce}
+@talk Enabling next generation supercomputing clusters | Michael Vrazel {Michael Vrazel Dblpaexdbde}
+@talk Analyzing all the data all the time | Bill Blake {Bill Blake Dblpgbxbdhi}
+@talk The road to PetaFLOP clusters | Yaron Haviv {Yaron Haviv Dblpjjxhaeb}
+@talk Hitachi's approach to high perfomance computing | Satomi Hasegawa {Satomi Hasegawa Dblpgaxddfd}
+@talk Application acceleration through MPI overlap | Michael Kagan {Michael Kagan Dblpihxffcb}
+@talk Cray: creating a path to adaptive supercomputing | Steve Scott {Steve Scott Dblpjcxhbj}
+@talk Building highly scalable and reliable InfiniBand clusters | Lloyd Dickman {Lloyd Dickman Dblpghxjce}
+@talk NEC High performance computing solutions | Jörg Stadler {Jörg Stadler Dblpfhxbfai}
+@talk Innovation beyond imagination: the road to PetaFLOPS computing | Anthony O. Befi {Anthony O. Befi Dblpfaxbbfb}
+@talk Fortran tools | Walter S. Brainerd {Walter S. Brainerd Dblphcxjhj}
+@talk Fujitsu's vision for high performance computing | Motoi Okuda {Motoi Okuda Dblpggxfgha}
+@talk AMD versus Intel: the compiler as referee | Michael Wolfe {Michael Wolfe Dblpacxbce}
+@talk Getting ahead, staying ahead: modular sun x64 servers for HPC | Björn Andersson {Björn Andersson Dblpdjxeich}
+@talk Distributed IMSL with 3rd Party Solutions in C, Java and .NET | Edward Stewart {Edward Stewart Dblpbaxfdha}
+@talk So What's innovative and exotic about star-P for MATLAB and other clients? | Alan Edelman {Alan Edelman Dblphjxebgg}
+@talk Running a Top-500 benchmark on a windows compute cluster server cluster | Frank Chism {Frank Chism Dblpbcxdjif}; Jeremy Enos {Jeremy Enos Dblpicxbhcd}
+@talk Acceleration technologies: understanding the differences and assessing what's right for you | John L. Gustafson {John L. Gustafson Dblpeexegag}
+@talk Novel techniques for debugging and optimizing parallel applications | Michael Rudgyard {Michael Rudgyard Dblphgxdceh}
+@talk Multi-paradigm computing | Josh Harr {Josh Harr Dblpdhxfhjf}
+@talk Debugging code written for Multi-Core chip architectures | Christopher Gottbrath {Christopher Gottbrath Dblpeexhdd}
+@talk WiFiber: new spectrum links for wireless gigabit transmission | Jonathan Wells {Jonathan Wells Dblphfxeaed}
+@talk Advanced memory devices to enhance cluster performance | Mike Jones {Mike Jones Dblpeexbece}
+@talk High speed firewalls: securing the 10 gigabit ethernet WAN | Livio Riciulli {Livio Riciulli Dblpfhxbcge}
+@talk Liquid cooling: a next generation data center strategy | Herb Villa {Herb Villa Dblpcixbdib}
+@talk The weakest link: the impact of wide area networking on networked application performance | George Salemie {George Salemie Dblpcjxgffc}
+@talk Topologies for improved InfiniBand latency | Stephen Fried {Stephen Fried Dblpgjxefbe}
+@talk Seamless live migration of virtual machines over the MAN/WAN | Franco Travostino {Franco Travostino Dblpfjxgigc}
+@talk The unified wire adapter | Waël Noureddine {Waël Noureddine Dblphdxgjc}
+@talk The tera-10 system: implementing the number 1 supercomputer in Europe | Jean-Louis Lahaie {Jean-Louis Lahaie Dblphfxige}
+@talk Blades: innovations and viability for HPC | Steve Langdon {Steve Langdon Dblpiaxgcgj}
+@talk Introducing LiquidIQ: a next generation system for high performance computing | Mike Kemp {Mike Kemp Dblpdhxegjg}
+@talk HPC computational systems of 2020 | Erik DeBenedictis {Erik DeBenedictis Dblpfaxfahc}; Fernand (Doc) Bedard {Fernand (Doc) Bedard Dblpfbxdg}; Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}
+@talk HPC storage systems of 2020 | Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}; Mark H. Kryder {Mark H. Kryder Dblphfxccih}; Richard F. Freitas {Richard F. Freitas Dblpidxgbaf}
+@talk Remote runtime steering of integrated terascale simulation and visualization | Tiankai Tu {Tiankai Tu Dblpcfxgf}; Hongfeng Yu {Hongfeng Yu Dblpghxfaahyb}; Jacobo Bielak {Jacobo Bielak Dblpaixejfi}; Omar Ghattas {Omar Ghattas Dblpdbxcfce}; Julio C. López {Julio C. López Dblphixeief}; Kwan-Liu Ma {Kwan-Liu Ma Dblpjdxfidi}; David R. O'Hallaron {David R. O'Hallaron Dblpcjxbgga}; Leonardo Ramírez-Guzmán {Leonardo Ramírez-Guzmán Dblpahxfccf}; Nathan Stone {Nathan Stone Dblpebxdfgf}; Ricardo Taborda-Rios {Ricardo Taborda-Rios Dblpibxghdc}; John Urbanic {John Urbanic Dblpjdxbghi}
+@talk Computational oral and speech science on e-science infrastructures | Kazunori Nozaki {Kazunori Nozaki Dblpjbxjcj}; Masaaki Noro {Masaaki Noro Dblpiexfdje}; Masashi Nakagawa {Masashi Nakagawa Dblpjcxbeic}; Susumu Date {Susumu Date Dblpeexcbgi}; Ken-ichi Baba {Ken-ichi Baba Dblpabxjfc}; Steven Peltier {Steven Peltier Dblphaxcigh}; Toshihiro Kawaguchi {Toshihiro Kawaguchi Dblpjbxfdbf}; Toyokazu Akiyama {Toyokazu Akiyama Dblpibxbjd}; Hiroo Tamagawa {Hiroo Tamagawa Dblpbfxbhbe}; Yohsuke Tanaka {Yohsuke Tanaka Dblphjxebch}; Shinji Shimojo {Shinji Shimojo Dblpifxgbhf}
+@talk High-throughput visual analytics biological sciences: turning data into knowledge | Christopher S. Oehmen {Christopher S. Oehmen Dblpcjxccec}; Lee Ann McCue {Lee Ann McCue Dblpecxbajf}; Joshua N. Adkins {Joshua N. Adkins Dblpdixfhab}; Katrina M. Waters {Katrina M. Waters Dblphfxdhji}; Tim Carlson {Tim Carlson Dblpcdxfhfd}; William R. Cannon {William R. Cannon Dblpahxcddc}; Bobbie-Jo M. Webb-Robertson {Bobbie-Jo M. Webb-Robertson Dblpjjxgci}; Douglas J. Baxter {Douglas J. Baxter Dblpgbxbeej}; Elena S. Peterson {Elena S. Peterson Dblpajxefhj}; Mudita Singhal {Mudita Singhal Dblphfxhgf}; Anuj R. Shah {Anuj R. Shah Dblpcgxdfii}; Kyle R. Klicker {Kyle R. Klicker Dblphexdjfh}
+@session SC Global |
+@talk Laboratory for collaborative diagnostics: Malaria TV | Peter Pennefather {Peter Pennefather Dblpegxbggd}; Ian Crandall {Ian Crandall Dblpcbxddej}; West Suhanic {West Suhanic Dblpadxegcg}
+@talk Patient safety training using advanced medical and network technology | Stephen Small {Stephen Small Dblpdjxbddc}
+@talk Extending interactivity in grid collaboration tools for long distance biomedical training and research | Kai Zhang {Kai Zhang Dblpffxjfh}; Wei-Li Liu {Wei-Li Liu Dblpcdxfebg}
+@talk ARCTIS: augmented reality collaborative tangible interactive simulation | Uwe Wössner {Uwe Wössner Dblpdbxbdjc}
+@talk Semantically-enhanced collaborative engineering and design services | Michael J. Murphy {Michael J. Murphy Dblpabxdgjh}; Thomas Fischer {Thomas Fischer Dblpdjxdigbybe}
+@talk Sharing interactive high-resolution media for advanced collaboration | JongWon Kim {JongWon Kim Dblpafxgaccyb}
+@talk AccessGrid in the Canadian HPC scene | Brian Corrie {Brian Corrie Dblpcbxgjig}
+@talk Broadening participation on the grid | Rollin W. I. Guyden {Rollin W. I. Guyden Dblpaaxcheg}; Stephenie McLean {Stephenie McLean Dblpecxfcgi}; Graig A. Gilham {Graig A. Gilham Dblpaixeege}; Garrett Love {Garrett Love Dblpfexfjae}
+@talk New voices and new visions for engaging Native American students in computer science | Glenn Bresnahan {Glenn Bresnahan Dblpahxfheh}; Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}; Maria Williams {Maria Williams Dblpgjxffaj}; Arlan Sando {Arlan Sando Dblpifxihe}; Erik Brisson {Erik Brisson Dblpdgxhaae}; Jennifer Teig von Hoffman {Jennifer Teig von Hoffman Dblphjxddhb}
+@talk AGVCR - AccessGrid Video 'Cassette' Recorder | Derek Piper {Derek Piper Dblpicxbdjh}
+@talk Memetic: an AG integrated meeting recorder | Andrew Rowley {Andrew Rowley Dblpjdxgdca}
+@talk InterPlay: dancing on the banks of Packet Creek | Jimmy Miklavcic {Jimmy Miklavcic Dblpebxcage}
+@talk Performance and presentation production elements | Beth Miklavcic {Beth Miklavcic Dblphbxfcbb}; Jimmy Miklavcic {Jimmy Miklavcic Dblpebxcage}
+@talk TigerboardAG | Doc Lap Nguyen {Doc Lap Nguyen Dblpecxeibe}
+@talk The meeting list tool - a shared application for sharing dynamic information in meetings | Adam C. Carter {Adam C. Carter Dblpacxgcac}
+@talk Remote inferface control within an access grid environment | John W. Langkals {John W. Langkals Dblpbdxbjgf}
+@talk The Canadian design research network's prototype design grid | John W. Danahy {John W. Danahy Dblpdaxbbbei}; West Suhanic {West Suhanic Dblpadxegcg}
+@talk Evolving stories project: beautiful instants | Lila Pine {Lila Pine Dblpbcxega}
+@talk Closing comments | Ron Rankine {Ron Rankine Dblpfexfhfj}
+@session Storage Challenge |
+@talk Trading memory for disk: using parallel access to fast InfiniBand disk arrays for large computational chemistry applications | Troy Benjegerdes {Troy Benjegerdes Dblpdgxedgj}; Brett M. Bode {Brett M. Bode Dblpejxbeig}; Kyle Schochenmaier {Kyle Schochenmaier Dblpjgxbiaf}
+@talk Scaling NFS through RDMA for cluster computing | Dov Cohen {Dov Cohen Dblpdcxdgci}; Jeff Decker {Jeff Decker Dblphbxbdgj}; Noah Fischer {Noah Fischer Dblpeexbbi}; Helen Y. Chen {Helen Y. Chen Dblpibxceei}; Jackie H. Chen {Jackie H. Chen Dblpjdxdchj}
+@talk HUSt: a heterogeneous unified storage system for GIS grid | Lingfang Zeng {Lingfang Zeng Dblpghxdcia}; Ke Zhou {Ke Zhou Dblphixcjejyb}; Zhan Shi {Zhan Shi Dblpchxbgcayb}; Dan Feng {Dan Feng Dblpeixfjdjyb}; Fang Wang {Fang Wang Dblpdfxfgcfyb}; Changsheng Xie {Changsheng Xie Dblpfexcacayb}; Zhitang Li {Zhitang Li Dblpefxfjb}; Zhanwu Yu {Zhanwu Yu Dblpjjxcjid}; Jianya Gong {Jianya Gong Dblpddxjgb}; Qiang Cao {Qiang Cao Dblphhxgddgyb}; Zhongying Niu {Zhongying Niu Dblpacxdiba}; Lingjun Qin {Lingjun Qin Dblpcixbdjf}; Qun Liu {Qun Liu Dblphfxeeacyb}; Yao Li {Yao Li Dblpjexhfei}
+@session Storage challenge |
+High performance data analysis for particle physics using the Gfarm file system | Nobuhiko Katayama {Nobuhiko Katayama Dblpbaxhch}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Akira Ukawa {Akira Ukawa Dblphixebej}; Shohei Nishida {Shohei Nishida Dblpdaxfbic}; Ichiro Adachi {Ichiro Adachi Dblpdcxcchh}; Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}

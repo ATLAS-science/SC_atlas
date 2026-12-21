@@ -1,0 +1,30 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: sc                         # short id, lower case; ids of papers start with it ("sc2025:004")
+short: "SC (Supercomputing)"
+name: "SC, the International Conference for High Performance Computing, Networking, Storage and Analysis (Supercomputing until 1996)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/SC_atlas
+site: https://zebozebo702.github.io/SC_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at SC, the International Conference for High
+  Performance Computing, Networking, Storage and Analysis: the largest yearly meeting on supercomputers,
+  the machines with many thousands of processors that simulate weather, stars, molecules and train big
+  AI models. ACM and IEEE have held it every November since 1988. Until 1996 it was called
+  "Supercomputing" (Supercomputing '88 in Orlando was the first); from 1997 its short name is SC (SC97,
+  SC98, ...). The count runs on: the 1st conference was in 1988, the 39th, SC26, in 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at SC.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  The papers of SC26 (2026) are not in dblp yet. Sessions and session chairs are not shown yet. The
+  workshops held with SC are atlases of their own (see the README of the repository).
+talks_note: >-
+  The keynotes, invited talks, tutorials, panels and Birds of a Feather sessions printed in the
+  proceedings are shown with a label and counted apart from the papers; turn them off with the box
+  “talks, panels and session chairs”. Posters (and the short reproducibility reports of 2025) are
+  counted as posters.
