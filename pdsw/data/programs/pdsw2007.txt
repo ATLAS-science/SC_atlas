@@ -1,0 +1,16 @@
+# PDSW 2007, held with SC 2007
+# source: https://dblp.org/ (conf/sc/2007pdsw; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2007; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+On application-level approaches to avoiding TCP throughput collapse in cluster-based storage systems | Elie Krevat {Elie Krevat Dblpfaxeajj}; Vijay Vasudevan {Vijay Vasudevan Dblpaixchjd}; Amar Phanishayee {Amar Phanishayee Dblpbexihh}; David G. Andersen {David G. Andersen Dblpaxdavidgandersen}; Gregory R. Ganger {Gregory R. Ganger Dblpgxgregoryrganger}; Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}; Srinivasan Seshan {Srinivasan Seshan Dblpsxsrinivasanseshan}
+pNFS/PVFS2 over InfiniBand: early experiences | Lei Chai {Lei Chai Dblpacxeajj}; Xiangyong Ouyang {Xiangyong Ouyang Dblpfixgigb}; Ranjit Noronha {Ranjit Noronha Dblpjhxgebf}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}
+Integrated system models for reliable petascale storage systems | Brent Welch {Brent Welch Dblpdjxghab}
+Scalable locking and recovery for network file systems | Peter J. Braam {Peter J. Braam Dblpabxbgf}
+Searching and navigating petabyte-scale file systems based on facets | Jonathan Koren {Jonathan Koren Dblpdcxbgda}; Andrew W. Leung {Andrew W. Leung Dblpgexcjjb}; Yi Zhang {Yi Zhang Dblpgexgfeeyb}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}; Sasha Ames {Sasha Ames Dblpiexfbgc}; Ethan L. Miller {Ethan L. Miller Dblpmxethanlmiller}
+GIGA+: scalable directories for shared file systems | Swapnil V. Patil {Swapnil V. Patil Dblpajxeiyb}; Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}; Samuel Lang {Samuel Lang Dblpdixhgie}; Milo Polte {Milo Polte Dblpjjxehfb}
+End-to-end performance management for scalable distributed storage | David O. Bigelow {David O. Bigelow Dblpaaxcagb}; Suresh Iyer {Suresh Iyer Dblpbbxeigi}; Tim Kaldewey {Tim Kaldewey Dblpdfxjai}; Roberto C. Pineiro {Roberto C. Pineiro Dblpcjxehag}; Anna Povzner {Anna Povzner Dblpdjxcibh}; Scott A. Brandt {Scott A. Brandt Dblpbxscottabrandt}; Richard A. Golding {Richard A. Golding Dblpgxrichardagolding}; Theodore M. Wong {Theodore M. Wong Dblpjhxgide}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}
+RADOS: a scalable, reliable storage service for petabyte-scale storage clusters | Sage A. Weil {Sage A. Weil Dblpbggxjffg}; Andrew W. Leung {Andrew W. Leung Dblpgexcjjb}; Scott A. Brandt {Scott A. Brandt Dblpbxscottabrandt}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}
+A result-data offloading service for HPC centers | Henry M. Monti {Henry M. Monti Dblpeaxbgjg}; Ali Raza Butt {Ali Raza Butt Dblpbxalirazabutt}; Sudharshan S. Vazhkudai {Sudharshan S. Vazhkudai Dblpvxsudharshansvazhkudai}
+Characterizing the I/O behavior of scientific applications on the Cray XT | Philip C. Roth {Philip C. Roth Dblpfhxgibe}
+Towards an I/O tracing framework taxonomy | Andy Konwinski {Andy Konwinski Dblpgcxddaa}; John Bent {John Bent Dblphhxehdd}; James Nunez {James Nunez Dblphcxgajc}; Meghan Quist {Meghan Quist Dblpjaxejjc}
+A data placement service for petascale applications | Ann L. Chervenak {Ann L. Chervenak Dblpbhxbgej}; Robert Schuler {Robert Schuler Dblpgfxgjab}

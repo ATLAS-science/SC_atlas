@@ -1,0 +1,9 @@
+# MCHPC 2017, held with SC 2017
+# source: https://dblp.org/ (conf/sc/2017mchpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Principles of Memory-Centric Programming for High Performance Computing | Yonghong Yan {Yonghong Yan Dblpjgxcfhayb}; Ron Brightwell {Ron Brightwell Dblphixged}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}
+Persistent Memory: The Value to HPC and the Challenges | Andy Rudoff {Andy Rudoff Dblpcahxbiga}
+Bit Contiguous Memory Allocation for Processing In Memory | John D. Leidel {John D. Leidel Dblpbcjxffdb}
+Beyond 16GB: Out-of-Core Stencil Computations | István Z. Reguly {István Z. Reguly Dblpbcjxffcd}; Gihan R. Mudalige {Gihan R. Mudalige Dblpcgxbafj}; Michael B. Giles {Michael B. Giles Dblpaaxhcha}
+NUMA Distance for Heterogeneous Memory | Sean Williams {Sean Williams Dblpddxheeh}; Latchesar Ionkov {Latchesar Ionkov Dblpadxhedg}; Michael Lang {Michael Lang Dblpaaxbghj}
+Evaluating GPGPU Memory Performance Through the C-AMAT Model | Ning Zhang {Ning Zhang Dblpbibxcfjh}; Chuntao Jiang {Chuntao Jiang Dblpidxhiac}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}; Shuaiwen Leon Song {Shuaiwen Leon Song Dblpcdxhfbc}

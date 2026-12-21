@@ -1,0 +1,8 @@
+# AI4S 2015, held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015mlhpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Asynchronous parallel stochastic gradient descent: a numeric core for scalable distributed machine learning algorithms | Janis Keuper {Janis Keuper Dblpaexgfhi}; Franz-Josef Pfreundt {Franz-Josef Pfreundt Dblphgxcagf}
+HPDBSCAN: highly parallel DBSCAN | Markus Götz {Markus Götz Dblphaxicid}; Christian Bodenstein {Christian Bodenstein Dblpdfxhceg}; Morris Riedel {Morris Riedel Dblpiaxgddb}
+Dynamic adaptive neural network arrays: a neuromorphic architecture | Catherine D. Schuman {Catherine D. Schuman Dblpecxdacj}; Adam Disney {Adam Disney Dblpbhexebhd}; John Reynolds {John Reynolds Dblpfaxddceyb}
+Optimizing deep learning hyper-parameters through an evolutionary algorithm | Steven R. Young {Steven R. Young Dblpbcexceed}; Derek C. Rose {Derek C. Rose Dblpbhexebhe}; Thomas P. Karnowski {Thomas P. Karnowski Dblpbbxcajh}; Seung-Hwan Lim {Seung-Hwan Lim Dblpfhxbdbf}; Robert M. Patton {Robert M. Patton Dblpcexgjdc}
+LBANN: livermore big artificial neural network HPC toolkit | Brian Van Essen {Brian Van Essen Dblpfhxddac}; Hyojin Kim {Hyojin Kim Dblpbhbxhagbyb}; Roger A. Pearce {Roger A. Pearce Dblpjgxgbbg}; Kofi Boakye {Kofi Boakye Dblpfhxfhda}; Barry Chen {Barry Chen Dblpedxghac}

@@ -1,0 +1,12 @@
+# Co-HPC 2015 (workshop no. 2), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015cohpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Performance and energy-efficiency analysis of ARM processors for HPC workloads | Laura Carrington {Laura Carrington Dblpiaxdffi}
+Trends in system cost and performance balances and implications for the future of HPC | John D. McCalpin {John D. McCalpin Dblpiaxbjid}
+Accelerating dynamically typed languages with a virtual function cache | Lillian Pentecost {Lillian Pentecost Dblpbhexebih}; John A. Stratton {John A. Stratton Dblpfcxeehh}
+Database assisted distribution to improve fault tolerance for multiphysics applications | Robert S. Pavel {Robert S. Pavel Dblphdxjaid}; Allen L. McPherson {Allen L. McPherson Dblpbehxibhc}; Timothy C. Germann {Timothy C. Germann Dblpchxebed}; Christoph Junghans {Christoph Junghans Dblpedxbd}
+GPU-accelerated co-design of induced dimension reduction: algorithmic fusion and kernel overlap | Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}; Eduardo Ponce {Eduardo Ponce Dblpbdcxejfd}; Gregory D. Peterson {Gregory D. Peterson Dblpcgxedcd}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Lost in heterogeneity: architectural selection based on code features | Sameer AbuAsal {Sameer AbuAsal Dblpbhexebfg}; R. Tohid {R. Tohid Dblpbhexebhj}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}
+Modeling performance and energy for applications offloaded to Intel Xeon Phi | Gary Lawson {Gary Lawson Dblpbeixidgi}; Vaibhav Sundriyal {Vaibhav Sundriyal Dblpehxbabac}; Masha Sosonkina {Masha Sosonkina Dblpsxmashasosonkina}; Yuzhong Shen {Yuzhong Shen Dblpjcxdjca}
+Performance and energy efficiency analysis of 64-bit ARM using GAMESS | Ananta Tiwari {Ananta Tiwari Dblpdjxbcdi}; Kristopher Keipert {Kristopher Keipert Dblpbhexebgj}; Adam Jundt {Adam Jundt Dblpbejxibih}; Joshua Peraza {Joshua Peraza Dblphaxjhah}; Sarom S. Leang {Sarom S. Leang Dblpbhexebij}; Michael Laurenzano {Michael Laurenzano Dblpcjxfefj}; Mark S. Gordon {Mark S. Gordon Dblphgxgfjb}; Laura Carrington {Laura Carrington Dblpiaxdffi}
+Tuning tasks, granularity, and scratchpad size for energy efficiency | Pietro Cicotti {Pietro Cicotti Dblpgjxebbb}; Manu Shantharam {Manu Shantharam Dblpfbxhebb}; Laura Carrington {Laura Carrington Dblpiaxdffi}

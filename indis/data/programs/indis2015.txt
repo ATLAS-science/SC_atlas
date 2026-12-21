@@ -1,0 +1,7 @@
+# INDIS 2015 (workshop no. 2), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015indis; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+High-performance many-core networking: design and implementation | Jordi Ros-Giralt {Jordi Ros-Giralt Dblpbcjxfedc}; Alan Commike {Alan Commike Dblpbfixeihd}; Dan Honey {Dan Honey Dblpbhfxgied}; Richard A. Lethin {Richard Lethin Dblpaaxeahi}
+High speed scientific data transfers using software defined networking | Harvey B. Newman {Harvey B. Newman Dblpdexhaa}; Azher Mughal {Azher Mughal Dblpbcjxffii}; Dorian Kcira {Dorian Kcira Dblpbcjxfhgc}; Iosif Legrand {Iosif Legrand Dblpidxdab}; Ramiro Voicu {Ramiro Voicu Dblphaxgcjj}; Julian J. Bunn {Julian J. Bunn Dblpifxbfjf}
+SCinet: 25 years of extreme networking | Linda Winkler {Linda Winkler Dblpdcxchib}
+Optimizing data transfer nodes using packet pacing | Nathan Hanford {Nathan Hanford Dblpbfcxfifg}; Brian Tierney {Brian Tierney Dblpgaxghjf}; Dipak Ghosal {Dipak Ghosal Dblpffxeech}

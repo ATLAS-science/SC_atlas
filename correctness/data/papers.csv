@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,programme
+1,2017,paper,Verifying Concurrency in an Adaptive Ocean Circulation Model,Alper Altuntas; John W. Baugh Jr.,,correctness2017.txt
+1,2017,paper,Quality Assurance and Error Identification for the Community Earth System Model,Allison H. Baker; Daniel J. Milroy; Dorit M. Hammerling; Haiying Xu,,correctness2017.txt
+1,2017,paper,A Family of Provably Correct Algorithms for Exact Triangle Counting,Matthew Lee; Tze Meng Low,,correctness2017.txt
+1,2017,paper,Runtime Correctness Checking for Emerging Programming Paradigms,Joachim Jenke; Christian Terboven; Matthias S. Müller; Serge G. Petiton; Nahid Emad; Hitoshi Murai; Taisuke Boku,,correctness2017.txt
+1,2017,paper,Verifying MPI Applications with SimGridMC,The Anh Pham; Thierry Jéron; Martin Quinson,,correctness2017.txt
+1,2017,paper,Verifying the Floating-Point Computation Equivalence of Manually and Automatically Differentiated Code,Markus Schordan; Jan Hückelheim; Pei-Hung Lin; Harshitha Menon,,correctness2017.txt
+1,2017,paper,Towards Self-Verification in Finite Difference Code Generation,Jan Hückelheim; Ziqing Luo; Fabio Luporini; Navjot Kukreja; Michael Lange; Gerard Gorman; Stephen F. Siegel; Matthew B. Dwyer; Paul D. Hovland,,correctness2017.txt
+2,2018,paper,Hybrid Theorem Proving as a Lightweight Method for Verifying Numerical Software,Alper Altuntas; John W. Baugh Jr.,,correctness2018.txt
+2,2018,paper,HPC Software Verification in Action: A Case Study with Tensor Transposition,Erdal Mutlu; Ajay Panyala; Sriram Krishnamoorthy,,correctness2018.txt
+2,2018,paper,Correctness of Dynamic Dependence Analysis for Implicitly Parallel Tasking Systems,Wonchan Lee; George Stelle; Patrick S. McCormick; Alex Aiken,,correctness2018.txt
+2,2018,paper,Verifying Qthreads: Is Model Checking Viable for User Level Tasking Runtimes?,Noah Evans,,correctness2018.txt
+2,2018,paper,Towards Incremental Static Race Detection in OpenMP Programs,Bradley Swain; Jeff Huang,,correctness2018.txt
+2,2018,paper,Using Polyhedral Analysis to Verify OpenMP Applications are Data Race Free,Fangke Ye; Markus Schordan; Chunhua Liao; Pei-Hung Lin; Ian Karlin; Vivek Sarkar,,correctness2018.txt
+2,2018,paper,Compiler-aided Type Tracking for Correctness Checking of MPI Applications,Alexander Hück; Jan-Patrick Lehr; Sebastian Kreutzer; Joachim Jenke; Christian Terboven; Christian H. Bischof; Matthias S. Müller,,correctness2018.txt
+2,2018,paper,Towards Deductive Verification of Message-Passing Parallel Programs,Ziqing Luo; Stephen F. Siegel,,correctness2018.txt
+2,2018,paper,PARCOACH Extension for a Full-Interprocedural Collectives Verification,Pierre Huchant; Emmanuelle Saillard; Denis Barthou; Hugo Brunie; Patrick Carribault,,correctness2018.txt
+3,2019,paper,Debugging and Optimization of HPC Programs with the Verrou Tool,François Févotte; Bruno Lathuilière,,correctness2019.txt
+3,2019,paper,Exploring Regression of Data Race Detection Tools Using DataRaceBench,Pei-Hung Lin; Chunhua Liao; Markus Schordan; Ian Karlin,,correctness2019.txt
+3,2019,paper,"Toward Multi-Precision, Multi-Format Numerics",David Thien; Bill Zorn; Pavel Panchekha; Zachary Tatlock,,correctness2019.txt
+3,2019,paper,Tool Integration for Source-Level Mixed Precision,Michael O. Lam; Tristan Vanderbruggen; Harshitha Menon; Markus Schordan,,correctness2019.txt
+3,2019,paper,Bounded Verification of Sparse Matrix Computations,Tristan Dyer; Alper Altuntas; John W. Baugh Jr.,,correctness2019.txt
+3,2019,paper,Investigating the Impact of Mixed Precision on Correctness for a Large Climate Code,Daniel J. Milroy; Allison H. Baker; John M. Dennis; Andrew Gettelman,,correctness2019.txt
+4,2020,paper,Correctness-preserving Compression of Datasets and Neural Network Models,Vinu Joseph; Nithin Chalapathi; Aditya Bhaskara; Ganesh Gopalakrishnan; Pavel Panchekha; Mu Zhang,,correctness2020.txt
+4,2020,paper,Order Matters: A Case Study on Reducing Floating Point Error in Sums Via Ordering and Grouping,Vanessa Job; Terry Grové; Shane Fogerty; Christopher Mauney; Brett Neuman; Laura Monroe; Robert W. Robey,,correctness2020.txt
+4,2020,paper,Enhancing DataRaceBench for Evaluating Data Race Detection Tools,Gaurav Verma; Yaying Shi; Chunhua Liao; Barbara M. Chapman; Yonghong Yan,,correctness2020.txt
+4,2020,paper,PARCOACH Extension for Static MPI Nonblocking and Persistent Communication Validation,Van Man Nguyen; Emmanuelle Saillard; Julien Jaeger; Denis Barthou; Patrick Carribault,,correctness2020.txt
+4,2020,paper,Towards compiler-aided correctness checking of adjoint MPI applications,Alexander Hück; Joachim Jenke; Jan-Patrick Lehr; Christian Terboven; Christian H. Bischof; Matthias S. Müller,,correctness2020.txt
+4,2020,paper,A Statistical Analysis of Error in MPI Reduction Operations,Samuel D. Pollard; Boyana Norris,,correctness2020.txt
+7,2023,paper,Mixed-Precision S/DGEMM Using the TF32 and TF64 Frameworks on Low-Precision AI Tensor Cores,Pedro Valero-Lara; Ian Jorquera; Frank Liu; Jeffrey S. Vetter,,correctness2023.txt
+7,2023,paper,Mapping High-Level Concurrency from OpenMP and MPI to ThreadSanitizer Fibers,Joachim Jenke; Simon Schwitanski; Isabel Thärigen; Matthias S. Müller,,correctness2023.txt
+7,2023,paper,Rethinking Data Race Detection in MPI-RMA Programs,Radjasouria Vinayagame; Emmanuelle Saillard; Samuel Thibault; Van Man Nguyen; Marc Sergent,,correctness2023.txt
+7,2023,paper,RMARaceBench: A Microbenchmark Suite to Evaluate Race Detection Tools for RMA Programs,Simon Schwitanski; Joachim Jenke; Sven Klotz; Matthias S. Müller,,correctness2023.txt
+7,2023,paper,Data Race Detection Using Large Language Models,Le Chen; Xianzhong Ding; Murali Emani; Tristan Vanderbruggen; Pei-Hung Lin; Chunhua Liao,,correctness2023.txt
+7,2023,paper,Towards Correctness Checking of MPI Partitioned Communication in MUST,Simon Schwitanski; Niko Sakic; Joachim Jenke; Felix Tomski; Marc-André Hermanns,,correctness2023.txt
+7,2023,paper,Adding Microbenchmarks with SIMD Data Races to DataRaceBench,Joachim Jenke; Kaloyan Ignatov; Simon Schwitanski,,correctness2023.txt
+7,2023,paper,Investigating the Real-World Applicability of MPI Correctness Benchmarks,Alexander Hück; Tim Jammer; Joachim Jenke; Christian H. Bischof,,correctness2023.txt
+7,2023,paper,Improve and Stabilize the Classification Results of DataRaceBench,Joachim Jenke; Simon Schwitanski,,correctness2023.txt
+7,2023,paper,Highlighting PARCOACH Improvements on MBI,Philippe Virouleau; Emmanuelle Saillard; Marc Sergent; Pierre Lemarinier,,correctness2023.txt
+8,2024,paper,The Fused Multiply-Add and Global Atmospheric Models: A Distributional Investigation into a Surprising Correctness Scenario,Teo Price-Broncucia; Allison H. Baker; Michael G. Duda,,correctness2024.txt
+8,2024,paper,Toward Automated Precision Tuning of Weather and Climate Models: A Case Study,Jackson Vanover; Alper Altuntas; Cindy Rubio-González,,correctness2024.txt
+8,2024,paper,Towards Verifying Exact Conditions for Implementations of Density Functional Approximations,Sameerah Helal; Zhe Tao; Cindy Rubio-González; François Gygi; Aditya V. Thakur,,correctness2024.txt
+8,2024,paper,Impacts of floating-point non-associativity on reproducibility for HPC and deep learning applications,Sanjif Shanmugavelu; Mathieu Taillefumier; Christopher Culver; Oscar R. Hernandez; Mark Coletti; Ada Sedova,,correctness2024.txt
+8,2024,paper,Toward Automated Detection of Portability Bugs in Kokkos Parallel Programs,Vivek Kale; Hanru Yan; Shyamali Mukherjee; Jackson R. Mayo; Keita Teranishi; Richard Rutledge; Alessandro Orso,,correctness2024.txt
+8,2024,paper,Facilitating Bug Detection for OpenMP Offloading Applications,Lechen Yu; Feiyang Jin; Joachim Jenke; Vivek Sarkar,,correctness2024.txt
+8,2024,paper,ompTest - Unit Testing with OMPT,Jan-Patrick Lehr; Michael Halkenhäuser; Dhruva R. Chakrabarti; Saiyedul Islam; Dan Palermo; Ron Lieberman,,correctness2024.txt
+8,2024,paper,Compiler-Aided Correctness Checking of CUDA-Aware MPI Applications,Alexander Hück; Tim Ziegler; Simon Schwitanski; Joachim Jenke; Christian H. Bischof,,correctness2024.txt
+8,2024,paper,Taskgrind: Heavyweight Dynamic Binary Instrumentation for Parallel Programs Analysis,Romain Pereira; George Stelle; Patrick Carribault,,correctness2024.txt
+8,2024,paper,Designing Quality MPI Correctness Benchmarks: Insights and Metrics,Tim Jammer; Simon Schwitanski; Emmanuelle Saillard; Alexander Hück; Joachim Jenke; Radjasouria Vinayagame; Christian H. Bischof,,correctness2024.txt
+8,2024,paper,Correctness Checking of MPI+OpenMP Applications Using Vector Clocks in MUST,Cornelius Pätzold; Simon Schwitanski; Joachim Jenke; Felix Tomski; Matthias S. Müller,,correctness2024.txt
+8,2024,paper,OMPTBench - OpenMP Tool Interface Conformance Testing,Jan-Patrick Lehr; Michael Halkenhäuser; Dhruva R. Chakrabarti; Saiyedul Islam; Dan Palermo; Ron Lieberman,,correctness2024.txt
+9,2025,paper,Using Code Coverage to Assess Feature Gaps in MPI Correctness Tool Classification Tests,Alexander Hück; Simon Schwitanski; Tim Jammer; Joachim Jenke; Yussur Mustafa Oraji; Christian H. Bischof,,correctness2025.txt
+9,2025,paper,Coupling Static and Dynamic MPI Correctness Tools to Optimize Accuracy and Overhead,Yussur Mustafa Oraji; Simon Schwitanski; Semih Burak; Christian H. Bischof; Matthias S. Müller,,correctness2025.txt
+9,2025,paper,Data Race Detection through Vibe Translation,Jan Hückelheim; Vimarsh Sathia; Siyuan Brant Qian,,correctness2025.txt
+9,2025,paper,Differential Testing for Sequential to Parallel Transformations,Jobayer Ahmmed; Quazi Ishtiaque Mahmud; Junhyung Shim; Liyi Li; Ali Jannesari; Myra B. Cohen,,correctness2025.txt
+9,2025,paper,Towards an Automated Workflow for Floating-Point Analysis of GPU Kernels,Esteban Miguel Rangel; S. John Pennycook,,correctness2025.txt
+9,2025,paper,LLM4FP: LLM-Based Program Generation for Triggering Floating-Point Inconsistencies Across Compilers,Yutong Wang; Cindy Rubio-González,,correctness2025.txt
+9,2025,paper,Exploring Reduced Precision for Deep Learning Activation Functions,Epifanio Sarinana; Christoph Quirin Lauter; Shirley Moore,,correctness2025.txt
+9,2025,paper,Extending MPI Correctness Benchmarking to the Fortran Language,Yussur Mustafa Oraji; Alexander Hück; Christian H. Bischof,,correctness2025.txt

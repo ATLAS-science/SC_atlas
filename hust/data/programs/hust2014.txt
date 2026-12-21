@@ -1,0 +1,8 @@
+# HUST 2014 (workshop no. 1), held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014hust; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Parallel post-processing with MPI-Bash | Scott Pakin {Scott Pakin Dblpabxdjh}
+Comprehensive resource use monitoring for HPC systems with TACC stats | R. Todd Evans {R. Todd Evans Dblpbhexebfe}; William L. Barth {William L. Barth Dblpaixbeif}; James C. Browne {James C. Browne Dblpbdxbacc}; Robert L. DeLeon {Robert L. DeLeon Dblpbcixfjic}; Thomas R. Furlani {Thomas R. Furlani Dblpagxidd}; Steven M. Gallo {Steven M. Gallo Dblpecxcdad}; Matthew D. Jones {Matthew D. Jones Dblpicxfifg}; Abani K. Patra {Abani K. Patra Dblpfcxfbcc}
+Self-service queue and user management in shared clusters | Kevin D. Colby {Kevin D. Colby Dblpbgbxggdd}; Daniel T. Dietz {Daniel T. Dietz Dblpbgbxgfic}; Preston M. Smith {Preston M. Smith Dblpcgxcghc}; Donna D. Cumberland {Donna D. Cumberland Dblpbgbxggej}
+User environment tracking and problem detection with XALT | Kapil Agrawal {Kapil Agrawal Dblpaixfcia}; Mark R. Fahey {Mark R. Fahey Dblpddxegac}; Robert T. McLay {Robert T. McLay Dblphaxfgbj}; Doug James {Doug James Dblpbffxjjgj}
+Modern scientific software management using EasyBuild and Lmod | Markus Geimer {Markus Geimer Dblpiexjed}; Kenneth Hoste {Kenneth Hoste Dblpchxeebh}; Robert T. McLay {Robert T. McLay Dblphaxfgbj}

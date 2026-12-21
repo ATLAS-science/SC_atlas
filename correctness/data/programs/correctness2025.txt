@@ -1,0 +1,12 @@
+# Correctness 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Using Code Coverage to Assess Feature Gaps in MPI Correctness Tool Classification Tests | Alexander Hück {Alexander Hück Dblpjaxbjch}; Simon Schwitanski {Simon Schwitanski Dblpbigxdajh}; Tim Jammer {Tim Jammer Dblpchcxhbdi}; Joachim Jenke {Joachim Jenke Dblpbbixfdca}; Yussur Mustafa Oraji {Yussur Mustafa Oraji Dblpdidxdajg}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}
+Coupling Static and Dynamic MPI Correctness Tools to Optimize Accuracy and Overhead | Yussur Mustafa Oraji {Yussur Mustafa Oraji Dblpdidxdajg}; Simon Schwitanski {Simon Schwitanski Dblpbigxdajh}; Semih Burak {Semih Burak Dblpdhdxbeie}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}
+Data Race Detection through Vibe Translation | Jan Hückelheim {Jan Hückelheim Dblpcadxjbih}; Vimarsh Sathia {Vimarsh Sathia Dblpdaexicdc}; Siyuan Brant Qian {Siyuan Brant Qian Dblpdgcxfhii}
+Differential Testing for Sequential to Parallel Transformations | Jobayer Ahmmed {Jobayer Ahmmed Dblpdjdxjebb}; Quazi Ishtiaque Mahmud {Quazi Ishtiaque Mahmud Dblpdcgxaijc}; Junhyung Shim {Junhyung Shim Dblpeacxbjid}; Liyi Li {Liyi Li Dblpbecxbbdfyc}; Ali Jannesari {Ali Jannesari Dblphexbchh}; Myra B. Cohen {Myra B. Cohen Dblphjxfjhf}
+Towards an Automated Workflow for Floating-Point Analysis of GPU Kernels | Esteban Miguel Rangel {Esteban Miguel Rangel Dblpbhjxgfjg}; S. John Pennycook {S. John Pennycook Dblpjgxjega}
+LLM4FP: LLM-Based Program Generation for Triggering Floating-Point Inconsistencies Across Compilers | Yutong Wang {Yutong Wang Dblpjaxdgdb}; Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf}
+Exploring Reduced Precision for Deep Learning Activation Functions | Epifanio Sarinana {Epifanio Sarinana Dblpecbxchgc}; Christoph Quirin Lauter {Christoph Quirin Lauter Dblpbgxegia}; Shirley Moore {Shirley Moore Dblpcbxeggb}
+Extending MPI Correctness Benchmarking to the Fortran Language | Yussur Mustafa Oraji {Yussur Mustafa Oraji Dblpdidxdajg}; Alexander Hück {Alexander Hück Dblpjaxbjch}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}

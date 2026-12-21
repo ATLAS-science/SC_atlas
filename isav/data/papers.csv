@@ -1,0 +1,66 @@
+edition,year,kind,title,people,session,programme
+1,2015,paper,Loosely Coupled In Situ Visualization: A Perspective on Why It's Here to Stay,James Kress; Scott Klasky; Norbert Podhorszki; Jong Youl Choi; Hank Childs; David Pugmire,,isav2015.txt
+1,2015,paper,An Approach to Lowering the In Situ Visualization Barrier,Thomas Fogal; Jens H. Krüger,,isav2015.txt
+1,2015,paper,In Situ Analysis as a Parallel I/O Problem,Sean Ziegeler; Chuck Atkins; Andrew C. Bauer; Lucas Pettey,,isav2015.txt
+1,2015,paper,Lessons Learned from Building In Situ Coupling Frameworks,Matthieu Dorier; Matthieu Dreher; Tom Peterka; Justin M. Wozniak; Gabriel Antoniu; Bruno Raffin,,isav2015.txt
+1,2015,paper,ParaView Catalyst: Enabling In Situ Data Analysis and Visualization,Utkarsh Ayachit; Andrew C. Bauer; Berk Geveci; Patrick O'Leary; Kenneth Moreland; Nathan Fabian; Jeffrey A. Mauldin,,isav2015.txt
+1,2015,paper,Strawman: A Batch In Situ Visualization and Analysis Infrastructure for Multi-Physics Simulation Codes,Matthew Larsen; Eric Brugger; Hank Childs; Jim Eliot; Kevin S. Griffin; Cyrus Harrison,,isav2015.txt
+1,2015,paper,Infrastructure for In Situ System Monitoring and Application Data Analysis,Jim M. Brandt; Karen D. Devine; Ann C. Gentile,,isav2015.txt
+1,2015,paper,Enabling Adaptive Scientific Workflows Via Trigger Detection,Maher Salloum; Janine C. Bennett; Ali Pinar; Ankit Bhagatwala; Jacqueline H. Chen,,isav2015.txt
+2,2016,paper,A HYDRA UQ Workflow for NIF Ignition Experiments,Steven H. Langer; Brian K. Spears; J. Luc Peterson; John Everett Field; Ryan Nora; Scott Brandon,,isav2016.txt
+2,2016,paper,Scalable and Modular Online Data Processing for Ultrafast Computed Tomography Using CUDA Pipelines,Tobias Frust; Guido Juckeland; André Bieberle,,isav2016.txt
+2,2016,paper,Asynchronous In Situ Connected-Components Analysis for Complex Fluid flows,James E. McClure; Mark A. Berrill; Jan F. Prins; Cass T. Miller,,isav2016.txt
+2,2016,paper,In-Situ Visual Exploration of Multivariate Volume Data Based on Particle Based Volume Rendering,Takuma Kawamura; Tomoyuki Noda; Yasuhiro Idomura,,isav2016.txt
+2,2016,paper,Early Investigations into Using a Remote RAM Pool with the vl3 Visualization Framework,Dawid Zawislak; Brian R. Toonen; William E. Allcock; Silvio Rizzi; Joseph A. Insley; Venkatram Vishwanath; Michael E. Papka,,isav2016.txt
+2,2016,paper,An I/O Mini-App Dedicated to In Situ Visualization,Sean Ziegeler,,isav2016.txt
+2,2016,paper,In Situ Statistical Analysis for Parametric Studies,Théophile Terraz; Bruno Raffin; Alejandro Ribés; Yvan Fournier,,isav2016.txt
+2,2016,paper,The SENSEI Generic In Situ Interface,Utkarsh Ayachit; Brad Whitlock; Matthew Wolf; Burlen Loring; Berk Geveci; David Lonie; E. Wes Bethel,,isav2016.txt
+2,2016,paper,Visualization and Analysis Requirements for In Situ Processing for a Large-Scale Fusion Simulation Code,James Kress; David Pugmire; Scott Klasky; Hank Childs,,isav2016.txt
+3,2017,paper,Scalable In situ Analysis of Molecular Dynamics Simulations,Preeti Malakar; Christopher Knight; Todd S. Munson; Venkatram Vishwanath; Michael E. Papka,,isav2017.txt
+3,2017,paper,In Situ Visualization of Radiation Transport Geometry,Mark Kim; Tom Evans; Scott Klasky; David Pugmire,,isav2017.txt
+3,2017,paper,Cosmological Particle Data Compression in Practice,Max Zeyen; James P. Ahrens; Hans Hagen; Katrin Heitmann; Salman Habib,,isav2017.txt
+3,2017,paper,In situ visualization with task-based parallelism,Alan Heirich; Elliott Slaughter; Manolis Papadakis; Wonchan Lee; Tim Biedert; Alex Aiken,,isav2017.txt
+3,2017,paper,In Situ Workflows at Exascale: System Software to the Rescue,Matthieu Dreher; Swann Perarnau; Tom Peterka; Kamil Iskra; Peter H. Beckman,,isav2017.txt
+3,2017,paper,A Novel Shard-Based Approach for Asynchronous Many-Task Models for In Situ Analysis,Philippe P. Pébaÿ; Giulio Borghesi; Hemanth Kolla; Janine C. Bennett; Sean Treichler,,isav2017.txt
+3,2017,paper,In Situ Summarization with VTK-m,David C. Thompson; Sébastien Jourdain; Andrew C. Bauer; Berk Geveci; Robert Maynard; Ranga Raju Vatsavai; Patrick O'Leary,,isav2017.txt
+3,2017,paper,Performance Impacts of In Situ Wavelet Compression on Scientific Simulations,Shaomeng Li; Matthew Larsen; John Clyne; Hank Childs,,isav2017.txt
+3,2017,paper,The ALPINE In Situ Infrastructure: Ascending from the Ashes of Strawman,Matthew Larsen; James P. Ahrens; Utkarsh Ayachit; Eric Brugger; Hank Childs; Berk Geveci; Cyrus Harrison,,isav2017.txt
+4,2018,paper,A flexible system for in situ triggers,Matthew Larsen; Amy Woods; Nicole Marsaglia; Ayan Biswas; Soumya Dutta; Cyrus Harrison; Hank Childs,,isav2018.txt
+4,2018,paper,PaDaWAn: a Python infrastructure for loosely coupled in situ workflows,Julien Capul; Sébastien Morais; Jacques-Bernard Lekien,,isav2018.txt
+4,2018,paper,In situ data-driven adaptive sampling for large-scale simulation data summarization,Ayan Biswas; Soumya Dutta; Jesus Pulido; James P. Ahrens,,isav2018.txt
+4,2018,paper,Python-based in situ analysis and visualization,Burlen Loring; Andrew Myers; David Camp; E. Wes Bethel,,isav2018.txt
+4,2018,paper,In-transit molecular dynamics analysis with Apache flink,Henrique C. Zanúz; Bruno Raffin; Omar A. Mures; Emilio J. Padrón,,isav2018.txt
+4,2018,paper,libIS: a lightweight library for flexible in transit visualization,Will Usher; Silvio Rizzi; Ingo Wald; Jefferson Amstutz; Joseph A. Insley; Venkatram Vishwanath; Nicola J. Ferrier; Michael E. Papka; Valerio Pascucci,,isav2018.txt
+5,2019,paper,In-situ visualization for the large scale computing initiative milestone,Jeffrey A. Mauldin; Thomas J. Otahal; Anthony M. Agelastos; Stefan P. Domino,,isav2019.txt
+5,2019,paper,A new approach for in situ analysis in fully coupled earth system models,Ufuk Utku Turuncoglu; Baris Önol; Mehmet Ilicak,,isav2019.txt
+5,2019,paper,In situ adaptive timestep control and visualization based on the spatio-temporal variations of the simulation results,Yoshiaki Yamaoka; Kengo Hayashi; Naohisa Sakamoto; Jorji Nonaka,,isav2019.txt
+5,2019,paper,The impact of work distribution on in situ visualization: a case study,Tobias Rau; Patrick Gralka; Oliver Fernandes; Guido Reina; Steffen Frey; Thomas Ertl,,isav2019.txt
+5,2019,paper,The challenges of elastic in situ analysis and visualization,Matthieu Dorier; Orcun Yildiz; Tom Peterka; Robert B. Ross,,isav2019.txt
+5,2019,paper,In situ particle advection via parallelizing over particles,Roba Binyahib; David Pugmire; Hank Childs,,isav2019.txt
+5,2019,paper,Spack meets singularity: creating movable in-situ analysis stacks with ease,Sergei Shudler; Nicola J. Ferrier; Joseph A. Insley; Michael E. Papka; Silvio Rizzi,,isav2019.txt
+5,2019,paper,HDF5 as a vehicle for in transit data movement,Junmin Gu; Burlen Loring; Kesheng Wu; E. Wes Bethel,,isav2019.txt
+6,2020,paper,Personalized In Situ Steering for Analysis and Visualization,Pascal Grosset; Jesus Pulido; James P. Ahrens,,isav2020.txt
+6,2020,paper,In Situ and Post-Processing Volume Rendering with Cinema,Andrew Charles Bauer; Jennifer Abras; Nathan S. Hariharan,,isav2020.txt
+6,2020,paper,Chimbuko: A Workflow-Level Scalable Performance Trace Analysis Tool,Christopher Kelly; Sungsoo Ha; Kevin A. Huck; Hubertus Van Dam; Line Pouchard; Gyorgy Matyasfalvi; Li Tang; Nicholas D'Imperio; Wei Xu; Shinjae Yoo; Kerstin Kleese van Dam,,isav2020.txt
+6,2020,paper,An Architecture for Interactive In Situ Visualization and its Transparent Implementation in OpenFPM,Aryaman Gupta; Pietro Incardona; Ata Deniz Aydin; Stefan Gumhold; Ulrik Günther; Ivo F. Sbalzarini,,isav2020.txt
+6,2020,paper,JIT's Complicated: A Comprehensive System For Derived Field Generation,Seif Ibrahim; Cyrus Harrison; Matthew Larsen,,isav2020.txt
+6,2020,paper,The Challenges of In Situ Analysis for Multiple Simulations,Alejandro Ribés; Bruno Raffin,,isav2020.txt
+6,2020,paper,Benchmarking In Situ Triggers Via Reconstruction Error,Yuya Kawakami; Nicole Marsaglia; Matthew Larsen; Hank Childs,,isav2020.txt
+7,2021,paper,In Situ Data-Driven Analysis and Learning of Turbulence Closures at Scale,Riccardo Balin,,isav2021.txt
+7,2021,paper,3D CFD In-situ Co-processing for Turbomachinery Design,Axel Gerstenberger,,isav2021.txt
+7,2021,paper,Moderator,Sean Ziegeler,,isav2021.txt
+7,2021,paper,LOOM: Interweaving tightly coupled visualization and numeric simulation framework,João Barbosa; Paul A. Navrátil; Luís Paulo Santos; Donald S. Fussell,,isav2021.txt
+7,2021,paper,Developing and Evaluating In Situ Visualization Algorithms using Containers,Michael Will; Quincy Wofford; John Patchett; David H. Rogers; Jonas Lukasczyk; Christoph Garth,,isav2021.txt
+7,2021,paper,Lightweight Interface for In Situ Analysis and Visualization of Particle Data,Pascal Grosset; James P. Ahrens,,isav2021.txt
+7,2021,paper,In Situ Climate Modeling for Analyzing Extreme Weather Events,Soumya Dutta; Natalie Klein; Li Tang; Jonathan David Wolfe; Luke Van Roekel; James Joseph Benedict; Ayan Biswas; Earl Lawrence; Nathan M. Urban,,isav2021.txt
+7,2021,paper,Automated In Situ Computational Steering Using Ascent's Capable Yes-No Machine,Margaret Lawson; Cyrus Harrison; Eric Brugger; Aaron Skinner; Matthew Larsen,,isav2021.txt
+7,2021,paper,In-Situ Spatial Inference on Climate Simulations with Sparse Gaussian Processes,Michael Grosskopf; Earl Lawrence; Ayan Biswas; Li Tang; Kelin Rumsey; Luke Van Roekel; Nathan M. Urban,,isav2021.txt
+9,2023,paper,Trigger Smart Data Saving Applied to CO2 Capture in Metal-Organic Frameworks,Estelle Dirand; Ali Asad; Yann Magnin,,isav2023.txt
+9,2023,paper,Scaling Computational Fluid Dynamics: In Situ Visualization of NekRS using SENSEI,Victor A. Mateevitsi; Mathis Bode; Nicola J. Ferrier; Paul F. Fischer; Jens Henrik Göbbert; Joseph A. Insley; Yu-Hsiang Lan; Misun Min; Michael E. Papka; Saumil Patel; Silvio Rizzi; Jonathan Windgassen,,isav2023.txt
+9,2023,paper,Extensions to the SENSEI In situ Framework for Heterogeneous Architectures,Burlen Loring; E. Wes Bethel; Gunther H. Weber; Michael W. Mahoney,,isav2023.txt
+10,2024,paper,"Bridging Gaps in Simulation Analysis through a General Purpose, Bidirectional Steering Interface with Ascent",Andres Sewell; Dimitrios K. Fytanidis; Victor A. Mateevitsi; Cyrus Harrison; Nicole Marsaglia; Thomas Marrinan; Silvio Rizzi; Joseph A. Insley; Michael E. Papka; Steve Petruzza,,isav2024.txt
+10,2024,paper,DyTwin: Federated Adaptive Digital Twins for Data Centers - Visualization and Anomaly Detection,Ebad Taheri; Pedro Bruel; Pavana Prakash; Gourav Rattihalli; Ninad Hogade; Aditya Dhakal; Rolando P. Hong Enriquez; Torsten Wilde; Leo Popokh; Dejan S. Milojicic; Cullen E. Bash,,isav2024.txt
+10,2024,paper,Scalable In-Situ Visualization for Extreme-Scale SPH Simulations,Yiqing Zhu; Osman Seckin Simsek; Jean M. Favre; Rubén M. Cabezón; Florina M. Ciorba,,isav2024.txt
+11,2025,paper,In-Transit Data Transport Strategies for Coupled AI-Simulation Workflow Patterns,Harikrishna Tummalapalli; Riccardo Balin; Christine M. Simpson; Andrew Park; Aymen Alsaadi; Andrew E. Shao; Wesley Brewer; Shantenu Jha,,isav2025.txt
+11,2025,paper,From Exploration to Explanation: ML-Driven Causal Discovery for Datacenter Reliability at Scale,Pavana Prakash; Rolando P. Hong Enriquez; Sergey Serebryakov; David Grant; Wesley Brewer; Dejan S. Milojicic,,isav2025.txt
+11,2025,paper,A Data-Size Adaptive Approach to I/O of Poorly Load Balanced In Situ Data Extracts,Caitlin Ross; Scott Wittenburg; Greg Eisenhauer; Corey Wetterer-Nelson,,isav2025.txt

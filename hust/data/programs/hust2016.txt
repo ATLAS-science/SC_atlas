@@ -1,0 +1,8 @@
+# HUST 2016 (workshop no. 3), held with SC 2016
+# source: https://dblp.org/ (conf/sc/2016hust; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+getexample: Reducing Barriers to Entry on Shared HPC Resources | Dirk Colbry {Dirk Colbry Dblpjdxjcg}
+Helping HPC Users Specify Job Memory Requirements via Machine Learning | Eduardo R. Rodrigues {Eduardo R. Rodrigues Dblpcjxbdji}; Renato Luiz de Freitas Cunha {Renato Luiz de Freitas Cunha Dblpbddxigeg}; Marco A. S. Netto {Marco A. S. Netto Dblpnxmarcoasnetto}; Michael Spriggs {Michael Spriggs Dblpbjaxhgcg}
+Managing Combinatorial Software Installations with Spack | Gregory Becker {Gregory Becker Dblpbjexbdgc}; Peter Scheibel {Peter Scheibel Dblpbjexbdij}; Matthew P. LeGendre {Matthew P. LeGendre Dblpbcjxfhfb}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}
+Sanity Tool: Lightweight Diagnostics for Individual User Accounts on Supercomputer Systems | Si Liu {Si Liu Dblpbehxidgd}; Robert T. McLay {Robert T. McLay Dblphaxfgbj}; Doug James {Doug James Dblpbffxjjgj}
+Scientific Software Management in Real Life: Deployment of EasyBuild on a Large Scale System | Damián Alvarez {Damián Alvarez Dblpjfxihdi}; Alan O'Cais {Alan O'Cais Dblpcgdxcbfg}; Markus Geimer {Markus Geimer Dblpiexjed}; Kenneth Hoste {Kenneth Hoste Dblpchxeebh}

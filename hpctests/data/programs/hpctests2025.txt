@@ -1,0 +1,8 @@
+# HPCTESTS 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Aurora Acceptance: A Collaborative Exascale Test Harness | Brian Homerding {Brian Homerding Dblpcecxcecg}; Longfei Gao {Longfei Gao Dblpbfaxbgfc}; Ben Lenard {Ben Lenard Dblpchbxeifa}; Eric Pershey {Eric Pershey Dblpcabxeijh}; Kevin Harms {Kevin Harms Dblpagxhfff}; Doug Waldron {Doug Waldron Dblpecbxcidj}; Susan Coghlan {Susan Coghlan Dblpcaxcidb}; Bill Allcock {Bill Allcock Dblpaxwilliameallcock}; Ti Leggett {Ti Leggett Dblpjaxgahb}; Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Tom Musta {Tom Musta Dblpebhxecce}
+Experiences Integrating Database Support into the OLCF Test Harness | Nick Hagerty {Nick Hagerty Dblpdbfxjfcj}; Daniel Dietz {Daniel Dietz Dblpceexfjif}
+Testing and Benchmarking Emerging Supercomputers via the MFC Flow Solver | Benjamin Wilfong {Benjamin Wilfong Dblpdicxaaii}; Anand Radhakrishnan {Anand Radhakrishnan Dblpbjcxdbbb}; Henry Le Berre {Henry Le Berre Dblpdcjxgbjj}; Tanush Prathi {Tanush Prathi Dblpebhxggej}; Stephen Abbott {Stephen Abbott Dblpbibxaacg}; Spencer H. Bryngelson {Spencer H. Bryngelson Dblpcfgxifgf}
+Seeking Cost-Optimal Infrastructure Size for Distributed Filesystems: A Ceph Case Study | Niccolò Tosato {Niccolò Tosato Dblpdeixhaac}; Isac Pasianotto {Isac Pasianotto Dblpecbxcheg}; Ruggero Lot {Ruggero Lot Dblpchexbghe}; Stefano Cozzini {Stefano Cozzini Dblpahxfjeh}

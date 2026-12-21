@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-edelman-dblphjxebgg, dblp: "79/4166"}
+  - {id: name:alex-townsend-dblpbdaxfbaj, dblp: "130/5109"}
+  - {id: name:brian-thompson-dblpaixdhcdyb, dblp: "08/3723-1"}
+  - {id: name:clemens-heitzinger-dblphixggjb, dblp: "78/6691"}
+  - {id: name:cosmin-g-petra-dblpaixbaeeb, dblp: "08/10441"}
+  - {id: name:david-zeng-dblpbfdxcbgf, dblp: "153/2165"}
+  - {id: name:gerhard-tulzer-dblpbdfxdece, dblp: "135/3424"}
+  - {id: name:james-c-phillips-dblpeaxeihg, dblp: "40/4876"}
+  - {id: name:jenny-hong-dblpbfdxccaf, dblp: "153/2205"}
+  - {id: name:jessica-ray-dblpbgbxgghc, dblp: "161/6672"}
+  - {id: name:jiahao-chen-dblpbejxcggbyb, dblp: "149/2661-1"}
+  - {id: name:joey-huchette-dblpbcjxfgah, dblp: "129/5607"}
+  - {id: name:john-e-stone-dblpafxbfeb, dblp: "05/1541"}
+  - {id: name:justin-m-wozniak-dblpadxehie, dblp: "03/4784"}
+  - {id: name:karanveer-mohan-dblpbfdxcbdd, dblp: "153/2133"}
+  - {id: name:kirby-l-vandivort-dblpbexccjb, dblp: "14/2291"}
+  - {id: name:klaus-schulten-dblpdbxdbeb, dblp: "31/3141"}
+  - {id: name:madeleine-udell-dblpbfdxcbgg, dblp: "153/2166"}
+  - {id: name:michael-wilde-dblpbjxdaag, dblp: "19/3006"}
+  - {id: name:miles-lubin-dblpaexbaeeb, dblp: "04/10441"}
+  - {id: name:sheehan-olver-dblpjdxjcjj, dblp: "93/9299"}
+  - {id: name:stephen-p-boyd-dblpbxspboyd, dblp: "b/SPBoyd"}
+  - {id: name:steven-diamond-dblpbfdxbjib, dblp: "153/1981"}
+  - {id: name:timothy-g-armstrong-dblphgxhbif, dblp: "76/7185"}
+  - {id: name:tobias-knopp-dblphgxegeiyb, dblp: "76/4648-1"}
+  - {id: name:wade-shen-dblphcxdeid, dblp: "72/3483"}

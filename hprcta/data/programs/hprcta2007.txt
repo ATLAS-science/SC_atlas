@@ -1,0 +1,10 @@
+# HPRCTA 2007 (workshop no. 1), held with SC 2007
+# source: https://dblp.org/ (conf/sc/2007hprcta; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+RAT: a methodology for predicting performance in application design migration to FPGAs | Brian Holland {Brian Holland Dblpgaxgiag}; Karthik Nagarajan {Karthik Nagarajan Dblpefxcghj}; Chris Conger {Chris Conger Dblpgixgefc}; Adam Jacobs {Adam Jacobs Dblpfcxegaj}; Alan D. George {Alan D. George Dblpgxalandgeorge}
+Performance bounds of partial run-time reconfiguration in high-performance reconfigurable computing | Esam El-Araby {Esam El-Araby Dblpjixic}; Iván González {Iván González Dblphexggfeye}; Tarek A. El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}
+Simulating data processing for an advanced ion mobility mass spectrometer | Daniel G. Chavarría-Miranda {Daniel G. Chavarría-Miranda Dblpjixfhhg}; Brian Clowers {Brian Clowers Dblpehxggca}; Gordon A. Anderson {Gordon A. Anderson Dblpbdxihg}; Mikhail E. Belov {Mikhail E. Belov Dblpffxdcjd}
+Language classification using n-grams accelerated by FPGA-based Bloom filters | Arpith C. Jacob {Arpith C. Jacob Dblpiixbeeh}; Maya B. Gokhale {Maya B. Gokhale Dblphfxchd}
+Implementation of the Smith-Waterman algorithm on a reconfigurable supercomputing platform | Peiheng Zhang {Peiheng Zhang Dblpbgxcfef}; Guangming Tan {Guangming Tan Dblpiaxcchc}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+The Neumann Syndrome calls for a revolution | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}
+Computing in transition | Nick Tredennick {Nick Tredennick Dblpeexgehg}

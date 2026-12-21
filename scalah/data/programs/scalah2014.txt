@@ -1,0 +1,13 @@
+# ScalAH 2014 (workshop no. 5), held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014scala; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Scaling parallel 3-D FFT with non-blocking MPI collectives | Sukhyun Song {Sukhyun Song Dblpffxfida}; Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}
+Exploiting data representation for fault tolerance | James Elliott {James Elliott Dblpahxcejb}; Mark Hoemmen {Mark Hoemmen Dblpdexeeib}; Frank Mueller {Frank Mueller Dblpegxcjddyb}
+VCube: a provably scalable distributed diagnosis algorithm | Elias P. Duarte Jr. {Elias P. Duarte Jr. Dblpacxdjea}; Luis Carlos Erpen De Bona {Luis Carlos Erpen De Bona Dblphixdbjh}; Vinicius K. Ruoso {Vinicius K. Ruoso Dblpbgbxjbdh}
+TX: algorithmic energy saving for distributed dense matrix factorizations | Li Tan {Li Tan Dblpjdxgdhf}; Zizhong Chen {Zizhong Chen Dblpggxfehe}
+CholeskyQR2: a simple and communication-avoiding algorithm for computing a tall-skinny QR factorization on a large-scale parallel system | Takeshi Fukaya {Takeshi Fukaya Dblpdixcagh}; Yuji Nakatsukasa {Yuji Nakatsukasa Dblphbxjcji}; Yuka Yanagisawa {Yuka Yanagisawa Dblpbgbxjaba}; Yusaku Yamamoto {Yusaku Yamamoto Dblpdhxbgad}
+Deflation strategies to improve the convergence of communication-avoiding GMRES | Ichitaro Yamazaki {Ichitaro Yamazaki Dblpdbxbjch}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+A framework for parallel genetic algorithms for distributed memory architectures | Dobromir Georgiev {Dobromir Georgiev Dblpbdaxddhg}; Emanouil I. Atanassov {Emanouil I. Atanassov Dblphixeecg}; Vassil Alexandrov {Vassil Alexandrov Dblpifxcjab}
+The anatomy of Mr. Scan: a dissection of performance of an extreme scale GPU-based clustering algorithm | Benjamin Welton {Benjamin Welton Dblpgexbadgh}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
+Performance and portability with OpenCL for throughput-oriented HPC workloads across accelerators, coprocessors, and multicore processors | Chongxiao Cao {Chongxiao Cao Dblpbecxjebf}; Mark Gates {Mark Gates Dblpbbfxijgi}; Azzam Haidar {Azzam Haidar Dblpgcxbabab}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Ichitaro Yamazaki {Ichitaro Yamazaki Dblpdbxbjch}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+A hierarchical tridiagonal system solver for heterogenous supercomputers | Xinliang Wang {Xinliang Wang Dblphexbbefg}; Yangtong Xu {Yangtong Xu Dblpbcgxcaha}; Wei Xue {Wei Xue Dblphfxdiebyd}

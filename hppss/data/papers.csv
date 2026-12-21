@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,programme
+1,2023,paper,Maximizing Data Utility for HPC Python Workflow Execution,Thanh Son Phung; Ben Clifford; Kyle Chard; Douglas Thain,,hppss2023.txt
+1,2023,paper,WisdomWombat: A polyglot dataflow CFD code using Python and Dragon,Julius Donnert; Lindsey Gordon; Christopher Nolting; Peter Mendygral,,hppss2023.txt
+1,2023,paper,Demonstration of Portable Performance of Scientific Machine Learning on High Performance Computing Systems,Khalid Hossain; Riccardo Balin; Corey Adams; Thomas D. Uram; Kalyan Kumaran; Venkatram Vishwanath; Tanima Dey; Subrata Goswami; Janghaeng Lee; Rebecca Ramer; Koichi Yamada,,hppss2023.txt
+1,2023,paper,Dragon Proxy Runtimes and Multi-system Workflows,Nick Radcliffe; Kent Lee; Peter Mendygral,,hppss2023.txt

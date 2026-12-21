@@ -1,0 +1,11 @@
+# HUST 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A Modular, Responsive, and Accessible HPC Dashboard Built upon Open OnDemand | Richie Tan {Richie Tan Dblpdeixdbcj}; Guangzhen Jin {Guangzhen Jin Dblpcgfxfica}
+Open Composer: A Web-Based Application for Generating and Managing Batch Jobs on HPC Clusters | Masahiro Nakao {Masahiro Nakao Dblpbgxeaic}; Keiji Yamamoto {Keiji Yamamoto Dblpiexfcee}
+Is it an HPC Workflow Assistant? Is it a Framework? It's Drona Workflow Engine | Andrii Kryvenko {Andrii Kryvenko Dblpeabxieef}; Duy Pham {Duy Pham Dblpbdbxdgcj}; Marinus Pennings {Marinus Pennings Dblpdcexbbbd}; Honggao Liu {Honggao Liu Dblpbefxidge}
+Generating Frequently Asked Questions from Technical Support Tickets using Large Language Models | Christina Joslin {Christina Joslin Dblpecbxcich}; David Burns {David Burns Dblpjcxgffa}; Fnu Ashish {Fnu Ashish Dblpecbxcfaa}; Elham Sarbijan {Elham Sarbijan Dblpecbxceeb}
+AskHPC: A ChatBot for High Performance Computing User Support | Akhilesh Bondapalli {Akhilesh Bondapalli Dblpebexebbj}; Huihuo Zheng {Huihuo Zheng Dblpcgexfija}; Oluwaseun T. Ajayi {Oluwaseun T. Ajayi Dblpcjaxfjjj}; Murat Keçeli {Murat Keçeli Dblpbhexbhjf}; Haritha Siddabathuni Som {Haritha Siddabathuni Som Dblpebhxeaje}; J. Taylor Childers {J. Taylor Childers Dblpbhcxbcda}; Lisa Childers {Lisa Childers Dblphbxifcd}; Yasaman Ghadar {Yasaman Ghadar Dblpchbxfjhf}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}; Venkatram Vishwanath {Venkatram Vishwanath Dblpdaxgdgj}; Rong Ge {Rong Ge Dblpijxgigjyc}
+ModuLair: Streamlining Python Virtual Environment Management for HPC | Surada Suwansathit {Surada Suwansathit Dblpecbxcefg}; Ananya Adiki {Ananya Adiki Dblpecbxcfcf}; Gabriel Floreslovo {Gabriel Floreslovo Dblpecbxcecg}; Marinus Pennings {Marinus Pennings Dblpdcexbbbd}; Honggao Liu {Honggao Liu Dblpbefxidge}
+Dori: User Centered HPC for Data Intensive Computing | Georg Rath {Georg Rath Dblpecbxcfia}

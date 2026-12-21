@@ -1,0 +1,9 @@
+# WACCPD 2018 (workshop no. 5), held with SC 2018
+# source: https://dblp.org/ (conf/sc/2018waccpd; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Heterogeneous Programming and Optimization of Gyrokinetic Toroidal Code Using Directives | Wenlu Zhang {Wenlu Zhang Dblpbbhxeceg}; Wayne Joubert {Wayne Joubert Dblpjaxcjjd}; Peng Wang {Peng Wang Dblpjfxeeec}; Bei Wang {Bei Wang Dblpaixgdjbyc}; William Tang {William Tang Dblpbdxbffj}; Matthew Niemerg {Matthew Niemerg Dblpcdexccff}; Lei Shi {Lei Shi Dblpcjxfgd}; Sam Taimourzadeh {Sam Taimourzadeh Dblpcdexcchh}; Jian Bao {Jian Bao Dblphexdcbc}; Zhihong Lin {Zhihong Lin Dblpgfxcjca}
+Using Compiler Directives for Performance Portability in Scientific Computing: Kernels from Molecular Simulation | Ada Sedova {Ada Sedova Dblpcdexccfi}; Andreas F. Tillack {Andreas F. Tillack Dblpcdexccge}; Arnold N. Tharrington {Arnold N. Tharrington Dblpbexjebg}
+OpenMP Code Offloading: Splitting GPU Kernels, Pipelining Communication and Computation, and Selecting Better Grid Geometries | Artem Chikin {Artem Chikin Dblpcdexccgb}; Tyler Gobran {Tyler Gobran Dblpcdexccga}; José Nelson Amaral {José Nelson Amaral Dblpaxjosenelsonamaral}
+A Case Study for Performance Portability Using OpenMP 4.5 | Rahulkumar Gayatri {Rahulkumar Gayatri Dblpbbhxgjfg}; Charlene Yang {Charlene Yang Dblpccaxghjb}; Thorsten Kurth {Thorsten Kurth Dblpbigxcied}; Jack Deslippe {Jack Deslippe Dblpbaxbbafd}
+OpenACC Routine Directive Propagation Using Interprocedural Analysis | Aniket Shivam {Aniket Shivam Dblpbjdxgifg}; Michael Wolfe {Michael Wolfe Dblpacxbce}
+OpenACC Based GPU Parallelization of Plane Sweep Algorithm for Geometric Intersection | Anmol Paudel {Anmol Paudel Dblpccexcdhc}; Satish Puri {Satish Puri Dblpbbixffgi}

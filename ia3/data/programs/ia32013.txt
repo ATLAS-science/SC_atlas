@@ -1,0 +1,15 @@
+# IA3 2013 (workshop no. 3), held with SC 2013
+# source: https://dblp.org/ (conf/sc/2013ia3; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A novel finite element method assembler for co-processors and accelerators | Nina Hanzlikova {Nina Hanzlikova Dblpbghxabcc}; Eduardo Rocha Rodrigues {Eduardo Rocha Rodrigues Dblpcjxbdji}
+The energy case for graph processing on hybrid CPU and GPU systems | Abdullah Gharaibeh {Abdullah Gharaibeh Dblpgexgbfj}; Elizeu Santos-Neto {Elizeu Santos-Neto Dblpagxbicd}; Lauro Beltrão Costa {Lauro Beltrão Costa Dblpidxhgac}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+A synthetic task model for HPC-grade optical network performance evaluation | Sébastien Rumley {Sébastien Rumley Dblphbxbijb}; Lisa Pinals {Lisa Pinals Dblpbfexgecf}; Keren Bergman {Keren Bergman Dblpdexdcfh}; Gilbert Hendry {Gilbert Hendry Dblpdexhjdj}
+Maximizing the performance of irregular applications on multithreaded, NUMA systems | Guojing Cong {Guojing Cong Dblphbxgijf}; Hui-Fang Wen {Hui-Fang Wen Dblpcfxfdeg}
+Analysis of computing and energy performance of multicore, NUMA, and manycore platforms for an irregular application | Márcio Castro {Márcio Castro Dblpdjxggdd}; Emilio Francesquini {Emilio Francesquini Dblpbcbxefjd}; Thomas Messi Nguélé {Thomas Messi Nguélé Dblpbghxabfc}; Jean-François Méhaut {Jean-François Méhaut Dblpgdxebdd}
+In-memory data compression for sparse matrices | Orion Sky Lawlor {Orion Sky Lawlor Dblpcfxcjgh}
+On the GPU performance of cell-centered finite volume method over unstructured tetrahedral meshes | Johannes Langguth {Johannes Langguth Dblpbexhjdi}; Nan Wu {Nan Wu Dblpfixceieyd}; Jun Chai {Jun Chai Dblpgexhgab}; Xing Cai {Xing Cai Dblpfixhii}
+Nonzero pattern analysis and memory access optimization in GPU-based sparse LU factorization for circuit simulation | Xiaoming Chen {Xiaoming Chen Dblphcxcghgyd}; Du Su {Du Su Dblpbgexiaga}; Yu Wang {Yu Wang Dblpwxyuwangc}; Huazhong Yang {Huazhong Yang Dblpjexbbci}
+Register level sort algorithm on multi-core SIMD processors | Tian Xiaochen {Tian Xiaochen Dblpbghxabbd}; Kamil Rocki {Kamil Rocki Dblpehxicjg}; Reiji Suda {Reiji Suda Dblpfaxefbh}
+Parallel sparse FFT | Cheng Wang {Cheng Wang Dblpfexcagcyb}; Mauricio Araya-Polo {Mauricio Araya-Polo Dblpfdxdgbh}; Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}; Amik St.-Cyr {Amik St.-Cyr Dblpcexbcgd}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}; Detlef Hohl {Detlef Hohl Dblpbeixjiif}
+A communications simulation methodology for AMR codes using task dependency analysis | Cy P. Chan {Cy P. Chan Dblpfaxhagc}; Joseph P. Kenny {Joseph P. Kenny Dblpcdxdcec}; Gilbert Hendry {Gilbert Hendry Dblpdexhjdj}; Vincent E. Beckner {Vincent E. Beckner Dblpaexecca}; John B. Bell {John B. Bell Dblpbfxhfig}; John M. Shalf {John M. Shalf Dblpeaxcbjh}
+Parallel implementations of ensemble data assimilation for atmospheric prediction | Jeffrey Anderson {Jeffrey Anderson Dblpbghxabdf}; Helen Kershaw {Helen Kershaw Dblpbghxabej}; Nancy Collins {Nancy Collins Dblpfcxebfc}

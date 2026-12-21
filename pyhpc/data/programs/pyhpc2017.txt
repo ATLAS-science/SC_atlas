@@ -1,0 +1,11 @@
+# PyHPC 2017 (workshop no. 7), held with SC 2017
+# source: https://dblp.org/ (conf/sc/2017pyhpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Enabling Python to execute efficiently in heterogeneous distributed infrastructures with PyCOMPSs | Ramon Amela {Ramon Amela Dblpccixiebh}; Cristian Ramon-Cortes {Cristian Ramon-Cortes Dblpbjjxddcf}; Jorge Ejarque {Jorge Ejarque Dblpcexgadi}; Javier Conejero {Javier Conejero Dblpbbjxefbj}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}
+Efficient Pattern Matching in Python | Manuel Krebber {Manuel Krebber Dblpcaaxiccg}; Henrik Barthels {Henrik Barthels Dblpbbhxbhfj}; Paolo Bientinesi {Paolo Bientinesi Dblpbxpaolobientinesi}
+Real-Time Financial Risk Measurement of Dynamic Complex Portfolios with Python and PyOpenCL | Javier Alejandro Varela {Javier Alejandro Varela Dblpbgbxaiha}; Norbert Wehn {Norbert Wehn Dblpeixgjia}; Sascha Desmettre {Sascha Desmettre Dblpbbfxgiad}; Ralf Korn {Ralf Korn Dblphgxhjdd}
+Python in the NERSC Exascale Science Applications Program for Data | Zahra Ronaghi {Zahra Ronaghi Dblpcahxbeej}; Rollin C. Thomas {Rollin C. Thomas Dblpffxgdhd}; Jack Deslippe {Jack Deslippe Dblpbaxbbafd}; Stephen Bailey {Stephen Bailey Dblpjixghdg}; Doga Gürsoy {Doga Gürsoy Dblpifxbaffj}; Theodore Kisner {Theodore Kisner Dblpeexjhah}; Reijo Keskitalo {Reijo Keskitalo Dblpbgbxhhhg}; Julian Borrill {Julian Borrill Dblpibxeebe}
+Real-time Thermal Medium-based Breathing Analysis with Python | Breawn Schoun {Breawn Schoun Dblpcbhxidjd}; Shane Transue {Shane Transue Dblpbfexjajb}; Min-Hyung Choi {Min-Hyung Choi Dblpacxffff}
+GPUMap: A Transparently GPU-accelerated Python Map Function | Ivan Pachev {Ivan Pachev Dblpceaxcfhf}; Chris Lupo {Chris Lupo Dblpdgxbajih}
+nbodykit: A Python Toolkit for Cosmology Simulations and Data Analysis on Parallel HPC Systems | Nick Hand {Nick Hand Dblpceaxdbeb}; Yu Feng {Yu Feng Dblpdaxeffayj}
+Python and HPC for High Energy Physics Data Analyses | Saba Sehrish {Saba Sehrish Dblpgfxhchf}; James B. Kowalkowski {James B. Kowalkowski Dblpgdxcjbf}; Marc F. Paterno {Marc F. Paterno Dblpedxcbij}; Chris Green {Chris Green Dblpdgxfiji}

@@ -1,0 +1,15 @@
+# HUST 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+CaRV - Accelerating Program Optimization through Capture, Replay, Validate | Parinaz Barakhshan {Parinaz Barakhshan Dblpcigxbiih}; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}
+REMORA Resource Monitor: Usability, Performance and User Interface Improvements | Chun-Yaung Lu {Chun-Yaung Lu Dblpcjfxbhdg}; Kent F. Milfeld {Kent F. Milfeld Dblpcegxadhj}
+BaRRT: Buildtime and Runtime Reproducibility Tool for Software Development and Testing | Samuel Khuvis {Samuel Khuvis Dblpbjbxfjgg}
+PEAK: a Light-Weight Profiler for HPC Systems | Yinzhi Wang {Yinzhi Wang Dblpccdxbifb}; Junjie Li {Junjie Li Dblpidxfbeeyd}
+PTI-GPU: Kernel Profiling and Assessment on Intel GPUs | Mariam Umar {Mariam Umar Dblpbidxiehf}; Maxwell Jong {Maxwell Jong Dblpdcjxjibe}
+ZeroSum: User Space Monitoring of Resource Utilization and Contention on Heterogeneous HPC Systems | Kevin A. Huck {Kevin A. Huck Dblpcbxdedi}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}
+msr-genie: Navigating Model Specific Registers Across Processor Generations | Kyle Fan {Kyle Fan Dblpdgaxdadh}; Barry Rountree {Barry Rountree Dblpjcxcgg}; Tapasya Patki {Tapasya Patki Dblpcaxbcgd}; Aniruddha Marathe {Aniruddha Marathe Dblpfbxbabab}; Stephanie Brink {Stephanie Brink Dblpcfcxegaf}; Duncan McFarlane {Duncan McFarlane Dblpdgaxddig}; Eric Green {Eric Green Dblpcbixjfea}; Kathleen Shoga {Kathleen Shoga Dblpcacxggja}
+Centralized provisioning of large language models for a research community | Dhruvil Shah {Dhruvil Shah Dblpcjgxfhie}; Gil Speyer {Gil Speyer Dblpbjjxeicd}; Jason Yalim {Jason Yalim Dblpcgjxjaae}
+A Fast and Responsive Web-based Framework for Visualizing HPC Application Usage | Ved Arora {Ved Arora Dblpdgaxcjci}; Nayeli Gurrola {Nayeli Gurrola Dblpdgaxcicg}; Amiya Maji {Amiya Maji Dblpbjexbdgh}; Guangzhen Jin {Guangzhen Jin Dblpcgfxfica}
+NPAT - A Power Analysis Tool at NERSC | Andy Zhang {Andy Zhang Dblpbjfxibhi}; Sridutt Bhalachandra {Sridutt Bhalachandra Dblpbdhxaffa}; Siqi Deng {Siqi Deng Dblpbijxegae}; Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}
+Introducing Open OnDemand to Supercomputer Fugaku | Masahiro Nakao {Masahiro Nakao Dblpbgxeaic}; Hidetomo Kaneyama {Hidetomo Kaneyama Dblpdgaxcjhj}; Masaru Nagaku {Masaru Nagaku Dblpbbjxbcaa}; Ikki Fujiwara {Ikki Fujiwara Dblpijxbaadh}; Atsuko Takefusa {Atsuko Takefusa Dblphixdffe}; Shin'ichi Miura {Shin'ichi Miura Dblpefxceah}; Keiji Yamamoto {Keiji Yamamoto Dblpiexfcee}

@@ -1,0 +1,130 @@
+edition,year,kind,title,people,session,programme
+1,2007,paper,On application-level approaches to avoiding TCP throughput collapse in cluster-based storage systems,Elie Krevat; Vijay Vasudevan; Amar Phanishayee; David G. Andersen; Gregory R. Ganger; Garth A. Gibson; Srinivasan Seshan,,pdsw2007.txt
+1,2007,paper,pNFS/PVFS2 over InfiniBand: early experiences,Lei Chai; Xiangyong Ouyang; Ranjit Noronha; Dhabaleswar K. Panda,,pdsw2007.txt
+1,2007,paper,Integrated system models for reliable petascale storage systems,Brent Welch,,pdsw2007.txt
+1,2007,paper,Scalable locking and recovery for network file systems,Peter J. Braam,,pdsw2007.txt
+1,2007,paper,Searching and navigating petabyte-scale file systems based on facets,Jonathan Koren; Andrew W. Leung; Yi Zhang; Carlos Maltzahn; Sasha Ames; Ethan L. Miller,,pdsw2007.txt
+1,2007,paper,GIGA+: scalable directories for shared file systems,Swapnil V. Patil; Garth A. Gibson; Samuel Lang; Milo Polte,,pdsw2007.txt
+1,2007,paper,End-to-end performance management for scalable distributed storage,David O. Bigelow; Suresh Iyer; Tim Kaldewey; Roberto C. Pineiro; Anna Povzner; Scott A. Brandt; Richard A. Golding; Theodore M. Wong; Carlos Maltzahn,,pdsw2007.txt
+1,2007,paper,"RADOS: a scalable, reliable storage service for petabyte-scale storage clusters",Sage A. Weil; Andrew W. Leung; Scott A. Brandt; Carlos Maltzahn,,pdsw2007.txt
+1,2007,paper,A result-data offloading service for HPC centers,Henry M. Monti; Ali Raza Butt; Sudharshan S. Vazhkudai,,pdsw2007.txt
+1,2007,paper,Characterizing the I/O behavior of scientific applications on the Cray XT,Philip C. Roth,,pdsw2007.txt
+1,2007,paper,Towards an I/O tracing framework taxonomy,Andy Konwinski; John Bent; James Nunez; Meghan Quist,,pdsw2007.txt
+1,2007,paper,A data placement service for petascale applications,Ann L. Chervenak; Robert Schuler,,pdsw2007.txt
+2,2013,paper,SDAFT: a novel scalable data access framework for parallel BLAST,Jiangling Yin; Junyao Zhang; Jun Wang; Wu-chun Feng,,pdsw2013.txt
+2,2013,paper,Large data and computation in a hazard map workflow using Hadoop and Neteeza architectures,Shivaswamy Rohit; Abani K. Patra; Vipin Chaudhary,,pdsw2013.txt
+2,2013,paper,A framework for an in-depth comparison of scale-up and scale-out,Michael Sevilla; Ike Nassi; Kleoni Ioannidou; Scott A. Brandt; Carlos Maltzahn,,pdsw2013.txt
+2,2013,paper,BDMPI: conquering BigData with small clusters using MPI,Dominique LaSalle; George Karypis,,pdsw2013.txt
+2,2013,paper,On the core affinity and file upload performance of Hadoop,Joong-Yeon Cho; Hyun-Wook Jin; Min Lee; Karsten Schwan,,pdsw2013.txt
+2,2013,paper,Enhancing both fairness and performance using rate-aware dynamic storage cache partitioning,Yong Li; Dan Feng; Zhan Shi,,pdsw2013.txt
+2,2013,paper,Design of an active storage cluster file system for DAG workflows,Patrick Donnelly; Douglas Thain,,pdsw2013.txt
+2,2013,paper,CRUCIBLE: towards unified secure on- and off-line analytics at scale,Peter Coetzee; Stephen A. Jarvis,,pdsw2013.txt
+2,2013,paper,Novel parallel method for mining frequent patterns on multi-core shared memory systems,Lan Vu; Gita Alaghband,,pdsw2013.txt
+2,2013,paper,Toward a data scalable solution for facilitating discovery of scientific data resources,Alan R. Chappell; Sutanay Choudhury; John Feo; David J. Haglin; Alessandro Morari; Sumit Purohit; Karen Schuchardt; Antonino Tumeo; Jesse Weaver; Oreste Villa,,pdsw2013.txt
+2,2013,paper,Efficient transactions for parallel data movement,Jay F. Lofstead; Jai Dayal; Ivo Jimenez; Carlos Maltzahn,,pdsw2013.txt
+2,2013,paper,Asynchronous object storage with QoS for scientific and commercial big data,Michael J. Brim; David A. Dillow; Sarp Oral; Bradley W. Settlemyer; Feiyi Wang,,pdsw2013.txt
+2,2013,paper,Performance and scalability evaluation of the Ceph parallel file system,Feiyi Wang; Mark Nelson; Sarp Oral; Scott Atchley; Sage A. Weil; Bradley W. Settlemyer; Blake Caldwell; Jason Hill,,pdsw2013.txt
+2,2013,paper,Structuring PLFS for extensibility,Charles D. Cranor; Milo Polte; Garth A. Gibson,,pdsw2013.txt
+2,2013,paper,SDS: a framework for scientific data services,Bin Dong; Suren Byna; Kesheng Wu,,pdsw2013.txt
+2,2013,paper,Predicting intermediate storage performance for workflow applications,Lauro Beltrão Costa; Samer Al-Kiswany; Abmar Barros; Hao Yang; Matei Ripeanu,,pdsw2013.txt
+2,2013,paper,Active data: a data-centric approach to data life-cycle management,Anthony Simonet; Gilles Fedak; Matei Ripeanu; Samer Al-Kiswany,,pdsw2013.txt
+2,2013,paper,Fourier-assisted machine learning of hard disk drive access time models,Adam Crume; Carlos Maltzahn; Lee Ward; Thomas M. Kroeger; Matthew L. Curry; Ron A. Oldfield,,pdsw2013.txt
+3,2014,paper,Par-BF: a parallel partitioned Bloom filter for dynamic data sets,Yi Liu; Xiongzi Ge; David Hung-Chang Du; Xiaoxia Huang,,pdsw2014.txt
+3,2014,paper,dispel4py: a Python framework for data-intensive scientific computing,Rosa Filgueira; Iraklis A. Klampanos; Amrey Krause; Mário David; Alexander Moreno; Malcolm P. Atkinson,,pdsw2014.txt
+3,2014,paper,"Efficient, failure resilient transactions for parallel and distributed computing",Jay F. Lofstead; Jai Dayal; Ivo Jimenez; Carlos Maltzahn,,pdsw2014.txt
+3,2014,paper,BPAR: a bundle-based parallel aggregation framework for decoupled I/O execution,Teng Wang; Kevin Vasko; Zhuo Liu; Hui Chen; Weikuan Yu,,pdsw2014.txt
+3,2014,paper,Rethinking key-value store for parallel I/O optimization,Yanlong Yin; Anthony Kougkas; Kun Feng; Hassan Eslami; Yin Lu; Xian-He Sun; Rajeev Thakur; William Gropp,,pdsw2014.txt
+3,2014,paper,PSA: a performance and space-aware data layout scheme for hybrid parallel file systems,Shuibing He; Yan Liu; Xian-He Sun,,pdsw2014.txt
+3,2014,paper,Distributed multipath routing algorithm for data center networks,Eun-Sung Jung; Venkatram Vishwanath; Rajkumar Kettimuthu,,pdsw2014.txt
+3,2014,paper,CULZSS-bit: a bit-vector algorithm for lossless data compression on GPGPUs,Adnan Ozsoy,,pdsw2014.txt
+3,2014,paper,A caching approach to reduce communication in graph search algorithms,Pietro Cicotti; Laura Carrington,,pdsw2014.txt
+3,2014,paper,Mapping of RAID controller performance data to the job history on large computing systems,Marc Hartung; Michael Kluge,,pdsw2014.txt
+3,2014,paper,BatchFS: scaling the file system control plane with client-funded metadata servers,Qing Zheng; Kai Ren; Garth A. Gibson,,pdsw2014.txt
+3,2014,paper,Using property graphs for rich metadata management in HPC systems,Dong Dai; Robert B. Ross; Philip H. Carns; Dries Kimpe; Yong Chen,,pdsw2014.txt
+3,2014,paper,Evaluating Lustre's metadata server on a multi-socket platform,Konstantinos Chasapis; Manuel F. Dolz; Michael Kuhn; Thomas Ludwig,,pdsw2014.txt
+3,2014,paper,Alleviating I/O interference via caching and rate-controlled prefetching without degrading migration performance,Morgan Stuart; Tao Lu; Xubin He,,pdsw2014.txt
+3,2014,paper,VSFS: a searchable distributed file system,Lei Xu; Ziling Huang; Hong Jiang; Lei Tian; David R. Swanson,,pdsw2014.txt
+3,2014,paper,Automatic generation of I/O kernels for HPC applications,Babak Behzad; Hoang-Vu Dang; Farah Hariri; Weizhe Zhang; Marc Snir,,pdsw2014.txt
+3,2014,paper,HPIS3: towards a high-performance simulator for hybrid parallel I/O and storage systems,Bo Feng; Ning Liu; Shuibing He; Xian-He Sun,,pdsw2014.txt
+3,2014,paper,Feign: in-silico laboratory for researching I/O strategies: using the flexible event imitation engine (feign) to alter application I/O,Jakob Lüttgau; Julian M. Kunkel,,pdsw2014.txt
+4,2015,paper,SJM: an SCM-based journaling mechanism with write reduction for file systems,Lingfang Zeng; Binbing Hou; Dan Feng; Kenneth B. Kent,,pdsw2015.txt
+4,2015,paper,Efficient disk-to-disk sorting: a case study in the decoupled execution paradigm,Hassan Eslami; Anthony Kougkas; Maria Kotsifakou; Theodoros Kasampalis; Kun Feng; Yin Lu; William Gropp; Xian-He Sun; Yong Chen; Rajeev Thakur,,pdsw2015.txt
+4,2015,paper,A low-cost adaptive data separation method for the flash translation layer of solid state drives,Wei Xie; Yong Chen; Philip C. Roth,,pdsw2015.txt
+4,2015,paper,Big data analytics on traditional HPC infrastructure using two-level storage,Pengfei Xuan; Jeffrey Denton; Pradip K. Srimani; Rong Ge; Feng Luo,,pdsw2015.txt
+4,2015,paper,Route-aware independent MPI I/O on the blue gene/Q,Preeti Malakar; Venkatram Vishwanath,,pdsw2015.txt
+4,2015,paper,Experimental evaluation of a flexible I/O architecture for accelerating workflow engines in cloud environments,Francisco Rodrigo Duro; Javier García Blas; Florin Isaila; Jesus Carretero,,pdsw2015.txt
+4,2015,paper,A case study of MapReduce speculation for failure recovery,Huansong Fu; Yue Zhu; Weikuan Yu,,pdsw2015.txt
+4,2015,paper,Supporting online analytics with user-defined estimation and early termination in a MapReduce-like framework,Yi Wang; Linchuan Chen; Gagan Agrawal,,pdsw2015.txt
+4,2015,paper,Performance evaluation and tuning of BioPig for genomic analysis,Lizhen Shi; Zhong Wang; Weikuan Yu; Xiandong Meng,,pdsw2015.txt
+4,2015,paper,DeltaFS: exascale file systems scale better without dedicated servers,Qing Zheng; Kai Ren; Garth A. Gibson; Bradley W. Settlemyer; Gary Grider,,pdsw2015.txt
+4,2015,paper,Taming the cloud object storage with MOS,Ali Anwar; Yue Cheng; Aayush Gupta; Ali Raza Butt,,pdsw2015.txt
+4,2015,paper,Experiences in using os-level virtualization for block I/O,Dan Huang; Jun Wang; Qing Liu; Jiangling Yin; Xuhong Zhang; Xunchao Chen,,pdsw2015.txt
+4,2015,paper,BAD-check: bulk asynchronous distributed checkpointing,John Bent; Bradley W. Settlemyer; Haiyun Bao; Sorin Faibish; Jeremy Sauer; Jingwang Zhang,,pdsw2015.txt
+4,2015,paper,Tackling the reproducibility problem in storage systems research with declarative experiment specifications,Ivo Jimenez; Carlos Maltzahn; Jay F. Lofstead; Adam Moody; Kathryn Mohror; Remzi H. Arpaci-Dusseau; Andrea C. Arpaci-Dusseau,,pdsw2015.txt
+4,2015,paper,Comparative I/O workload characterization of two leadership class storage clusters,Raghul Gunasekaran; Sarp Oral; Jason Hill; Ross Miller; Feiyi Wang; Dustin Leverman,,pdsw2015.txt
+4,2015,paper,Heavy-tailed distribution of parallel I/O system response time,Bin Dong; Suren Byna; Kesheng Wu,,pdsw2015.txt
+4,2015,paper,Pattern-driven parallel I/O tuning,Babak Behzad; Suren Byna; Prabhat; Marc Snir,,pdsw2015.txt
+4,2015,paper,Automatic and transparent I/O optimization with storage integrated application runtime support,Noah Watkins; Zhihao Jia; Galen M. Shipman; Carlos Maltzahn; Alex Aiken; Patrick S. McCormick,,pdsw2015.txt
+5,2016,paper,Scientific Workflows at DataWarp-Speed: Accelerated Data-Intensive Science Using NERSC's Burst Buffer,Andrey Ovsyannikov; Melissa Romanus; Brian van Straalen; Gunther H. Weber; David Trebotich,,pdsw2016.txt
+5,2016,paper,Parallel I/O Characterisation Based on Server-Side Performance Counters,Salem El Sayed; Matthias Bolten; Dirk Pleiter; Wolfgang Frings,,pdsw2016.txt
+5,2016,paper,Replicating HPC I/O Workloads with Proxy Applications,James Dickson; Steven A. Wright; Satheesh Maheswaran; Andy Herdman; Mark C. Miller; Stephen A. Jarvis,,pdsw2016.txt
+5,2016,paper,Can Non-volatile Memory Benefit MapReduce Applications on HPC Clusters?,Md. Wasi-ur-Rahman; Nusrat Sharmin Islam; Xiaoyi Lu; Dhabaleswar K. Panda,,pdsw2016.txt
+5,2016,paper,FatMan vs. LittleBoy: Scaling Up Linear Algebraic Operations in Scale-Out Data Platforms,Luna Xu; Seung-Hwan Lim; Ali Raza Butt; Sreenivas R. Sukumar; Ramakrishnan Kannan,,pdsw2016.txt
+5,2016,paper,Klimatic: A Virtual Data Lake for Harvesting and Distribution of Geospatial Data,Tyler J. Skluzacek; Kyle Chard; Ian T. Foster,,pdsw2016.txt
+5,2016,paper,Get out of the Way! Applying Compression to Internal Data Structures,Robert Latham; Matthieu Dorier; Robert B. Ross,,pdsw2016.txt
+5,2016,paper,Towards Energy Efficient Data Management in HPC: The Open Ethernet Drive Approach,Anthony Kougkas; Anthony Fleck; Xian-He Sun,,pdsw2016.txt
+5,2016,paper,A Generic Framework for Testing Parallel File Systems,Jinrui Cao; Simeng Wang; Dong Dai; Mai Zheng; Yong Chen,,pdsw2016.txt
+5,2016,paper,A Bloom Filter Based Scalable Data Integrity Check Tool for Large-Scale Dataset,Sisi Xiong; Feiyi Wang; Qing Cao,,pdsw2016.txt
+6,2017,paper,Optimized scatter/gather data operations for parallel storage,Latchesar Ionkov; Carlos Maltzahn; Michael Lang,,pdsw2017.txt
+6,2017,paper,Software-defined storage for fast trajectory queries using a deltaFS indexed massive directory,Qing Zheng; George Amvrosiadis; Saurabh Kadekodi; Garth A. Gibson; Charles D. Cranor; Bradley W. Settlemyer; Gary Grider; Fan Guo,,pdsw2017.txt
+6,2017,paper,CoSS: proposing a contract-based storage system for HPC,Matthieu Dorier; Matthieu Dreher; Tom Peterka; Robert B. Ross,,pdsw2017.txt
+6,2017,paper,Empress: extensible metadata provider for extreme-scale scientific simulations,Margaret Lawson; Craig D. Ulmer; Shyamali Mukherjee; Gary Templet; Jay F. Lofstead; Scott Levy; Patrick M. Widener; Todd Kordenbrock,,pdsw2017.txt
+6,2017,paper,Taming metadata storms in parallel filesystems with metaFS,Tim Shaffer; Douglas Thain,,pdsw2017.txt
+6,2017,paper,"Architecting HBM as a high bandwidth, high capacity, self-managed last-level cache",Tyler Stocksdale; Mu-Tien Chang; Hongzhong Zheng; Frank Mueller,,pdsw2017.txt
+6,2017,paper,Diving into petascale production file systems through large scale profiling and analysis,Feiyi Wang; Hyogi Sim; Cameron Harr; Sarp Oral,,pdsw2017.txt
+6,2017,paper,Performance analysis of emerging data analytics and HPC workloads,Christopher S. Daley; Prabhat; Sudip S. Dosanjh; Nicholas J. Wright,,pdsw2017.txt
+6,2017,paper,Toward scalable monitoring on large-scale storage for software defined cyberinfrastructure,Arnab Kumar Paul; Steven Tuecke; Ryan Chard; Ali Raza Butt; Kyle Chard; Ian T. Foster,,pdsw2017.txt
+6,2017,paper,UMAMI: a recipe for generating meaningful metrics through holistic I/O performance analysis,Glenn K. Lockwood; Wucherl Yoo; Suren Byna; Nicholas J. Wright; Shane Snyder; Kevin Harms; Zachary Nault; Philip H. Carns,,pdsw2017.txt
+7,2018,paper,Integration of Burst Buffer in High-level Parallel I/O Library for Exa-scale Computing Era,Kaiyuan Hou; Reda Al-Bahrani; Esteban Rangel; Ankit Agrawal; Robert Latham; Robert B. Ross; Alok N. Choudhary; Wei-keng Liao,,pdsw2018.txt
+7,2018,paper,Using a Robust Metadata Management System to Accelerate Scientific Discovery at Extreme Scales,Margaret Lawson; Jay F. Lofstead,,pdsw2018.txt
+7,2018,paper,Evaluation of HPC Application I/O on Object Storage Systems,Jialin Liu; Quincey Koziol; Gregory F. Butler; Neil Fortner; Mohamad Chaarawi; Houjun Tang; Suren Byna; Glenn K. Lockwood; Ravi Cheema; Kristy A. Kallback-Rose; Damian Hazen; Prabhat,,pdsw2018.txt
+7,2018,paper,Pufferbench: Evaluating and Optimizing Malleability of Distributed Storage,Nathanael Cheriere; Matthieu Dorier; Gabriel Antoniu,,pdsw2018.txt
+7,2018,paper,Understanding SSD Reliability in Large-Scale Cloud Systems,Erci Xu; Mai Zheng; Feng Qin; Jiesheng Wu; Yikang Xu,,pdsw2018.txt
+7,2018,paper,Characterizing Deep-Learning I/O Workloads in TensorFlow,Steven Wei Der Chien; Stefano Markidis; Chaitanya Prasad Sishtla; Luís Santos; Pawel Andrzej Herman; Sai Narasimhamurthy; Erwin Laure,,pdsw2018.txt
+7,2018,paper,Toward Understanding I/O Behavior in HPC Workflows,Jakob Lüttgau; Shane Snyder; Philip H. Carns; Justin M. Wozniak; Julian M. Kunkel; Thomas Ludwig,,pdsw2018.txt
+7,2018,paper,Methodology for the Rapid Development of Scalable HPC Data Services,Matthieu Dorier; Philip H. Carns; Kevin Harms; Robert Latham; Robert B. Ross; Shane Snyder; Justin M. Wozniak; Samuel K. Gutierrez; Robert W. Robey; Bradley W. Settlemyer; Galen M. Shipman; Jérome Soumagne; James B. Kowalkowski; Marc F. Paterno; Saba Sehrish,,pdsw2018.txt
+7,2018,keynote,"Architectural Challenges Emerging from the Convergence of Big Data, High-Performance Computing and Artificial Intelligence",Rangan Sukumar,,pdsw2018.txt
+8,2019,paper,In Search of a Fast and Efficient Serverless DAG Engine,Benjamin Carver; Jingyuan Zhang; Ao Wang; Yue Cheng,,pdsw2019.txt
+8,2019,paper,Enabling Transparent Asynchronous I/O using Background Threads,Houjun Tang; Quincey Koziol; Suren Byna; John Mainzer; Tonglin Li,,pdsw2019.txt
+8,2019,paper,Active Learning-based Automatic Tuning and Prediction of Parallel I/O Performance,Megha Agarwal; Divyansh Singhvi; Preeti Malakar; Suren Byna,,pdsw2019.txt
+8,2019,paper,Applying Machine Learning to Understand Write Performance of Large-scale Parallel Filesystems,Bing Xie; Zilong Tan; Philip H. Carns; Jeffrey S. Chase; Kevin Harms; Jay F. Lofstead; Sarp Oral; Sudharshan S. Vazhkudai; Feiyi Wang,,pdsw2019.txt
+8,2019,paper,Towards Physical Design Management in Storage Systems,Kathryn Dahlgren; Jeff LeFevre; Ashay Shirwadkar; Ken Iizawa; Aldrin Montana; Peter Alvaro; Carlos Maltzahn,,pdsw2019.txt
+8,2019,paper,A Foundation for Automated Placement of Data,Douglas Otstott; Ming Zhao; Sean Williams; Latchesar Ionkov; Michael Lang,,pdsw2019.txt
+8,2019,paper,Profiling Platform Storage Using IO500 and Mistral,Nolan Monnier; Jay F. Lofstead; Margaret Lawson; Matthew Curry,,pdsw2019.txt
+8,2019,paper,Understanding Data Motion in the Modern HPC Data Center,Glenn K. Lockwood; Shane Snyder; Suren Byna; Philip H. Carns; Nicholas J. Wright,,pdsw2019.txt
+9,2020,paper,Keeping It Real: Why HPC Data Services Don't Achieve I/O Microbenchmark Performance,Philip H. Carns; Kevin Harms; Bradley W. Settlemyer; Brian Atkinson; Robert B. Ross,,pdsw2020.txt
+9,2020,paper,Fractional-Overlap Declustered Parity: Evaluating Reliability for Storage Systems,Huan Ke; Haryadi S. Gunawi; Dominic Manno; David Bonnie; Bradley W. Settlemyer,,pdsw2020.txt
+9,2020,paper,Towards On-Demand I/O Forwarding in HPC Platforms,Jean Luca Bez; Francieli Zanon Boito; Alberto Miranda; Ramon Nou; Toni Cortes; Philippe O. A. Navaux,,pdsw2020.txt
+9,2020,paper,Gauge: An Interactive Data-Driven Visualization Tool for HPC Application I/O Performance Analysis,Eliakin Del Rosario; Mikaela Currier; Mihailo Isakov; Sandeep Madireddy; Prasanna Balaprakash; Philip H. Carns; Robert B. Ross; Kevin Harms; Shane Snyder; Michel A. Kinsy,,pdsw2020.txt
+9,2020,paper,GPU Direct I/O with HDF5,John Ravi; Suren Byna; Quincey Koziol,,pdsw2020.txt
+9,2020,paper,Emulating I/O Behavior in Scientific Workflows on High Performance Computing Systems,Fahim Chowdhury; Yue Zhu; Francesco Di Natale; Adam Moody; Elsa Gonsiorowski; Kathryn Mohror; Weikuan Yu,,pdsw2020.txt
+9,2020,paper,Pangeo Benchmarking Analysis: Object Storage vs. POSIX File System,Haiying Xu; Kevin Paul; Anderson Banihirwe,,pdsw2020.txt
+9,2020,paper,Fingerprinting the Checker Policies of Parallel File Systems,Runzhou Han; Duo Zhang; Mai Zheng,,pdsw2020.txt
+12,2023,paper,GrIOt: Graph-based Modeling of HPC Application I/O Call Stacks for Predictive Prefetch,Louis-Marie Nicolas; Salim Mimouni; Philippe Couvée; Jalil Boukhobza,,pdsw2023.txt
+12,2023,paper,"PoliMOR: A Policy Engine ""Made-to-Order"" for Automated and Scalable Data Management in Lustre",Anjus George; Christopher Brumgard; Rick Mohr; Ketan Maheshwari; James Simmons; Sarp Oral; Jesse Hanley,,pdsw2023.txt
+12,2023,paper,IOMax: Maximizing Out-of-Core I/O Analysis Performance on HPC Systems,Izzet Yildirim; Hariharan Devarajan; Anthony Kougkas; Xian-He Sun; Kathryn Mohror,,pdsw2023.txt
+12,2023,paper,The I/O Trace Initiative: Building a Collaborative I/O Archive to Advance HPC,Nafiseh Moti; André Brinkmann; Marc-André Vef; Philippe Deniel; Jesus Carretero; Philip H. Carns; Jean-Thomas Acquaviva; Reza Salkhordeh,,pdsw2023.txt
+12,2023,paper,Enhancing Metadata Transfer Efficiency: Unlocking the Potential of DAOS in the ADIOS context,Ranjan Sarpangala Venkatesh; Greg Eisenhauer; Scott Klasky; Ada Gavrilovska,,pdsw2023.txt
+13,2024,paper,Initial Experiences with DAOS Object Storage on Aurora,Robert Latham; Robert B. Ross; Philip H. Carns; Shane Snyder; Kevin Harms; Kaushik Velusamy; Paul K. Coffman; Gordon McPheeters,,pdsw2024.txt
+13,2024,paper,Mosaic: Detection and Categorization of I/O Patterns in HPC Applications,Théo Jolivel; François Tessier; Julien Monniot; Guillaume Pallez,,pdsw2024.txt
+13,2024,paper,Copper: Cooperative Caching Layer for Scalable Data Loading in Exascale Supercomputers,Noah Lewis; Kaushik Velusamy; Kevin Harms; Huihuo Zheng,,pdsw2024.txt
+13,2024,paper,Understanding and Predicting Cross-Application I/O Interference in HPC Storage Systems,Chris Egersdoerfer; Md. Hasanur Rashid; Dong Dai; Bo Fang; Nathan R. Tallent,,pdsw2024.txt
+13,2024,paper,Exploring DAOS Interfaces and Performance,Nicolau Manubens; Johann Lombardi; Simon D. Smart; Emanuele Danovaro; Tiago Quintino; Dean Hildebrand; Adrian Jackson,,pdsw2024.txt
+13,2024,paper,Fault-Tolerant Deep Learning Cache with Hash Ring for Load Balancing in HPC Systems,Seoyeong Lee; Awais Khan; Yoochan Kim; Junghwan Park; Soon Hwang; Jae-Kook Lee; Taeyoung Hong; Christopher Zimmer; Youngjae Kim,,pdsw2024.txt
+14,2025,paper,LLMTailor: A Layer-wise Tailoring Tool for Efficient Checkpointing of Large Language Models,Minqiu Sun; Xin Huang; Luanzheng Guo; Nathan R. Tallent; Kento Sato; Dong Dai,,pdsw2025.txt
+14,2025,paper,SlimIO: Lightweight I/O Path Design for Write Isolation in FDP-backed In-Memory Databases,Sangyun Lee; Sungjin Byeon; Soon Hwang; Jaewan Park; Jooyoung Hwang; Junyoung Han; Javier González; Awais Khan; Youngjae Kim,,pdsw2025.txt
+14,2025,paper,Parallel Data Object Creation: Scalable Metadata Management in Parallel I/O Library,Youjia Li; Robert Latham; Robert B. Ross; Ankit Agrawal; Alok N. Choudhary; Wei-keng Liao,,pdsw2025.txt
+14,2025,paper,SmartIO: A Lightweight End-to-End Workflow for Runtime I/O Optimization of HPC Systems,Hammad Bin Ather; Chen Wang; Hariharan Devarajan; Hank Childs; Kathryn Mohror,,pdsw2025.txt
+14,2025,paper,RL4Sys: A Lightweight System-driven RL Framework for Drop-in Integration in System Optimization,Jiaxin Dong; Md. Hasanur Rashid; Helen Xu; Dong Dai,,pdsw2025.txt
+14,2025,paper,Quantifying AWS S3 I/O Performance Boundaries Using the Roofline Model,Meng Tang; Zhaobin Zhu; Luanzheng Guo; James G. Bandy; Tim Carlson; Sarah Neuwirth; Anthony Kougkas; Xian-He Sun; Nathan R. Tallent,,pdsw2025.txt
+14,2025,paper,Secure In-Storage Execution of VTK Workloads on Modern Parallel NFS Data Servers,Qing Zheng; Brian Atkinson; Jason Lee; Daoce Wang; Gary Grider,,pdsw2025.txt

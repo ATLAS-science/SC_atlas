@@ -1,0 +1,16 @@
+# All EPSOUQ-HPC workshops, held together with SC (the International Conference for High Performance
+# Computing, Networking, Storage and Analysis), at the same place, in the SC week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    dates from the dblp record of its proceedings (for 2023-2025: the days of SC);
+#          "" = not known yet
+# place    city and country: the place of SC that year
+# web      the dblp page of the proceedings (or the SC programme page of the workshops)
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when the dates were read on the record of the proceedings
+# host     the conference it was held together with: always SC, so in the joint atlas its galaxy
+#          lies inside the SC galaxy
+
+- {n: 1, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "epsouq2023.txt", checked: true, host: sc}
+- {n: 2, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "epsouq2024.txt", checked: true, host: sc}

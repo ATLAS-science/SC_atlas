@@ -1,0 +1,19 @@
+# All PyHPC workshops, held together with SC (the International Conference for High Performance
+# Computing, Networking, Storage and Analysis), at the same place, in the SC week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    dates from the dblp record of its proceedings (for 2023-2025: the days of SC);
+#          "" = not known yet
+# place    city and country: the place of SC that year
+# web      the dblp page of the proceedings (or the SC programme page of the workshops)
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when the dates were read on the record of the proceedings
+# host     the conference it was held together with: always SC, so in the joint atlas its galaxy
+#          lies inside the SC galaxy
+
+- {n: 1, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/pyhpc2015.html", program: "pyhpc2015.txt", checked: true, host: sc}   # 5th PyHPC
+- {n: 2, year: 2016, dates: "November 14, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/pyhpc2016.html", program: "pyhpc2016.txt", checked: true, host: sc}   # 6th PyHPC
+- {n: 3, year: 2017, dates: "November 12, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/pyhpc2017.html", program: "pyhpc2017.txt", checked: true, host: sc}   # 7th PyHPC
+- {n: 4, year: 2018, dates: "", place: "Dallas, Texas, USA", web: "https://sc18.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 8th PyHPC
+- {n: 5, year: 2020, dates: "", place: "online (planned for Atlanta, Georgia), USA", web: "https://sc20.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 9th PyHPC

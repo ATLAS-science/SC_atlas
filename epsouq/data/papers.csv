@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,programme
+1,2023,paper,Uncertainty Quantification of Metal Additive Manufacturing Processing Conditions Through the use of Exascale Computing,Robert Carson; Matthew Rolchigo; John Coleman; Mikhail Titov; James F. Belak; Matt Bement,,epsouq2023.txt
+1,2023,paper,Efficient Probabilistic Tuning of Ensemble Forecasting Method,Alessandro Fanfarillo; Nicholas Malaya; Guido Cervone; Luca Delle Monache,,epsouq2023.txt
+1,2023,paper,Uncertainty Quantification of Reduced-Precision Time Series in Turbulent Channel Flow,Martin Karp; Felix Liu; Ronith Stanly; Saleh Rezaeiravesh; Niclas Jansson; Philipp Schlatter; Stefano Markidis,,epsouq2023.txt
+1,2023,paper,Optimized Uncertainty Estimation for Vision Transformers: Enhancing Adversarial Robustness and Performance Using Selective Classification,Erik Pautsch; John Li; Silvio Rizzi; George K. Thiruvathukal; Maria Pantoja,,epsouq2023.txt
+1,2023,paper,Localization of Gamma-ray Bursts in a Balloon-Borne Telescope,Ye Htet; Marion Sudvarg; Jeremy Buhler; Roger D. Chamberlain; James H. Buckley,,epsouq2023.txt
+1,2023,paper,Automatic Search Guided Code Optimization Framework for Mixed-Precision Scientific Applications,Jienan Yao; Wei Xue,,epsouq2023.txt
+2,2024,paper,Scrutinizing Variables for Checkpoint Using Automatic Differentiation,Xin Huang; Wubiao Xu; Shiman Meng; Weiping Zhang; Xiang Fu; Luanzheng Guo; Kento Sato,,epsouq2024.txt
+2,2024,paper,A Scalable Training-Free Diffusion Model for Uncertainty Quantification,Ali Haisam Muhammad Rafid; Junqi Yin; Yuwei Geng; Siming Liang; Feng Bao; Lili Ju; Guannan Zhang,,epsouq2024.txt
+2,2024,paper,Optimizing Uncertainty Estimation on Scientific Visualizations Using Learning Models,Clara J. Almeida; David Guerrero-Pantoja; Erik Pautsch; Silvio Rizzi; George K. Thiruvathukal; Maria Pantoja,,epsouq2024.txt
+2,2024,paper,Ensemble Simulations on Leadership Computing Systems,Antigoni Georgiadou; Henry Monge-Camacho; Tanvir Sohail; Swarnava Ghosh; Arjun Valiya Parambathu; Dilipkumar N. Asthagiri; Dmytro Bykov; Tushar M. Athawale; Thomas L. Beck,,epsouq2024.txt

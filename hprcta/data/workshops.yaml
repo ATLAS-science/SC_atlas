@@ -1,0 +1,18 @@
+# All HPRCTA workshops, held together with SC (the International Conference for High Performance
+# Computing, Networking, Storage and Analysis), at the same place, in the SC week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    dates from the dblp record of its proceedings (for 2023-2025: the days of SC);
+#          "" = not known yet
+# place    city and country: the place of SC that year
+# web      the dblp page of the proceedings (or the SC programme page of the workshops)
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when the dates were read on the record of the proceedings
+# host     the conference it was held together with: always SC, so in the joint atlas its galaxy
+#          lies inside the SC galaxy
+
+- {n: 1, year: 2007, dates: "November 11, 2007", place: "Reno, Nevada, USA", web: "https://dblp.org/db/conf/sc/hprcta2007.html", program: "hprcta2007.txt", checked: true, host: sc}   # 1st HPRCTA
+- {n: 2, year: 2008, dates: "November 17, 2008", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/hprcta2008.html", program: "hprcta2008.txt", checked: true, host: sc}   # 2nd HPRCTA
+- {n: 3, year: 2009, dates: "November 15, 2009", place: "Portland, Oregon, USA", web: "https://dblp.org/db/conf/sc/hprcta2009.html", program: "hprcta2009.txt", checked: true, host: sc}   # 3rd HPRCTA
+- {n: 4, year: 2010, dates: "November 14, 2010", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/hprcta2010.html", program: "hprcta2010.txt", checked: true, host: sc}   # 4th HPRCTA

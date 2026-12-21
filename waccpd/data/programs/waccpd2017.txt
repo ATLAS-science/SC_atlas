@@ -1,0 +1,12 @@
+# WACCPD 2017 (workshop no. 4), held with SC 2017
+# source: https://dblp.org/ (conf/sc/2017waccpd; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+An Example of Porting PETSc Applications to Heterogeneous Platforms with OpenACC | Pi-Yueh Chuang {Pi-Yueh Chuang Dblpcbexcdif}; Fernanda S. Foertter {Fernanda S. Foertter Dblpcbexcdhh}
+Hybrid Fortran: High Productivity GPU Porting Framework Applied to Japanese Weather Prediction Model | Michel Müller {Michel Müller Dblpcahxibgb}; Takayuki Aoki {Takayuki Aoki Dblpafxdfci}
+Implicit Low-Order Unstructured Finite-Element Multiple Simulation Enhanced by Dense Computation Using OpenACC | Takuma Yamaguchi {Takuma Yamaguchi Dblpjexfbii}; Kohei Fujita {Kohei Fujita Dblpbehxgicb}; Tsuyoshi Ichimura {Tsuyoshi Ichimura Dblpdjxiecg}; Muneo Hori {Muneo Hori Dblpiixcfcd}; Lalith Maddegedara {Lalith Maddegedara Dblpbdhxgfjf}; Kengo Nakajima {Kengo Nakajima Dblphexeddd}
+The Design and Implementation of OpenMP 4.5 and OpenACC Backends for the RAJA C++ Performance Portability Layer | William Killian {William Killian Dblpbgcxbigf}; Tom Scogland {Tom Scogland Dblpccxgic}; Adam Kunen {Adam Kunen Dblpijxedf}; John Cavazos {John Cavazos Dblphbxffdi}
+Enabling GPU Support for the COMPSs-Mobile Framework | Francesc Lordan {Francesc Lordan Dblpgbxbaehc}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}; Wen-Mei Hwu {Wen-Mei Hwu Dblpadxegda}
+Concurrent Parallel Processing on Graphics and Multicore Processors with OpenACC and OpenMP | Christopher P. Stone {Christopher P. Stone Dblpbcjxfejg}; Roger L. Davis {Roger L. Davis Dblpbfbxicbe}; Daryl Y. Lee {Daryl Y. Lee Dblpcbexcdja}
+Exploration of Supervised Machine Learning Techniques for Runtime Selection of CPU vs. GPU Execution in Java Programs | Gloria Y. K. Kim {Gloria Y. K. Kim Dblpcbexcdhe}; Akihiro Hayashi {Akihiro Hayashi Dblpbjxdffa}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Automatic Testing of OpenACC Applications | Khalid Ahmad {Khalid Ahmad Dblpbgaxcbgf}; Michael Wolfe {Michael Wolfe Dblpacxbce}
+Evaluation of Asynchronous Offloading Capabilities of Accelerator Programming Models for Multiple Devices | Jonas Hahnfeld {Jonas Hahnfeld Dblpbigxdabg}; Christian Terboven {Christian Terboven Dblpjjxgjbj}; James Price {James Price Dblpbegxcjdf}; Hans-Joachim Pflug {Hans-Joachim Pflug Dblpdfxeedh}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}

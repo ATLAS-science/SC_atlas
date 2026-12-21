@@ -1,0 +1,10 @@
+# ExaMPI 2024, held with SC 2024
+# source: https://dblp.org/ (conf/sc/2024w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2024; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Modes, Persistence and Orthogonality: Blowing MPI Up | Jesper Larsson Träff {Jesper Larsson Träff Dblptxjltraff}; Ioannis Vardas {Ioannis Vardas Dblpchhxdcja}; Sascha Hunold {Sascha Hunold Dblphxsaschahunold}
+Improving MPI Language Support Through Custom Datatype Serialization | Jake Tronge {Jake Tronge Dblpdbbxijae}; Joseph Schuchart {Joseph Schuchart Dblpcdxihha}; Lisandro Dalcín {Lisandro Dalcín Dblpagxegcg}; Howard Pritchard {Howard Pritchard Dblpaexbabag}
+MPI Progress For All | Hui Zhou {Hui Zhou Dblpffxbidcybc}; Robert Latham {Robert Latham Dblpejxcdif}; Ken Raffenetti {Ken Raffenetti Dblpbfaxjjba}; Yanfei Guo {Yanfei Guo Dblpbbhxijfh}; Rajeev Thakur {Rajeev Thakur Dblpbjxfdfb}
+Design and Implementation of MPI-Native GPU-Initiated MPI Partitioned Communication | Yiltan Hassan Temuçin {Yiltan Hassan Temuçin Dblpdadxeegb}; Whit Schonbein {Whit Schonbein Dblpbbhxbghb}; Scott Levy {Scott Levy Dblpbdcxbhbd}; Amir Hossein Sojoodi {Amir Hossein Sojoodi Dblpcifxgcha}; Ryan E. Grant {Ryan E. Grant Dblpfbxgaag}; Ahmad Afsahi {Ahmad Afsahi Dblpbbxbbbc}
+Beatnik: A Novel Global Communication Mini-Application | Jason R. Stewart {Jason R. Stewart Dblpdjfxbgah}; Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}
+Offloaded MPI message matching: an optimistic approach | Jerónimo Sánchez García {Jerónimo Sánchez García Dblpdjfxdafb}; Salvatore Di Girolamo {Salvatore Di Girolamo Dblpbgfxhdac}; Sokol Kosta {Sokol Kosta Dblpcbxjaag}; J. J. Vegas Olmos {J. J. Vegas Olmos Dblpcbxdcea}; Rami Nudelman {Rami Nudelman Dblpdigxcbdd}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}; Gil Bloch {Gil Bloch Dblpjjxcgaj}

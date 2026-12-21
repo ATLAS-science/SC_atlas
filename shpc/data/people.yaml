@@ -1,0 +1,71 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:albert-reuther-dblphgxhfig, dblp: "76/7586"}
+  - {id: name:alex-bonn-dblpdihxffeg, dblp: "387/5546"}
+  - {id: name:andrew-prout-dblpbcaxhbig, dblp: "120/7186"}
+  - {id: name:anna-price-dblpdabxehih, dblp: "301/4787"}
+  - {id: name:antonio-rosa-dblpbcaxhcia, dblp: "120/7280"}
+  - {id: name:barry-l-rountree-dblpjcxcgg, dblp: "92/266"}
+  - {id: name:bill-bergeron-dblpbcexcdef, dblp: "124/2345"}
+  - {id: name:chansup-byun-dblpbbgxjcii, dblp: "116/9288"}
+  - {id: name:charles-yee-dblpbcaxgifi, dblp: "120/6858"}
+  - {id: name:christopher-j-woods-dblpfbxgfge, dblp: "51/6564"}
+  - {id: name:daniel-burrill-dblpdiaxijab, dblp: "380/8901"}
+  - {id: name:dave-moore-dblpbcdxdhfh, dblp: "123/3757"}
+  - {id: name:david-bestor-dblpbcexcdif, dblp: "124/2385"}
+  - {id: name:david-mattson-dblpecbxchgf, dblp: "421/2765"}
+  - {id: name:ethan-williams-dblpcgfxcbfb, dblp: "265/2151"}
+  - {id: name:fan-yang-turner-dblpgjxbadha, dblp: "69/10370"}
+  - {id: name:florina-m-ciorba-dblpbfxcdcb, dblp: "15/2321"}
+  - {id: name:glenn-song-dblpbgcxeiga, dblp: "162/4860"}
+  - {id: name:guillermo-morales-dblpabxbjf, dblp: "01/195"}
+  - {id: name:hayden-jananthan-dblpbicxbjaa, dblp: "182/1900"}
+  - {id: name:ilja-livenson-dblpcfxiifc, dblp: "25/8852"}
+  - {id: name:isaac-prior-dblpdjbxdadd, dblp: "391/3033"}
+  - {id: name:james-womack-dblpdjfxdfge, dblp: "395/3564"}
+  - {id: name:jeremy-kepner-dblpcfxgfid, dblp: "25/6583"}
+  - {id: name:julie-mullen-dblpbgxhfif, dblp: "16/7585"}
+  - {id: name:keegan-sanchez-dblpdddxbjbg, dblp: "333/1916"}
+  - {id: name:laslo-hunhold-dblpbjexcidb, dblp: "194/2831"}
+  - {id: name:latoya-anderson-dblpdihxejad, dblp: "387/4903"}
+  - {id: name:lauren-milechin-dblpbhgxibca, dblp: "176/8120"}
+  - {id: name:lech-nieroda-dblpcdexbabd, dblp: "234/1013"}
+  - {id: name:matt-pryor-dblpdjbxceaf, dblp: "391/2405"}
+  - {id: name:matt-williams-dblphcxcjch, dblp: "72/2927"}
+  - {id: name:matthew-hubbell-dblpbcaxhbbh, dblp: "120/7117"}
+  - {id: name:matthew-j-bobbitt-dblpdeaxdaif, dblp: "340/3085"}
+  - {id: name:michael-houle-dblpigxbfbc, dblp: "86/1512"}
+  - {id: name:michael-jones-dblpfgxedbdyb, dblp: "56/4313-1"}
+  - {id: name:michael-scot-breitenfeld-dblpbfdxcgie, dblp: "153/2684"}
+  - {id: name:moritz-graf-dblpecbxchdh, dblp: "421/2737"}
+  - {id: name:peter-michaleas-dblpfixbachb, dblp: "58/10271"}
+  - {id: name:phuong-cao-dblpbbhxhjgh, dblp: "117/7967"}
+  - {id: name:phuong-m-cao-dblpecbxcgdd, dblp: "421/2633"}
+  - {id: name:piotr-luszczek-dblpjaxebhf, dblp: "90/4175"}
+  - {id: name:ravishankar-k-iyer-dblpixravishankarkiyer, dblp: "i/RavishankarKIyer"}
+  - {id: name:robert-kessler-dblpbjgxeeii, dblp: "196/4488"}
+  - {id: name:sadaf-r-alam-dblpgcxdhhd, dblp: "62/3773"}
+  - {id: name:shin-ichiro-matsuo-dblpbdxejgf, dblp: "13/4965"}
+  - {id: name:shinobu-miwa-dblphexgbfj, dblp: "74/6159"}
+  - {id: name:simon-mcintosh-smith-dblpbfxifga, dblp: "15/8560"}
+  - {id: name:simon-volpert-dblpcahxfbia, dblp: "207/5180"}
+  - {id: name:stefan-wesner-dblpeexejgb, dblp: "44/4961"}
+  - {id: name:suren-byna-dblpifxbhie, dblp: "85/1784"}
+  - {id: name:thomas-jakobsche-dblpdabxijdh, dblp: "301/8937"}
+  - {id: name:tre-r-jeter-dblpdcaxeeeg, dblp: "320/4446"}
+  - {id: name:vijay-gadepally-dblpigxhgbf, dblp: "86/7615"}
+  - {id: name:viktor-achter-dblpeaxgbcj, dblp: "40/6129"}
+  - {id: name:vincent-m-weaver-dblphixdfb, dblp: "78/351"}
+  - {id: name:william-arcand-dblpbcaxhbdg, dblp: "120/7136"}
+  - {id: name:zbigniew-kalbarczyk-dblpbixfjif, dblp: "18/5985"}
+  - {id: name:zhiqiang-lin-dblpejxebacyb, dblp: "49/4102-1"}

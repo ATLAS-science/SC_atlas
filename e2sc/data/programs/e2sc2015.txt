@@ -1,0 +1,10 @@
+# E2SC 2015 (workshop no. 3), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015e2sc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Early experiences with node-level power capping on the Cray XC40 platform | Kevin T. Pedretti {Kevin T. Pedretti Dblpjbxbcie}; Stephen L. Olivier {Stephen L. Olivier Dblpcaxcgbj}; Kurt B. Ferreira {Kurt B. Ferreira Dblpjcxdgae}; Galen M. Shipman {Galen M. Shipman Dblpcdxdbae}; Wei Shu {Wei Shu Dblphhxdhjf}
+Adaptive precision solvers for sparse linear systems | Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Enrique S. Quintana-Ortí {Enrique S. Quintana-Ortí Dblpchxhig}
+Experimental design and comparative testing of a hybrid-cooled computer cluster | Amanda Bonnie {Amanda Bonnie Dblpbhexebhf}
+Towards the development of hierarchical data motion power cost models | Tiffany M. Mintz {Tiffany M. Mintz Dblpbaxfefi}; Oluwatosin O. Alabi {Oluwatosin O. Alabi Dblpbhexebie}
+Towards an application-specific thermal energy model of current processors | Vladimir Getov {Vladimir Getov Dblpfaxdbig}; Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}; Matt MacDuff {Matt MacDuff Dblpfexiiij}; Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}
+Compute bottlenecks on the new 64-bit ARM | Adam Jundt {Adam Jundt Dblpbejxibih}; Allyson Cauble-Chantrenne {Allyson Cauble-Chantrenne Dblpbhexebgb}; Ananta Tiwari {Ananta Tiwari Dblpdjxbcdi}; Joshua Peraza {Joshua Peraza Dblphaxjhah}; Michael A. Laurenzano {Michael A. Laurenzano Dblpcjxfefj}; Laura Carrington {Laura Carrington Dblpiaxdffi}
+Measurement and characterization of Haswell power and energy consumption | Song Huang {Song Huang Dblpcjxbfj}; Michael Lang {Michael Lang Dblpaaxbghj}; Scott Pakin {Scott Pakin Dblpabxdjh}; Song Fu {Song Fu Dblpfhxcddf}

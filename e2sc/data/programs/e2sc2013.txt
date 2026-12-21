@@ -1,0 +1,10 @@
+# E2SC 2013 (workshop no. 1), held with SC 2013
+# source: https://dblp.org/ (conf/sc/2013e2sc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Initial investigation of a scheme to use instantaneous CPU power consumption for energy savings format | Vaibhav Sundriyal {Vaibhav Sundriyal Dblpehxbabac}; Masha Sosonkina {Masha Sosonkina Dblpsxmashasosonkina}
+Toward application-specific memory reconfiguration for energy efficiency | Pietro Cicotti {Pietro Cicotti Dblpgjxebbb}; Laura Carrington {Laura Carrington Dblpiaxdffi}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+Modeling the effects of DFS on power consumption in hybrid chip multiprocessors | Ami Marowka {Ami Marowka Dblpibxfjjd}
+Unified performance and power modeling of scientific workloads | Shuaiwen Leon Song {Shuaiwen Leon Song Dblpcdxhfbc}; Kevin J. Barker {Kevin J. Barker Dblpcdxgfdd}; Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}
+Leakage energy estimates for HPC applications | Aditya M. Deshpande {Aditya M. Deshpande Dblpbggxgiii}; Jeffrey Draper {Jeffrey Draper Dblpihxdide}
+Evaluating energy savings for checkpoint/restart | Bryan N. Mills {Bryan N. Mills Dblpcixgab}; Ryan E. Grant {Ryan E. Grant Dblpfbxgaag}; Kurt B. Ferreira {Kurt B. Ferreira Dblpjcxdgae}; Rolf Riesen {Rolf Riesen Dblprxrolfriesen}
+OpenMP and MPI application energy measurement variation | Allan Porterfield {Allan Porterfield Dblphhxfceh}; Robert J. Fowler {Robert J. Fowler Dblpicxdcea}; Sridutt Bhalachandra {Sridutt Bhalachandra Dblpbdhxaffa}; Wei Wang {Wei Wang Dblpdfxhajcyic}

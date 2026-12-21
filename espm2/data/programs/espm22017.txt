@@ -1,0 +1,10 @@
+# ESPM2 2017 (workshop no. 3), held with SC 2017
+# source: https://dblp.org/ (conf/sc/2017espm; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Addressing Global Data Dependencies in Heterogeneous Asynchronous Runtime Systems on GPUs | Brad Peterson {Brad Peterson Dblpbhgxchif}; Alan Humphrey {Alan Humphrey Dblpfjxihdc}; John A. Schmidt {John A. Schmidt Dblpbdgxhjac}; Martin Berzins {Martin Berzins Dblpbxmartinberzins}
+Automatic Risk-based Selective Redundancy for Fault-tolerant Task-parallel HPC Applications | Omer Subasi {Omer Subasi Dblpadxhjbf}; Osman S. Unsal {Osman S. Unsal Dblphjxbiaj}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}
+HPX Smart Executors | Zahra Khatami {Zahra Khatami Dblpbigxdaej}; Lukas Troska {Lukas Troska Dblpcajxjhia}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}; Adrian Serio {Adrian Serio Dblpbfhxbcja}
+Integrating OpenMP into the Charm++ Programming Model | Seonmyeong Bak {Seonmyeong Bak Dblpbegxefgg}; Harshitha Menon {Harshitha Menon Dblpbcbxbech}; Sam White {Sam White Dblpbcbxbjfg}; Matthias Diener {Matthias Diener Dblpajxiffh}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Chapel-on-X: Exploring Tasking Runtimes for PGAS Languages | Akihiro Hayashi {Akihiro Hayashi Dblpbjxdffa}; Sri Raj Paul {Sri Raj Paul Dblpbhdxejgg}; Max Grossman {Max Grossman Dblpchxhebb}; Jun Shirako {Jun Shirako Dblpgbxfach}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Verification of the Extended Roofline Model for Asynchronous Many Task Runtimes | Joshua Suetterlein {Joshua Suetterlein Dblpbdcxgjfa}; Joshua Landwehr {Joshua Landwehr Dblpbfhxgebg}; Andres Marquez {Andres Marquez Dblpcbxdagd}; Joseph B. Manzano {Joseph B. Manzano Dblpehxhacj}; Kevin J. Barker {Kevin J. Barker Dblpcdxgfdd}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Extending the Open Community Runtime with External Application Support | Jirí Dokulil {Jirí Dokulil Dblpcixdabe}; Siegfried Benkner {Siegfried Benkner Dblpsxsiegfriedbenkner}

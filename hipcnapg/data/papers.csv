@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,programme
+1,2013,paper,Towards effective clustering techniques for the analysis of electric power grids,Emilie Hogan; Eduardo Cotilla Sanchez; Mahantesh Halappanavar; Shaobu Wang; Patrick Mackey; Paul Hines; Zhenyu Huang,,hipcnapg2013.txt
+1,2013,paper,Power system probabilistic and security analysis on commodity high performance computing systems,Tao Cui; Franz Franchetti,,hipcnapg2013.txt
+1,2013,paper,The GridPACK#8482; toolkit for developing power grid simulations on high performance computing platforms,Bruce Palmer; William A. Perkins; Kevin Glass; Yousu Chen; Shuangshuang Jin; David Callahan,,hipcnapg2013.txt
+1,2013,paper,"Large-scale exploratory analysis, cleaning, and modeling for event detection in real-world power systems data",Ryan Hafen; Tara D. Gibson; Kerstin Kleese van Dam; Terence Critchlow,,hipcnapg2013.txt
+1,2013,paper,Evaluation of overlapping restricted additive schwarz preconditioning for parallel solution of very large power flow problems,Shrirang Abhyankar; Barry Smith; Emil M. Constantinescu,,hipcnapg2013.txt

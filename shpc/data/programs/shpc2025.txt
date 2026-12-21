@@ -1,0 +1,8 @@
+# S-HPC 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Securing HDF5 Plugins with Digital Signatures | Glenn Song {Glenn Song Dblpbgcxeiga}; Michael Scot Breitenfeld {Michael Scot Breitenfeld Dblpbfdxcgie}; Suren Byna {Suren Byna Dblpifxbhie}
+CASSE: Targeted Threat Modeling for Data Management Libraries | Keegan Sanchez {Keegan Sanchez Dblpdddxbjbg}; Suren Byna {Suren Byna Dblpifxbhie}; Zhiqiang Lin {Zhiqiang Lin Dblpejxebacyb}; David Mattson {David Mattson Dblpecbxchgf}
+Dynamic Factor Graphs for Attack Preemption | Phuong M. Cao {Phuong M. Cao Dblpecbxcgdd}; Zbigniew T. Kalbarczyk {Zbigniew Kalbarczyk Dblpbixfjif}; Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}
+Evaluating Trusted Execution Environment Performance for Genome Sequence Alignment: An AMD SEV Case Study | Robert Keßler {Robert Keßler Dblpbjgxeeii}; Lech Nieroda {Lech Nieroda Dblpcdexbabd}; Simon Volpert {Simon Volpert Dblpcahxfbia}; Moritz Gräf {Moritz Gräf Dblpecbxchdh}; Viktor Achter {Viktor Achter Dblpeaxgbcj}; Laslo Hunhold {Laslo Hunhold Dblpbjexcidb}; Stefan Wesner {Stefan Wesner Dblpeexejgb}

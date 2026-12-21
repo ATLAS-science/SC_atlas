@@ -1,0 +1,9 @@
+# ScalAH 2022, held with SC 2022
+# source: https://dblp.org/ (conf/sc/2022scalah; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Implementing Asynchronous Jacobi Iteration on GPUs | Yu-Hsiang Mike Tsai {Yu-Hsiang Mike Tsai Dblpaixjaai}; Pratik Nayak {Pratik Nayak Dblpcecxjgaa}; Edmond Chow {Edmond Chow Dblpjgxcfac}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}
+GPU Optimization of Lattice Boltzmann Method with Local Ensemble Transform Kalman Filter | Yuta Hasegawa {Yuta Hasegawa Dblpbcixhjaf}; Toshiyuki Imamura {Toshiyuki Imamura Dblpfgxecif}; Takuya Ina {Takuya Ina Dblpbjexggdi}; Naoyuki Onodera {Naoyuki Onodera Dblpeaxjhfb}; Yuuichi Asahi {Yuuichi Asahi Dblpcabxfcgc}; Yasuhiro Idomura {Yasuhiro Idomura Dblpabxhdja}
+Scalable Finite-Element Viscoelastic Crustal Deformation Analysis Accelerated with Data-Driven Method | Kohei Fujita {Kohei Fujita Dblpbehxgicb}; Sota Murakami {Sota Murakami Dblpcghxiagc}; Tsuyoshi Ichimura {Tsuyoshi Ichimura Dblpdjxiecg}; Takane Hori {Takane Hori Dblpbbixfdfj}; Muneo Hori {Muneo Hori Dblpiixcfcd}; Maddegedara Lalith {Maddegedara Lalith Dblpbdhxgfjf}; Naonori Ueda {Naonori Ueda Dblpihxcejb}
+MARs: Memory Access Rearrangements in Open MPI | Yicheng Li {Yicheng Li Dblpfjxibhj}; Joseph Schuchart {Joseph Schuchart Dblpcdxihha}; George Bosilca {George Bosilca Dblpddxfgcd}
+Threshold Pivoting for Dense LU Factorization | Neil Lindquist {Neil Lindquist Dblpcffxfehd}; Mark Gates {Mark Gates Dblpbbfxijgi}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Mixed-Precision Algorithm for Finding Selected Eigenvalues and Eigenvectors of Symmetric and Hermitian Matrices1 | Yaohung M. Tsai {Yaohung M. Tsai Dblpbegxbdda}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}

@@ -1,0 +1,15 @@
+# PMBS 2019, held with SC 2019
+# source: https://dblp.org/ (conf/sc/2019pmbs; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Automatic Throughput and Critical Path Analysis of x86 and ARM Assembly Kernels | Jan Laukemann {Jan Laukemann Dblpcajxidfi}; Julian Hammer {Julian Hammer Dblpbgixicch}; Georg Hager {Georg Hager Dblpidxgcac}; Gerhard Wellein {Gerhard Wellein Dblpaaxdhba}
+An Instruction Roofline Model for GPUs | Nan Ding {Nan Ding Dblpgixdjhfyg}; Samuel Williams {Samuel Williams Dblpfhxec}
+Exploiting Hardware-Accelerated Ray Tracing for Monte Carlo Particle Transport with OpenMC | Justin Salmon {Justin Salmon Dblpcfgxheff}; Simon McIntosh-Smith {Simon McIntosh-Smith Dblpbfxifga}
+Enhancing Monte Carlo proxy applications on GPUs | Forrest Shriver {Forrest Shriver Dblpcgdxdhdg}; Seyong Lee {Seyong Lee Dblpedxbeii}; Steven Hamilton {Steven Hamilton Dblphexeeaj}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}; Justin Watson {Justin Watson Dblpcgdxdhdj}
+Comparing Managed Memory and ATS with and without Prefetching on NVIDIA Volta GPUs | Rahulkumar Gayatri {Rahulkumar Gayatri Dblpbbhxgjfg}; Kevin Gott {Kevin Gott Dblpcedxhfba}; Jack Deslippe {Jack Deslippe Dblpbaxbbafd}
+Testing the Limits of Tapered Fat Tree Networks | Philip Taffet {Philip Taffet Dblpbgbxggce}; Sanil Rao {Sanil Rao Dblpcgdxdhdh}; Edgar A. León {Edgar A. León Dblpeexgaah}; Ian Karlin {Ian Karlin Dblpahxeaic}
+Validation of the gem5 Simulator for x86 Architectures | Ayaz Akram {Ayaz Akram Dblpbjaxfbgb}; Lina Sawalha {Lina Sawalha Dblpagxbaejc}
+A Generalized Statistics-Based Model for Predicting Network-Induced Variability | Sudheer Chunduri {Sudheer Chunduri Dblpbjcxdhjd}; Elise Jennings {Elise Jennings Dblpcdgxfica}; Kevin Harms {Kevin Harms Dblpagxhfff}; Christopher Knight {Christopher Knight Dblpbgjxbhfd}; Scott Parker {Scott Parker Dblpbcixjjgd}
+CUDA Flux: A Lightweight Instruction Profiler for CUDA Applications | Lorenz Braun {Lorenz Braun Dblpcfgxjdid}; Holger Fröning {Holger Fröning Dblpfgxdggc}
+OMB-UM: Design, Implementation, and Evaluation of CUDA Unified Memory Aware MPI Benchmarks | Karthik Vadambacheri Manian {Karthik Vadambacheri Manian Dblpbbixihji}; Ching-Hsiang Chu {Ching-Hsiang Chu Dblpgaxjeih}; Ammar Ahmad Awan {Ammar Ahmad Awan Dblphfxbbbja}; Kawthar Shafie Khorassani {Kawthar Shafie Khorassani Dblpcfexhgih}; Hari Subramoni {Hari Subramoni Dblpgfxbjfi}
+Fine-Grained Analysis of Communication Similarity between Real and Proxy Applications | Omar Aaziz {Omar Aaziz Dblpbhaxcagj}; Courtenay Vaughan {Courtenay Vaughan Dblphjxhijb}; Jonathan E. Cook {Jonathan E. Cook Dblpfcxeacb}; Jeanine E. Cook {Jeanine E. Cook Dblpebxeeda}; Jeffery Kuehn {Jeffery Kuehn Dblpcgdxdhdi}; David Richards {David Richards Dblpdjxbib}
+Performance Analysis of Deep Learning Workloads on Leading-edge Systems | Yihui Ren {Yihui Ren Dblpbfdxbjbd}; Shinjae Yoo {Shinjae Yoo Dblpgjxbagc}; Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}

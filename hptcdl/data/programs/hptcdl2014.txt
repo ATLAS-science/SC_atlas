@@ -1,0 +1,11 @@
+# HPTCDL 2014 (workshop no. 1), held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014hptcdl; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Experimental multi-threading support for the Julia programming language | Tobias Knopp {Tobias Knopp Dblphgxegeiyb}
+Petascale Tcl with NAMD, VMD, and Swift/T | James C. Phillips {James C. Phillips Dblpeaxeihg}; John E. Stone {John E. Stone Dblpafxbfeb}; Kirby L. Vandivort {Kirby L. Vandivort Dblpbexccjb}; Timothy G. Armstrong {Timothy G. Armstrong Dblphgxhbif}; Justin M. Wozniak {Justin M. Wozniak Dblpadxehie}; Michael Wilde {Michael Wilde Dblpbjxdaag}; Klaus Schulten {Klaus Schulten Dblpdbxdbeb}
+Convex optimization in Julia | Madeleine Udell {Madeleine Udell Dblpbfdxcbgg}; Karanveer Mohan {Karanveer Mohan Dblpbfdxcbdd}; David Zeng {David Zeng Dblpbfdxcbgf}; Jenny Hong {Jenny Hong Dblpbfdxccaf}; Steven Diamond {Steven Diamond Dblpbfdxbjib}; Stephen P. Boyd {Stephen P. Boyd Dblpbxspboyd}
+Parallel algebraic modeling for stochastic optimization | Joey Huchette {Joey Huchette Dblpbcjxfgah}; Miles Lubin {Miles Lubin Dblpaexbaeeb}; Cosmin G. Petra {Cosmin G. Petra Dblpaixbaeeb}
+Julia and the numerical homogenization of PDEs | Clemens Heitzinger {Clemens Heitzinger Dblphixggjb}; Gerhard Tulzer {Gerhard Tulzer Dblpbdfxdece}
+Comparing a high and low-level deep neural network implementation for automatic speech recognition | Jessica Ray {Jessica Ray Dblpbgbxgghc}; Brian Thompson {Brian Thompson Dblpaixdhcdyb}; Wade Shen {Wade Shen Dblphcxdeid}
+Parallel prefix polymorphism permits parallelization, presentation & proof | Jiahao Chen {Jiahao Chen Dblpbejxcggbyb}; Alan Edelman {Alan Edelman Dblphjxebgg}
+A practical framework for infinite-dimensional linear algebra | Sheehan Olver {Sheehan Olver Dblpjdxjcjj}; Alex Townsend {Alex Townsend Dblpbdaxfbaj}

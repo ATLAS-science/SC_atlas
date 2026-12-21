@@ -1,0 +1,10 @@
+# SE-HPCCSE 2013 (workshop no. 1), held with SC 2013
+# source: https://dblp.org/ (conf/sc/2013sehpccse; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+High-performance design patterns for modern Fortran | Magne Haveraaen {Magne Haveraaen Dblpffxegdg}; Karla Morris {Karla Morris Dblpaaxdcha}; Damian W. I. Rouson {Damian W. I. Rouson Dblpafxgjf}
+Extracting UML class diagrams from object-oriented Fortran: ForUML | Aziz Nanthaamornphong {Aziz Nanthaamornphong Dblpbehxcabg}; Karla Morris {Karla Morris Dblpaaxdcha}; Salvatore Filippone {Salvatore Filippone Dblpfxsalvatorefilippone}
+A pilot study: design patterns in parallel program development | Aziz Nanthaamornphong {Aziz Nanthaamornphong Dblpbehxcabg}
+Interfaces are key | Bryan Marker {Bryan Marker Dblpgaxcich}; Robert A. van de Geijn {Robert A. van de Geijn Dblpgxrobertavandegeijn}; Don S. Batory {Don S. Batory Dblpbxdsbatory}
+Document driven certification of computational science and engineering software | Spencer Smith {Spencer Smith Dblpacxgeb}; Nirmitha Koothoor {Nirmitha Koothoor Dblpbghxabbh}; Nedialko S. Nedialkov {Nedialko S. Nedialkov Dblpadxbjga}
+Test-driven coarray parallelization of a legacy Fortran application | Hari Radhakrishnan {Hari Radhakrishnan Dblpbgexagcg}; Damian W. I. Rouson {Damian W. I. Rouson Dblpafxgjf}; Karla Morris {Karla Morris Dblpaaxdcha}; Sameer Shende {Sameer Shende Dblpfhxgedb}; Stavros C. Kassinos {Stavros C. Kassinos Dblpjcxgiae}
+Overcoming extreme-scale reproducibility challenges through a unified, targeted, and multilevel toolset | Dong H. Ahn {Dong H. Ahn Dblphgxgjbb}; Gregory L. Lee {Gregory L. Lee Dblpaexcdh}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Zvonimir Rakamaric {Zvonimir Rakamaric Dblpdbxeefi}; Martin Schulz {Martin Schulz Dblpahxgffj}; Ignacio Laguna {Ignacio Laguna Dblphixfdac}

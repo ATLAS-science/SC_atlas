@@ -1,0 +1,12 @@
+# WHPCF 2009 (workshop no. 2), held with SC 2009
+# source: https://dblp.org/ (conf/sc/2009whpcf; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Low cost high performance uncertainty quantification | Constantine Bekas {Constantine Bekas Dblpdixefj}; Alessandro Curioni {Alessandro Curioni Dblpbexghia}; Irina Fedulova {Irina Fedulova Dblpbbixfdfb}
+Requirements for systemic risk management in the financial sector: invited talk | Donna N. Dillenberger {Donna N. Dillenberger Dblpaexeddf}; Alan J. King {Alan J. King Dblphgxjbd}; Francis N. Parr {Francis N. Parr Dblpefxiaa}
+Acceleration of market value-at-risk estimation | Matthew Dixon {Matthew Dixon Dblpdexhaaf}; Jike Chong {Jike Chong Dblpffxbdbj}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}
+GPU based sparse grid technique for solving multidimensional options pricing PDEs | Abhijeet Gaikwad {Abhijeet Gaikwad Dblpgaxgfea}; Ioane Muni Toke {Ioane Muni Toke Dblpghxbcda}
+Technology and the great mess of '08: keynote | David Leinweber {David Leinweber Dblpaixffhi}
+Cost vs. performance of VaR on accelerator platforms | Mukul Majmudar {Mukul Majmudar Dblpdfxhffc}; Ciprian Docan {Ciprian Docan Dblpcgxeebb}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Christopher Marty {Christopher Marty Dblpcfxgggh}
+Fast and parallel algorithms for pricing American options: keynote | Jorge Nocedal {Jorge Nocedal Dblpnxjorgenocedal}
+Distributed calculations on fixed-income securities: keynote | Timothy J. Williams {Timothy J. Williams Dblpdaxfgaj}
+Implementing a high-volume, low-latency market data processing system on commodity hardware using IBM middleware | Xiaolan Joy Zhang {Xiaolan Joy Zhang Dblpbjxjhhg}; Henrique Andrade {Henrique Andrade Dblpaxhandrade}; Bugra Gedik {Bugra Gedik Dblpihxdicg}; Richard King {Richard King Dblpebxegjj}; John F. Morar {John F. Morar Dblphdxebgc}; Senthil Nathan {Senthil Nathan Dblpdbxhffe}; Yoonho Park {Yoonho Park Dblpfhxbfhe}; Raju Pavuluri {Raju Pavuluri Dblpajxbfhf}; Edward Pring {Edward Pring Dblpbcxffbi}; Randall Schnier {Randall Schnier Dblpcixhffc}; Philippe Selo {Philippe Selo Dblphixehgc}; Michael Spicer {Michael Spicer Dblpcaxhffe}; Volkmar Uhlig {Volkmar Uhlig Dblpdhxfbei}; Chitra Venkatramani {Chitra Venkatramani Dblpejxcifg}

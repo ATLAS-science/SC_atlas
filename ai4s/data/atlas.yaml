@@ -1,0 +1,24 @@
+# Settings of the AI4S (MLHPC) atlas. The workshop was held only together with SC, so it has no repository
+# of its own: it lives in the folder ai4s/ of the SC atlas, and its page is docs/ai4s/
+# (build: ATLAS_SUB=ai4s). Made by tools/import_workshops.py.
+id: ai4s
+short: "AI4S (MLHPC)"
+name: "Workshop on Artificial Intelligence and Machine Learning for Scientific Applications (Workshop on Machine Learning in HPC Environments, MLHPC, until 2021)"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SC_atlas
+site: https://zebozebo702.github.io/SC_atlas/ai4s/
+intro: >-
+  Every circle is a person who gave a paper or a talk at AI4S, the Workshop on Artificial Intelligence and Machine Learning for Scientific Applications:
+  a workshop on machine learning for science on supercomputers. It began in 2015 as MLHPC (Machine Learning in HPC Environments); in 2020 MLHPC and the new AI4S met together, and AI4S goes on since 2022.
+  It was held together with SC, the International Conference for High Performance Computing,
+  Networking, Storage and Analysis (2015-2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of the workshops of 2018, 2021 (they are not in dblp). The programmes (sessions, session chairs, keynotes) of the workshops.
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

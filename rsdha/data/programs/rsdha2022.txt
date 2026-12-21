@@ -1,0 +1,6 @@
+# RSDHA 2022, held with SC 2022
+# source: https://dblp.org/ (conf/sc/2022rsdha; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+DGSM: A GPU-Based Subgraph Isomorphism framework with DFS exploration | Wei Han {Wei Han Dblpicxbjbb}; Connor Holmes {Connor Holmes Dblpcdhxhfgh}; Bo Wu {Bo Wu Dblpehxgfdeyc}
+LaRIS: Targeting Portability and Productivity for LAPACK Codes on Extreme Heterogeneous Systems by Using IRIS | Mohammad Alaul Haque Monil {Mohammad Alaul Haque Monil Dblpbdgxhifb}; Narasinga Rao Miniskar {Narasinga Rao Miniskar Dblpicxhbic}; Frank Y. Liu {Frank Y. Liu Dblpbixcaai}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}; Pedro Valero-Lara {Pedro Valero-Lara Dblpahxjhge}
+Neuromorphic Computing for Scientific Applications | Robert M. Patton {Robert M. Patton Dblpcexgjdc}; Prasanna Date {Prasanna Date Dblpcdfxbida}; Shruti R. Kulkarni {Shruti R. Kulkarni Dblpbefxgbhi}; Chathika Gunaratne {Chathika Gunaratne Dblpbeaxaijc}; Seung-Hwan Lim {Seung-Hwan Lim Dblpfhxbdbf}; Guojing Cong {Guojing Cong Dblphbxgijf}; Steven R. Young {Steven R. Young Dblpbcexceed}; Mark Coletti {Mark Coletti Dblpcbxegac}; Thomas E. Potok {Thomas E. Potok Dblpfcxdjca}; Catherine D. Schuman {Catherine D. Schuman Dblpecxdacj}

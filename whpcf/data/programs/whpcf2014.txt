@@ -1,0 +1,11 @@
+# WHPCF 2014 (workshop no. 7), held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014whpcf; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+GPU implementation of finite difference solvers | Mike B. Giles {Mike B. Giles Dblpaaxhcha}; Endre László {Endre László Dblpbcjxfejc}; István Z. Reguly {István Z. Reguly Dblpbcjxffcd}; Jeremy Appleyard {Jeremy Appleyard Dblpbgbxjadg}; Julien Demouth {Julien Demouth Dblpibxfijc}
+A systematic methodology for analyzing closed-form Heston pricer regarding their accuracy and runtime | Christian Brugger {Christian Brugger Dblpbbixffag}; Gongda Liu {Gongda Liu Dblpbgbxjbig}; Christian de Schryver {Christian de Schryver Dblpgaxjigb}; Norbert Wehn {Norbert Wehn Dblpeixgjia}
+Speeding up large-scale financial recomputation with memoization | Alexander Moreno {Alexander Moreno Dblpbgbxgfii}; Tucker Balch {Tucker Balch Dblpbxtuckerrbalch}
+A portable and fast stochastic volatility model calibration using multi and many-core processors | Matthew Dixon {Matthew Dixon Dblpdexhaaf}; Jörg Lotze {Jörg Lotze Dblpdaxhjba}; Mohammad Zubair {Mohammad Zubair Dblpcixejgf}
+On the viability of microservers for financial analytics | Charles J. Gillan {Charles J. Gillan Dblphcxfaca}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}; Giorgis Georgakoudis {Giorgis Georgakoudis Dblpbbfxfjeg}; Richard Faloon {Richard Faloon Dblpbfhxieec}; George Tzenakis {George Tzenakis Dblpfaxhiff}; Ivor T. A. Spence {Ivor T. A. Spence Dblpecxbidd}
+Exploring irregular time series through non-uniform fast Fourier transform | Jung Heon Song {Jung Heon Song Dblpbgbxjaed}; Marcos López de Prado {Marcos López de Prado Dblpbcixhcdj}; Horst D. Simon {Horst D. Simon Dblpjaxfaf}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+Many-core programming with Asian option pricing | Shuo Li {Shuo Li Dblpejxfjf}; James Lin {James Lin Dblpfexfiib}
+STAC-A2 on intel architecture: from scalar code to heterogeneous application | Evgeny Fiksman {Evgeny Fiksman Dblpidxgadg}; Sania Salahuddin {Sania Salahuddin Dblpbfbxgjdc}

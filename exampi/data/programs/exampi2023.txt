@@ -1,0 +1,10 @@
+# ExaMPI 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Using Mixed-Radix Decomposition to Enumerate Computational Resources of Deeply Hierarchical Architectures | Philippe Swartvagher {Philippe Swartvagher Dblpchcxhcfa}; Sascha Hunold {Sascha Hunold Dblphxsaschahunold}; Jesper Larsson Träff {Jesper Larsson Träff Dblptxjltraff}; Ioannis Vardas {Ioannis Vardas Dblpchhxdcja}
+Efficient data redistribution for malleable applications | Iker Martín-Álvarez {Iker Martín-Álvarez Dblpdadxiaje}; José Ignacio Aliaga {José Ignacio Aliaga Dblpcjxfcbi}; Maribel Castillo {Maribel Castillo Dblpcxmaribelcastillo}; Sergio Iserte {Sergio Iserte Dblpbbixheid}
+Optimizing Irregular Communication with Neighborhood Collectives and Locality-Aware Parallelism | Gerald Collom {Gerald Collom Dblpcdixjjja}; Ruipeng Li {Ruipeng Li Dblpadxgjcf}; Amanda Bienz {Amanda Bienz Dblpbhdxfbdd}
+Embedding Rust within Open MPI | Jake Tronge {Jake Tronge Dblpdbbxijae}; Howard Pritchard {Howard Pritchard Dblpaexbabag}
+OpenSHMEM Queues: An abstraction for enhancing message rate, bandwidth utilization, and reducing tail latency in OpenSHMEM Applications | Vishwanath Venkatesan {Vishwanath Venkatesan Dblphbxiedb}; Manjunath Gorentla Venkata {Manjunath Gorentla Venkata Dblpffxgahg}
+A Statistical Analysis of HPC Network Tuning | Donald A. Kruse {Donald A. Kruse Dblpdgaxdbhj}; Whit Schonbein {Whit Schonbein Dblpbbhxbghb}; Matthew G. F. Dosanjh {Matthew G. F. Dosanjh Dblpbcbxbiii}

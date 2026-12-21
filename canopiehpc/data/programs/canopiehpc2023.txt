@@ -1,0 +1,8 @@
+# CANOPIE-HPC 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Charliecloud's layer-free, Git-based container build cache | Reid Priedhorsky {Reid Priedhorsky Dblphfxbcia}; Jordan Ogas {Jordan Ogas Dblpdfgxchab}; Claude H. Davis IV {Claude H. Davis IV Dblpcaaxfdaf}; Z. Noah Hounshel {Z. Noah Hounshel Dblpdfgxdbhi}; Ashlyn Lee {Ashlyn Lee Dblpdfgxcebd}; Benjamin Stormer {Benjamin Stormer Dblpdfgxdbgi}; R. Shane Goff {R. Shane Goff Dblpdfgxcdih}
+Understanding Energy Performance of Containers Deployment on HPC-Based post-Moore Platforms | Pablo Josue Rojas Yepes {Pablo Josue Rojas Yepes Dblpdbixbeag}; Carlos Jaime Barrios Hernández {Carlos Jaime Barrios Hernández Dblpbhjxgifh}; Luiz Angelo Steffenel {Luiz Angelo Steffenel Dblpbxluizangelobarchet}
+Perspectives and Experiences Supporting Containers for Research Computing at the Texas Advanced Computing Center | Erik S. Ferlanti {Erik S. Ferlanti Dblphbxeaac}; William J. Allen {William J. Allen Dblpchxhjda}; Ernesto A. B. F. Lima {Ernesto A. B. F. Lima Dblpcigxfcaj}; Yinzhi Wang {Yinzhi Wang Dblpccdxbifb}; John M. Fonner {John M. Fonner Dblpbecxejff}
+Survey of adaptive containerization architectures for HPC | Nina Mujkanovic {Nina Mujkanovic Dblpchexagjg}; Juan José Durillo {Juan José Durillo Dblpbbfxgcfg}; Nicolay Hammer {Nicolay Hammer Dblpbdaxhccb}; Tiziano Müller {Tiziano Müller Dblpcgbxjddb}

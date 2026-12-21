@@ -1,0 +1,8 @@
+# HUST 2020, held with SC 2020
+# source: https://dblp.org/ (conf/sc/2020hust; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: HUST 2020 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+HPC Software Tracking Strategies for a Diverse Workload | Heechang Na {Heechang Na Dblpcegxacie}; Zhi-Qiang You {Zhi-Qiang You Dblpcegxacci}; Troy Baer {Troy Baer Dblpjcxdabi}; Shameema Oottikkal {Shameema Oottikkal Dblpccdxbiae}; Trey Dockendorf {Trey Dockendorf Dblpccdxbhci}; Scott Brozell {Scott Brozell Dblpbbhxchea}
+Automation of NERSC Application Usage Report | Benjamin Driscoll {Benjamin Driscoll Dblpcifxfghb}; Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}
+Integrating Science Gateways with Secure Cloud Computing Resources: An Examination of Two Deployment Patterns and Their Requirements | Marlon E. Pierce {Marlon E. Pierce Dblphcxiid}; Suresh Marru {Suresh Marru Dblpajxbhga}
+Demystifying Python Package Installation with conda-env-mod | Amiya K. Maji {Amiya K. Maji Dblpcifxfgdi}; Lev Gorenstein {Lev Gorenstein Dblpbeexagfi}; Geoffrey Lentner {Geoffrey Lentner Dblpcegxadcf}

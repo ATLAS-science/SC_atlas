@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akihiko-shinya-dblpbbhxfgjj, dblp: "117/5699"}
+  - {id: name:alexander-kolar-dblpcfhxhdbc, dblp: "257/7312"}
+  - {id: name:emmanuel-le-taillandier-de-gabory-dblpcbcxdiag, dblp: "212/3806"}
+  - {id: name:eugene-wang-dblpccaxaiij, dblp: "220/0889"}
+  - {id: name:hitoshi-takeshita-dblpbdcxahag, dblp: "132/0706"}
+  - {id: name:jiang-xu-dblpcaxedjgyb, dblp: "20/4396-1"}
+  - {id: name:jiaxu-zhang-dblpceexijig, dblp: "244/8986"}
+  - {id: name:joaquin-chung-dblpbcdxddef, dblp: "123/3345"}
+  - {id: name:jun-feng-dblpaaxeiidyi, dblp: "00/4883-8"}
+  - {id: name:jun-shiomi-dblpbgaxbfif, dblp: "160/1585"}
+  - {id: name:martin-suchara-dblphcxfjdf, dblp: "72/5935"}
+  - {id: name:masaki-sato-dblpbdixahig, dblp: "138/0786"}
+  - {id: name:masaya-notomi-dblpbbhxfhhi, dblp: "117/5778"}
+  - {id: name:naoki-hattori-dblpcfhxhcha, dblp: "257/7270"}
+  - {id: name:rajkumar-kettimuthu-dblpjdxhfg, dblp: "93/756"}
+  - {id: name:ryousei-takano-dblpecxghj, dblp: "42/679"}
+  - {id: name:shixi-chen-dblpehxbabi, dblp: "47/1018"}
+  - {id: name:tian-zhong-dblpbjixehaf, dblp: "198/4705"}
+  - {id: name:tohru-ishihara-dblpcjxegci, dblp: "29/4628"}
+  - {id: name:truong-thao-nguyen-dblpcddxbegc, dblp: "233/1462"}
+  - {id: name:wenfei-zhang-dblpbhdxeedj, dblp: "173/4439"}
+  - {id: name:xiaoliang-wu-dblpdcxidadyc, dblp: "32/8303-2"}
+  - {id: name:xuanqi-chen-dblpbihxaihg, dblp: "187/0876"}
+  - {id: name:yaoyao-ye-dblpffxhjga, dblp: "55/7960"}
+  - {id: name:yoshihisa-inada-dblpccxbajdd, dblp: "22/10933"}
+  - {id: name:yuichi-nakamura-dblpdebxhbebyc, dblp: "341/7141-2"}
+  - {id: name:yutaka-masuda-dblpbhaxabbj, dblp: "170/0119"}
+  - {id: name:zhehui-wang-dblpagxjjib, dblp: "06/9981"}
+  - {id: name:zhifei-wang-dblphfxhadc, dblp: "75/7032"}

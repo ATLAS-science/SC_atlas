@@ -1,0 +1,11 @@
+# WHPCF 2015 (workshop no. 8), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015whpcf; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+STAC-A2™ benchmark on POWER8 | Bishop Brock {Bishop Brock Dblpaaxbacj}; Frank Liu {Frank Liu Dblpbixcaai}; Karthick Rajamani {Karthick Rajamani Dblphbxbedb}
+Parallelism-centric optimization and performance study of a finance aggregation engine on modern NUMA systems | Guojing Cong {Guojing Cong Dblphbxgijf}; Sophia Wen {Sophia Wen Dblpjbxhedf}; James Sedgwick {James Sedgwick Dblpbdixbjdi}; Louis Ly {Louis Ly Dblpbfbxgjab}
+Optimization strategies for portable code for Monte Carlo-based value-at-risk systems | Javier Alejandro Varela {Javier Alejandro Varela Dblpbgbxaiha}; Claus Kestel {Claus Kestel Dblpbhexebff}; Christian de Schryver {Christian de Schryver Dblpgaxjigb}; Norbert Wehn {Norbert Wehn Dblpeixgjia}; Sascha Desmettre {Sascha Desmettre Dblpbbfxgiad}; Ralf Korn {Ralf Korn Dblphgxhjdd}
+Potential future exposure, modelling and accelerating on GPU and FPGA | Grzegorz Kozikowski {Grzegorz Kozikowski Dblpbcfxhfbh}; Grigorios Papamanousakis {Grigorios Papamanousakis Dblpbhexebhi}; Jinzhe Yang {Jinzhe Yang Dblpjcxiihg}
+Fulfilling solvency II regulations using high performance computing | Mark Tucker {Mark Tucker Dblpbcjxffdj}; J. Mark Bull {J. Mark Bull Dblpdaxeifa}
+Implementing deep neural networks for financial market prediction on the Intel Xeon Phi | Matthew Dixon {Matthew Dixon Dblpdexhaaf}; Diego Klabjan {Diego Klabjan Dblpbhxbaf}; Jin Hoon Bang {Jin Hoon Bang Dblpbhexebii}
+Solving the optimal trading trajectory problem using a quantum annealer | Gili Rosenberg {Gili Rosenberg Dblpbggxbgij}; Poya Haghnegahdar {Poya Haghnegahdar Dblpbghxdihe}; Phil Goddard {Phil Goddard Dblpbggxfbah}; Peter Carr {Peter Carr Dblpibxcdgjyc}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Marcos López de Prado {Marcos López de Prado Dblpbcixhcdj}
+GPU option pricing | Simon Suo {Simon Suo Dblpbhexebha}; Ruiming Zhu {Ruiming Zhu Dblpbhexebhg}; Ryan Attridge {Ryan Attridge Dblpbhexebhb}; Justin W. L. Wan {Justin W. L. Wan Dblpiexdchj}

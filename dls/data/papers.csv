@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,programme
+2,2019,paper,"Highly-Ccalable, Physics-Informed GANs for Learning Solutions of Stochastic PDEs",Liu Yang; Prabhat; George E. Karniadakis; Sean Treichler; Thorsten Kurth; Keno Fischer; David A. Barajas-Solano; Joshua Romero; Valentin Churavy; Alexandre M. Tartakovsky; Michael Houston,,dls2019.txt
+2,2019,paper,DeepDriveMD: Deep-Learning Driven Adaptive Molecular Simulations for Protein Folding,Hyungro Lee; Matteo Turilli; Shantenu Jha; Debsindhu Bhowmik; Heng Ma; Arvind Ramanathan,,dls2019.txt
+2,2019,paper,Deep Learning Accelerated Light Source Experiments,Zhengchun Liu; Tekin Bicer; Rajkumar Kettimuthu; Ian T. Foster,,dls2019.txt
+2,2019,paper,Deep Learning for Gap Crossing Ability of Ground Vehicles,Benjamin Parsons; Jing-Ru Cheng,,dls2019.txt
+2,2019,paper,Evolving Larger Convolutional Layer Kernel Sizes for a Settlement Detection Deep-Learner on Summit,Mark Coletti; Dalton D. Lunga; Jeffrey K. Bassett; Amy N. Rose,,dls2019.txt
+2,2019,paper,Deep Facial Recognition using Tensorflow,Chris A. Mattmann; Zhao Zhang,,dls2019.txt
+2,2019,paper,Scaling Distributed Training of Flood-Filling Networks on HPC Infrastructure for Brain Mapping,Wushi Dong; Nicola J. Ferrier; Narayanan Kasthuri; Peter Littlewood; Murat Keçeli; Rafael Vescovi; Hanyu Li; Corey Adams; Elise Jennings; Samuel Flender; Thomas D. Uram; Venkatram Vishwanath,,dls2019.txt
+2,2019,paper,DC-S3GD: Delay-Compensated Stale-Synchronous SGD for Large-Scale Decentralized Neural Network Training,Alessandro Rigazzi,,dls2019.txt
+2,2019,paper,Aggregating Local Storage for Scalable Deep Learning I/O,Zhao Zhang; Lei Huang; J. Gregory Pauloski; Ian T. Foster,,dls2019.txt
+2,2019,paper,"Scaling TensorFlow, PyTorch, and MXNet using MVAPICH2 for High-Performance Deep Learning on Frontera",Arpan Jain; Ammar Ahmad Awan; Hari Subramoni; Dhabaleswar K. Panda,,dls2019.txt
+2,2019,paper,Strategies to Deploy and Scale Deep Learning on the Summit Supercomputer,Junqi Yin; Shubhankar Gahlot; Nouamane Laanait; Ketan Maheshwari; Jack Morrison; Sajal Dash; Mallikarjun Shankar,,dls2019.txt
+3,2020,paper,"Online-Codistillation Meets LARS, Going beyond the Limit of Data Parallelism in Deep Learning",Shogo Murai; Hiroaki Mikami; Masanori Koyama; Shuji Suzuki; Takuya Akiba,,dls2020.txt
+3,2020,paper,Time-Based Roofline for Deep Learning Performance Analysis,Yunsong Wang; Charlene Yang; Steven Farrell; Yan Zhang; Thorsten Kurth; Samuel Williams,,dls2020.txt
+3,2020,paper,Towards a Scalable and Distributed Infrastructure for Deep Learning Applications,Bita Hasheminezhad; Shahrzad Shirzad; Nanmiao Wu; Patrick Diehl; Hannes Schulz; Hartmut Kaiser,,dls2020.txt
+3,2020,paper,DDLBench: Towards a Scalable Benchmarking Infrastructure for Distributed Deep Learning,Matthijs Jansen; Valeriu Codreanu; Ana Lucia Varbanescu,,dls2020.txt
+3,2020,paper,Vandermonde Wave Function Ansatz for Improved Variational Monte Carlo,Alberto Acevedo; Michael Curry; Shantanu H. Joshi; Brett Leroux; Nicholas Malaya,,dls2020.txt
+3,2020,paper,TopiQAL: Topic-aware Question Answering using Scalable Domain-specific Supercomputers,Hamsa Shwetha Venkataram; Chris A. Mattmann; J. Scott Penberthy,,dls2020.txt
+3,2020,paper,DeepGalaxy: Deducing the Properties of Galaxy Mergers from Images Using Deep Neural Networks,Maxwell X. Cai; Jeroen Bédorf; Vikram A. Saletore; Valeriu Codreanu; Damian Podareanu; Adel Chaibi; Penny X. Qian,,dls2020.txt

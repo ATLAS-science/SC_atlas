@@ -1,0 +1,61 @@
+edition,year,kind,title,people,session,programme
+1,2015,paper,High-performance many-core networking: design and implementation,Jordi Ros-Giralt; Alan Commike; Dan Honey; Richard Lethin,,indis2015.txt
+1,2015,paper,High speed scientific data transfers using software defined networking,Harvey B. Newman; Azher Mughal; Dorian Kcira; Iosif Legrand; Ramiro Voicu; Julian J. Bunn,,indis2015.txt
+1,2015,paper,SCinet: 25 years of extreme networking,Linda Winkler,,indis2015.txt
+1,2015,paper,Optimizing data transfer nodes using packet pacing,Nathan Hanford; Brian Tierney; Dipak Ghosal,,indis2015.txt
+2,2018,paper,Flowzilla: A Methodology for Detecting Data Transfer Anomalies in Research Networks,Anna Giannakou; Daniel Gunter; Sean Peisert,,indis2018.txt
+2,2018,paper,Fast Detection of Elephant Flows with Dirichlet-Categorical Inference,Aditya Gudibanda; Jordi Ros-Giralt; Alan Commike; Richard Lethin,,indis2018.txt
+2,2018,paper,Tracking Network Flows with P4,Joseph Hill; Mitchel Aloserij; Paola Grosso,,indis2018.txt
+2,2018,paper,SDN for End-to-End Networked Science at the Exascale (SENSE),Inder Monga; Chin Guok; John MacAuley; Alex Sim; Harvey B. Newman; Justas Balcas; Phil DeMar; Linda Winkler; Tom Lehman; Xi Yang,,indis2018.txt
+2,2018,paper,Social Computational Trust Model (SCTM): A Framework to Facilitate Selection of Partners,Ameneh Deljoo; Tom M. van Engers; Leon Gommans; Cees de Laat,,indis2018.txt
+2,2018,paper,Bandwidth Scheduling for Big Data Transfer with Deadline Constraint between Data Centers,Aiqin Hou; Chase Q. Wu; Dingyi Fang; Liudong Zuo; Michelle M. Zhu; Xiaoyang Zhang; Ruimin Qiao; Xiaoyan Yin,,indis2018.txt
+2,2018,paper,Analysis of CPU Pinning and Storage Configuration in 100 Gbps Network Data Transfer,Se-Young Yu; Jim Hao Chen; Joe Mambretti; Fei Yeh,,indis2018.txt
+2,2018,paper,"BigData Express: Toward Schedulable, Predictable, and High-Performance Data Transfer",Qiming Lu; Liang Zhang; Sajith Sasidharan; Wenji Wu; Phil DeMar; Chin Guok; John MacAuley; Inder Monga; Se-Young Yu; Jim Hao Chen; Joe Mambretti; Jin Kim; Seo-Young Noh; Xi Yang; Tom Lehman; Gary Liu,,indis2018.txt
+3,2019,paper,SCinet DTN-as-a-Service Framework,Se-Young Yu; Jim Hao Chen; Fei Yeh; Joe Mambretti; Xiao Wang; Anna Giannakou; Eric Pouyoul; Marc Lyonnais,,indis2019.txt
+3,2019,paper,bwNetFlow: A Customizable Multi-Tenant Flow Processing Platform for Transit Providers,Daniel Nägele; Christopher B. Hauser; Leonard Bradatsch; Stefan Wesner,,indis2019.txt
+3,2019,paper,Estimation of RTT and Loss Rate of Wide-Area Connections Using MPI Measurements,Nageswara S. V. Rao; Neena Imam; Zhengchun Liu; Rajkumar Kettimuthu; Ian T. Foster,,indis2019.txt
+3,2019,paper,Co-Scheduling of Advance and Immediate Bandwidth Reservations for Inter-Data Center Transfer,Aiqin Hou; Chase Q. Wu; Liudong Zuo; Dawei Quan; Yangyang Li; Michelle M. Zhu; Qiang Duan; Dingyi Fang,,indis2019.txt
+3,2019,paper,Hop Recording and Forwarding State Logging: Two Implementations for Path Tracking in P4,Silke Knossen; Joseph Hill; Paola Grosso,,indis2019.txt
+3,2019,paper,G2: A Network Optimization Framework for High-Precision Analysis of Bottleneck and Flow Performance,Jordi Ros-Giralt; Leandros Tassiulas; Sruthi Yellamraju; Atul Bohara; Richard Lethin; Josie Li; Ying Lin; Yuanlong Tan; Malathi Veeraraghavan; Yuang Jiang,,indis2019.txt
+3,2019,paper,Training Classifiers to Identify TCP Signatures in Scientific Workflows,George Papadimitriou; Mariam Kiran; Cong Wang; Anirban Mandal; Ewa Deelman,,indis2019.txt
+3,2019,paper,Sample Transfer Optimization with Adaptive Deep Neural Network,Hemanta Sapkota; Md. Arifuzzaman; Engin Arslan,,indis2019.txt
+4,2020,paper,Using P4 and RDMA to collect telemetry data,Rutger Beltman; Silke Knossen; Joseph Hill; Paola Grosso,,indis2020.txt
+4,2020,paper,Application Aware Software Defined Flows of Workflow Ensembles,George Papadimitriou; Eric Lyons; Cong Wang; Komal Thareja; Ryan Tanaka; Paul Ruth; Juan J. Villalobos; Ivan Rodero; Ewa Deelman; Michael Zink; Anirban Mandal,,indis2020.txt
+4,2020,paper,A Trial Deployment of a Reliable Network-Multicast Application across Internet2,Yuanlong Tan; Malathi Veeraraghavan; Hwajung Lee; Steve Emmerson; Jack W. Davidson,,indis2020.txt
+4,2020,paper,ROBIN (RuciO/BIgData Express/SENSE) A Next-Generation High-Performance Data Service Platform,Wenji Wu; Liang Zhang; Qiming Lu; Phil DeMar; Robert Illingworth; Joe Mambretti; Se-Young Yu; Jim Hao Chen; Inder Monga; Xi Yang; Tom Lehman; Chin Guok; John MacAuley,,indis2020.txt
+4,2020,paper,"The NetSage Measurement Framework: Design, Development, and Discoveries",Katrina Turner; Mahesh Khanal; Tyson Seto-Mook; Alberto Gonzalez; Jason Leigh; Andrew Lake; Sartaj Singh Baveha; Samir Faci; Brian Tierney; Daniel Doyle; Lisa Ensman; Jennifer M. Schopf; Douglas Southworth; Edward Balas,,indis2020.txt
+4,2020,paper,An Evaluation of Ethernet Performance for Scientific Workloads,Joseph P. Kenny; Jeremiah J. Wilke; Craig D. Ulmer; Gavin M. Baker; Samuel Knight; Jerrold A. Friesen,,indis2020.txt
+4,2020,paper,Computing Bottleneck Structures at Scale for High-Precision Network Performance Analysis,Noah Amsel; Jordi Ros-Giralt; Sruthi Yellamraju; James R. Ezick; Brendan von Hofe; Alison Ryan; Richard Lethin,,indis2020.txt
+7,2023,paper,Experimental Study of TCP Throughput Profiles and Dynamics Over Dedicated Connections,Nageswara S. V. Rao,,indis2023.txt
+7,2023,paper,Evaluation of SCION for User-driven Path Control: a Usability Study,Antonio Battipaglia; Leonardo Boldrini; Ralph Koning; Paola Grosso,,indis2023.txt
+7,2023,paper,Throughput Optimization with a NUMA-Aware Runtime System for Efficient Scientific Data Streaming,Hasibul Jamil; Joaquin Chung; Tekin Bicer; Tevfik Kosar; Rajkumar Kettimuthu,,indis2023.txt
+7,2023,paper,Elephants Sharing the Highway: Studying TCP Fairness in Large Transfers over High Throughput Links,Imtiaz Mahmud; George Papadimitriou; Cong Wang; Mariam Kiran; Anirban Mandal; Ewa Deelman,,indis2023.txt
+7,2023,paper,Enhancing perfSONAR Measurement Capabilities using P4 Programmable Data Planes,Ali Mazloum; Jose Gomez; Elie F. Kfoury; Jorge Crichigno,,indis2023.txt
+8,2024,paper,On Scaling Neuronal Network Simulations Using Distributed Computing,Vladimir Omelyusik; Khawar Shehzad; Tyler J. Banks; Praveen Rao; Satish S. Nair,,indis2024.txt
+8,2024,paper,"Jupyter Notebook Attacks Taxonomy: Ransomware, Data Exfiltration, and Security Misconfiguration",Phuong Cao,,indis2024.txt
+8,2024,paper,Secure Collaborative Model Training with Dynamic Federated Learning in Multi-Domain Environments,Anestis Dalgkitsis; Alexandros Koufakis; Jorrit Stutterheim; Aleandro Mifsud; Priyanka Atwani; Leon Gommans; Cees de Laat; Chrysa Papagianni; Ana Oprescu,,indis2024.txt
+8,2024,paper,LIDC: A Location Independent Multi-Cluster Computing Framework for Data Intensive Science,Sankalpa Timilsina; Susmit Shannigrahi,,indis2024.txt
+8,2024,paper,SANReN's 100 Gbps Data Transfer Service: Transferring data fast!,Kasandra Pillay; Johann Hugo; Ajay Makan; Thokozani Khwela; Thuso Bogopa; Manqoba Shabalala,,indis2024.txt
+8,2024,paper,A Study of a Deterministic Networking Framework for Latency Critical Large Scientific Data Transfers,Vijeth Kumbarahally Lakshminarayana; Carolina Minami Oguchi; Alex Sim; Kesheng Wu; Dipak Ghosal,,indis2024.txt
+8,2024,paper,Recent Linux Improvements that Impact TCP Throughput: Insights from R&E Networks,Marcos F. Schwarz; Brian Tierney; Kiran Vasu; Eli Dart; Christian Esteve Rothenberg; Jeronimo Bezerra; Italo Valcy S. Brito,,indis2024.txt
+8,2024,paper,Improving transition to IPv6-only via RFC8925 and IPv4 DNS Interventions : A case study in implementing an IPv6-only testbed which informs IPv4-only clients why internet access is unavailable,Tom Costello; Nick Buraglio; Andy Fleming; Ben Tasker; Brandon Siegel,,indis2024.txt
+8,2024,paper,Leveraging In-band Network Telemetry for Automated DDoS Detection in Production Programmable Networks: The AmLight Use Case,Hadi Sahin; Jeronimo Bezerra; Italo Valcy S. Brito; Renata Frez; Vasilka Chergarova; Luis Fernandez Lopez; Julio Ibarra,,indis2024.txt
+8,2024,paper,Entanglement Capacity Estimates and Throughput Measurements of Quantum Channels,Nageswara S. V. Rao; Muneer Alshowkan; Joseph C. Chapman; Nicholas A. Peters; Hsuan-Hao Lu; Joseph M. Lukens; Saikat Guha,,indis2024.txt
+8,2024,paper,QNTN: Establishing a Regional Quantum Network in Tennessee,Mohamed Shaban; Muhammad Ismail; Mariam Kiran,,indis2024.txt
+8,2024,paper,New Techniques to Route in Folded-Clos Topology Data Center Networks,Peter Willis; Nirmala Shenoy; Yin Pan; Bill Stackpole; John F. Hamilton,,indis2024.txt
+8,2024,paper,Framework for Integrating Machine Learning Methods for Path-Aware Source Routing,Anees Al-Najjar; Domingos Paraiso; Mariam Kiran; Cristina K. Dominicini; Everson Scherrer Borges; Rafael S. Guimarães; Magnos Martinello; Harvey Newman,,indis2024.txt
+9,2025,paper,Rapid Quantum Network Simulation Design with a Path to Scalable Execution,Aaron Welch; Joel A. Dawson; Mariam Kiran,,indis2025.txt
+9,2025,paper,To Stream or Not to Stream: Towards A Quantitative Model for Remote HPC Processing Decisions,Flavio Castro; Weijian Zheng; Joaquin Chung; Ian T. Foster; Rajkumar Kettimuthu,,indis2025.txt
+9,2025,paper,From Path-Aware to Application-Aware Source Routing using Traffic Classes,Shashwitha Puttaswamy; Mariam Kiran,,indis2025.txt
+9,2025,paper,Learning to Schedule: A Supervised Learning Framework for Network-Aware Scheduling of Data-Intensive Workloads,Sankalpa Timilsina; Susmit Shannigrahi,,indis2025.txt
+9,2025,paper,LLM-based Optimization Algorithm Selection for High-Performance Networks Orchestration,Anestis Dalgkitsis; Cyril Shih-Huan Hsu; Chrysa Papagianni; Paola Grosso; Cees de Laat,,indis2025.txt
+9,2025,paper,Optimizing Network Resilience Using Domain-Specific Hardware Accelerator for Dynamic Programming,Ali Mazloum; Sergio Elizalde; Samia Choueiri; Elie F. Kfoury; Jose Gomez; Ali AlSabeh; Jorge Crichigno,,indis2025.txt
+9,2025,paper,Complex Parsing for In-Network Acceleration of High-Energy Physics Experiments,Bjoern Sagstad; Nishanth Shyamkumar; Sophia Chen; Wesley Robert Ketchum; Roland Sipos; James B. Kowalkowski; Michael Wang; Nik Sultana,,indis2025.txt
+9,2025,paper,SENSE in Practice: Quantifying the End-to-End Benefits of Intent-Based Bandwidth Reservation for Exascale Science Workflows,Inder Monga; Mazahir Hussain; Justas Balcas; Aashay Arora; Diego Davila; Buseung Cho; Xi Yang; Cees de Laat,,indis2025.txt
+9,2025,paper,Scaling LLM Training Using RDMA over Converged Ethernet,Alex Batlle Casellas; Adrián Pérez Diéguez; Aleix Torres-Camps; Harris Teague; Arnau Padrés Masdemont; Jordi Ros-Giralt,,indis2025.txt
+9,2025,paper,Network Replay and Consistency Across Testbeds,Alexander Wolosewicz; Vinod Yegneswaran; Ashish Gehani; Nik Sultana,,indis2025.txt
+9,2025,paper,eCounter: Inline Per-IP Network Monitoring at Millisecond Resolution via eBPF,Xinxin Mei; Jie Chen; Amitoj Singh; Ilya Baldin; David Lawrence,,indis2025.txt
+9,2025,paper,Implementing Network-level QoS at HPC Datacenters to Enable Distributed Scientific Workflows,Anna Giannakou; Jonathan Skone; Vinay Sawal; Ronal Kumar; Stephen Simms; Nicholas J. Wright; Lavanya Ramakrishnan,,indis2025.txt
+9,2025,paper,StreamHub: High-performance Managed SciStream as a Service,Seena Vazifedunn; Flavio Castro; Rajkumar Kettimuthu; Ian T. Foster; Kyle Chard,,indis2025.txt
+9,2025,paper,Modular Architecture for High-Performance and Low Overhead Data Transfers,Rasman Mubtasim Swargo; Engin Arslan; Md. Arifuzzaman,,indis2025.txt
+9,2025,paper,From Edge to HPC: Investigating Cross-Facility Data Streaming Architectures,Anjus George; Michael J. Brim; Christopher Zimmer; David M. Rogers; Sarp Oral; Zach Mayes,,indis2025.txt

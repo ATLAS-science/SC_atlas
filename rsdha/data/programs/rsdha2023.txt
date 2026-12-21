@@ -1,0 +1,9 @@
+# RSDHA 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Vertical Scaling of Variational Multiscale Modeling for Fluid Dynamics: Successes, Challenges, and Opportunities | Christopher J. Coley {Christopher J. Coley Dblpcfjxgbce}
+FFTX-IRIS: Towards Performance Portability and Heterogeneity for SPIRAL Generated Code | Sanil Rao {Sanil Rao Dblpcgdxdhdh}; Mohammad Alaul Haque Monil {Mohammad Alaul Haque Monil Dblpbdgxhifb}; Het Mankad {Het Mankad Dblpchdxigci}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}; Franz Franchetti {Franz Franchetti Dblpfdxgeff}
+Value-Based Resource Management at SoC Scale | Serhan Gener {Serhan Gener Dblpbjhxbcdj}; Md Sahil Hassan {Md Sahil Hassan Dblpcfjxabjc}; Ali Akoglu {Ali Akoglu Dblpgdxcadb}
+CHARM-SYCL: New Unified Programming Environment for Multiple Accelerator Types | Norihisa Fujita {Norihisa Fujita Dblpbefxagaa}; Beau Johnston {Beau Johnston Dblpbdhxaged}; Ryohei Kobayashi {Ryohei Kobayashi Dblpbcfxcigiyb}; Keita Teranishi {Keita Teranishi Dblpfjxjbd}; Seyong Lee {Seyong Lee Dblpedxbeii}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+Accelerator integration in a tile-based SoC: lessons learned with a hardware floating point compression engine | Xueyang Liu {Xueyang Liu Dblpbchxagfc}; Patricia Gonzalez-Guerrero {Patricia Gonzalez-Guerrero Dblpcaexgacg}; Ivy Peng {Ivy Peng Dblpbgfxaaid}; Ronald G. Minnich {Ronald G. Minnich Dblpmxronaldminnich}; Maya B. Gokhale {Maya B. Gokhale Dblphfxchd}

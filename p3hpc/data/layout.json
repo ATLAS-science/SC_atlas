@@ -1,0 +1,682 @@
+{
+ "name:aaron-scheinberg-dblpcbgxheje": [
+  -523.2,
+  -389.6
+ ],
+ "name:ada-sedova-dblpcdexccfi": [
+  -634.5,
+  -530.1
+ ],
+ "name:adam-j-kunen-dblpijxedf": [
+  714.7,
+  191.5
+ ],
+ "name:adrian-munera-dblpcgixbjeb": [
+  404.4,
+  -554.5
+ ],
+ "name:adrian-pope-dblpedxchdj": [
+  413.0,
+  580.1
+ ],
+ "name:alberto-vecchiato-dblpbbixahij": [
+  -830.0,
+  42.0
+ ],
+ "name:amanda-randles-dblpbcixbibe": [
+  -21.3,
+  811.7
+ ],
+ "name:amanda-s-dufek-dblpbdexahii": [
+  -62.0,
+  83.1
+ ],
+ "name:anders-johansson-dblphgxdfajybb": [
+  -214.5,
+  -64.7
+ ],
+ "name:andreas-herten-dblpbehxgibj": [
+  -250.3,
+  -695.2
+ ],
+ "name:andrei-poenaru-dblpbiaxdaac": [
+  230.0,
+  744.5
+ ],
+ "name:ansar-calloo-dblpddcxijbh": [
+  -319.2,
+  -607.6
+ ],
+ "name:aristotle-x-martin-dblpddcxbfcd": [
+  -73.1,
+  846.9
+ ],
+ "name:ayman-bourramouss-el-maach-dblpecbxcgec": [
+  309.1,
+  -659.5
+ ],
+ "name:balint-joo-dblpfixjeeg": [
+  -136.4,
+  -15.3
+ ],
+ "name:baptiste-legouix-dblpdjfxcgbc": [
+  -416.1,
+  630.3
+ ],
+ "name:beau-johnston-dblpbdhxaged": [
+  -301.1,
+  760.2
+ ],
+ "name:befikir-bogale-dblpdgaxdacg": [
+  803.9,
+  194.7
+ ],
+ "name:ben-tracy-dblpcifxeeei": [
+  -575.7,
+  276.3
+ ],
+ "name:brad-peterson-dblpbhgxchif": [
+  524.0,
+  -463.6
+ ],
+ "name:brandon-cook-dblpbigxchdc": [
+  -46.2,
+  73.0
+ ],
+ "name:brian-j-albright-dblpeexcej": [
+  893.5,
+  118.6
+ ],
+ "name:brian-s-ryujin-dblpcfcxegab": [
+  706.2,
+  204.7
+ ],
+ "name:bryce-lelbach-dblpdbxbacgd": [
+  -214.6,
+  -4.6
+ ],
+ "name:carolin-penke-dblpbihxicii": [
+  -183.0,
+  -787.8
+ ],
+ "name:chelsea-maria-john-dblpdigxcfbg": [
+  -157.7,
+  -628.0
+ ],
+ "name:chris-j-newburn-dblpfcxchai": [
+  491.7,
+  354.2
+ ],
+ "name:christian-r-trott-dblpicxifhf": [
+  -180.3,
+  -18.8
+ ],
+ "name:codrin-popa-dblpcfgxhdbj": [
+  204.0,
+  767.5
+ ],
+ "name:daisy-s-hollman-dblpcifxeedc": [
+  516.2,
+  353.1
+ ],
+ "name:dan-ibanez-dblpehxbaife": [
+  -132.1,
+  12.8
+ ],
+ "name:daniel-soutar-dblpcdjxfcgb": [
+  -727.6,
+  376.5
+ ],
+ "name:daniel-sunderland-dblpdixbadgh": [
+  -170.7,
+  8.8
+ ],
+ "name:daniela-ferreira-daniel-dblpcfgxhdeg": [
+  663.7,
+  -97.1
+ ],
+ "name:david-beckingsale-dblpbcfxgcde": [
+  669.5,
+  226.4
+ ],
+ "name:david-bohme-dblpijxffbg": [
+  795.1,
+  155.4
+ ],
+ "name:david-f-richards-dblphdxefci": [
+  -12.6,
+  -808.0
+ ],
+ "name:david-poliakoff-dblpbgdxeijf": [
+  12.7,
+  -648.2
+ ],
+ "name:david-s-hollman-dblpbgexfdfe": [
+  -226.4,
+  18.6
+ ],
+ "name:dewi-yokelson-dblpchbxeedh": [
+  778.8,
+  151.4
+ ],
+ "name:didem-unat-dblpjgxcjjh": [
+  465.9,
+  280.2
+ ],
+ "name:douglas-adriano-augusto-dblpcfxgach": [
+  -59.4,
+  56.6
+ ],
+ "name:douglas-jacobsen-dblpbefxdbbj": [
+  306.9,
+  669.0
+ ],
+ "name:emily-bourne-dblpdecxhbbh": [
+  -344.2,
+  551.8
+ ],
+ "name:esteban-miguel-rangel-dblpbhjxgfjg": [
+  451.4,
+  540.2
+ ],
+ "name:eugene-chereshnev-dblpcifxefcf": [
+  -596.6,
+  502.6
+ ],
+ "name:evan-weinberg-dblpccfxeeea": [
+  -205.8,
+  -83.1
+ ],
+ "name:evarist-m-fomenko-dblpcifxeeec": [
+  -676.2,
+  289.5
+ ],
+ "name:gabriel-suau-dblpecbxchhg": [
+  -486.6,
+  -545.4
+ ],
+ "name:geng-liu-dblpjdxfhgb": [
+  -51.1,
+  775.9
+ ],
+ "name:giorgis-georgakoudis-dblpbbfxfjeg": [
+  588.8,
+  240.1
+ ],
+ "name:giulio-malenza-dblpdhdxfhge": [
+  -816.0,
+  136.0
+ ],
+ "name:h-carter-edwards-dblpdjxhjib": [
+  -230.3,
+  0.0
+ ],
+ "name:hal-finkel-dblpbcbxcbhf": [
+  -79.9,
+  -715.4
+ ],
+ "name:hans-johansen-dblpfbxbbdgf": [
+  207.2,
+  6.9
+ ],
+ "name:hari-krishnan-dblpgjxfebj": [
+  479.5,
+  330.6
+ ],
+ "name:hartwig-anzt-dblpgjxigfc": [
+  665.8,
+  -485.0
+ ],
+ "name:holger-jones-dblpfcxbdce": [
+  727.6,
+  225.1
+ ],
+ "name:humza-qureshi-dblpecbxcbgf": [
+  514.6,
+  463.5
+ ],
+ "name:hyesoon-kim-dblpihxfhed": [
+  738.8,
+  -353.6
+ ],
+ "name:ian-lumsden-dblpcifxfgca": [
+  790.7,
+  191.1
+ ],
+ "name:istvan-z-reguly-dblpbcjxffcd": [
+  236.6,
+  813.5
+ ],
+ "name:jack-deslippe-dblpbaxbbafd": [
+  -84.4,
+  24.2
+ ],
+ "name:jairo-panetta-dblpdjxfgje": [
+  776.9,
+  -114.8
+ ],
+ "name:james-buford-white-iii-dblpdgaxdfbf": [
+  147.0,
+  834.3
+ ],
+ "name:james-price-dblpbegxcjdf": [
+  218.5,
+  797.4
+ ],
+ "name:jason-burmark-dblpcfcxefjd": [
+  757.9,
+  200.7
+ ],
+ "name:jason-sewall-dblpjbxbace": [
+  337.9,
+  699.1
+ ],
+ "name:javid-baydamirli-dblpdejxjedf": [
+  476.3,
+  254.3
+ ],
+ "name:jean-sylvain-camier-dblpcdxfccf": [
+  80.1,
+  -740.8
+ ],
+ "name:jeffrey-s-vetter-dblpbdxfcia": [
+  -121.9,
+  741.7
+ ],
+ "name:jeongnim-kim-dblpfgxjjcj": [
+  -144.7,
+  21.3
+ ],
+ "name:jerry-watkins-dblpcgxdfea": [
+  216.4,
+  63.1
+ ],
+ "name:john-bowen-dblpeahxjfbf": [
+  590.4,
+  264.3
+ ],
+ "name:john-gounley-dblpbiixcegc": [
+  -73.3,
+  810.3
+ ],
+ "name:john-k-holmen-dblpgjxichj": [
+  428.8,
+  -568.6
+ ],
+ "name:joseph-a-insley-dblpbaxjjh": [
+  -18.8,
+  754.2
+ ],
+ "name:josh-milthorpe-dblpjgxbccb": [
+  -281.7,
+  828.1
+ ],
+ "name:julian-borrill-dblpibxeebe": [
+  -786.8,
+  -278.5
+ ],
+ "name:julien-bigot-dblpafxcejf": [
+  -456.4,
+  509.8
+ ],
+ "name:jun-chen-dblpifxfjabydi": [
+  600.2,
+  -323.6
+ ],
+ "name:justin-salmon-dblpcfgxheff": [
+  255.6,
+  802.9
+ ],
+ "name:kasia-swirydowicz-dblpbfhxiejc": [
+  183.1,
+  -627.9
+ ],
+ "name:keita-teranishi-dblpfjxjbd": [
+  -142.9,
+  578.2
+ ],
+ "name:kevin-obrejan-dblpcaaxcfhh": [
+  -377.9,
+  502.8
+ ],
+ "name:konstantinos-parasyris-dblpbfbxeajd": [
+  607.1,
+  254.6
+ ],
+ "name:kumudha-narasimhan-dblpcaixbihd": [
+  -612.1,
+  386.7
+ ],
+ "name:leann-m-lindsey-dblpdeixjijd": [
+  -13.6,
+  20.2
+ ],
+ "name:leonid-oliker-dblphexbiab": [
+  236.6,
+  42.5
+ ],
+ "name:marco-aldinucci-dblphfxfcej": [
+  -768.0,
+  -29.6
+ ],
+ "name:marco-edoardo-santimaria-dblpdhdxfhab": [
+  -618.3,
+  53.9
+ ],
+ "name:mark-hoemmen-dblpdexeeib": [
+  -210.5,
+  22.5
+ ],
+ "name:martin-berzins-dblpbxmartinberzins": [
+  567.3,
+  -598.6
+ ],
+ "name:mary-w-hall-dblphxmarywhall": [
+  194.3,
+  -1.8
+ ],
+ "name:mathialakan-thavappiragasam-dblpbgbxfhae": [
+  -629.5,
+  -419.6
+ ],
+ "name:max-carlson-dblpcdbxdhgf": [
+  195.5,
+  67.0
+ ],
+ "name:megan-j-mccarthy-dblpebfxcebi": [
+  -236.6,
+  -60.5
+ ],
+ "name:mehdi-goli-dblpiaxbahcb": [
+  -692.7,
+  471.2
+ ],
+ "name:michael-a-clark-dblpjaxfdhe": [
+  -126.4,
+  -4.7
+ ],
+ "name:michael-mckinsey-dblpdfexfbcj": [
+  785.6,
+  168.8
+ ],
+ "name:michela-taufer-dblpfcxeade": [
+  826.4,
+  162.8
+ ],
+ "name:mohammad-alaul-haque-monil-dblpbdgxhifb": [
+  -197.7,
+  562.1
+ ],
+ "name:muaaz-awan-dblpbiaxjhfd": [
+  -34.4,
+  44.7
+ ],
+ "name:muhammad-haseeb-dblpccxbacij": [
+  108.2,
+  15.5
+ ],
+ "name:nan-ding-dblpgixdjhfyg": [
+  43.7,
+  27.1
+ ],
+ "name:narasinga-rao-miniskar-dblpicxhbic": [
+  -193.7,
+  626.0
+ ],
+ "name:nestor-demeure-dblpcigxcdei": [
+  -772.0,
+  -157.3
+ ],
+ "name:nicholas-frontiere-dblpbcbxcecd": [
+  406.3,
+  550.9
+ ],
+ "name:nigel-phillip-tan-dblpcigxfeig": [
+  906.4,
+  157.9
+ ],
+ "name:noah-wolfe-dblpbgbxgghe": [
+  250.5,
+  -720.5
+ ],
+ "name:olga-pearce-dblpdaxicba": [
+  758.2,
+  190.4
+ ],
+ "name:omar-ghattas-dblpdbxcfce": [
+  157.8,
+  -787.7
+ ],
+ "name:oscar-antepara-dblpdcdxchjf": [
+  203.5,
+  24.9
+ ],
+ "name:oscar-r-hernandez-dblpbddxcajd": [
+  -530.7,
+  -568.5
+ ],
+ "name:patrick-atkinson-dblpcafxbieb": [
+  242.5,
+  779.4
+ ],
+ "name:pedro-valero-lara-dblpahxjhge": [
+  -244.3,
+  609.7
+ ],
+ "name:peter-robinson-dblpbidxabahyj": [
+  708.4,
+  178.4
+ ],
+ "name:phuong-nguyen-dblphjxjig": [
+  527.2,
+  -455.0
+ ],
+ "name:pratik-nayak-dblpcecxjgaa": [
+  622.4,
+  -350.0
+ ],
+ "name:priya-goyal-dblpcacxcbcf": [
+  206.1,
+  -19.1
+ ],
+ "name:reijo-keskitalo-dblpbgbxhhhg": [
+  -593.2,
+  -241.8
+ ],
+ "name:remi-baron-dblpecbxceab": [
+  -387.8,
+  -694.2
+ ],
+ "name:rich-hornung-dblphexdfbf": [
+  751.1,
+  176.2
+ ],
+ "name:robert-birke-dblpajxceji": [
+  -673.0,
+  -23.4
+ ],
+ "name:rollin-c-thomas-dblpffxgdhd": [
+  -676.8,
+  -330.3
+ ],
+ "name:romain-le-tellier-dblpddcxjafc": [
+  -491.6,
+  -655.8
+ ],
+ "name:ruyman-reyes-dblphaxhchh": [
+  -502.7,
+  346.5
+ ],
+ "name:s-john-pennycook-dblpjgxjega": [
+  370.5,
+  634.6
+ ],
+ "name:samantha-hirsch-dblpdgaxchgb": [
+  222.9,
+  -11.9
+ ],
+ "name:samuel-williams-dblpfhxec": [
+  171.2,
+  22.3
+ ],
+ "name:sara-royuela-dblpffxbbebi": [
+  447.7,
+  -689.5
+ ],
+ "name:saumil-patel-dblpbiixicfi": [
+  28.7,
+  802.8
+ ],
+ "name:scott-v-luedtke-dblpcigxfdbh": [
+  911.3,
+  134.7
+ ],
+ "name:seyong-lee-dblpedxbeii": [
+  -43.1,
+  868.3
+ ],
+ "name:silvio-rizzi-dblpbeixgfbf": [
+  -9.7,
+  858.3
+ ],
+ "name:simon-mcintosh-smith-dblpbfxifga": [
+  282.5,
+  737.7
+ ],
+ "name:simon-schlepphorst-dblpdgaxdbeg": [
+  596.6,
+  548.4
+ ],
+ "name:sreeram-venkat-dblpdaaxjaaf": [
+  90.5,
+  -695.1
+ ],
+ "name:stan-g-moore-dblpdacxeafe": [
+  -228.6,
+  -80.5
+ ],
+ "name:stefan-krieg-dblpcexicgyb": [
+  709.7,
+  530.8
+ ],
+ "name:stepan-nassyr-dblpchixagac": [
+  -90.3,
+  -720.6
+ ],
+ "name:stephanie-brink-dblpcfcxegaf": [
+  802.3,
+  175.5
+ ],
+ "name:steven-a-gottlieb-dblpegxhccc": [
+  -74.8,
+  70.5
+ ],
+ "name:svetlozar-georgiev-dblpcifxefah": [
+  -512.7,
+  446.8
+ ],
+ "name:tal-ben-nun-dblpbcxhedg": [
+  546.1,
+  286.8
+ ],
+ "name:taylor-groves-dblpbdjxddde": [
+  109.1,
+  36.8
+ ],
+ "name:theodore-kisner-dblpeexjhah": [
+  -696.1,
+  -227.7
+ ],
+ "name:thierry-gautier-dblpeixbfhf": [
+  -380.3,
+  -515.3
+ ],
+ "name:thomas-padioleau-dblpcigxdaig": [
+  -439.6,
+  553.9
+ ],
+ "name:thomas-r-w-scogland-dblpccxgic": [
+  748.9,
+  186.4
+ ],
+ "name:thomas-stitt-dblpdabxjadb": [
+  608.6,
+  279.1
+ ],
+ "name:thorsten-kurth-dblpbigxcied": [
+  -144.0,
+  1.0
+ ],
+ "name:todd-gamblin-dblpbjxgfaf": [
+  503.1,
+  328.3
+ ],
+ "name:tom-deakin-dblpbhaxcbhc": [
+  272.0,
+  725.2
+ ],
+ "name:tom-lin-dblpcdxfcfa": [
+  208.8,
+  695.5
+ ],
+ "name:trevis-morvany-dblpecbxchfb": [
+  -570.4,
+  514.1
+ ],
+ "name:tuowen-zhao-dblpcbexhbeh": [
+  228.6,
+  5.4
+ ],
+ "name:ugo-becciani-dblpjhxeeih": [
+  -643.8,
+  145.6
+ ],
+ "name:valentina-cesare-dblpcgfxcidf": [
+  -732.0,
+  180.3
+ ],
+ "name:varsha-madananth-dblpdfjxeghb": [
+  445.1,
+  604.1
+ ],
+ "name:victor-a-mateevitsi-dblpcgxbacdj": [
+  21.6,
+  840.0
+ ],
+ "name:virginie-grandgirard-dblpecxijba": [
+  -361.4,
+  607.4
+ ],
+ "name:wael-r-elwasif-dblpajxebje": [
+  -462.1,
+  -481.9
+ ],
+ "name:wahid-bhimji-dblpgdxjccd": [
+  -651.5,
+  -134.4
+ ],
+ "name:wei-chen-lin-dblpggxfjeg": [
+  327.8,
+  794.5
+ ],
+ "name:william-killian-dblpbgcxbigf": [
+  720.8,
+  212.2
+ ],
+ "name:william-ladd-dblpbdhxfjhb": [
+  15.1,
+  769.0
+ ],
+ "name:xule-zhou-dblpdgaxddcb": [
+  695.5,
+  -218.6
+ ],
+ "name:yuuichi-asahi-dblpcabxfcgc": [
+  -478.3,
+  580.5
+ ],
+ "name:zhiqiang-ma-dblpgcxdgfd": [
+  451.6,
+  576.9
+ ]
+}

@@ -1,0 +1,8 @@
+# ExaMPI 2015 (workshop no. 3), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015exampi; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Practical resilient cases for FA-MPI, a transactional fault-tolerant MPI | Amin Hassani {Amin Hassani Dblpbdexdbfe}; Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}; Purushotham V. Bangalore {Purushotham V. Bangalore Dblpdjxcaga}; Ron Brightwell {Ron Brightwell Dblphixged}
+A data streaming model in MPI | Ivy Bo Peng {Ivy Bo Peng Dblpbgfxaaid}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}; Erwin Laure {Erwin Laure Dblpbfxecca}; Daniel J. Holmes {Daniel J. Holmes Dblpbhjxhjfg}; Mark Bull {Mark Bull Dblpgexdce}
+Adaptive transport service selection for MPI with InfiniBand network | Masamichi Takagi {Masamichi Takagi Dblpajxcefa}; Norio Yamaguchi {Norio Yamaguchi Dblpegxedae}; Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Atsushi Hori {Atsushi Hori Dblpibxhabh}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+Overtime: a tool for analyzing performance variation due to network interference | Ryan E. Grant {Ryan E. Grant Dblpfbxgaag}; Kevin T. Pedretti {Kevin T. Pedretti Dblpjbxbcie}; Ann C. Gentile {Ann C. Gentile Dblpfjxdjjd}
+Preparing for exascale: modeling MPI for many-core systems using fine-grain queues | Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}; Matthew G. F. Dosanjh {Matthew G. F. Dosanjh Dblpbcbxbiii}; Ryan E. Grant {Ryan E. Grant Dblpfbxgaag}; Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}; Shane Farmer {Shane Farmer Dblpbhfxgidj}; Ron Brightwell {Ron Brightwell Dblphixged}

@@ -1,0 +1,7 @@
+# CANOPIE-HPC 2024, held with SC 2024
+# source: https://dblp.org/ (conf/sc/2024w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2024; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+PULSE: Using Mixed-Quality Models for Reducing Serverless Keep-Alive Cost | Kausalya Sankaranarayanan {Kausalya Sankaranarayanan Dblpdjfxdaei}; Rohan Basu Roy {Rohan Basu Roy Dblpcegxgifd}; Devesh Tiwari {Devesh Tiwari Dblphgxjaid}
+Enabling HPC Scientific Workflows for Serverless | Anderson Andrei Da Silva {Anderson Andrei Da Silva Dblpchhxddab}; Rolando Pablo Hong Enriquez {Rolando Pablo Hong Enriquez Dblpbcdxbjhi}; Gourav Rattihalli {Gourav Rattihalli Dblpbjdxhhhc}; Vijay Thurimella {Vijay Thurimella Dblpchgxbfae}; Rafael Ferreira da Silva {Rafael Ferreira da Silva Dblpaixbaaea}; Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}
+Zero-consistency root emulation for unprivileged container image build | Reid Priedhorsky {Reid Priedhorsky Dblphfxbcia}; Michael Jennings {Michael Jennings Dblpeaxdbji}; Megan Phinney {Megan Phinney Dblpdfjxjgbj}

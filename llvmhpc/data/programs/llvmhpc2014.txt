@@ -1,0 +1,8 @@
+# LLVM-HPC 2014, held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014llvm; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+PACXX: Towards a Unified Programming Model for Programming Accelerators Using C++14 | Michael Haidl {Michael Haidl Dblpbfcxdidf}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}
+Coordinating GPU threads for OpenMP 4.0 in LLVM | Carlo Bertolli {Carlo Bertolli Dblpacxbbf}; Samuel Antão {Samuel Antão Dblpjaxhjfe}; Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Kevin O'Brien {Kevin O'Brien Dblpoxkevinobrien}; Zehra Sura {Zehra Sura Dblphdxdfbe}; Arpith C. Jacob {Arpith C. Jacob Dblpiixbeeh}; Tong Chen {Tong Chen Dblpccxbfbcyb}; Olivier Sallenave {Olivier Sallenave Dblpbbfxfbei}
+SamplePGO: the power of profile guided optimizations without the usability burden | Diego Novillo {Diego Novillo Dblpfaxbjhf}
+Architecture-independent modeling of intra-node data movement | Eric Anger {Eric Anger Dblpbcjxffed}; Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}; Scott Pakin {Scott Pakin Dblpabxdjh}; Patrick S. McCormick {Patrick S. McCormick Dblpbehxebad}
+Towards providing low-overhead data race detection for large OpenMP applications | Joachim Protze {Joachim Protze Dblpbbixfdca}; Simone Atzeni {Simone Atzeni Dblpebxhhfe}; Dong H. Ahn {Dong H. Ahn Dblphgxgjbb}; Martin Schulz {Martin Schulz Dblpahxgffj}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}; Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Zvonimir Rakamaric {Zvonimir Rakamaric Dblpdbxeefi}; Gregory L. Lee {Gregory L. Lee Dblpaexcdh}

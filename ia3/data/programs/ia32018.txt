@@ -1,0 +1,13 @@
+# IA3 2018 (workshop no. 8), held with SC 2018
+# source: https://dblp.org/ (conf/sc/2018ia3; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A Block-Oriented, Parallel and Collective Approach to Sparse Indefinite Preconditioning on GPUs | Daniel Thuerck {Daniel Thuerck Dblpbdaxgcba}; Maxim Naumov {Maxim Naumov Dblphjxcaec}; Michael Garland {Michael Garland Dblpgaxdhih}; Michael Goesele {Michael Goesele Dblpjexbae}
+Software Prefetching for Unstructured Mesh Applications | Ioan Hadade {Ioan Hadade Dblpbegxdacf}; Timothy M. Jones {Timothy M. Jones Dblpgcxbbdb}; Feng Wang {Feng Wang Dblpjaxeccfycb}; Luca di Mare {Luca di Mare Dblpbeexabag}
+There are Trillions of Little Forks in the Road. Choose Wisely! - Estimating the Cost and Likelihood of Success of Constrained Walks to Optimize a Graph Pruning Pipeline | Nicolas Tripoul {Nicolas Tripoul Dblpccjxhaej}; Hassan Halawa {Hassan Halawa Dblpbidxigff}; Tahsin Reza {Tahsin Reza Dblpbghxjiia}; Geoffrey Sanders {Geoffrey Sanders Dblpehxjcfd}; Roger Pearce {Roger Pearce Dblpjgxgbbg}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+Scale-Free Graph Processing on a NUMA Machine | Tanuj Kr Aasawat {Tanuj Kr Aasawat Dblpbghxjiig}; Tahsin Reza {Tahsin Reza Dblpbghxjiia}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+A Fast and Simple Approach to Merge and Merge Sort Using Wide Vector Instructions | Alex Watkins {Alex Watkins Dblpcdbxdhhe}; Oded Green {Oded Green Dblpbbgxaiac}
+Impact of Traditional Sparse Optimizations on a Migratory Thread Architecture | Thomas B. Rolinger {Thomas B. Rolinger Dblpbjexdfff}; Christopher D. Krieger {Christopher D. Krieger Dblphdxjjjf}
+Mix-and-Match: A Model-Driven Runtime Optimisation Strategy for BFS on GPUs | Merijn Verstraaten {Merijn Verstraaten Dblpjjxbaeea}; Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}; Cees de Laat {Cees de Laat Dblpdxceestamdelaat}
+High-Performance GPU Implementation of PageRank with Reduced Precision Based on Mantissa Segmentation | Thomas Grützmacher {Thomas Grützmacher Dblpcdcxiibc}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}; Florian Scheidegger {Florian Scheidegger Dblpbhjxciif}; Enrique S. Quintana-Ortí {Enrique S. Quintana-Ortí Dblpchxhig}
+@keynote 1: Photonic Interconnects for Extreme Scale Computing | Madeleine Glick {Madeleine Glick Dblpiaxdcae}
+@keynote 2: Versal: The new Xilinx Adaptive Compute Acceleration Platforms (ACAP) | Kees A. Vissers {Kees A. Vissers Dblpdbxfdh}

@@ -1,0 +1,13 @@
+# ScalAH 2011 (workshop no. 2), held with SC 2011
+# source: https://dblp.org/ (conf/sc/2011scala; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+The low-power architecture approach towards exascale computing | Nikola Rajovic {Nikola Rajovic Dblpbcfxhhdb}; Nikola Puzovic {Nikola Puzovic Dblphhxbcgb}; Lluís Vilanova {Lluís Vilanova Dblpeexbhfe}; Carlos Villavieja {Carlos Villavieja Dblphgxjjha}; Alex Ramírez {Alex Ramírez Dblpdjxcjci}
+Implementing a gaussian process learning algorithm in mixed parallel environment | Varun Chandola {Varun Chandola Dblphexcaih}; Ranga Raju Vatsavai {Ranga Raju Vatsavai Dblpeixgifd}
+Robust distributed orthogonalization based on randomized aggregation | Wilfried N. Gansterer {Wilfried N. Gansterer Dblphdxdadh}; Gerhard Niederbrucker {Gerhard Niederbrucker Dblpecxjgdg}; Hana Straková {Hana Straková Dblpbbgxfddf}; Stefan Schulze Grotthoff {Stefan Schulze Grotthoff Dblpjaxjfhg}
+Soft error resilient QR factorization for hybrid system with GPGPU | Peng Du {Peng Du Dblpacxgaig}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+On non-blocking collectives in 3D FFTs | Radhika S. Saksena {Radhika S. Saksena Dblpfexiadj}
+Top down programming methodology and tools with StarSs - enabling scalable programming paradigms: extended abstract | Rosa M. Badia {Rosa M. Badia Dblpiixjcj}
+Layout-aware scientific computing: a case study using MILC | Jun He {Jun He Dblphfxfhaf}; Jim Kowalkowski {Jim Kowalkowski Dblpgdxcjbf}; Marc F. Paterno {Marc F. Paterno Dblpedxcbij}; Donald J. Holmgren {Donald J. Holmgren Dblphgxfjhb}; James N. Simone {James N. Simone Dblpjdxeafg}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}
+Fault tolerant matrix-matrix multiplication: correcting soft errors on-line | Panruo Wu {Panruo Wu Dblpbcbxbjej}; Chong Ding {Chong Ding Dblpeaxjcdd}; Longxiang Chen {Longxiang Chen Dblpbcbxbjei}; Feng Gao {Feng Gao Dblpbaxcghe}; Teresa Davies {Teresa Davies Dblpfcxjaid}; Christer Karlsson {Christer Karlsson Dblpbjxdhhe}; Zizhong Chen {Zizhong Chen Dblpggxfehe}
+Performance analysis of a cardiac simulation code using IPM | Peter Strazdins {Peter Strazdins Dblpsxpeterestrazdins}; Markus Hegland {Markus Hegland Dblphxmarkushegland}
+Investigating scaling behaviour of monte carlo codes for dense matrix inversion | Janko Straßburg {Janko Straßburg Dblpbbfxjaeb}; Vassil Alexandrov {Vassil Alexandrov Dblpifxcjab}

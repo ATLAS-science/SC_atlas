@@ -1,0 +1,13 @@
+# ProTools 2017, held with SC 2017
+# source: https://dblp.org/ (conf/sc/2018espt; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: ESPT 2017, VPA 2017 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Enhancing PAPI with Low-Overhead rdpmc Reads | Yan Liu {Yan Liu Dblpbfaxecjf}; Vincent M. Weaver {Vincent M. Weaver Dblphixdfb}
+Generic Library Interception for Improved Performance Measurement and Insight | Ronny Brendel {Ronny Brendel Dblpcdxdica}; Bert Wesarg {Bert Wesarg Dblpbbixfefj}; Ronny Tschüter {Ronny Tschüter Dblpjbxjije}; Matthias Weber {Matthias Weber Dblpccxfjicyc}; Thomas Ilsche {Thomas Ilsche Dblpgdxjije}; Sebastian Oeste {Sebastian Oeste Dblpbeexbecf}
+Improved Accuracy for Automated Communication Pattern Characterization Using Communication Graphs and Aggressive Search Space Pruning | Philip C. Roth {Philip C. Roth Dblpfhxgibe}
+Moya - A JIT Compiler for HPC | Tarun Prabhu {Tarun Prabhu Dblpgexhgca}; William Gropp {William Gropp Dblpgxwilliamgropp}
+Polyhedral Optimization of TensorFlow Computation Graphs | Benoît Pradelle {Benoît Pradelle Dblpegxbaffa}; Benoît Meister {Benoît Meister Dblpafxcjji}; Muthu Manikandan Baskaran {Muthu Manikandan Baskaran Dblpjjxfdfj}; Jonathan Springer {Jonathan Springer Dblpbexcehi}; Richard Lethin {Richard A. Lethin Dblpaaxeahi}
+CAASCADE: A System for Static Analysis of HPC Software Application Portfolios | M. Graham Lopez {M. Graham Lopez Dblpbeixbccg}; Oscar R. Hernandez {Oscar R. Hernandez Dblpbddxcajd}; Reuben D. Budiardja {Reuben D. Budiardja Dblpdixjgdh}; Jack C. Wells {Jack C. Wells Dblpabxfge}
+Visual Comparison of Trace Files in Vampir | Matthias Weber {Matthias Weber Dblpccxfjicyc}; Ronny Brendel {Ronny Brendel Dblpcdxdica}; Michael Wagner {Michael Wagner Dblpcbxeaieyd}; Robert Dietrich {Robert Dietrich Dblpfhxjjjf}; Ronny Tschüter {Ronny Tschüter Dblpjbxjije}; Holger Brunst {Holger Brunst Dblpgixbec}
+Projecting Performance Data over Simulation Geometry Using SOSflow and ALPINE | Chad Wood {Chad Wood Dblpbjexbdhh}; Matthew Larsen {Matthew Larsen Dblpbgdxaeei}; Alfredo Giménez {Alfredo Giménez Dblpdexihdi}; Kevin A. Huck {Kevin A. Huck Dblpcbxdedi}; Cyrus Harrison {Cyrus Harrison Dblpajxbgf}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}
+Visualizing, Measuring, and Tuning Adaptive MPI Parameters | Matthias Diener {Matthias Diener Dblpajxiffh}; Sam White {Sam White Dblpbcbxbjfg}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}

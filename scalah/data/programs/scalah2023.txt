@@ -1,0 +1,11 @@
+# ScalAH 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+GPU-based LU Factorization and Solve on Batches of Matrices with Band Structure | Ahmad Abdelfattah {Ahmad Abdelfattah Dblpbcfxigii}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Task-Based Polar Decomposition Using SLATE on Massively Parallel Systems with Hardware Accelerators | Dalal Sukkari {Dalal Sukkari Dblpbiexahjh}; Mark Gates {Mark Gates Dblpbbfxijgi}; Mohammed A. Al Farhan {Mohammed A. Al Farhan Dblpbijxgebg}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Advancing the distributed Multi-GPU ChASE library through algorithm optimization and NCCL library | Xinzhe Wu {Xinzhe Wu Dblpcbcxfdgh}; Edoardo Di Napoli {Edoardo Di Napoli Dblpbaxheib}
+Moment Representation of Regularized Lattice Boltzmann Methods on NVIDIA and AMD GPUs | Pedro Valero-Lara {Pedro Valero-Lara Dblpahxjhge}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}; John Gounley {John Gounley Dblpbiixcegc}; Amanda Randles {Amanda Randles Dblpbcixbibe}
+Optimization of Ported CFD Kernels on Intel Data Center GPU Max 1550 using oneAPI ESIMD | Mohammad Zubair {Mohammad Zubair Dblpcixejgf}; Aaron Walden {Aaron Walden Dblpbfjxbbif}; Gabriel Nastac {Gabriel Nastac Dblpdgaxchbc}; Eric J. Nielsen {Eric J. Nielsen Dblpabxjheb}; Christoph Bauinger {Christoph Bauinger Dblpchgxagdi}; Xiao Zhu {Xiao Zhu Dblpbjxifgbyc}
+Massively Distributed Finite-Volume Flux Computation | Ryuichi Sai {Ryuichi Sai Dblpcdgxeahd}; Mathias Jacquelin {Mathias Jacquelin Dblpbhxhhif}; François P. Hamon {François P. Hamon Dblpbidxddaf}; Mauricio Araya-Polo {Mauricio Araya-Polo Dblpfdxdgbh}; Randolph R. Settgast {Randolph R. Settgast Dblpchaxadab}
+Parallel Symbolic Cholesky Factorization | Tobias Ribizel {Tobias Ribizel Dblpcegxafdf}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}

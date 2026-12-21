@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,programme
+1,2023,paper,GPU Graph Processing on CXL-Based Microsecond-Latency External Memory,Shintaro Sano; Yosuke Bando; Kazuhiro Hiwada; Hirotsugu Kajihara; Tomoya Suzuki; Yu Nakanishi; Daisuke Taki; Akiyuki Kaneko; Tatsuo Shiozawa,,memtsa2023.txt
+1,2023,paper,Dynamic Memory Provisioning on Disaggregated HPC Systems,Felippe Vieira Zacarias; Paul M. Carpenter; Vinicius Petrucci,,memtsa2023.txt
+1,2023,paper,CXL Memory as Persistent Memory for Disaggregated HPC: A Practical Approach,Yehonatan Fridman; Suprasad Mutalik Desai; Navneet Singh; Thomas Willhalm; Gal Oren,,memtsa2023.txt
+1,2023,paper,Accelerating In Situ Analysis using Non-volatile Memory,Deepak B. Hegde; Preeti Malakar,,memtsa2023.txt

@@ -1,0 +1,9 @@
+# PAW-ATM 2016, held with SC 2016
+# source: https://dblp.org/ (conf/sc/2016paw; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2016; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Multi-scale CAFE Framework for Simulating Fracture in Heterogeneous Materials Implemented in Fortran Co-arrays and MPI | Anton Shterenlikht {Anton Shterenlikht Dblpbjexgcgd}; Lee Margetts {Lee Margetts Dblpebxgibg}; Jose D. Arregui-Mena {Jose D. Arregui-Mena Dblpbjexgchc}; Luis Cebamanos {Luis Cebamanos Dblpbggxegca}
+OpenSHMEM Non-blocking Data Movement Operations with MVAPICH2-X: Early Experiences | Khaled Hamidouche {Khaled Hamidouche Dblpjjxbaffa}; Jie Zhang {Jie Zhang Dblpiexgiijyef}; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; Karen Tomko {Karen Tomko Dblptxkarenatomko}
+Experiences of Applying One-Sided Communication to Nearest-Neighbor Communication | Hongzhang Shan {Hongzhang Shan Dblpdhxdhbi}; Samuel Williams {Samuel Williams Dblpfhxec}; Yili Zheng {Yili Zheng Dblpifxeahf}; Weiqun Zhang {Weiqun Zhang Dblpabxiigh}; Bei Wang {Bei Wang Dblpaixgdjbyc}; Stéphane Ethier {Stéphane Ethier Dblpgcxdbbd}; Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}
+Optimizing PGAS Overhead in a Multi-locale Chapel Implementation of CoMD | Riyaz Haque {Riyaz Haque Dblpagxjjch}; David F. Richards {David F. Richards Dblphdxefci}
+Application of PGAS Programming to Power Grid Simulation | Bruce Palmer {Bruce Palmer Dblpigxghfg}

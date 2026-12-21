@@ -1,0 +1,9 @@
+# UrgentHPC 2019, held with SC 2019
+# source: https://dblp.org/ (conf/sc/2019urgenthpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Quantifying Uncertainty in Source Term Estimation with Tensorflow Probability | Alessandro Fanfarillo {Alessandro Fanfarillo Dblpbefxdbch}
+Statistical Parameter Selection for Clustering Persistence Diagrams | Max Kontak {Max Kontak Dblpcfbxdbij}; Jules Vidal {Jules Vidal Dblpceexjhah}; Julien Tierny {Julien Tierny Dblpafxcbgh}
+On-Demand Urgent High Performance Computing Utilizing the Google Cloud Platform | Brandon Posey {Brandon Posey Dblpccdxbcdc}; Adam Deer {Adam Deer Dblpcfgxhhgd}; Wyatt Gorman {Wyatt Gorman Dblpcfgxhgjj}; Vanessa July {Vanessa July Dblpcfgxhhcf}; Neeraj K. Kanhere {Neeraj K. Kanhere Dblpfexecee}; Dan Speck {Dan Speck Dblpcfgxhgic}; Boyd Wilson {Boyd Wilson Dblpccdxbcab}; Amy W. Apon {Amy W. Apon Dblpaxamywapon}
+The Technologies Required for Fusing HPC and Real-Time Data to Support Urgent Computing | Gordon Gibb {Gordon Gibb Dblpcdexjgbd}; Rupert Nash {Rupert Nash Dblpbbjxfacf}; Nick Brown {Nick Brown Dblpbcdxgbbhyc}; Bianca Prodan {Bianca Prodan Dblpcfexhicd}
+An Interactive Data-Driven HPC System for Forecasting Weather, Wildland Fire, and Smoke | Jan Mandel {Jan Mandel Dblpcfxcghd}; Martin Vejmelka {Martin Vejmelka Dblpjaxfbee}; Adam K. Kochanski {Adam K. Kochanski Dblpccxbafeg}; Angel Farguell {Angel Farguell Dblpbicxacag}; James Haley {James Haley Dblpcbixfcjg}; Derek V. Mallia {Derek V. Mallia Dblpciexahbb}; Kyle Hilburn {Kyle Hilburn Dblpdbxbaddh}
+Urgent Tsunami Computing | Finn Løvholt {Finn Løvholt Dblpcfgxhhgi}; Stefano Lorito {Stefano Lorito Dblpcfgxhhcg}; Jorge Macías Sánchez {Jorge Macías Sánchez Dblpifxbccj}; Manuela Volpe {Manuela Volpe Dblpdccxbafc}; Jacopo Selva {Jacopo Selva Dblpbggxdefe}; Steven J. Gibbons {Steven J. Gibbons Dblpaixbbcbj}

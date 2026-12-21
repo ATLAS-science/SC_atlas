@@ -1,0 +1,15 @@
+# IA3 2017 (workshop no. 7), held with SC 2017
+# source: https://dblp.org/ (conf/sc/2017ia3; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Quantum Computing and Irregular Applications | Fred Chong {Fred Chong Dblpcxftchong}
+Overcoming Load Imbalance for Irregular Sparse Matrices | Goran Flegar {Goran Flegar Dblpbjdxjjaf}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}
+Optimizing Word2Vec Performance on Multicore Systems | Vasudevan Rengasamy {Vasudevan Rengasamy Dblpbibxeejj}; Tao-Yang Fu {Tao-Yang Fu Dblpdfxbjjd}; Wang-Chien Lee {Wang-Chien Lee Dblpbexhbg}; Kamesh Madduri {Kamesh Madduri Dblpagxehgg}
+Parallel Depth-First Search for Directed Acyclic Graphs | Maxim Naumov {Maxim Naumov Dblphjxcaec}; Alysson Vrielink {Alysson Vrielink Dblpcbjxjaic}; Michael Garland {Michael Garland Dblpgaxdhih}
+Progressive load balancing of asynchronous algorithms | Justs Zarins {Justs Zarins Dblpcbjxjaff}; Michèle Weiland {Michèle Weiland Dblphjxiajf}
+A Case for Migrating Execution for Irregular Applications | Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}; Shannon K. Kuntz {Shannon K. Kuntz Dblpdgxgegd}
+Pressure-Driven Hardware Managed Thread Concurrency for Irregular Applications | John D. Leidel {John D. Leidel Dblpbcjxffdb}; Xi Wang {Xi Wang Dblpaixfhgayj}; Yong Chen {Yong Chen Dblpghxgdfbyb}
+An Efficient Data Layout Transformation Algorithm for Locality-Aware Parallel Sparse FFT | Cheng Wang {Cheng Wang Dblpfexcagcyb}; Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+Spherical Region Queries on Multicore Architectures | Hao Lu {Hao Lu Dblphcxfeccyb}; Sudip K. Seal {Sudip K. Seal Dblpdbxhdjb}; Wei Guo {Wei Guo Dblphbxggab}; John Poplawsky {John Poplawsky Dblpcbjxjacf}
+Evaluation of Knight Landing High Bandwidth Memory for HPC Workloads | Solmaz Salehian {Solmaz Salehian Dblpbbixihhh}; Yonghong Yan {Yonghong Yan Dblpjgxcfhayb}
+Enabling Work-Efficiency for High Performance Vertex-Centric Graph Analytics on GPUs | Farzad Khorasani {Farzad Khorasani Dblpbehxcaga}; Keval Vora {Keval Vora Dblpbehxccgf}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Laxmi N. Bhuyan {Laxmi N. Bhuyan Dblpbxlaxminbhuyan}
+Accelerating Energy Games Solvers on Modern Architectures | Andrea Formisano {Andrea Formisano Dblpfaxdfbhyb}; Raffaella Gentilini {Raffaella Gentilini Dblpgxraffaellagentilini}; Flavio Vella {Flavio Vella Dblpbbfxefid}

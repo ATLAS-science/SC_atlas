@@ -1,0 +1,72 @@
+edition,year,kind,title,people,session,programme
+1,2014,paper,Using the pilot library to teach message-passing programming,William B. Gardner; John D. Carter,,eduhpc2014.txt
+1,2014,paper,HPC/PDC immunization in the introductory computer science sequence,David Valentine,,eduhpc2014.txt
+1,2014,paper,PDC education in the BGU ECE department,Guy Tel-Zur,,eduhpc2014.txt
+1,2014,paper,Development of a computational and data-enabled science and engineering Ph.D. program,Paul T. Bauman; Varun Chandola; Abani K. Patra; Matthew D. Jones,,eduhpc2014.txt
+1,2014,paper,Trusted high-performance computing in the classroom,Helmar Burkhart; Danilo Guerrera; Antonio Maffia,,eduhpc2014.txt
+1,2014,paper,"Teaching high performance computing: lessons from a flipped classroom, project-based course on finite element methods",Jill Zarestky; Wolfgang Bangerth,,eduhpc2014.txt
+1,2014,paper,Teaching parallelism without programming: a data science curriculum for non-CS students,Yolanda Gil,,eduhpc2014.txt
+1,2014,paper,The blue waters student internship program: promoting competence and confidence for next generation researchers in high-performance computing,Patricia Jacobs; Phillip List; Mobeen Ludin; Aaron Weeden; Robert M. Panoff,,eduhpc2014.txt
+1,2014,paper,Teaching parallel programming using Java,Aamir Shafi; Aleem Akhtar; Ansar Javed; Bryan Carpenter,,eduhpc2014.txt
+2,2015,paper,OnRamp to parallel and distributed computing,Samantha S. Foley; Joshua Hursey,,eduhpc2015.txt
+2,2015,paper,REU site: bio-grid initiatives for interdisciplinary research and education,Chun-Hsi Huang,,eduhpc2015.txt
+2,2015,paper,Auto-grading for parallel programs,Maha Aziz; Heng Chi; Anant Tibrewal; Max Grossman; Vivek Sarkar,,eduhpc2015.txt
+2,2015,paper,Student cluster competition: a multi-disciplinary undergraduate HPC educational tool,Stephen Lien Harrell; Hai Ah Nam; Verónica G. Melesse Vergara; Kurt Keville; Dan Kamalic,,eduhpc2015.txt
+2,2015,paper,A problem-based learning approach to GPU computing,Robert Geist; Joshua A. Levine; James Westall,,eduhpc2015.txt
+2,2015,paper,Introducing high performance computing concepts into engineering undergraduate curriculum: a success story,B. Neelima; Jiajia Li,,eduhpc2015.txt
+3,2016,paper,A Project-Based HPC Course for Single-Box Computers,Carlos S. Bederián; Nicolás Wolovick,,eduhpc2016.txt
+3,2016,paper,20 Years of Teaching Parallel Processing to Computer Science Seniors,Jie Liu,,eduhpc2016.txt
+3,2016,paper,Teaching MPI from Mental Models,Victor Eijkhout,,eduhpc2016.txt
+3,2016,paper,Computational Science Education Focused on Future Domain Scientists,Lucas A. Wilson; S. Charlie Dey,,eduhpc2016.txt
+3,2016,paper,Scholar: A Campus HPC Resource to Enable Computational Literacy,Michael E. Baldwin; Xiao Zhu; Preston M. Smith; Stephen Lien Harrell; Robert D. Skeel; Amiya Kumar Maji,,eduhpc2016.txt
+3,2016,paper,"Next Generation HPC Workforce Development: The Computer System, Cluster, and Networking Summer Institute",Carolyn Connor; Amanda Bonnie; Gary Grider; Andree Jacobson,,eduhpc2016.txt
+4,2018,paper,Teaching HPC Systems and Parallel Programming with Small-Scale Clusters,Lluc Alvarez; Eduard Ayguadé; Filippo Mantovani,,eduhpc2018.txt
+4,2018,paper,Jupyter Notebooks and User-Friendly HPC Access,Benjamin H. Glick; Jens Mache,,eduhpc2018.txt
+4,2018,paper,SMPI Courseware: Teaching Distributed-Memory Computing with MPI in Simulation,Henri Casanova; Arnaud Legrand; Martin Quinson; Frédéric Suter,,eduhpc2018.txt
+4,2018,paper,Employing Student Retention Strategies for an Introductory GPU Programming Course,Julian Gutierrez; Fritz Previlon; David R. Kaeli,,eduhpc2018.txt
+4,2018,paper,Filling the gap between education and industry: evidence-based methods for introducing undergraduate students to HPC,Fabio Banchelli; Filippo Mantovani,,eduhpc2018.txt
+4,2018,paper,"Evaluating the Wide Area Classroom after 10, 500 HPC Students",John Urbanic; Thomas Maiden,,eduhpc2018.txt
+4,2018,paper,"A One Year Retrospective on a MOOC in Parallel, Concurrent, and Distributed Programming in Java",Vivek Sarkar; Max Grossman; Zoran Budimlic; Shams Imam,,eduhpc2018.txt
+4,2018,paper,Towards Developing a Repository of Logical Errors Observed in Parallel Code for Teaching Code Correctness,Trung Nguyen Ba; Ritu Arora,,eduhpc2018.txt
+4,2018,paper,Peachy Parallel Assignments (EduHPC 2018),Eduard Ayguadé; Lluc Alvarez; Fabio Banchelli; Martin Burtscher; Arturo González-Escribano; Julian Gutierrez; David A. Joiner; David R. Kaeli; Fritz Previlon; Eduardo Rodriguez-Gutiez; David P. Bunde,,eduhpc2018.txt
+5,2019,paper,Teaching Parallel and Distributed Computing Concepts in Simulation with WRENCH,Ryan Tanaka; Rafael Ferreira da Silva; Henri Casanova,,eduhpc2019.txt
+5,2019,paper,A Gentle Introduction to Heterogeneous Computing for CS1 Students,Apan Qasem,,eduhpc2019.txt
+5,2019,paper,Assessing the Integration of Parallel and Distributed Computing in Early Undergraduate Computer Science Curriculum using Unplugged Activities,Srishti Srivastava; Mary L. Smith; Amrita Ghimire; Shaun Gao,,eduhpc2019.txt
+5,2019,paper,Lightning Talks of EduHPC 2019,William S. Monroe; Michael Witt; Maria Pantoja; Christopher Lupo; Anne C. Elster; Joel C. Adams; Mark C. Wissink; Hang Liu; Chunhua Liao; Raphael B. Yehezkael; Benjamin H. Glick; Ravi Tripathi; Brian Smith; Jens Mache; Trilce Estrada; Debzani Deb; Ujjal Bhowmik; Yuting Chen; Dong San Choi; Zuofu Cheng; Gladys K. Andino; Pete E. Pascuzzi; Mark Daniel Ward,,eduhpc2019.txt
+5,2019,paper,Teaching on Demand: an HPC Experience,Rocío Carratalá-Sáez; Sergio Iserte; Sandra Catalán,,eduhpc2019.txt
+5,2019,paper,Successful Systems in Production Graduate Teaching,Ali Shoker,,eduhpc2019.txt
+5,2019,paper,Teaching Concurrent and Distributed Programming With Concepts Over Mathematical Proofs,David Marchant; Carl-Johannes Johnsen; Brian Vinter; Kenneth Skovhede,,eduhpc2019.txt
+5,2019,paper,Measuring the Impact of HPC Training,Julian Miller; Manuel Arenaz,,eduhpc2019.txt
+5,2019,paper,Toward improving collaborative behaviour during competitive programming assignments,Arturo González-Escribano; Victor Lara-Mongil; Eduardo Rodriguez-Gutiez; Yuri Torres,,eduhpc2019.txt
+5,2019,paper,Peachy Parallel Assignments (EduHPC 2019),Mulya Agung; Allen D. Malony; Hiroyuki Takizawa; David P. Bunde; Muhammad Alfian Amrizal; Steven Bogaerts; Ryusuke Egawa; Daniel A. Ellsworth; Jorge Fernández-Fabeiro; Arturo González-Escribano; Sukhamay Kundu; Alina Lazar,,eduhpc2019.txt
+6,2020,paper,Trying to do it all in a single course: a surprisingly good idea,Tia Newhall,,eduhpc2020.txt
+6,2020,paper,Applying Parallel and Distributed Computing Curriculum to Cyber Security Courses,Radu Velea; Valentin Ilie; Ion Bica,,eduhpc2020.txt
+6,2020,paper,Teaching Software Sustainability for High Performance Computing at ATPESC,Anshu Dubey; Katherine M. Riley; David E. Bernholdt,,eduhpc2020.txt
+6,2020,paper,Integrating Machine Learning with HPC-driven Simulations for Enhanced Student Learning,Vikram Jadhao; J. C. S. Kadupitiya,,eduhpc2020.txt
+6,2020,paper,Towards Generic Parallel Programming in Computer Science Education with Kokkos,Jan Ciesko; David Poliakoff; Daisy S. Hollman; Christian C. Trott; Damien Lebrun-Grandié,,eduhpc2020.txt
+6,2020,paper,Extending FreeCompilerCamp.org as an Online Self-Learning Platform for Compiler Development,Justin Gosselin; Anjia Wang; Peter Pirkelbauer; Chunhua Liao; Yonghong Yan; Damian Dechev,,eduhpc2020.txt
+6,2020,paper,Peachy Parallel Assignments (EduHPC 2020),Henri Casanova; Rafael Ferreira da Silva; Arturo González-Escribano; William Koch; Yuri Torres; David P. Bunde,,eduhpc2020.txt
+6,2020,paper,Lightning Talks of EduHPC 2020,Joel C. Adams; Godmar Back; Piotr Bala; Michael K. Bane; Kirk W. Cameron; Henri Casanova; Margaret Ellis; Rafael Ferreira da Silva; Gautam Jethwani; William Koch; Tabitha Lee; Tongyu Zhu,,eduhpc2020.txt
+9,2023,paper,Teaching Heterogeneous and Parallel Computing with Google Colab and Raspberry Pi Clusters,Zhiguang Xu,,eduhpc2023.txt
+9,2023,paper,Faculty Development Workshops for Integrating PDC in Early Undergraduate Curricula: An Experience Report,David W. Brown; Sheikh K. Ghafoor; Mike Rogers; Ada Haynes,,eduhpc2023.txt
+9,2023,paper,Infrastructure for Writing Fork-Join Tests,Prasun Dewan,,eduhpc2023.txt
+9,2023,paper,Data-Driven Discovery of Anchor Points for PDC Content,Matthew Mcquaigue; Erik Saule; Kalpathi R. Subramanian; Jamie Payton,,eduhpc2023.txt
+9,2023,paper,An NSF REU Site Based on Trust and Reproducibility of Intelligent Computation: Experience Report,Mary W. Hall; Ganesh Gopalakrishnan; Eric Eide; Johanna Cohoon; Jeff M. Phillips; Mu Zhang; Shireen Y. Elhabian; Aditya Bhaskara; Harvey Dam; Artem Yadrov; Tushar Kataria; Amir Mohammad Tavakkoli; Sameeran Joshi; Mokshagna Sai Teja Karanam,,eduhpc2023.txt
+9,2023,paper,AutoLearn: Learning in the Edge to Cloud Continuum,Alicia Esquivel Morel; William Fowler; Kate Keahey; Kyle Zheng; Michael Sherman; Richard Anderson,,eduhpc2023.txt
+9,2023,paper,Performance Engineering for Graduate Students: a View from Amsterdam,Ana Lucia Varbanescu; Stephen Nicholas Swatman; Anuj Pathania,,eduhpc2023.txt
+9,2023,paper,Peachy Parallel Assignments (EduHPC 2023),H. Martin Bücker; Jeremiah Corrado; Daniel Fedorin; Diego García-Álvarez; Arturo González-Escribano; John Li; Maria Pantoja; Erik Pautsch; Marieke Plesske; Marcelo Ponce; Silvio Rizzi; Erik Saule; Johannes Schoder; George K. Thiruvathukal; Ramses van Zon; Wolf Weber; David P. Bunde,,eduhpc2023.txt
+9,2023,paper,EduHPC Lightning Talk Summary,Michael Alexander; Sanjukta Bhowmick; Befikir Bogale; Gilberto Díaz; Anne C. Elster; Danielle A. Ellsworth; Carlos Jaime Barrios Hernández; Evan Jaffe; Jack D. Marquez; Alison Melton; Aashish Pandey; Suzanne Parete-Koon; Nigel Tan; Michela Taufer; Verónica G. Melesse Vergara; Lauren Whitnah; George K. Thiruvathukal,,eduhpc2023.txt
+10,2024,paper,Improving Input-Step Performance,Joel C. Adams,,eduhpc2024.txt
+10,2024,paper,Introduction to Parallel and Distributed Programming using N-Body Simulations,Alexander Van Craen; Marcel Breyer; Dirk Pflüger,,eduhpc2024.txt
+10,2024,paper,Leveraging National Science Data Fabric Services to Train Data Scientists,Michela Taufer; Heberth F. Martinez; Aashish Panta; Paula Olaya; Jack D. Marquez; Amy Gooch; Giorgio Scorzelli; Valerio Pascucci,,eduhpc2024.txt
+10,2024,paper,Hands-On Learning: Teaching Parallel and Distributed Computing through Unplugged Activities in Undergraduate CS Courses,Anurag Dasgupta; Venkat Margapuri; Simon Shamoun; Shubbhi Taneja; Matthew Toups,,eduhpc2024.txt
+11,2025,paper,"Hybrid GPU Programming Education with Python and C++: Preferences, Performance and Common Python Pitfalls",Lena Oden,,eduhpc2025.txt
+11,2025,paper,"An Interactive Agentic HPC Tutor for Lesson Planning, Teaching, and Assessment",Erik Pautsch; Mengjiao Han; Joseph A. Insley; Janet Knowles; Victor A. Mateevitsi; Silvio Rizzi; George K. Thiruvathukal,,eduhpc2025.txt
+11,2025,paper,Teaching Task-Based Parallel Programming with a Runtime Systems-Aware Perspective,Vivek Kumar,,eduhpc2025.txt
+11,2025,paper,GPU Programming for AI Workflow Development on AWS SageMaker: An Instructional Approach,Sriram Srinivasan; Hamdan Alabsi; Rand Obeidat; Nithisha Ponnala; Azene Zenebe,,eduhpc2025.txt
+11,2025,paper,The Cost of Teaching Operational ML,Fraida Fund; Kate Keahey; Cody Hammock; Marc Richardson; Mark Powers; Michael Sherman,,eduhpc2025.txt
+11,2025,paper,"A Model for Teaching Machine Learning, Deep Learning, and Research Computing to Domain Scientists on HPC Resources",William J. Allen; Kelsey M. Beavers; Erik S. Ferlanti; Lorenzo Concia; Joshua Urrutia; Ernesto A. B. F. Lima; John M. Fonner; Felix Zuo; H. E. Duplechin Seymour; Ari B. Kahn; Joe Stubbs; Anagha Jamthe; Stephanie N. Baker; Tabish Khan; James P. Carson,,eduhpc2025.txt
+11,2025,paper,Peachy Parallel Assignments (EduHPC 2025),Clara J. Almeida; Elizabeth Shoop; Diego García-Álvarez; Arturo González-Escribano; David Guerrero-Pantoja; Cameron Maloney; Maria Pantoja; Silvio Rizzi; David P. Bunde,,eduhpc2025.txt
+11,2025,paper,Microcredentials for Open Hardware and HPC Workforce Development: The Openchip Approach with RISC-V Ecosystem,Kateryna Bondar; Xavier Aragonès; Jordi Carrabina; Elly De Pelecijn; Antonio Miguel Espinosa; José Ignacio Gómez; Francesc Guim; Tomàs Margalef; Juan Carlos Moure; Luis Piñuel; Patrick Reynaert; Ivan Rodero,,eduhpc2025.txt
+11,2025,paper,From Soil to Software: Experience from a STEM Workshop on Smart Plant Care and Teachable Machines,Anita Esmaeilian; Kishwar Ahmed,,eduhpc2025.txt
+11,2025,paper,"""Offloading"" Undergraduate Research to the Graphics Processing Unit for Acceleration",Bryant M. Wyatt; Mason Bane,,eduhpc2025.txt

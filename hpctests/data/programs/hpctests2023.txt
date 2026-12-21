@@ -1,0 +1,8 @@
+# HPCTESTS 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Ramble: A flexible, extensible, and composable experimentation framework | Douglas Jacobsen {Douglas Jacobsen Dblpbefxdbbj}; Robert F. Bird {Robert F. Bird Dblpbiixiaii}
+Principles for Automated and Reproducible Benchmarking | Tuomas Koskela {Tuomas Koskela Dblpbhgxhdaa}; Ilektra Christidi {Ilektra Christidi Dblpdgaxcjja}; Mosè Giordano {Mosè Giordano Dblpcdcxdjef}; Emily Dubrovska {Emily Dubrovska Dblpdgaxcifi}; Jamie Quinn {Jamie Quinn Dblpdfxjich}; Christopher M. Maynard {Christopher M. Maynard Dblpbhjxheaa}; Dave Case {Dave Case Dblpdgaxddfd}; Kaan Olgu {Kaan Olgu Dblpddhxahjf}; Tom Deakin {Tom Deakin Dblpbhaxcbhc}
+Experiences Detecting Defective Hardware in Exascale Supercomputers | Nick Hagerty {Nick Hagerty Dblpdbfxjfcj}; Jordan Webb {Jordan Webb Dblpdgaxdbee}; Verónica G. Melesse Vergara {Verónica G. Melesse Vergara Dblpbhfxgiea}; Matthew Ezell {Matthew Ezell Dblpbexbaehc}
+Towards Collaborative Continuous Benchmarking for HPC | Olga Pearce {Olga Pearce Dblpdaxicba}; Alec Scott {Alec Scott Dblpdbdxddbb}; Gregory Becker {Gregory Becker Dblpbjexbdgc}; Riyaz Haque {Riyaz Haque Dblpagxjjch}; Nathan Hanford {Nathan Hanford Dblpbfcxfifg}; Stephanie Brink {Stephanie Brink Dblpcfcxegaf}; Doug Jacobsen {Doug Jacobsen Dblpchaxhjdg}; Heidi Poxon {Heidi Poxon Dblpjjxhgea}; Jens Domke {Jens Domke Dblpbbxbaaid}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}

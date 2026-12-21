@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,programme
+1,2023,paper,An Analysis of Graph Neural Network Memory Access Patterns,Satoshi Iwata; Remzi H. Arpaci-Dusseau; Akihiko Kasagi,,mlg2023.txt
+1,2023,paper,An Efficient Distributed Graph Engine for Deep Learning on Graphs,Gangda Deng; Ömer Faruk Akgül; Hongkuan Zhou; Hanqing Zeng; Yinglong Xia; Jianbo Li; Viktor K. Prasanna,,mlg2023.txt
+1,2023,paper,Addressing Stale Gradients in Scalable Federated Deep Reinforcement Learning,Justin Stanley; Ali Jannesari,,mlg2023.txt
+1,2023,paper,DDStore: Distributed Data Store for Scalable Training of Graph Neural Networks on Large Atomistic Modeling Datasets,Jong Youl Choi; Massimiliano Lupo Pasini; Pei Zhang; Kshitij Mehta; Frank Liu; Jonghyun Bae; Khaled Ibrahim,,mlg2023.txt
+1,2023,paper,HPC-GPT: Integrating Large Language Model for High-Performance Computing,Xianzhong Ding; Le Chen; Murali Emani; Chunhua Liao; Pei-Hung Lin; Tristan Vanderbruggen; Zhen Xie; Alberto Cerpa; Wan Du,,mlg2023.txt
+2,2024,paper,AM-DGCNN: Leveraging Graph Attention Networks and Edge Attributes for Link Classification in Knowledge Graphs,Dhroov Pandey; Tong Shu,,mlg2024.txt
+2,2024,paper,MDLoader: A Hybrid Model-Driven Data Loader for Distributed Graph Neural Network Training,Jonghyun Bae; Jong Youl Choi; Massimiliano Lupo Pasini; Kshitij Mehta; Pei Zhang; Khaled Z. Ibrahim,,mlg2024.txt
+2,2024,paper,Scalable and Consistent Graph Neural Networks for Distributed Mesh-based Data-driven Modeling,Shivam Barwey; Riccardo Balin; Bethany Lusch; Saumil Patel; Ramesh Balakrishnan; Pinaki Pal; Romit Maulik; Venkatram Vishwanath,,mlg2024.txt
+2,2024,paper,IRIS-GNN: Leveraging Graph Neural Networks for Scheduling on Truly Heterogeneous Runtime Systems,Beau Johnston; Thibault de Boissiere; Mohammad Alaul Haque Monil; Narasinga Rao Miniskar; Aaron R. Young; Seyong Lee; Jeffrey S. Vetter,,mlg2024.txt
+2,2024,paper,Acceleration of Graph Neural Networks with Heterogenous Accelerators Architecture,Kaiwen Cao; Archit Gajjar; Liad Gerstman; Kun Wu; Sai Rahul Chalamalasetti; Aditya Dhakal; Giacomo Pedretti; Pavana Prakash; Wen-Mei Hwu; Deming Chen; Dejan S. Milojicic,,mlg2024.txt

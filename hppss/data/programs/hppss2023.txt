@@ -1,0 +1,8 @@
+# HPPSS 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Maximizing Data Utility for HPC Python Workflow Execution | Thanh Son Phung {Thanh Son Phung Dblpdajxighb}; Ben Clifford {Ben Clifford Dblpjcxghbg}; Kyle Chard {Kyle Chard Dblpbaxgggb}; Douglas Thain {Douglas Thain Dblpidxbihb}
+WisdomWombat: A polyglot dataflow CFD code using Python and Dragon | Julius Donnert {Julius Donnert Dblpcefxhdeh}; Lindsey Gordon {Lindsey Gordon Dblpdgaxdfaj}; Christopher Nolting {Christopher Nolting Dblpdgaxcjcc}; Peter Mendygral {Pete Mendygral Dblpcbaxhfai}
+Demonstration of Portable Performance of Scientific Machine Learning on High Performance Computing Systems | Khalid Hossain {Khalid Hossain Dblphdxefbh}; Riccardo Balin {Riccardo Balin Dblpdagxbeee}; Corey Adams {Corey Adams Dblpcebxgcbf}; Thomas D. Uram {Thomas D. Uram Dblpfexhcic}; Kalyan Kumaran {Kalyan Kumaran Dblpeaxhijd}; Venkatram Vishwanath {Venkatram Vishwanath Dblpdaxgdgj}; Tanima Dey {Tanima Dey Dblphbxbaadd}; Subrata Goswami {Subrata Goswami Dblpccixghcgyd}; Janghaeng Lee {Janghaeng Lee Dblpfbxfehh}; Rebecca Ramer {Rebecca Ramer Dblpdgaxcjec}; Koichi Yamada {Koichi Yamada Dblphjxfbjc}
+Dragon Proxy Runtimes and Multi-system Workflows | Nick Radcliffe {Nick Radcliffe Dblpbjbxfihj}; Kent Lee {Kent Lee Dblpbcxcfgb}; Pete Mendygral {Pete Mendygral Dblpcbaxhfai}

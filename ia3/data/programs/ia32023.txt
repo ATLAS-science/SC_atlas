@@ -1,0 +1,11 @@
+# IA3 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Towards A Massive-scale Distributed Neighborhood Graph Construction | Keita Iwabuchi {Keita Iwabuchi Dblpbffxfegf}; Trevor Steil {Trevor Steil Dblpcegxafgb}; Benjamin Priest {Benjamin Priest Dblpbdaxacih}; Roger Pearce {Roger Pearce Dblpjgxgbbg}; Geoffrey Sanders {Geoffrey Sanders Dblpehxjcfd}
+A Parallel Algorithm for Updating a Multi-objective Shortest Path in Large Dynamic Networks | Arindam Khanda {Arindam Khanda Dblpdaexbeha}; S. M. Shovan {S. M. Shovan Dblpdcgxfjec}; Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}
+cuAlign: Scalable Network Alignment on GPU Accelerators | Lizhi Xiang {Lizhi Xiang Dblpdaexgbbg}; Arif M. Khan {Arif M. Khan Dblpbcbxcbdd}; S M Ferdous {S M Ferdous Dblpdjxjfijyb}; Aravind Sukumaran-Rajam {Aravind Sukumaran-Rajam Dblpbdcxgjgf}; Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}
+A New Sparse GEneral Matrix-matrix Multiplication Method for Long Vector Architecture by Hierarchical Row Merging | Hikaru Takayashiki {Hikaru Takayashiki Dblpcfgxgidg}; Hotaka Yagi {Hotaka Yagi Dblpcgdxffjf}; Hiroki Nishimoto {Hiroki Nishimoto Dblpcfgxggii}; Naoki Yoshifuji {Naoki Yoshifuji Dblpbjcxcacj}
+TANGO: A GPU optimized traceback approach for sequence alignment algorithms | LeAnn Lindsey {LeAnn Lindsey Dblpdeixjijd}; Muhammad Haseeb {Muhammad Haseeb Dblpccxbacij}; Hari Sundar {Hari Sundar Dblpabxjjf}; Muaaz Gul Awan {Muaaz Gul Awan Dblpbiaxjhfd}
+Accelerating Deep Neural Network guided MCTS using Adaptive Parallelism | Yuan Meng {Yuan Meng Dblpbddxagfiyb}; Qian Wang {Qian Wang Dblphfxfhcdyeb}; Tianxin Zu {Tianxin Zu Dblpddcxcffg}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+Filtering Wasteful Vertex Visits in Breadth-First Search | Prachatos Mitra {Prachatos Mitra Dblpcjaxiddj}; Alexandros Daglis {Alexandros Daglis Dblpbecxdcad}

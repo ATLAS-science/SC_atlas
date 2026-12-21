@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,programme
+1,2013,paper,High-performance design patterns for modern Fortran,Magne Haveraaen; Karla Morris; Damian W. I. Rouson,,sehpccse2013.txt
+1,2013,paper,Extracting UML class diagrams from object-oriented Fortran: ForUML,Aziz Nanthaamornphong; Karla Morris; Salvatore Filippone,,sehpccse2013.txt
+1,2013,paper,A pilot study: design patterns in parallel program development,Aziz Nanthaamornphong,,sehpccse2013.txt
+1,2013,paper,Interfaces are key,Bryan Marker; Robert A. van de Geijn; Don S. Batory,,sehpccse2013.txt
+1,2013,paper,Document driven certification of computational science and engineering software,Spencer Smith; Nirmitha Koothoor; Nedialko S. Nedialkov,,sehpccse2013.txt
+1,2013,paper,Test-driven coarray parallelization of a legacy Fortran application,Hari Radhakrishnan; Damian W. I. Rouson; Karla Morris; Sameer Shende; Stavros C. Kassinos,,sehpccse2013.txt
+1,2013,paper,"Overcoming extreme-scale reproducibility challenges through a unified, targeted, and multilevel toolset",Dong H. Ahn; Gregory L. Lee; Ganesh Gopalakrishnan; Zvonimir Rakamaric; Martin Schulz; Ignacio Laguna,,sehpccse2013.txt
+2,2014,paper,Abstract interpretation: testing at scale without testing at scale,Nakul Jindal; Junmin Yang; Victor Lotrich; Jason Byrd; Beverly A. Sanders,,sehpccse2014.txt
+2,2014,paper,Climate models: challenges for Fortran development tools,Mariano Méndez; Fernando G. Tinetti; Jeffrey L. Overbey,,sehpccse2014.txt
+2,2014,paper,Experience with using a performance predictor during development: a distributed storage system tale,Lauro Beltrão Costa; João Brunet; Lile Hattori; Matei Ripeanu,,sehpccse2014.txt
+2,2014,paper,Towards test driven development for computational science with pFUnit,Michael Rilee; Thomas L. Clune,,sehpccse2014.txt
+3,2015,paper,Simulation software engineering: experiences and challenges,Stefan Wagner; Dirk Pflüger; Miriam Mehl,,sehpccse2015.txt
+3,2015,paper,Testing and debugging exascale applications by mocking MPI,Thomas L. Clune; Hal Finkel; Michael Rilee,,sehpccse2015.txt
+3,2015,paper,Developing a high-performance quantum chemistry program with a dynamic scripting language,Tomomi Shimazaki; Masatomo Hashimoto; Toshiyuki Maeda,,sehpccse2015.txt
+3,2015,paper,Lighthouse: an automated solver selection tool,Pate Motter; Kanika Sood; Elizabeth R. Jessup; Boyana Norris,,sehpccse2015.txt
+3,2015,paper,Nix based fully automated workflows and ecosystem to guarantee scientific result reproducibility across software environments and systems,Adrien Devresse; Fabien Delalondre; Felix Schürmann,,sehpccse2015.txt
+4,2016,paper,Towards Automatic and Flexible Unit Test Generation for Legacy HPC Code,Christian Hovy; Julian M. Kunkel,,sehpccse2016.txt
+4,2016,paper,A Case Study: Test-Driven Development in a Microscopy Image-Processing Project,Aziz Nanthaamornphong,,sehpccse2016.txt
+4,2016,paper,Computational Efficiency vs. Maintainability and Portability. Experiences with the Sparse Grid Code SG++,Dirk Pflüger; David Pfander,,sehpccse2016.txt
+4,2016,paper,The Scalability-Efficiency/Maintainability-Portability Trade-Off in Simulation Software Engineering: Examples and a Preliminary Systematic Literature Review,Dirk Pflüger; Miriam Mehl; Julian Valentin; Florian Lindner; David Pfander; Stefan Wagner; Daniel Graziotin; Yang Wang,,sehpccse2016.txt
+4,2016,paper,Single-Sided Statistic Multiplexed High Performance Computing,Justin Y. Shi; Yasin Celik,,sehpccse2016.txt
+4,2016,paper,"Advantages, Disadvantages and Misunderstandings About Document Driven Design for Scientific Software",Spencer Smith; Thulasi Jegatheesan; Diane Kelly,,sehpccse2016.txt
+4,2016,paper,Towards an Empirical Study Design for Concurrent Software Testing,Silvana M. Melo; Paulo S. L. Souza; Simone R. S. Souza,,sehpccse2016.txt
+4,2016,paper,Code Complexity versus Performance for GPU-accelerated Scientific Applications,W. K. Umayanganie Munipala; Shirley V. Moore,,sehpccse2016.txt

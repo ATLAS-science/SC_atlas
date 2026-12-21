@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,programme
+1,2024,paper,Can Current SDS Controllers Scale To Modern HPC Infrastructures?,Mariana Miranda; Yusuke Tanimura; Jason Haga; Amit Ruhela; Stephen Lien Harrell; John Cazes; Ricardo Macedo; José Pereira; João Paulo,,cios2024.txt
+1,2024,paper,Benchmarking Ethernet Interconnect for HPC/AI workloads,Lorenzo Pichetti; Daniele De Sensi; Karthee Sivalingam; Stepan Nassyr; Daniele Cesarini; Matteo Turisini; Dirk Pleiter; Aldo Artigiani; Flavio Vella,,cios2024.txt
+1,2024,paper,Performance analysis of a stencil code using modern C++,Victor Eijkhout; Yojan Chitkara; Daksh Chaplot,,cios2024.txt
+1,2024,paper,Protocol Buffer Deserialization DPU Offloading in the RPC Datapath,Raphaël Frantz; Jerónimo Sánchez García; Marcin Copik; Idelfonso Tafur Monroy; Juan José Vegas Olmos; Gil Bloch; Salvatore Di Girolamo,,cios2024.txt
+1,2024,paper,An Efficient Checkpointing System for Large Machine Learning Model Training,Wubiao Xu; Xin Huang; Shiman Meng; Weiping Zhang; Luanzheng Guo; Kento Sato,,cios2024.txt
+1,2024,paper,Predicting Protein Folding on Intel's Data Center GPU Max Series Architecture (PVC),Dhani Ruhela; Madhavan Prasanna; Aaditya Saxena,,cios2024.txt
+1,2024,paper,Modeling and Simulation of Collective Algorithms on HPC Network Topologies using Structural Simulation Toolkit,Sai P. Chenna; Michael Steyer; Nalini Kumar; Maria Garzaran; Philippe Thierry,,cios2024.txt

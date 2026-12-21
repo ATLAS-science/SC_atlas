@@ -1,0 +1,9 @@
+# INDIS 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Experimental Study of TCP Throughput Profiles and Dynamics Over Dedicated Connections | Nageswara S. V. Rao {Nageswara S. V. Rao Dblpbdxdaae}
+Evaluation of SCION for User-driven Path Control: a Usability Study | Antonio Battipaglia {Antonio Battipaglia Dblpdgaxddbh}; Leonardo Boldrini {Leonardo Boldrini Dblpcjgxaiab}; Ralph Koning {Ralph Koning Dblphfxiihf}; Paola Grosso {Paola Grosso Dblpfaxdcbi}
+Throughput Optimization with a NUMA-Aware Runtime System for Efficient Scientific Data Streaming | Hasibul Jamil {Hasibul Jamil Dblpcggxghbj}; Joaquin Chung {Joaquin Chung Dblpbcdxddef}; Tekin Bicer {Tekin Bicer Dblpdaxjaid}; Tevfik Kosar {Tevfik Kosar Dblpcjxdadg}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}
+Elephants Sharing the Highway: Studying TCP Fairness in Large Transfers over High Throughput Links | Imtiaz Mahmud {Imtiaz Mahmud Dblpcbfxhcab}; George Papadimitriou {George Papadimitriou Dblpfexccbfyc}; Cong Wang {Cong Wang Dblpbixchhbybe}; Mariam Kiran {Mariam Kiran Dblpigxfhi}; Anirban Mandal {Anirban Mandal Dblpdbxghfh}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}
+Enhancing perfSONAR Measurement Capabilities using P4 Programmable Data Planes | Ali Mazloum {Ali Mazloum Dblpdeixdafj}; Jose Gomez {Jose Gomez Dblpdexfhhc}; Elie F. Kfoury {Elie F. Kfoury Dblpccdxiahc}; Jorge Crichigno {Jorge Crichigno Dblpfhxeadc}

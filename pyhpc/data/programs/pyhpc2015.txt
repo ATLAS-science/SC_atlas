@@ -1,0 +1,10 @@
+# PyHPC 2015 (workshop no. 5), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015pyhpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Python, performance, and natural language processing | Aleksandr Drozd {Aleksandr Drozd Dblpagxbajfh}; Anna Gladkova {Anna Gladkova Dblpcadxjegc}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}
+Performance and productivity of parallel python programming: a study with a CFD test case | Achim Basermann {Achim Basermann Dblpgaxcaa}; Melven Röhrig-Zöllner {Melven Röhrig-Zöllner Dblpbffxejfh}; Joachim Illmer {Joachim Illmer Dblpbhexebid}
+PeachPy meets Opcodes: direct machine code generation from Python | Marat Dukhan {Marat Dukhan Dblpbcbxcech}
+PyTACC: HPC Python at the texas advanced computing center | R. Todd Evans {R. Todd Evans Dblpbhexebfe}; Antonio Gómez-Iglesias {Antonio Gómez-Iglesias Dblpfcxdjag}; W. Cyrus Proctor {W. Cyrus Proctor Dblpcaixbige}
+Feature frequency profiles for automatic sample identification using PySpark | Gregory J. Zynda {Gregory J. Zynda Dblpbhexebfj}; Niall Gaffney {Niall Gaffney Dblpeaxggji}; Mehmet M. Dalkilic {Mehmet M. Dalkilic Dblpbgxeejj}; Matthew W. Vaughn {Matthew W. Vaughn Dblpbejxadfa}
+dispel4py: a Python framework for data-intensive eScience | Amrey Krause {Amrey Krause Dblpjbxgchi}; Rosa Filgueira {Rosa Filgueira Dblpdhxeghc}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}
+Solving large numerical optimization problems in HPC with Python | Antonio Gómez-Iglesias {Antonio Gómez-Iglesias Dblpfcxdjag}

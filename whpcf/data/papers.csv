@@ -1,0 +1,43 @@
+edition,year,kind,title,people,session,programme
+1,2009,paper,Low cost high performance uncertainty quantification,Constantine Bekas; Alessandro Curioni; Irina Fedulova,,whpcf2009.txt
+1,2009,paper,Requirements for systemic risk management in the financial sector: invited talk,Donna N. Dillenberger; Alan J. King; Francis N. Parr,,whpcf2009.txt
+1,2009,paper,Acceleration of market value-at-risk estimation,Matthew Dixon; Jike Chong; Kurt Keutzer,,whpcf2009.txt
+1,2009,paper,GPU based sparse grid technique for solving multidimensional options pricing PDEs,Abhijeet Gaikwad; Ioane Muni Toke,,whpcf2009.txt
+1,2009,paper,Technology and the great mess of '08: keynote,David Leinweber,,whpcf2009.txt
+1,2009,paper,Cost vs. performance of VaR on accelerator platforms,Mukul Majmudar; Ciprian Docan; Manish Parashar; Christopher Marty,,whpcf2009.txt
+1,2009,paper,Fast and parallel algorithms for pricing American options: keynote,Jorge Nocedal,,whpcf2009.txt
+1,2009,paper,Distributed calculations on fixed-income securities: keynote,Timothy J. Williams,,whpcf2009.txt
+1,2009,paper,"Implementing a high-volume, low-latency market data processing system on commodity hardware using IBM middleware",Xiaolan Joy Zhang; Henrique Andrade; Bugra Gedik; Richard King; John F. Morar; Senthil Nathan; Yoonho Park; Raju Pavuluri; Edward Pring; Randall Schnier; Philippe Selo; Michael Spicer; Volkmar Uhlig; Chitra Venkatramani,,whpcf2009.txt
+2,2011,paper,Domain specific languages and the acceleration of computational finance,Elaine Kant,,whpcf2011.txt
+2,2011,paper,Exascale computing challenges and their application to a production datacenter,Charles H. Finan,,whpcf2011.txt
+2,2011,paper,Algorithmic complexity in the heston model: an implementation view,Henning Marxen; Anton Kostiuk; Ralf Korn; Christian de Schryver; Stephan Wurm; Ivan Shcherbakov; Norbert Wehn,,whpcf2011.txt
+2,2011,paper,Finding the right level of abstraction for minimizing operational expenditure,Oskar Mencer; Erik Vynckier; James Spooner; Stephen Girdlestone; Oliver Charlesworth,,whpcf2011.txt
+2,2011,paper,Autotuning for high performance computing,David A. Padua,,whpcf2011.txt
+2,2011,paper,FinRC: challenges and opportunities for high-performance reconfigurable computing (HPRC) in computational finance,Herman Lam; Gregg Cooke,,whpcf2011.txt
+2,2011,paper,Federal market information technology in the post flash crash era: roles for supercomputing,E. Wes Bethel; David Leinweber; Oliver Rübel; Kesheng Wu,,whpcf2011.txt
+2,2011,paper,DSL programmable engine for high frequency trading acceleration,Heiner Litz; Christian Leber; Benjamin Geib,,whpcf2011.txt
+2,2011,paper,Practical experiences on the gridification of financial applications,Eduardo Javier Huerta Yero; Fabiano de Oliveira Lucchese,,whpcf2011.txt
+3,2013,paper,Many-core architectures boost the pricing of basket options on adaptive sparse grids,Alexander Heinecke; Jacob Jepsen; Hans-Joachim Bungartz,,whpcf2013.txt
+3,2013,paper,Heterogeneous COS pricing of rainbow options,Aurelien Cassagnes; Yu Chen; Hirotada Ohashi,,whpcf2013.txt
+3,2013,paper,Accounting for secondary uncertainty: efficient computation of portfolio risk measures on multi and many core architectures,Blesson Varghese; Andrew Rau-Chaplin,,whpcf2013.txt
+3,2013,paper,System architecture for on-line optimization of automated trading strategies,Fábio Daros Freitas; Christian Daros Freitas; Alberto Ferreira de Souza,,whpcf2013.txt
+3,2013,paper,Pricing American options with least squares Monte Carlo on GPUs,Massimiliano Fatica; Everett H. Phillips,,whpcf2013.txt
+3,2013,paper,Calibration of stochastic volatility models on a multi-core CPU cluster,Matthew Dixon; Mohammad Zubair,,whpcf2013.txt
+3,2013,paper,Intel® version of STAC-A2 benchmark: toward better performance with less effort,Andrey Nikolaev; Ilya Burylov; Sania Salahuddin,,whpcf2013.txt
+3,2013,paper,Optimizing IBM algorithmics' mark-to-future aggregation engine for real-time counterparty credit risk scoring,Amy Wang; Jan Treibig; Bob Blainey; Peng Wu; Yaoqing Gao; Barnaby Dalton; Danny Gupta; Fahham Khan; Neil Bartlett; Lior Velichover; James Sedgwick; Louis Ly,,whpcf2013.txt
+4,2014,paper,GPU implementation of finite difference solvers,Mike B. Giles; Endre László; István Z. Reguly; Jeremy Appleyard; Julien Demouth,,whpcf2014.txt
+4,2014,paper,A systematic methodology for analyzing closed-form Heston pricer regarding their accuracy and runtime,Christian Brugger; Gongda Liu; Christian de Schryver; Norbert Wehn,,whpcf2014.txt
+4,2014,paper,Speeding up large-scale financial recomputation with memoization,Alexander Moreno; Tucker Balch,,whpcf2014.txt
+4,2014,paper,A portable and fast stochastic volatility model calibration using multi and many-core processors,Matthew Dixon; Jörg Lotze; Mohammad Zubair,,whpcf2014.txt
+4,2014,paper,On the viability of microservers for financial analytics,Charles J. Gillan; Dimitrios S. Nikolopoulos; Giorgis Georgakoudis; Richard Faloon; George Tzenakis; Ivor T. A. Spence,,whpcf2014.txt
+4,2014,paper,Exploring irregular time series through non-uniform fast Fourier transform,Jung Heon Song; Marcos López de Prado; Horst D. Simon; Kesheng Wu,,whpcf2014.txt
+4,2014,paper,Many-core programming with Asian option pricing,Shuo Li; James Lin,,whpcf2014.txt
+4,2014,paper,STAC-A2 on intel architecture: from scalar code to heterogeneous application,Evgeny Fiksman; Sania Salahuddin,,whpcf2014.txt
+5,2015,paper,STAC-A2™ benchmark on POWER8,Bishop Brock; Frank Liu; Karthick Rajamani,,whpcf2015.txt
+5,2015,paper,Parallelism-centric optimization and performance study of a finance aggregation engine on modern NUMA systems,Guojing Cong; Sophia Wen; James Sedgwick; Louis Ly,,whpcf2015.txt
+5,2015,paper,Optimization strategies for portable code for Monte Carlo-based value-at-risk systems,Javier Alejandro Varela; Claus Kestel; Christian de Schryver; Norbert Wehn; Sascha Desmettre; Ralf Korn,,whpcf2015.txt
+5,2015,paper,"Potential future exposure, modelling and accelerating on GPU and FPGA",Grzegorz Kozikowski; Grigorios Papamanousakis; Jinzhe Yang,,whpcf2015.txt
+5,2015,paper,Fulfilling solvency II regulations using high performance computing,Mark Tucker; J. Mark Bull,,whpcf2015.txt
+5,2015,paper,Implementing deep neural networks for financial market prediction on the Intel Xeon Phi,Matthew Dixon; Diego Klabjan; Jin Hoon Bang,,whpcf2015.txt
+5,2015,paper,Solving the optimal trading trajectory problem using a quantum annealer,Gili Rosenberg; Poya Haghnegahdar; Phil Goddard; Peter Carr; Kesheng Wu; Marcos López de Prado,,whpcf2015.txt
+5,2015,paper,GPU option pricing,Simon Suo; Ruiming Zhu; Ryan Attridge; Justin W. L. Wan,,whpcf2015.txt

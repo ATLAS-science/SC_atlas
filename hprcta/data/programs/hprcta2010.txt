@@ -1,0 +1,9 @@
+# HPRCTA 2010 (workshop no. 4), held with SC 2010
+# source: https://dblp.org/ (conf/sc/2010hprcta; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Optimization and performance study of large-scale biological networks for reconfigurable computing | Mohammad Ashraf Bhuiyan {Mohammad Ashraf Bhuiyan Dblpbhjxgiea}; Ananth Nallamuthu {Ananth Nallamuthu Dblpbbxibba}; Melissa C. Smith {Melissa C. Smith Dblpijxdjja}; Vivek K. Pallipuram {Vivek K. Pallipuram Dblpgcxjaic}
+Towards production FPGA-accelerated molecular dynamics: Progress and challenges | Matt Chiu {Matt Chiu Dblpabxhfif}; Martin C. Herbordt {Martin C. Herbordt Dblpihxdce}
+A parallel hardware architecture for information-theoretic adaptive filtering | Stefan Craciun {Stefan Craciun Dblpbdcxicce}; Alan D. George {Alan D. George Dblpgxalandgeorge}; Herman Lam {Herman Lam Dblplxhermanlam}; José C. Príncipe {José C. Príncipe Dblppxjosecprincipe}
+An application of high-performance reconfigurable computing in radio astronomy signal processing | John Ford {John Ford Dblpffxgbdg}; Jason Ray {Jason Ray Dblpcebxceac}
+Investigating resilient high performance reconfigurable computing with minimally-invasive system monitoring | Bin Huang {Bin Huang Dblpdjxfcha}; Andrew G. Schmidt {Andrew G. Schmidt Dblphfxghjf}; Ashwin A. Mendon {Ashwin A. Mendon Dblpiaxhjeg}; Ron Sass {Ron Sass Dblpsxronsass}
+Comparative analysis of HPC and accelerator devices: Computation, memory, I/O, and power | Justin Richardson {Justin Richardson Dblpjbxiibe}; Steven Fingulin {Steven Fingulin Dblpddgxeijf}; Diwakar Raghunathan {Diwakar Raghunathan Dblpddgxfaib}; Chris Massie {Chris Massie Dblpifxiibf}; Alan D. George {Alan D. George Dblpgxalandgeorge}; Herman Lam {Herman Lam Dblplxhermanlam}
