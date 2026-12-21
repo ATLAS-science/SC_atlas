@@ -1,0 +1,9 @@
+# HPRCTA 2009 (workshop no. 3), held with SC 2009
+# source: https://dblp.org/ (conf/sc/2009hprcta; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+FPGA-based acceleration of CHARMM-potential minimization | Bharat Sukhwani {Bharat Sukhwani Dblpfdxeffi}; Martin C. Herbordt {Martin C. Herbordt Dblpihxdce}
+An integrated reduction technique for a double precision accumulator | Krishna K. Nagar {Krishna K. Nagar Dblpadxhfff}; Yan Zhang {Yan Zhang Dblpaexddei}; Jason D. Bakos {Jason D. Bakos Dblpfhxfbjd}
+SCF: a device- and language-independent task coordination framework for reconfigurable, heterogeneous systems | Vikas Aggarwal {Vikas Aggarwal Dblpbdxehb}; Rafael García {Rafael García Dblpiexcgd}; Greg Stitt {Greg Stitt Dblpbfxbggh}; Alan D. George {Alan D. George Dblpgxalandgeorge}; Herman Lam {Herman Lam Dblplxhermanlam}
+A framework for core-level modeling and design of reconfigurable computing algorithms | Gongyu Wang {Gongyu Wang Dblpagxhffe}; Greg Stitt {Greg Stitt Dblpbfxbggh}; Herman Lam {Herman Lam Dblplxhermanlam}; Alan D. George {Alan D. George Dblpgxalandgeorge}
+Sorting on architecturally diverse computer systems | Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}; Narayan Ganesan {Narayan Ganesan Dblpajxhffd}
+Bridging parallel and reconfigurable computing with multilevel PGAS and SHMEM+ | Vikas Aggarwal {Vikas Aggarwal Dblpbdxehb}; Alan D. George {Alan D. George Dblpgxalandgeorge}; Kishore Yalamanchili {Kishore Yalamanchili Dblpadxhiaa}; Changil Yoon {Changil Yoon Dblpdjxhffe}; Herman Lam {Herman Lam Dblplxhermanlam}; Greg Stitt {Greg Stitt Dblpbfxbggh}

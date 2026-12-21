@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,programme
+1,2014,paper,Parallel post-processing with MPI-Bash,Scott Pakin,,hust2014.txt
+1,2014,paper,Comprehensive resource use monitoring for HPC systems with TACC stats,R. Todd Evans; William L. Barth; James C. Browne; Robert L. DeLeon; Thomas R. Furlani; Steven M. Gallo; Matthew D. Jones; Abani K. Patra,,hust2014.txt
+1,2014,paper,Self-service queue and user management in shared clusters,Kevin D. Colby; Daniel T. Dietz; Preston M. Smith; Donna D. Cumberland,,hust2014.txt
+1,2014,paper,User environment tracking and problem detection with XALT,Kapil Agrawal; Mark R. Fahey; Robert T. McLay; Doug James,,hust2014.txt
+1,2014,paper,Modern scientific software management using EasyBuild and Lmod,Markus Geimer; Kenneth Hoste; Robert T. McLay,,hust2014.txt
+2,2015,paper,Automatically encapsulating HPC best practices into data transfers,Paul Z. Kolano,,hust2015.txt
+2,2015,paper,Tales from the trenches: can user support tools make a difference?,Doug James; Robert T. McLay; Si Liu; R. Todd Evans; William L. Barth; Antia Lamas-Linares; Reuben D. Budiardja; Mark R. Fahey,,hust2015.txt
+2,2015,paper,Remora: a resource monitoring tool for everyone,Carlos Rosales; Antonio Gómez-Iglesias; Andrew Predoehl,,hust2015.txt
+2,2015,paper,Community use of XALT in its first year in production,Reuben D. Budiardja; Mark R. Fahey; Robert T. McLay; Prasad Maddumage Don; Bilel Hadri; Doug James,,hust2015.txt
+2,2015,paper,Total recall: holistic metrics for broad systems performance and user experience visibility in a data-intensive computing environment,Erich Birngruber; Petar Forai; Aaron Zauner,,hust2015.txt
+3,2016,paper,getexample: Reducing Barriers to Entry on Shared HPC Resources,Dirk Colbry,,hust2016.txt
+3,2016,paper,Helping HPC Users Specify Job Memory Requirements via Machine Learning,Eduardo R. Rodrigues; Renato Luiz de Freitas Cunha; Marco A. S. Netto; Michael Spriggs,,hust2016.txt
+3,2016,paper,Managing Combinatorial Software Installations with Spack,Gregory Becker; Peter Scheibel; Matthew P. LeGendre; Todd Gamblin,,hust2016.txt
+3,2016,paper,Sanity Tool: Lightweight Diagnostics for Individual User Accounts on Supercomputer Systems,Si Liu; Robert T. McLay; Doug James,,hust2016.txt
+3,2016,paper,Scientific Software Management in Real Life: Deployment of EasyBuild on a Large Scale System,Damián Alvarez; Alan O'Cais; Markus Geimer; Kenneth Hoste,,hust2016.txt
+5,2019,paper,Buildtest: A Software Testing Framework with Module Operations for HPC Systems,Shahzeb Siddiqui,,hust2019.txt
+5,2019,paper,Using Malleable Task Scheduling to Accelerate Package Manager Installations,Samuel Knight; Jeremiah J. Wilke; Todd Gamblin,,hust2019.txt
+5,2019,paper,Enabling Continuous Testing of HPC Systems Using ReFrame,Vasileios Karakasis; Theofilos Manitaras; Victor Holanda Rusu; Rafael Sarmiento-Pérez; Christopher Bignamini; Matthias Kraushaar; Andreas Jocksch; Samuel Omlin; Guilherme Peretti-Pezzi; João P. S. C. Augusto; Brian Friesen; Yun (Helen) He; Lisa Gerhardt; Brandon Cook; Zhi-Qiang You; Samuel Khuvis; Karen Tomko,,hust2019.txt
+5,2019,paper,Tools for Monitoring CPU Usage and Affinity in Multicore Supercomputers,Lei Huang; Kent F. Milfeld; Si Liu,,hust2019.txt
+6,2020,paper,HPC Software Tracking Strategies for a Diverse Workload,Heechang Na; Zhi-Qiang You; Troy Baer; Shameema Oottikkal; Trey Dockendorf; Scott Brozell,,hust2020.txt
+6,2020,paper,Automation of NERSC Application Usage Report,Benjamin Driscoll; Zhengji Zhao,,hust2020.txt
+6,2020,paper,Integrating Science Gateways with Secure Cloud Computing Resources: An Examination of Two Deployment Patterns and Their Requirements,Marlon E. Pierce; Suresh Marru,,hust2020.txt
+6,2020,paper,Demystifying Python Package Installation with conda-env-mod,Amiya K. Maji; Lev Gorenstein; Geoffrey Lentner,,hust2020.txt
+9,2023,paper,"CaRV - Accelerating Program Optimization through Capture, Replay, Validate",Parinaz Barakhshan; Rudolf Eigenmann,,hust2023.txt
+9,2023,paper,"REMORA Resource Monitor: Usability, Performance and User Interface Improvements",Chun-Yaung Lu; Kent F. Milfeld,,hust2023.txt
+9,2023,paper,BaRRT: Buildtime and Runtime Reproducibility Tool for Software Development and Testing,Samuel Khuvis,,hust2023.txt
+9,2023,paper,PEAK: a Light-Weight Profiler for HPC Systems,Yinzhi Wang; Junjie Li,,hust2023.txt
+9,2023,paper,PTI-GPU: Kernel Profiling and Assessment on Intel GPUs,Mariam Umar; Maxwell Jong,,hust2023.txt
+9,2023,paper,ZeroSum: User Space Monitoring of Resource Utilization and Contention on Heterogeneous HPC Systems,Kevin A. Huck; Allen D. Malony,,hust2023.txt
+9,2023,paper,msr-genie: Navigating Model Specific Registers Across Processor Generations,Kyle Fan; Barry Rountree; Tapasya Patki; Aniruddha Marathe; Stephanie Brink; Duncan McFarlane; Eric Green; Kathleen Shoga,,hust2023.txt
+9,2023,paper,Centralized provisioning of large language models for a research community,Dhruvil Shah; Gil Speyer; Jason Yalim,,hust2023.txt
+9,2023,paper,A Fast and Responsive Web-based Framework for Visualizing HPC Application Usage,Ved Arora; Nayeli Gurrola; Amiya Maji; Guangzhen Jin,,hust2023.txt
+9,2023,paper,NPAT - A Power Analysis Tool at NERSC,Andy Zhang; Sridutt Bhalachandra; Siqi Deng; Zhengji Zhao,,hust2023.txt
+9,2023,paper,Introducing Open OnDemand to Supercomputer Fugaku,Masahiro Nakao; Hidetomo Kaneyama; Masaru Nagaku; Ikki Fujiwara; Atsuko Takefusa; Shin'ichi Miura; Keiji Yamamoto,,hust2023.txt
+10,2024,paper,Establishing a High-Performance and Productive Ecosystem for Distributed Execution of Python Functions Using Globus Compute,Rachana Ananthakrishnan; Yadu N. Babuji; Josh Bryan; Kyle Chard; Ryan Chard; Ben Clifford; Ian T. Foster; Lev Gorenstein; Kevin Hunter Kesling; Chris Janidlo; Daniel S. Katz; Reid Mello; J. Gregory Pauloski; Lei Wang,,hust2024.txt
+10,2024,paper,Experiences in Managing High-performance Computing Management and Support Tools while Upgrading a Campus Cluster,Yuwu Chen; Trevor Cooper; Christopher Irving; Mahidhar Tatineni; Nicole Wolter; Dmitry Mishin; Subhashini Sivagnanam,,hust2024.txt
+10,2024,paper,CANARI: A Monitoring Framework for Cluster Analysis and Node Assessment for Resource Integrity,Ryan T. DeRue; Jacob Verburgt,,hust2024.txt
+10,2024,paper,A Hierarchical Deep Learning Approach for Predicting Job Queue Times in HPC Systems,Austin Lovell; Philip Wisniewski; Sarah Rodenbeck; Ashish,,hust2024.txt
+10,2024,paper,HPCAdvisor: A Tool for Assisting Users in Selecting HPC Resources in the Cloud,Marco A. S. Netto,,hust2024.txt
+11,2025,paper,"A Modular, Responsive, and Accessible HPC Dashboard Built upon Open OnDemand",Richie Tan; Guangzhen Jin,,hust2025.txt
+11,2025,paper,Open Composer: A Web-Based Application for Generating and Managing Batch Jobs on HPC Clusters,Masahiro Nakao; Keiji Yamamoto,,hust2025.txt
+11,2025,paper,Is it an HPC Workflow Assistant? Is it a Framework? It's Drona Workflow Engine,Andrii Kryvenko; Duy Pham; Marinus Pennings; Honggao Liu,,hust2025.txt
+11,2025,paper,Generating Frequently Asked Questions from Technical Support Tickets using Large Language Models,Christina Joslin; David Burns; Fnu Ashish; Elham Sarbijan,,hust2025.txt
+11,2025,paper,AskHPC: A ChatBot for High Performance Computing User Support,Akhilesh Bondapalli; Huihuo Zheng; Oluwaseun T. Ajayi; Murat Keçeli; Haritha Siddabathuni Som; J. Taylor Childers; Lisa Childers; Yasaman Ghadar; Michael E. Papka; Venkatram Vishwanath; Rong Ge,,hust2025.txt
+11,2025,paper,ModuLair: Streamlining Python Virtual Environment Management for HPC,Surada Suwansathit; Ananya Adiki; Gabriel Floreslovo; Marinus Pennings; Honggao Liu,,hust2025.txt
+11,2025,paper,Dori: User Centered HPC for Data Intensive Computing,Georg Rath,,hust2025.txt

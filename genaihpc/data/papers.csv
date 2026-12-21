@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,programme
+1,2025,paper,Evaluation of Test-Time Compute Constraints on Safety and Skill Large Reasoning Models,Adarsha Balaji; Le Chen; Rajeev Thakur; Franck Cappello; Sandeep Madireddy,,genaihpc2025.txt
+1,2025,paper,Batch Tiling on Attention: Efficient Mixture of Experts Training on Wafer-Scale Processors,Daria Soboleva; Étienne Goffinet; Hui Zeng; Sangamesh Ragate; Elif Albuz; Natalia Vassilieva,,genaihpc2025.txt
+1,2025,paper,Automated MCQA Benchmarking at Scale: Evaluating Reasoning Traces as Retrieval Sources for Domain Adaptation of Small Language Models,Ozan Gökdemir; Neil Getty; Robert Underwood; Sandeep Madireddy; Franck Cappello; Arvind Ramanathan; Ian T. Foster; Rick L. Stevens,,genaihpc2025.txt
+1,2025,paper,Agentic AI vs ML-based Autotuning: A Comparative Study for Loop Reordering Optimization,Miguel Romero Rosas; Rudolf Eigenmann; Khaled Ibrahim,,genaihpc2025.txt
+1,2025,paper,GridMind: LLMs-Powered Agents for Power System Analysis and Operations,Hongwei Jin; Kibaek Kim; Jonghwan Kwon,,genaihpc2025.txt
+1,2025,paper,Frameworks for Large Language Model Serving in HPC Environments,Rohan Marwaha; Qinren Zhou; Kastan Day; Asmita Dabholkar; Volodymyr V. Kindratenko,,genaihpc2025.txt
+1,2025,paper,Exploring Distributed Vector Databases Performance on HPC Platforms: A Study with Qdrant,Seth Ockerman; Amal Gueroudji; Song Young Oh; Robert Underwood; Nicholas Chia; Kyle Chard; Robert B. Ross; Shivaram Venkataraman,,genaihpc2025.txt
+1,2025,paper,EQSIM Agent: A Conversational AI for Interactive Exploration of Large-scale Earthquake Simulation Data,Houjun Tang; David McCallen,,genaihpc2025.txt
+1,2025,paper,Beyond End-to-End: Understanding the Limits of LLMs in Scientific Problem Solving,Youyuan Liu; Sheng Di; Neil Getty; Tanwi Mallick; Robert Underwood; Sian Jin,,genaihpc2025.txt
+1,2025,paper,BioR5: A Three-Layer Architecture for Biological Reasoning in Scientific AI,Peng Ding; Thomas S. Brettin; Rick L. Stevens,,genaihpc2025.txt
+1,2025,paper,ChatEED: An agentic retrieval assistant for accelerator operators,Aaron Zachary Reed; Claudio Bisegni; Sandesh Shrestha; Michelle Huang; Daniel Ratner,,genaihpc2025.txt
+1,2025,paper,LABMATE: Language Model Based Multi-Agent System to Accelerate Catalysis Experiments,Anurag Acharya; Anshu Kiran Sharma; Derek Parker; Timothy Vega; Rizwan A. Ashraf; Natalie M. Isenberg; Jan Strube; Robert Rallo,,genaihpc2025.txt

@@ -1,0 +1,8 @@
+# EduHPC 2024, held with SC 2024
+# source: https://dblp.org/ (conf/sc/2024w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2024; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Improving Input-Step Performance | Joel C. Adams {Joel C. Adams Dblpbhxfcba}
+Introduction to Parallel and Distributed Programming using N-Body Simulations | Alexander Van Craen {Alexander Van Craen Dblpdbexghjb}; Marcel Breyer {Marcel Breyer Dblpcjbxjhei}; Dirk Pflüger {Dirk Pflüger Dblpjgxfacj}
+Leveraging National Science Data Fabric Services to Train Data Scientists | Michela Taufer {Michela Taufer Dblpfcxeade}; Heberth F. Martinez {Heberth F. Martinez Dblpdcixhhbc}; Aashish Panta {Aashish Panta Dblpdhdxgbjd}; Paula Olaya {Paula Olaya Dblpcbdxbfbi}; Jack D. Marquez {Jack D. Marquez Dblpcedxajhf}; Amy Gooch {Amy Gooch Dblpgxamyagooch}; Giorgio Scorzelli {Giorgio Scorzelli Dblpfcxcijh}; Valerio Pascucci {Valerio Pascucci Dblpacxcfhe}
+Hands-On Learning: Teaching Parallel and Distributed Computing through Unplugged Activities in Undergraduate CS Courses | Anurag Dasgupta {Anurag Dasgupta Dblphdxejfg}; Venkat Margapuri {Venkat Margapuri Dblpcghxcebb}; Simon Shamoun {Simon Shamoun Dblpebxicbf}; Shubbhi Taneja {Shubbhi Taneja Dblpbiexjbgi}; Matthew Toups {Matthew Toups Dblpjfxdjgj}

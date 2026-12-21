@@ -1,0 +1,11 @@
+# ISAV 2019, held with SC 2019
+# source: https://dblp.org/ (conf/sc/2019isav; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+In-situ visualization for the large scale computing initiative milestone | Jeffrey A. Mauldin {Jeffrey A. Mauldin Dblpbhaxibjg}; Thomas J. Otahal {Thomas J. Otahal Dblpcfdxbcdb}; Anthony M. Agelastos {Anthony M. Agelastos Dblpcfdxbcbb}; Stefan P. Domino {Stefan P. Domino Dblpcbgxifgf}
+A new approach for in situ analysis in fully coupled earth system models | Ufuk Utku Turuncoglu {Ufuk Utku Turuncoglu Dblpgixbadhg}; Baris Önol {Baris Önol Dblpcfdxbcgi}; Mehmet Ilicak {Mehmet Ilicak Dblphhxefhd}
+In situ adaptive timestep control and visualization based on the spatio-temporal variations of the simulation results | Yoshiaki Yamaoka {Yoshiaki Yamaoka Dblpcfdxbcfc}; Kengo Hayashi {Kengo Hayashi Dblpbhjxhfjc}; Naohisa Sakamoto {Naohisa Sakamoto Dblpigxfbgd}; Jorji Nonaka {Jorji Nonaka Dblpbjxfba}
+The impact of work distribution on in situ visualization: a case study | Tobias Rau {Tobias Rau Dblpcbfxdfbh}; Patrick Gralka {Patrick Gralka Dblpbedxgeje}; Oliver Fernandes {Oliver Fernandes Dblpbfhxhdce}; Guido Reina {Guido Reina Dblpiaxcfch}; Steffen Frey {Steffen Frey Dblpgcxhfch}; Thomas Ertl {Thomas Ertl Dblpexthomasertl}
+The challenges of elastic in situ analysis and visualization | Matthieu Dorier {Matthieu Dorier Dblpeexjaic}; Orcun Yildiz {Orcun Yildiz Dblpbfcxacaf}; Tom Peterka {Tom Peterka Dblpcgxcacj}; Robert B. Ross {Robert B. Ross Dblprxrbross}
+In situ particle advection via parallelizing over particles | Roba Binyahib {Roba Binyahib Dblpccdxijbj}; David Pugmire {David Pugmire Dblpabxdhd}; Hank Childs {Hank Childs Dblpbjxbbcj}
+Spack meets singularity: creating movable in-situ analysis stacks with ease | Sergei Shudler {Sergei Shudler Dblpeexidfh}; Nicola J. Ferrier {Nicola J. Ferrier Dblpbfxgaie}; Joseph A. Insley {Joseph A. Insley Dblpbaxjjh}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}; Silvio Rizzi {Silvio Rizzi Dblpbeixgfbf}
+HDF5 as a vehicle for in transit data movement | Junmin Gu {Junmin Gu Dblphaxbaec}; Burlen Loring {Burlen Loring Dblpbfcxacad}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; E. Wes Bethel {E. Wes Bethel Dblpbxewesbethel}

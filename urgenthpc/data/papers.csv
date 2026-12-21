@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,programme
+1,2019,paper,Quantifying Uncertainty in Source Term Estimation with Tensorflow Probability,Alessandro Fanfarillo,,urgenthpc2019.txt
+1,2019,paper,Statistical Parameter Selection for Clustering Persistence Diagrams,Max Kontak; Jules Vidal; Julien Tierny,,urgenthpc2019.txt
+1,2019,paper,On-Demand Urgent High Performance Computing Utilizing the Google Cloud Platform,Brandon Posey; Adam Deer; Wyatt Gorman; Vanessa July; Neeraj K. Kanhere; Dan Speck; Boyd Wilson; Amy W. Apon,,urgenthpc2019.txt
+1,2019,paper,The Technologies Required for Fusing HPC and Real-Time Data to Support Urgent Computing,Gordon P. S. Gibb; Rupert Nash; Nick Brown; Bianca Prodan,,urgenthpc2019.txt
+1,2019,paper,"An Interactive Data-Driven HPC System for Forecasting Weather, Wildland Fire, and Smoke",Jan Mandel; Martin Vejmelka; Adam K. Kochanski; Angel Farguell; James Haley; Derek V. Mallia; Kyle Hilburn,,urgenthpc2019.txt
+1,2019,paper,Urgent Tsunami Computing,Finn Løvholt; Stefano Lorito; Jorge Macías Sánchez; Manuela Volpe; Jacopo Selva; Steven J. Gibbons,,urgenthpc2019.txt
+2,2020,paper,Rapid Processing of Astronomical Data for the Dark Energy Spectroscopic Instrument,Anthony Kremin; Stephen Bailey; Julien Guy; Theodore Kisner; Kai Zhang,,urgenthpc2020.txt
+2,2020,paper,A Bespoke Workflow Management System for Data-Driven Urgent HPC,Gordon P. S. Gibb; Nick Brown; Rupert Nash; Miguel Mendes; Santiago Monedero; Humberto Díaz Fidalgo; Joaquín Ramírez Cisneros; Adrián Cardil; Max Kontak,,urgenthpc2020.txt
+2,2020,paper,Fast Tsunami Simulations for a Real-Time Emergency Response Flow,Thierry Goubier; Natalja Rakowsky; Sven Harig,,urgenthpc2020.txt
+2,2020,paper,Benchmarking micro-core architectures for detecting disasters at the edge,Maurice Jamieson; Nick Brown,,urgenthpc2020.txt
+2,2020,paper,Towards an HPC Service Oriented Hybrid Cloud Architecture Designed for Interactive Workflows,Samuel Kortas; Mohsin Ahmed Shaikh,,urgenthpc2020.txt
+2,2020,paper,"Towards Interactive, Reproducible Analytics at Scale on HPC Systems",Shreyas Cholia; Lindsey J. Heagy; Matthew L. Henderson; Drew Paine; Jon Hays; Ludovico Bianchi; Devarshi Ghoshal; Fernando Pérez; Lavanya Ramakrishnan,,urgenthpc2020.txt
+2,2020,paper,Near real-time analysis of big fusion data on HPC systems,Ralph Kube; Randy Michael Churchill; Jong Choi; Ruonan Wang; Minjun Choi; Scott Klasky; Choong-Seock Chang,,urgenthpc2020.txt
+3,2021,paper,Lessons Learned from Responsive Molecular Dynamics Studies of the COVID-19 Virus,David J. Hardy; John E. Stone; Barry Isralewitz; Emad Tajkhorshid,,urgenthpc2021.txt
+3,2021,paper,Evaluating policy-driven adaptation on the Edge-to-Cloud Continuum,Daniel Balouek-Thomert; Ivan Rodero; Manish Parashar,,urgenthpc2021.txt
+3,2021,paper,Supporting Multi-messenger Astrophysics with Fast Gamma-ray Burst Localization,Jacob Wheelock; William Kanu; Marion Sudvarg; Zhili Xiao; Jeremy D. Buhler; Roger D. Chamberlain; James H. Buckley,,urgenthpc2021.txt
+3,2021,paper,Real-Time COVID-19 Infection Risk Assessment and Mitigation based on Public-Domain Data,Albert M. K. Cheng,,urgenthpc2021.txt
+3,2021,paper,Utilising urgent computing to tackle the spread of mosquito-borne diseases,Nick Brown; Rupert Nash; Piero Poletti; Giorgio Guzzetta; Mattia Manica; Agnese Zardini; Markus Flatken; Jules Vidal; Charles Gueunet; Evgenij Belikov; Julien Tierny; Artur Podobas; Wei Der Chien; Stefano Markidis; Andreas Gerndt,,urgenthpc2021.txt
+3,2021,paper,Experiences with Cross-Facility Real-Time Light Source Data Analysis Workflows,Anna Giannakou; Johannes P. Blaschke; Deborah Bard; Lavanya Ramakrishnan,,urgenthpc2021.txt

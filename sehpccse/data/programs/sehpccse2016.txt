@@ -1,0 +1,11 @@
+# SE-HPCCSE 2016 (workshop no. 4), held with SC 2016
+# source: https://dblp.org/ (conf/sc/2016sehpccse; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Towards Automatic and Flexible Unit Test Generation for Legacy HPC Code | Christian Hovy {Christian Hovy Dblpbjexhbbg}; Julian M. Kunkel {Julian M. Kunkel Dblpgbxbeai}
+A Case Study: Test-Driven Development in a Microscopy Image-Processing Project | Aziz Nanthaamornphong {Aziz Nanthaamornphong Dblpbehxcabg}
+Computational Efficiency vs. Maintainability and Portability. Experiences with the Sparse Grid Code SG++ | Dirk Pflüger {Dirk Pflüger Dblpjgxfacj}; David Pfander {David Pfander Dblpbjexhbbe}
+The Scalability-Efficiency/Maintainability-Portability Trade-Off in Simulation Software Engineering: Examples and a Preliminary Systematic Literature Review | Dirk Pflüger {Dirk Pflüger Dblpjgxfacj}; Miriam Mehl {Miriam Mehl Dblpajxdhif}; Julian Valentin {Julian Valentin Dblpbifxaice}; Florian Lindner {Florian Lindner Dblpaaxhfhj}; David Pfander {David Pfander Dblpbjexhbbe}; Stefan Wagner {Stefan Wagner Dblpwxstefanwagnerb}; Daniel Graziotin {Daniel Graziotin Dblpbdaxeadd}; Yang Wang {Yang Wang Dblpwxyangwangej}
+Single-Sided Statistic Multiplexed High Performance Computing | Justin Y. Shi {Justin Y. Shi Dblpchxheej}; Yasin Celik {Yasin Celik Dblpbfixbacj}
+Advantages, Disadvantages and Misunderstandings About Document Driven Design for Scientific Software | Spencer Smith {Spencer Smith Dblpacxgeb}; Thulasi Jegatheesan {Thulasi Jegatheesan Dblpbjexhbbd}; Diane Kelly {Diane Kelly Dblphbxdfegyc}
+Towards an Empirical Study Design for Concurrent Software Testing | Silvana M. Melo {Silvana M. Melo Dblpbbhxffcc}; Paulo S. L. Souza {Paulo S. L. Souza Dblpjgxfgfc}; Simone R. S. Souza {Simone R. S. Souza Dblpdfxbgcc}
+Code Complexity versus Performance for GPU-accelerated Scientific Applications | W. K. Umayanganie Munipala {W. K. Umayanganie Munipala Dblpbjbxdhfd}; Shirley V. Moore {Shirley V. Moore Dblpbjbxdhfe}

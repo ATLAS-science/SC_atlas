@@ -1,0 +1,10 @@
+# Correctness 2017 (workshop no. 1), held with SC 2017
+# source: https://dblp.org/ (conf/sc/2017correctness; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Verifying Concurrency in an Adaptive Ocean Circulation Model | Alper Altuntas {Alper Altuntas Dblpbhjxhebg}; John W. Baugh Jr. {John W. Baugh Jr. Dblpdaxdabe}
+Quality Assurance and Error Identification for the Community Earth System Model | Allison H. Baker {Allison H. Baker Dblpdcxcdgc}; Daniel J. Milroy {Daniel J. Milroy Dblpbicxacgf}; Dorit M. Hammerling {Dorit M. Hammerling Dblpbicxabhd}; Haiying Xu {Haiying Xu Dblpdexeej}
+A Family of Provably Correct Algorithms for Exact Triangle Counting | Matthew Lee {Matthew Lee Dblpcdxccdyd}; Tze Meng Low {Tze Meng Low Dblpddxgdhi}
+Runtime Correctness Checking for Emerging Programming Paradigms | Joachim Protze {Joachim Jenke Dblpbbixfdca}; Christian Terboven {Christian Terboven Dblpjjxgjbj}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}; Serge G. Petiton {Serge G. Petiton Dblpgcxfigd}; Nahid Emad {Nahid Emad Dblphgxfee}; Hitoshi Murai {Hitoshi Murai Dblpdexhabj}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}
+Verifying MPI Applications with SimGridMC | The Anh Pham {The Anh Pham Dblpcfxjaih}; Thierry Jéron {Thierry Jéron Dblpfaxgffg}; Martin Quinson {Martin Quinson Dblpqxmartinquinson}
+Verifying the Floating-Point Computation Equivalence of Manually and Automatically Differentiated Code | Markus Schordan {Markus Schordan Dblpgjxdcbc}; Jan Hückelheim {Jan Hückelheim Dblpcadxjbih}; Pei-Hung Lin {Pei-Hung Lin Dblpgcxhfif}; Harshitha Menon {Harshitha Menon Dblpbcbxbech}
+Towards Self-Verification in Finite Difference Code Generation | Jan Hückelheim {Jan Hückelheim Dblpcadxjbih}; Ziqing Luo {Ziqing Luo Dblpbgjxbhib}; Fabio Luporini {Fabio Luporini Dblpdhxbafef}; Navjot Kukreja {Navjot Kukreja Dblpbifxaejd}; Michael Lange {Michael Lange Dblpccxbajejyb}; Gerard Gorman {Gerard Gorman Dblpaixjjjb}; Stephen F. Siegel {Stephen F. Siegel Dblpfaxfea}; Matthew B. Dwyer {Matthew B. Dwyer Dblpdxmatthewbdwyer}; Paul D. Hovland {Paul D. Hovland Dblphjxdbed}

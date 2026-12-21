@@ -1,0 +1,8 @@
+# ExHetAI 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Enabling Unstructured Sparse Fine-Tuning and Inference for Foundation Models on Wafer-Scale Engine | Haoyu Zheng {Haoyu Zheng Dblpdcjxfcad}; Yifan Zeng {Yifan Zeng Dblpdixhhga}; Linghao Song {Linghao Song Dblpbgdxdghd}; Murali Emani {Murali Emani Dblpbchxjfje}; Wenqian Dong {Wenqian Dong Dblpbjexbebdyb}
+WAGES: Workload-Aware GPU Sharing System for Energy-Efficient Serverless LLM Serving | Tianyu Wang {Tianyu Wang Dblpdfxidjh}; Gourav Rattihalli {Gourav Rattihalli Dblpbjdxhhhc}; Aditya Dhakal {Aditya Dhakal Dblpcajxiggf}; Xulong Tang {Xulong Tang Dblpggxbajfg}; Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}
+OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC | Sahil Tyagi {Sahil Tyagi Dblpcagxhchh}; Andrei Cozma {Andrei Cozma Dblpcbjxhggh}; Olivera Kotevska {Olivera Kotevska Dblpbjbxjada}; Feiyi Wang {Feiyi Wang Dblpijxbbba}
+Enhancing ChatPORT with CUDA-to-SYCL Kernel Translation Capability | Zheming Jin {Zheming Jin Dblpbcexjece}; Swaroop Pophale {Swaroop Pophale Dblpbdaxccaj}; Keita Teranishi {Keita Teranishi Dblpfjxjbd}

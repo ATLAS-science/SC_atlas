@@ -1,0 +1,9 @@
+# ScalAH 2015 (workshop no. 6), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015scala; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Tuning stationary iterative solvers for fault resilience | Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Enrique S. Quintana-Ortí {Enrique S. Quintana-Ortí Dblpchxhig}
+Mixed-precision block gram Schmidt orthogonalization | Ichitaro Yamazaki {Ichitaro Yamazaki Dblpdbxbjch}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Jakub Kurzak {Jakub Kurzak Dblpidxfcej}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Jesse L. Barlow {Jesse L. Barlow Dblphcxfhgi}
+A scalable randomized least squares solver for dense overdetermined systems | Chander Iyer {Chander Iyer Dblpcjxjhdf}; Haim Avron {Haim Avron Dblpccxdhcj}; Georgios Kollias {Georgios Kollias Dblpbddxfajd}; Yves Ineichen {Yves Ineichen Dblphexbadce}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Petros Drineas {Petros Drineas Dblpghxbfgh}
+A parallel ensemble Kalman filter implementation based on modified Cholesky decomposition | Elias David Niño Ruiz {Elias David Niño Ruiz Dblpbbfxjadc}; Adrian Sandu {Adrian Sandu Dblpijxcjhf}; Xinwei Deng {Xinwei Deng Dblpjaxbfjc}
+Weighted dynamic scheduling with many parallelism grains for offloading of numerical workloads to multiple varied accelerators | Azzam Haidar {Azzam Haidar Dblpgcxbabab}; Yulu Jia {Yulu Jia Dblpbbfxjabd}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Asim YarKhan {Asim YarKhan Dblpdfxehja}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+On efficient Monte Carlo preconditioners and hybrid Monte Carlo methods for linear algebra | Vassil Alexandrov {Vassil Alexandrov Dblpifxcjab}; Oscar A. Esquivel-Flores {Oscar A. Esquivel-Flores Dblpgixjife}

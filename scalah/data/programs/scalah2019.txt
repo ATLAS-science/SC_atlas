@@ -1,0 +1,12 @@
+# ScalAH 2019 (workshop no. 10), held with SC 2019
+# source: https://dblp.org/ (conf/sc/2019scala; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+GPU Acceleration of Communication Avoiding Chebyshev Basis Conjugate Gradient Solver for Multiphase CFD Simulations | Yussuf Ali {Yussuf Ali Dblpbfgxbedb}; Naoyuki Onodera {Naoyuki Onodera Dblpeaxjhfb}; Yasuhiro Idomura {Yasuhiro Idomura Dblpabxhdja}; Takuya Ina {Takuya Ina Dblpbjexggdi}
+Optimization of a Solver for Computational Materials and Structures Problems on NVIDIA Volta and AMD Instinct GPUs | Mohammad Zubair {Mohammad Zubair Dblpcixejgf}; James Warner {James Warner Dblpdjxhhfd}; David Wagner {David Wagner Dblpcfgxgiaf}
+Towards Half-Precision Computation for Complex Matrices: A Case Study for Mixed Precision Solvers on GPUs | Ahmad Abdelfattah {Ahmad Abdelfattah Dblpbcfxigii}; Stanimire Tomov {Stanimire Tomov Dblpacxfgae}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Extreme Scale Phase-Field Simulation of Sintering Processes | Henrik Hierl {Henrik Hierl Dblpcccxceed}; Johannes Hötzer {Johannes Hötzer Dblpbddxjgec}; Marco Seiz {Marco Seiz Dblpbdbxhjgb}; Andreas Reiter {Andreas Reiter Dblphaxbadda}; Britta Nestler {Britta Nestler Dblpgaxbdei}
+Generic Matrix Multiplication for Multi-GPU Accelerated Distributed-Memory Platforms over PaRSEC | Thomas Hérault {Thomas Hérault Dblphixdfdc}; Yves Robert {Yves Robert Dblprxyvesrobert}; George Bosilca {George Bosilca Dblpddxfgcd}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Towards Accelerated Unstructured Mesh Particle-in-Cell | Gerrett Diamond {Gerrett Diamond Dblpcaixbjah}; Cameron W. Smith {Cameron W. Smith Dblpbeixbcdc}; Mark S. Shephard {Mark S. Shephard Dblphgxfbbi}
+Parallel Multigrid Methods on Manycore Clusters with IHK/McKernel | Kengo Nakajima {Kengo Nakajima Dblphexeddd}; Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}; Masashi Horikoshi {Masashi Horikoshi Dblpcbcxfdha}
+Making Speculative Scheduling Robust to Incomplete Data | Ana Gainaru {Ana Gainaru Dblpfhxibjf}; Guillaume Pallez {Guillaume Pallez Dblphcxjdfh}
+Parallel SFC-based mesh partitioning and load balancing | Ricard Borrell {Ricard Borrell Dblpgixjhfa}; Guillermo Oyarzun {Guillermo Oyarzun Dblpcagxaahb}; Damien Dosimont {Damien Dosimont Dblpbfbxiccj}; Guillaume Houzeaux {Guillaume Houzeaux Dblpefxjhfg}

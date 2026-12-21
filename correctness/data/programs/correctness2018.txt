@@ -1,0 +1,12 @@
+# Correctness 2018 (workshop no. 2), held with SC 2018
+# source: https://dblp.org/ (conf/sc/2018correctness; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Hybrid Theorem Proving as a Lightweight Method for Verifying Numerical Software | Alper Altuntas {Alper Altuntas Dblpbhjxhebg}; John W. Baugh Jr. {John W. Baugh Jr. Dblpdaxdabe}
+HPC Software Verification in Action: A Case Study with Tensor Transposition | Erdal Mutlu {Erdal Mutlu Dblpbfaxhfgf}; Ajay Panyala {Ajay Panyala Dblpbcbxbjaa}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}
+Correctness of Dynamic Dependence Analysis for Implicitly Parallel Tasking Systems | Wonchan Lee {Wonchan Lee Dblpbbxbihh}; George Stelle {George Stelle Dblphexbajgd}; Patrick S. McCormick {Patrick S. McCormick Dblpbehxebad}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+Verifying Qthreads: Is Model Checking Viable for User Level Tasking Runtimes? | Noah Evans {Noah Evans Dblpbgxbabbi}
+Towards Incremental Static Race Detection in OpenMP Programs | Bradley Swain {Bradley Swain Dblpcdxgbbi}; Jeff Huang {Jeff Huang Dblpgixehagyb}
+Using Polyhedral Analysis to Verify OpenMP Applications are Data Race Free | Fangke Ye {Fangke Ye Dblpccjxhage}; Markus Schordan {Markus Schordan Dblpgjxdcbc}; Chunhua Liao {Chunhua Liao Dblpeexgehi}; Pei-Hung Lin {Pei-Hung Lin Dblpgcxhfif}; Ian Karlin {Ian Karlin Dblpahxeaic}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Compiler-aided Type Tracking for Correctness Checking of MPI Applications | Alexander Hück {Alexander Hück Dblpjaxbjch}; Jan-Patrick Lehr {Jan-Patrick Lehr Dblpbgcxejjh}; Sebastian Kreutzer {Sebastian Kreutzer Dblpccaxjjeb}; Joachim Protze {Joachim Jenke Dblpbbixfdca}; Christian Terboven {Christian Terboven Dblpjjxgjbj}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}
+Towards Deductive Verification of Message-Passing Parallel Programs | Ziqing Luo {Ziqing Luo Dblpbgjxbhib}; Stephen F. Siegel {Stephen F. Siegel Dblpfaxfea}
+PARCOACH Extension for a Full-Interprocedural Collectives Verification | Pierre Huchant {Pierre Huchant Dblpbiexaieg}; Emmanuelle Saillard {Emmanuelle Saillard Dblpbdexdbbi}; Denis Barthou {Denis Barthou Dblpggxcdge}; Hugo Brunie {Hugo Brunie Dblpcdcxgfae}; Patrick Carribault {Patrick Carribault Dblpaixbead}

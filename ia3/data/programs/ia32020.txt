@@ -1,0 +1,13 @@
+# IA3 2020 (workshop no. 10), held with SC 2020
+# source: https://dblp.org/ (conf/sc/2020ia3; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Accelerating Domain Propagation: An Efficient GPU-Parallel Algorithm over Sparse Matrices | Boro Sofranac {Boro Sofranac Dblpchexhahj}; Ambros M. Gleixner {Ambros M. Gleixner Dblpahxdehj}; Sebastian Pokutta {Sebastian Pokutta Dblphfxhhbi}
+Parallelizing Irregular Computations for Molecular Docking | Leonardo Solis-Vasquez {Leonardo Solis-Vasquez Dblpcbcxcdfh}; Diogo Santos-Martins {Diogo Santos-Martins Dblpbegxfhbd}; Andreas F. Tillack {Andreas F. Tillack Dblpcdexccge}; Andreas Koch {Andreas Koch Dblpiexbjeiyb}; Jérôme Eberhardt {Jérôme Eberhardt Dblpcdbxcjed}; Stefano Forli {Stefano Forli Dblpjexbbdbe}
+Reducing Queuing Impact in Irregular Data Streaming Applications | Stephen W. Timcheck {Stephen W. Timcheck Dblpcghxfcid}; Jeremy D. Buhler {Jeremy D. Buhler Dblpbxjeremybuhler}
+Supporting Irregularity in Throughput-Oriented Computing by SIMT-SIMD Integration | Daniel Thuerck {Daniel Thuerck Dblpbdaxgcba}
+DistDGL: Distributed Graph Neural Network Training for Billion-Scale Graphs | Da Zheng {Da Zheng Dblpbbgxhfhhye}; Chao Ma {Chao Ma Dblphjxbffcycf}; Minjie Wang {Minjie Wang Dblpfixbadbc}; Jinjing Zhou {Jinjing Zhou Dblpceixheie}; Qidong Su {Qidong Su Dblpchgxfggd}; Xiang Song {Xiang Song Dblphbxgfheyd}; Quan Gan {Quan Gan Dblphcxdihc}; Zheng Zhang {Zheng Zhang Dblpzxzhengzhang}; George Karypis {George Karypis Dblpkxgeorgekarypis}
+Labeled Triangle Indexing for Efficiency Gains in Distributed Interactive Subgraph Search††This work was performed under the auspices of the U.S. Department of Energy by Lawrence Livermore National Laboratory under Contract DE-AC52-07NA27344 (LLNL-CONF-814976). Experiments were performed at the Livermore Computing facility | Tahsin Reza {Tahsin Reza Dblpbghxjiia}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}; Geoffrey Sanders {Geoffrey Sanders Dblpehxjcfd}; Roger Pearce {Roger Pearce Dblpjgxgbbg}
+Distributed Memory Graph Coloring Algorithms for Multiple GPUs | Ian Bogle {Ian Bogle Dblpcefxgchb}; Erik G. Boman {Erik G. Boman Dblpgaxeibb}; Karen D. Devine {Karen D. Devine Dblpdxkarenddevine}; Sivasankaran Rajamanickam {Sivasankaran Rajamanickam Dblpchxchf}; George M. Slota {George M. Slota Dblpbdjxdjgh}
+Performance Evaluation of the Vectorizable Binary Search Algorithms on an FPGA Platform | Zheming Jin {Zheming Jin Dblpbcexjece}; Hal Finkel {Hal Finkel Dblpbcbxcbhf}
+Research Challenges in Compiler Technology for Sparse Tensors | Mary W. Hall {Mary W. Hall Dblphxmarywhall}
+Memory Performance Optimization | Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}

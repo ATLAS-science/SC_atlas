@@ -1,0 +1,6 @@
+# AI4DEV 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+MPI-RICAL: Data-Driven MPI Distributed Parallelism Assistance with Transformers | Nadav Schneider {Nadav Schneider Dblpdcgxghba}; Tal Kadosh {Tal Kadosh Dblpdehxihad}; Niranjan Hasabnis {Niranjan Hasabnis Dblpbbfxeihb}; Timothy G. Mattson {Timothy G. Mattson Dblpfgxhje}; Yuval Pinter {Yuval Pinter Dblpbfdxfdie}; Gal Oren {Gal Oren Dblpbidxahdf}
+VSCuda: LLM based CUDA extension for Visual Studio Code | Brian Chen {Brian Chen Dblpdgxdj}; Nafis Mustakin {Nafis Mustakin Dblpcbcxagib}; Alvin Hoang {Alvin Hoang Dblpdgaxcjbh}; Sakib Fuad {Sakib Fuad Dblpdgaxdegh}; Daniel Wong {Daniel Wong Dblpdaxejfeyb}

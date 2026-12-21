@@ -1,0 +1,8 @@
+# WACCPD 2020 (workshop no. 7), held with SC 2020
+# source: https://dblp.org/ (conf/sc/2020waccpd; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Evaluating Performance Portability of OpenMP for SNAP on NVIDIA, Intel, and AMD GPUs Using the Roofline Methodology | Neil A. Mehta {Neil A. Mehta Dblpcjaxddcb}; Rahulkumar Gayatri {Rahulkumar Gayatri Dblpbbhxgjfg}; Yasaman Ghadar {Yasaman Ghadar Dblpchbxfjhf}; Christopher Knight {Christopher Knight Dblpbgjxbhfd}; Jack Deslippe {Jack Deslippe Dblpbaxbbafd}
+Performance Assessment of OpenMP Compilers Targeting NVIDIA V100 GPUs | Joshua Hoke Davis {Joshua Hoke Davis Dblpcdixbbge}; Christopher S. Daley {Christopher S. Daley Dblpbfxjdaj}; Swaroop Pophale {Swaroop Pophale Dblpbdaxccaj}; Thomas Huber {Thomas Huber Dblpjbxdiga}; Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}; Nicholas J. Wright {Nicholas J. Wright Dblpcaxhadg}
+GPU Acceleration of the FINE/FR CFD Solver in a Heterogeneous Environment with OpenACC Directives | X. M. Shine Zhai {X. M. Shine Zhai Dblpcjaxddbe}; David Gutzwiller {David Gutzwiller Dblpbhexghbj}; Kunal Puri {Kunal Puri Dblpbdgxeeid}; Charles Hirsch {Charles Hirsch Dblpbdfxagff}
+Performance and Portability of a Linear Solver Across Emerging Architectures | Aaron C. Walden {Aaron C. Walden Dblpbfjxbbif}; Mohammad Zubair {Mohammad Zubair Dblpcixejgf}; Eric J. Nielsen {Eric J. Nielsen Dblpabxjheb}
+ADELUS: A Performance-Portable Dense LU Solver for Distributed-Memory Hardware-Accelerated Systems | Vinh Q. Dang {Vinh Q. Dang Dblpbdcxibgf}; Joseph D. Kotulski {Joseph D. Kotulski Dblpcjaxddae}; Sivasankaran Rajamanickam {Sivasankaran Rajamanickam Dblpchxchf}

@@ -1,0 +1,11 @@
+# IA3 2011 (workshop no. 1), held with SC 2011
+# source: https://dblp.org/ (conf/sc/2011ia3; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Irregular applications: architectures & algorithms | John Feo {John Feo Dblpfixfcbc}; Oreste Villa {Oreste Villa Dblpaixddia}; Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}; Simone Secchi {Simone Secchi Dblpaexeibi}
+An OpenMP algorithm and implementation for clustering biological graphs | Timothy Chapman {Timothy Chapman Dblpbegxiegf}; Ananth Kalyanaraman {Ananth Kalyanaraman Dblpkxanantharamankalyanaraman}
+Computing maximum matching in parallel on bipartite graphs: worth the effort? | Ariful Azad {Ariful Azad Dblphjxiedg}; Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}; Florin Dobrian {Florin Dobrian Dblpejxbace}; Alex Pothen {Alex Pothen Dblpadxife}
+Parallel simulation of dendritic growth on unstructured grids | Andreas Schäfer {Andreas Schäfer Dblphixdideyg}; Julian Hammer {Julian Hammer Dblpbgixicch}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Implementation of a hierarchical N-body simulator using the Ompss programming model | Miquel Pericàs {Miquel Pericàs Dblpcjxfddf}; Xavier Martorell {Xavier Martorell Dblpaexdabg}; Yoav Etsion {Yoav Etsion Dblpijxgbaf}
+Exploring irregular memory accesses on FPGAs | Robert J. Halstead {Robert J. Halstead Dblpbegxifdh}; Jason R. Villarreal {Jason R. Villarreal Dblpafxbaib}; Walid A. Najjar {Walid A. Najjar Dblpnxwalidanajjar}
+A memory accelerator with gather functions for bandwidth-bound irregular applications | Noboru Tanabe {Noboru Tanabe Dblpiexhaeb}; Boonyasitpichai Nuttapon {Boonyasitpichai Nuttapon Dblpbhexghhd}; Hironori Nakajo {Hironori Nakajo Dblpjhxgicg}; Yuka Ogawa {Yuka Ogawa Dblpdaxjdhi}; Junko Kogou {Junko Kogou Dblpbhexghic}; Masami Takata {Masami Takata Dblpbjxcici}; Kazuki Joe {Kazuki Joe Dblpbaxfcae}
+Towards efficient execution of irregular applications: panel outline | John Feo {John Feo Dblpfixfcbc}; Oreste Villa {Oreste Villa Dblpaixddia}; Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}; Simone Secchi {Simone Secchi Dblpaexeibi}

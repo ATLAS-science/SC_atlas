@@ -1,0 +1,10 @@
+# WACCPD 2015 (workshop no. 2), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015waccpd; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+SSMART: smart scheduling of multi-architecture tasks on heterogeneous systems | Judit Planas {Judit Planas Dblpdjxhfbc}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Jesús Labarta {Jesús Labarta Dblpihxejde}
+Accelerating the multi-zone scalar pentadiagonal CFD algorithm with OpenACC | Christopher P. Stone {Christopher P. Stone Dblpbcjxfejg}; Bracy H. Elton {Bracy H. Elton Dblpjbxgjji}
+Accelerating an MPI Lattice Boltzmann code using OpenACC | Stu Blair {Stu Blair Dblpbhexghfe}; Carl Albing {Carl Albing Dblpjhxidfd}; Alexander Grund {Alexander Grund Dblpbffxejjh}; Andreas Jocksch {Andreas Jocksch Dblpbbgxfbdb}
+Experiences in extending parallware to support OpenACC | Jacobo Lobeiras {Jacobo Lobeiras Dblpadxjdhi}; Manuel Arenaz {Manuel Arenaz Dblpbexdfdc}; Oscar Hernández {Oscar Hernández Dblpbgxejc}
+Exploring dynamic parallelism in OpenMP | Guray Ozen {Guray Ozen Dblpbfbxddaj}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Jesús Labarta {Jesús Labarta Dblpihxejde}
+Acceleration of the FINE/Turbo CFD solver in a heterogeneous environment with OpenACC directives | David Gutzwiller {David Gutzwiller Dblpbhexghbj}; Ravi Srinivasan {Ravi Srinivasan Dblpgexbjje}; Alain Demeulenaere {Alain Demeulenaere Dblpbhexghhj}
+A directive based hybrid met office NERC cloud model | Nick Brown {Nick Brown Dblpbcdxgbbhyc}; Angus Lepper {Angus Lepper Dblpbhexghdf}; Michèle Weiland {Michèle Weiland Dblphjxiajf}; Adrian Hill {Adrian Hill Dblpfixdcfh}; Ben Shipway {Ben Shipway Dblpbhexghdh}; Chris M. Maynard {Chris M. Maynard Dblpbhjxheaa}

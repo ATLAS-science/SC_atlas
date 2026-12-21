@@ -1,0 +1,13 @@
+# PyHPC 2016 (workshop no. 6), held with SC 2016
+# source: https://dblp.org/ (conf/sc/2016pyhpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Dynamic Provisioning and Execution of HPC Workflows Using Python | Chris Harris {Chris Harris Dblpcadxiefa}; Patrick O'Leary {Patrick O'Leary Dblpbexfeeh}; Michael Grauer {Michael Grauer Dblpcjxhedi}; Aashish Chaudhary {Aashish Chaudhary Dblpaexjhbh}; Chris Kotfila {Chris Kotfila Dblpbjexgeha}; Robert M. O'Bara {Robert M. O'Bara Dblpbdxfegj}
+Migrating Legacy Fortran to Python While Retaining Fortran-Level Performance through Transpilation and Type Hints | Mateusz Bysiek {Mateusz Bysiek Dblpbjexggdb}; Aleksandr Drozd {Aleksandr Drozd Dblpagxbajfh}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}
+PALLADIO: A Parallel Framework for Robust Variable Selection in High-Dimensional Data | Matteo Barbieri {Matteo Barbieri Dblpjixjife}; Samuele Fiorini {Samuele Fiorini Dblpbfdxbgai}; Federico Tomasi {Federico Tomasi Dblpbjexgehf}; Annalisa Barla {Annalisa Barla Dblpdcxdjij}
+High-Performance Python-C++ Bindings with PyPy and Cling | Wim T. L. P. Lavrijsen {Wim T. L. P. Lavrijsen Dblpcfxceb}; Aditi Dutta {Aditi Dutta Dblpbjexgfdi}
+A New Architecture for Optimization Modeling Frameworks | Matt Wytock {Matt Wytock Dblpbdaxaeef}; Steven Diamond {Steven Diamond Dblpbfdxbjib}; Felix Heide {Felix Heide Dblpabxjdjg}; Stephen P. Boyd {Stephen P. Boyd Dblpbxspboyd}
+Performance of MPI Codes Written in Python with NumPy and mpi4py | Ross Smith {Ross Smith Dblpbhxgcbjyi}
+Boosting Python Performance on Intel Processors: A Case Study of Optimizing Music Recognition | Yuanzhe Li {Yuanzhe Li Dblpbiexeicf}; Loren Schwiebert {Loren Schwiebert Dblphaxdgfd}
+ePython: An Implementation of Python for the Many-Core Epiphany Co-processor | Nick Brown {Nick Brown Dblpbcdxgbbhyc}
+Devito: Towards a Generic Finite Difference DSL Using Symbolic Python | Michael Lange {Michael Lange Dblpccxbajejyb}; Navjot Kukreja {Navjot Kukreja Dblpbifxaejd}; Mathias Louboutin {Mathias Louboutin Dblpbifxahah}; Fabio Luporini {Fabio Luporini Dblpdhxbafef}; Felippe Vieira {Felippe Vieira Dblpbifxbbbc}; Vincenzo Pandolfo {Vincenzo Pandolfo Dblpbigxiajb}; Paulius Velesko {Paulius Velesko Dblpbigxhhhi}; Paulius Kazakas {Paulius Kazakas Dblpbigxhjbf}; Gerard Gorman {Gerard Gorman Dblpaixjjjb}
+Mrs: High Performance MapReduce for Iterative and Asynchronous Algorithms in Python | Jeffrey Lund {Jeffrey Lund Dblpbcjxfeje}; Chace Ashcraft {Chace Ashcraft Dblpbjexgejh}; Andrew W. McNabb {Andrew W. McNabb Dblpbbxfcif}; Kevin D. Seppi {Kevin D. Seppi Dblpddxbiif}

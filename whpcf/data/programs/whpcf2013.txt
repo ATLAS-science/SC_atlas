@@ -1,0 +1,11 @@
+# WHPCF 2013 (workshop no. 6), held with SC 2013
+# source: https://dblp.org/ (conf/sc/2013whpcf; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Many-core architectures boost the pricing of basket options on adaptive sparse grids | Alexander Heinecke {Alexander Heinecke Dblpiexghfg}; Jacob Jepsen {Jacob Jepsen Dblpbfbxgjce}; Hans-Joachim Bungartz {Hans-Joachim Bungartz Dblpbxhansjoachimbungartz}
+Heterogeneous COS pricing of rainbow options | Aurelien Cassagnes {Aurelien Cassagnes Dblpbegxjbjf}; Yu Chen {Yu Chen Dblpihxbcfeyh}; Hirotada Ohashi {Hirotada Ohashi Dblphjxcche}
+Accounting for secondary uncertainty: efficient computation of portfolio risk measures on multi and many core architectures | Blesson Varghese {Blesson Varghese Dblpdcxhhig}; Andrew Rau-Chaplin {Andrew Rau-Chaplin Dblprxarauchaplin}
+System architecture for on-line optimization of automated trading strategies | Fábio Daros Freitas {Fábio Daros Freitas Dblpbgexijga}; Christian Daros Freitas {Christian Daros Freitas Dblpbhfxgdhh}; Alberto Ferreira de Souza {Alberto Ferreira de Souza Dblpicxdgfj}
+Pricing American options with least squares Monte Carlo on GPUs | Massimiliano Fatica {Massimiliano Fatica Dblpdixbfb}; Everett H. Phillips {Everett H. Phillips Dblpefxjaic}
+Calibration of stochastic volatility models on a multi-core CPU cluster | Matthew Dixon {Matthew Dixon Dblpdexhaaf}; Mohammad Zubair {Mohammad Zubair Dblpcixejgf}
+Intel® version of STAC-A2 benchmark: toward better performance with less effort | Andrey Nikolaev {Andrey Nikolaev Dblpabxbafeh}; Ilya Burylov {Ilya Burylov Dblpbcjxfebd}; Sania Salahuddin {Sania Salahuddin Dblpbfbxgjdc}
+Optimizing IBM algorithmics' mark-to-future aggregation engine for real-time counterparty credit risk scoring | Amy Wang {Amy Wang Dblpffxchhh}; Jan Treibig {Jan Treibig Dblpbgdxcbij}; Bob Blainey {Bob Blainey Dblpbxbobblainey}; Peng Wu {Peng Wu Dblpwxpengwub}; Yaoqing Gao {Yaoqing Gao Dblpihxhee}; Barnaby Dalton {Barnaby Dalton Dblpbcjxgaji}; Danny Gupta {Danny Gupta Dblpbefxcbgf}; Fahham Khan {Fahham Khan Dblpbfbxgjaf}; Neil Bartlett {Neil Bartlett Dblpbfbxgjag}; Lior Velichover {Lior Velichover Dblpbfbxgije}; James Sedgwick {James Sedgwick Dblpbdixbjdi}; Louis Ly {Louis Ly Dblpbfbxgjab}

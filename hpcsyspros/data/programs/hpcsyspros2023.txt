@@ -1,0 +1,9 @@
+# HPCSYSPROS 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Report on Adaptable Open-Source Disaster Recovery Solution for Multi-Petabyte Storage Systems | Honwai Leong {Honwai Leong Dblpdgaxdahe}
+Self-service Monitoring of HPC and Openstack Jobs for Users | Simon Guilbault {Simon Guilbault Dblpdgaxchdc}
+Heterogeneous Syslog Analysis: There Is Hope | Andres Quan {Andres Quan Dblpcehxfabe}; Leah Howell {Leah Howell Dblpdgaxdbdd}; Hugh Greenberg {Hugh Greenberg Dblpbgfxddhc}
+Overcoming Active Directory Woes with Plain Text Caches and Replacing Passwords | Jason St. John {Jason St. John Dblpcacxggeh}; Alex Younts {Alex Younts Dblpccdxbhce}
+ICE 2.0: Restructuring and Growing an Instructional HPC Cluster | J. Eric Coulter {J. Eric Coulter Dblpbhaxcahg}; Michael D. Weiner {Michael D. Weiner Dblpbdaxjaaa}; Aaron Jezghani {Aaron Jezghani Dblpdbaxjeec}; Matthew Guidry {Matthew Guidry Dblpchaxgejj}; Rubén Lara {Rubén Lara Dblpbaxfbh}; Fang (Cherry) Liu {Fang (Cherry) Liu Dblpbdexjecb}; Allan Metts {Allan Metts Dblpdgaxdadb}; Ronald Rahaman {Ronald Rahaman Dblpdcexbdga}; Kenneth J. Suda {Kenneth J. Suda Dblpdcexbbfh}; Peter Wan {Peter Wan Dblpacxeide}; Gregory Willcox {Gregory Willcox Dblpdgaxdadg}; Deirdre Womack {Deirdre Womack Dblpdcexbchj}; Dan Zhou {Dan Zhou Dblpahxefde}

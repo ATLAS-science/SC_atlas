@@ -1,0 +1,9 @@
+# LLVM-HPC 2024, held with SC 2024
+# source: https://dblp.org/ (conf/sc/2024w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2024; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Evaluating Tuning Opportunities of the LLVM/OpenMP Runtime | Smeet Chheda {Smeet Chheda Dblpdcfxedbh}; Gaurav Verma {Gaurav Verma Dblpbfxbggjyd}; Shilei Tian {Shilei Tian Dblpcadxaiec}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}; Johannes Doerfert {Johannes Doerfert Dblpbdcxgjce}
+Pragma driven shared memory parallelism in Zig by supporting OpenMP loop directives | David Kacs {David Kacs Dblpdiixbiff}; Joseph Lee {Joseph Lee Dblpgbxcbid}; Justs Zarins {Justs Zarins Dblpcbjxjaff}; Nick Brown {Nick Brown Dblpbcdxgbbhyc}
+Fully integrating the Flang Fortran compiler with standard MLIR | Nick Brown {Nick Brown Dblpbcdxgbbhyc}
+Parallel Runtime Interface for Fortran (PRIF): A Multi-Image Solution for LLVM Flang | Dan Bonachea {Dan Bonachea Dblpaixfafd}; Katherine Rasmussen {Katherine Rasmussen Dblpdjfxbicf}; Brad Richardson {Brad Richardson Dblpbhhxcgfd}; Damian W. I. Rouson {Damian W. I. Rouson Dblpafxgjf}
+A Flang Plugin for Fortran Feature Characterization | Anthony M. Cabrera {Anthony M. Cabrera Dblpcbhxhceh}; David E. Bernholdt {David E. Bernholdt Dblpahxfbhd}

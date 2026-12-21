@@ -1,0 +1,24 @@
+# Settings of the ScalAH (ScalA) atlas. The workshop was held only together with SC, so it has no repository
+# of its own: it lives in the folder scalah/ of the SC atlas, and its page is docs/scalah/
+# (build: ATLAS_SUB=scalah). Made by tools/import_workshops.py.
+id: scalah
+short: "ScalAH (ScalA)"
+name: "Workshop on Latest Advances in Scalable Algorithms for Large-Scale Heterogeneous Systems (\u2026 for Large-Scale Systems, ScalA, until 2021)"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SC_atlas
+site: https://zebozebo702.github.io/SC_atlas/scalah/
+intro: >-
+  Every circle is a person who gave a paper or a talk at ScalAH, the Workshop on Latest Advances in Scalable Algorithms for Large-Scale Heterogeneous Systems:
+  a workshop on algorithms that stay fast on the largest (and now mixed, heterogeneous) computers; called ScalA until 2021.
+  It was held together with SC, the International Conference for High Performance Computing,
+  Networking, Storage and Analysis (2011-2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of the workshops of 2018, 2020, 2021 (they are not in dblp). The programmes (sessions, session chairs, keynotes) of the workshops.
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

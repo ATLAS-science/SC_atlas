@@ -1,0 +1,7 @@
+# SE-HPCCSE 2014 (workshop no. 2), held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014sehpccse; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Abstract interpretation: testing at scale without testing at scale | Nakul Jindal {Nakul Jindal Dblpbddxdgee}; Junmin Yang {Junmin Yang Dblphhxhjec}; Victor Lotrich {Victor Lotrich Dblpahxdcbf}; Jason Byrd {Jason Byrd Dblpbgbxjbjg}; Beverly A. Sanders {Beverly A. Sanders Dblphhxbij}
+Climate models: challenges for Fortran development tools | Mariano Méndez {Mariano Méndez Dblpbcixfcci}; Fernando G. Tinetti {Fernando G. Tinetti Dblpbgxdchc}; Jeffrey L. Overbey {Jeffrey L. Overbey Dblphhxcbcg}
+Experience with using a performance predictor during development: a distributed storage system tale | Lauro Beltrão Costa {Lauro Beltrão Costa Dblpidxhgac}; João Brunet {João Brunet Dblpebxeedb}; Lile Hattori {Lile Hattori Dblpbjxgfbj}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+Towards test driven development for computational science with pFUnit | Michael Rilee {Michael Rilee Dblpajxgdgi}; Thomas L. Clune {Thomas L. Clune Dblpifxjaee}

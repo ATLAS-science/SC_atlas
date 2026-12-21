@@ -1,0 +1,12 @@
+# EduHPC 2018, held with SC 2018
+# source: https://dblp.org/ (conf/sc/2018eduhpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Teaching HPC Systems and Parallel Programming with Small-Scale Clusters | Lluc Alvarez {Lluc Alvarez Dblpagxcjii}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Filippo Mantovani {Filippo Mantovani Dblpiixfjfc}
+Jupyter Notebooks and User-Friendly HPC Access | Ben Glick {Ben Glick Dblpcdfxhadh}; Jens Mache {Jens Mache Dblpmxjensmache}
+SMPI Courseware: Teaching Distributed-Memory Computing with MPI in Simulation | Henri Casanova {Henri Casanova Dblpcfxggag}; Arnaud Legrand {Arnaud Legrand Dblpgixgjdh}; Martin Quinson {Martin Quinson Dblpqxmartinquinson}; Frédéric Suter {Frédéric Suter Dblpggxddeb}
+Employing Student Retention Strategies for an Introductory GPU Programming Course | Julian Gutierrez {Julian Gutierrez Dblphfxeabeyc}; Fritz Previlon {Fritz Previlon Dblpbfhxchja}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+Filling the gap between education and industry: evidence-based methods for introducing undergraduate students to HPC | Fabio Banchelli {Fabio Banchelli Dblpcdfxhadj}; Filippo Mantovani {Filippo Mantovani Dblpiixfjfc}
+Evaluating the Wide Area Classroom after 10, 500 HPC Students | John Urbanic {John Urbanic Dblpjdxbghi}; Thomas Maiden {Thomas Maiden Dblpbdcxhghc}
+A One Year Retrospective on a MOOC in Parallel, Concurrent, and Distributed Programming in Java | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; Max Grossman {Max Grossman Dblpchxhebb}; Zoran Budimlic {Zoran Budimlic Dblpigxdeic}; Shams Imam {Shams Imam Dblpbbjxjjcb}
+Towards Developing a Repository of Logical Errors Observed in Parallel Code for Teaching Code Correctness | Trung Nguyen Ba {Trung Nguyen Ba Dblpbjexjbig}; Ritu Arora {Ritu Arora Dblpjbxiib}
+Peachy Parallel Assignments (EduHPC 2018) | Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Lluc Alvarez {Lluc Alvarez Dblpagxcjii}; Fabio Banchelli {Fabio Banchelli Dblpcdfxhadj}; Martin Burtscher {Martin Burtscher Dblpjdxjad}; Arturo González-Escribano {Arturo González-Escribano Dblpdfxhadj}; Julian Gutierrez {Julian Gutierrez Dblphfxeabeyc}; David A. Joiner {David A. Joiner Dblpbfxfghi}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}; Fritz Previlon {Fritz Previlon Dblpbfhxchja}; Eduardo Rodriguez-Gutiez {Eduardo Rodriguez-Gutiez Dblpbjaxfhig}; David P. Bunde {David P. Bunde Dblpdaxcfjb}

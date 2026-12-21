@@ -1,0 +1,7 @@
+# ProTools 2021, held with SC 2021
+# source: https://dblp.org/ (conf/sc/2021protool; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+TFProf: Profiling Large Taskflow Programs with Modern D3 and C++ | Tsung-Wei Huang {Tsung-Wei Huang Dblpbdxhjdd}
+Differential Performance Analysis Workflow for Algorithmic Changes | Isabel Thärigen {Isabel Thärigen Dblpdajxedhd}; Joachim Protze {Joachim Protze Dblpbbixfdca}; Fabian Orland {Fabian Orland Dblpchdxgcjd}; Marc-André Hermanns {Marc-André Hermanns Dblpiexbaja}
+Controlling the Runtime Overhead of Python Monitoring with Selective Instrumentation | Andreas Gocht {Andreas Gocht Dblpbjjxighe}; Alexander Grund {Alexander Grund Dblpbffxejjh}; Robert Schöne {Robert Schöne Dblphcxgbjc}
+Measurement and Analysis of GPU-Accelerated OpenCL Computations on Intel GPUs | Aaron Cherian {Aaron Cherian Dblpdacxabhj}; Keren Zhou {Keren Zhou Dblpbgdxbhibyb}; Dejan Grubisic {Dejan Grubisic Dblpdacxahcd}; Xiaozhu Meng {Xiaozhu Meng Dblpbdhxijhj}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}

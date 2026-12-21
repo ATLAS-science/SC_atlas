@@ -1,0 +1,11 @@
+# ScalAH 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Numerical Properties and Scalability of s-Step Preconditioned Conjugate Gradient Methods | Viktoria Mayer {Viktoria Mayer Dblpdcexhbjc}; Wilfried N. Gansterer {Wilfried N. Gansterer Dblphdxdadh}
+Efficient Embedding Initialization via Dominant Eigenvector Projections | Quentin R. Petit {Quentin R. Petit Dblpddjxibjd}; Chong Li {Chong Li Dblpfaxdabbyd}; Nahid Emad {Nahid Emad Dblphgxfee}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Fast Linear Solvers via AI-Tuned Markov Chain Monte Carlo-based Matrix Inversion | Anton Lebedev {Anton Lebedev Dblpbibxeifd}; Won Kyung Lee {Won Kyung Lee Dblpcaaxajcj}; Soumyadip Ghosh {Soumyadip Ghosh Dblpdgxdiib}; Olha Ivanyshyn Yaman {Olha Ivanyshyn Yaman Dblpbixigce}; Vassilis Kalantzis {Vassilis Kalantzis Dblpbcixcggf}; Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Tomasz Nowicki {Tomasz Nowicki Dblpbixdhhd}; Shashanka Ubaru {Shashanka Ubaru Dblpbgexhdah}; Lior Horesh {Lior Horesh Dblpbexbadie}; Vassil Alexandrov {Vassil Alexandrov Dblpifxcjab}
+A High Performance GPU CountSketch Implementation and Its Application to Multisketching and Least Squares Problems | Andrew J. Higgins {Andrew J. Higgins Dblpjexdbihyc}; Erik G. Boman {Erik G. Boman Dblpgaxeibb}; Ichitaro Yamazaki {Ichitaro Yamazaki Dblpdbxbjch}
+Post-Variational Quantum Neural Networks on a Hybrid HPC-QC System | Maxence Vandromme {Maxence Vandromme Dblpbjcxafed}; Miwako Tsuji {Miwako Tsuji Dblpiaxfggd}
+High-Performance and Power-Efficient Emulation of Matrix Multiplication using INT8 Matrix Engines | Yuki Uchino {Yuki Uchino Dblpdggxfhhc}; Katsuhisa Ozaki {Katsuhisa Ozaki Dblpiaxjdjf}; Toshiyuki Imamura {Toshiyuki Imamura Dblpfgxecif}
+Scalable Hydrodynamics on multiple Field-Programmable Gate Arrays (FPGAs) | François-Xavier Mordant {François-Xavier Mordant Dblpecbxcfee}; Charles Prouveur {Charles Prouveur Dblpbhjxbgfb}; Pascal Tremblin {Pascal Tremblin Dblpbcjxjchh}; Nicolas Gac {Nicolas Gac Dblpfjxdbig}

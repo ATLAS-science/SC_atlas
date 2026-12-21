@@ -1,0 +1,9 @@
+# PAW-ATM 2018, held with SC 2018
+# source: https://dblp.org/ (conf/sc/2018pawatm; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Efficient Algorithms for Collective Operations with Notified Communication in Shared Windows | Muhammed Abdullah Al Ahad {Muhammed Abdullah Al Ahad Dblpcdfxhgbc}; Christian Simmendinger {Christian Simmendinger Dblpjixhafj}; Roman Iakymchuk {Roman Iakymchuk Dblpddxjfih}; Erwin Laure {Erwin Laure Dblpbfxecca}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}
+Comparison of the HPC and Big Data Java Libraries Spark, PCJ and APGAS | Jonas Posner {Jonas Posner Dblpbfjxbfid}; Mia Reitz {Mia Reitz Dblpccjxcdei}; Claudia Fohry {Claudia Fohry Dblpiaxjaic}
+GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network | Paul H. Hargrove {Paul H. Hargrove Dblpabxbhad}; Dan Bonachea {Dan Bonachea Dblpaixfafd}
+Chapel Aggregation Library (CAL) | Louis Jenkins {Louis Jenkins Dblpcaixaddf}; Marcin Zalewski {Marcin Zalewski Dblpcdxjff}; Michael Ferguson {Michael Ferguson Dblpfbxjcic}
+Semi-Static and Dynamic Load Balancing for Asynchronous Hurricane Storm Surge Simulations | Maximilian H. Bremer {Maximilian H. Bremer Dblpcdfxheif}; John D. Bachan {John Bachan Dblpbfhxdijd}; Cy P. Chan {Cy P. Chan Dblpfaxhagc}
+Distributed L-shaped Algorithms in Julia | Martin Biel {Martin Biel Dblpbfdxcbjj}; Mikael Johansson {Mikael Johansson Dblpfdxhgeyb}

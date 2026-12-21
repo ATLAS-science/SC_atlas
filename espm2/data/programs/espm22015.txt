@@ -1,0 +1,10 @@
+# ESPM2 2015 (workshop no. 1), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015espm; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+PPL: an abstract runtime system for hybrid parallel programming | Alex Brooks {Alex Brooks Dblpihxjij}; Hoang-Vu Dang {Hoang-Vu Dang Dblpjaxfahc}; Nikoli Dryden {Nikoli Dryden Dblpbeixbchd}; Marc Snir {Marc Snir Dblpeaxdaeh}
+ACPdl: data-structure and global memory allocator library over a thin PGAS-layer | Yuichiro Ajima {Yuichiro Ajima Dblpchxhfid}; Takafumi Nose {Takafumi Nose Dblpbhexgghj}; Kazushige Saga {Kazushige Saga Dblpifxgccg}; Naoyuki Shida {Naoyuki Shida Dblpbcjxedba}; Shinji Sumimoto {Shinji Sumimoto Dblphixccca}
+Fault tolerance features of a new multi-SPMD programming/execution environment | Miwako Tsuji {Miwako Tsuji Dblpiaxfggd}; Serge G. Petiton {Serge G. Petiton Dblpgcxfigd}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}
+Higher-level parallelization for local and distributed asynchronous task-based programming | Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; Thomas Heller {Thomas Heller Dblpbfaxjjch}; Daniel Bourgeois {Daniel Bourgeois Dblpbhexggif}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+The scalable petascale data-driven approach for the Cholesky factorization with multiple GPUs | Yuki Tsujita {Yuki Tsujita Dblpbhexggjc}; Toshio Endo {Toshio Endo Dblpfgxbbca}; Katsuki Fujisawa {Katsuki Fujisawa Dblpaexehii}
+Hyper-Q aware intranode MPI collectives on the GPU | Iman Faraji {Iman Faraji Dblpiixhjfa}; Ahmad Afsahi {Ahmad Afsahi Dblpbbxbbbc}
+Task characterization-driven scheduling of multiple applications in a task-based runtime | Kavitha Chandrasekar {Kavitha Chandrasekar Dblpbbfxjbbh}; Bala Seshasayee {Bala Seshasayee Dblpdixehfj}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}

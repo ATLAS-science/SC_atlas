@@ -1,0 +1,9 @@
+# ScalAH 2013, held with SC 2013
+# source: https://dblp.org/ (conf/sc/2013scala; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Using HPX and LibGeoDecomp for scaling HPC applications on heterogeneous supercomputers | Thomas Heller {Thomas Heller Dblpbfaxjjch}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; Andreas Schäfer {Andreas Schäfer Dblphixdideyg}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+CPU-GPU hybrid bidiagonal reduction with soft error resilience | Yulu Jia {Yulu Jia Dblpbbfxjabd}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; George Bosilca {George Bosilca Dblpddxfgcd}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+A study of application-level recovery methods for transient network faults | Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Edgar A. León {Edgar A. León Dblpeexgaah}; Martin Schulz {Martin Schulz Dblpahxgffj}; Mark Stephenson {Mark Stephenson Dblpehxdfaj}
+Self-stabilizing iterative solvers | Piyush Sao {Piyush Sao Dblpbecxijhj}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}
+CUDA acceleration of a matrix-free Rosenbrock-K method applied to the shallow water equations | Paul Tranquilli {Paul Tranquilli Dblpbcexddci}; Ross Glandon {Ross Glandon Dblpbghxabcj}; Adrian Sandu {Adrian Sandu Dblpijxcjhf}
+On scalability behaviour of Monte Carlo sparse approximate inverse for matrix computations | Janko Straßburg {Janko Straßburg Dblpbbfxjaeb}; Vassil Alexandrov {Vassil Alexandrov Dblpifxcjab}

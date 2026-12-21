@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ajitesh-srivastava-dblphhxjfci, dblp: "77/9528"}
+  - {id: name:cong-xu-dblpehxeiae, dblp: "47/4804"}
+  - {id: name:daniel-dauwe-dblpbgjxbbcg, dblp: "169/1126"}
+  - {id: name:darel-emmot-dblpcfbxchfb, dblp: "251/2751"}
+  - {id: name:deming-chen-dblpdhxbcde, dblp: "37/1234"}
+  - {id: name:hiroki-mikami-dblpbfxdief, dblp: "15/3845"}
+  - {id: name:hironori-kasahara-dblphbxicf, dblp: "71/825"}
+  - {id: name:izzat-el-hajj-dblpbcdxhfgb, dblp: "123/7561"}
+  - {id: name:jacob-balma-dblpcdexhgjg, dblp: "234/7696"}
+  - {id: name:kazuki-fujita-dblpccfxgebh, dblp: "225/6417"}
+  - {id: name:kazuki-yamamoto-dblpcdxbaaai, dblp: "23/10008"}
+  - {id: name:kazutaka-morita-dblpbgxdihf, dblp: "16/3875"}
+  - {id: name:keiji-kimura-dblpjixdghc, dblp: "98/3672"}
+  - {id: name:kirk-bresniker-dblpfjxbhfc, dblp: "59/1752"}
+  - {id: name:kun-wu-dblpgaxbhceyc, dblp: "60/1724-2"}
+  - {id: name:naifeng-zhang-dblpcgbxdfhc, dblp: "261/3572"}
+  - {id: name:paolo-faraboschi-dblpjjxeibi, dblp: "99/4818"}
+  - {id: name:philippe-thierry-dblpbbixaibb, dblp: "118/0811"}
+  - {id: name:rajgopal-kannan-dblpggxcfdi, dblp: "66/2538"}
+  - {id: name:robert-w-wisniewski-dblpabxgbdh, dblp: "01/6137"}
+  - {id: name:ryan-menhusen-dblpdajxefai, dblp: "309/4508"}
+  - {id: name:sai-rahul-chalamalasetti-dblpbfxggf, dblp: "15/665"}
+  - {id: name:samantika-sury-dblpcdexdghf, dblp: "234/3675"}
+  - {id: name:sergey-serebryakov-dblpeaxcdja, dblp: "40/2390"}
+  - {id: name:simon-j-pennycook-dblpjgxjega, dblp: "96/9460"}
+  - {id: name:sitao-huang-dblpbcgxdeia, dblp: "126/3480"}
+  - {id: name:sreenivas-r-sukumar-dblpigxgdjg, dblp: "86/6396"}
+  - {id: name:tohma-kawasumi-dblpchexbhdc, dblp: "274/1732"}
+  - {id: name:toshiaki-kitamura-dblpfexgbeh, dblp: "54/6147"}
+  - {id: name:viktor-k-prasanna-dblppxviktorkprasanna, dblp: "p/ViktorKPrasanna"}
+  - {id: name:vipin-kumar-kukkala-dblpcagxbbac, dblp: "206/1102"}
+  - {id: name:xinmin-tian-dblphjxfheb, dblp: "79/5741"}

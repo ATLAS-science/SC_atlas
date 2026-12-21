@@ -1,0 +1,8 @@
+# HUST 2015 (workshop no. 2), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015hust; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Automatically encapsulating HPC best practices into data transfers | Paul Z. Kolano {Paul Z. Kolano Dblpehxbdae}
+Tales from the trenches: can user support tools make a difference? | Doug James {Doug James Dblpbffxjjgj}; Robert T. McLay {Robert T. McLay Dblphaxfgbj}; Si Liu {Si Liu Dblpbehxidgdyi}; R. Todd Evans {R. Todd Evans Dblpbhexebfe}; William L. Barth {William L. Barth Dblpaixbeif}; Antia Lamas-Linares {Antia Lamas-Linares Dblpbaxbabgd}; Reuben D. Budiardja {Reuben D. Budiardja Dblpdixjgdh}; Mark R. Fahey {Mark R. Fahey Dblpddxegac}
+Remora: a resource monitoring tool for everyone | Carlos Rosales {Carlos Rosales Dblpfgxdjdc}; Antonio Gómez-Iglesias {Antonio Gómez-Iglesias Dblpfcxdjag}; Andrew Predoehl {Andrew Predoehl Dblpbdfxejbb}
+Community use of XALT in its first year in production | Reuben D. Budiardja {Reuben D. Budiardja Dblpdixjgdh}; Mark R. Fahey {Mark R. Fahey Dblpddxegac}; Robert T. McLay {Robert T. McLay Dblphaxfgbj}; Prasad Maddumage Don {Prasad Maddumage Don Dblpbhexebja}; Bilel Hadri {Bilel Hadri Dblpfdxggde}; Doug James {Doug James Dblpbffxjjgj}
+Total recall: holistic metrics for broad systems performance and user experience visibility in a data-intensive computing environment | Erich Birngruber {Erich Birngruber Dblpcbxjbcg}; Petar Forai {Petar Forai Dblpbcjxdchi}; Aaron Zauner {Aaron Zauner Dblpbgjxjhgi}

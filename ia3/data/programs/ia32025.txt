@@ -1,0 +1,13 @@
+# IA3 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+eIM: GPU-Accelerated Efficient Influence Maximization in Large-Scale Social Networks | Jacob Doney {Jacob Doney Dblpecbxcgae}; Xin Huang {Xin Huang Dblpjixfhggyca}; Chul-Ho Lee {Chul-Ho Lee Dblphaxbgch}
+Generating Permutations at Scale | Oded Green {Oded Green Dblpbbgxaiac}; Joe Eaton {Joe Eaton Dblpbicxacbb}; Alok Tripathy {Alok Tripathy Dblpcdbxdhff}; Corey Nolet {Corey Nolet Dblpcfixfaaj}; Justin Luitjens {Justin Luitjens Dblpdbxgefc}
+An Optimized Generalized Multi-Color Point Implicit Solver for Intel GPUs using OneAPI ESIMD | Joseph Wassell {Joseph Wassell Dblpecbxchbd}; Mohammad Zubair {Mohammad Zubair Dblpcixejgf}; Aaron Walden {Aaron Walden Dblpbfjxbbif}; Gabriel Nastac {Gabriel Nastac Dblpdgaxchbc}; Eric J. Nielsen {Eric J. Nielsen Dblpabxjheb}; Timothée Ewart {Timothée Ewart Dblpbdaxheab}
+Profiling Application-Specific Properties of Irregular Graph Algorithms on GPUs | Bishal Sharma {Bishal Sharma Dblpdbaxacha}; Martin Burtscher {Martin Burtscher Dblpjdxjad}
+Architecting Tensor Core-Based Reductions for Irregular Molecular Docking Kernels | Leonardo Solis-Vasquez {Leonardo Solis-Vasquez Dblpcbcxcdfh}; Andreas F. Tillack {Andreas F. Tillack Dblpcdexccge}; Diogo Santos-Martins {Diogo Santos-Martins Dblpbegxfhbd}; Andreas Koch {Andreas Koch Dblpiexbjeiyb}; Stefano Forli {Stefano Forli Dblpjexbbdbe}
+Performance-Portable Symbolic Factorization through Common Graph Operations | Oguz Selvitopi {Oguz Selvitopi Dblpdhxbbaig}; Xiaoye S. Li {Xiaoye S. Li Dblpcfxbahe}; Aydin Buluç {Aydin Buluç Dblpiaxbffc}
+Comparing Graph Algorithm Styles on NVIDIA and AMD GPUs | Avery Vanausdal {Avery Vanausdal Dblpdfjxgchi}; Martin Burtscher {Martin Burtscher Dblpjdxjad}
+Benchmarking the Cerebras Wafer Scale Engine-2 Architecture | Takaaki Miyajima {Takaaki Miyajima Dblpbcfxcife}; Leon Fukuoka {Leon Fukuoka Dblpecbxceej}
+How effective is matrix reordering for improving performance of sparse matrix-vector multiplication? | Omid Asudeh {Omid Asudeh Dblpbihxijii}; Sina Mahdipour Saravani {Sina Mahdipour Saravani Dblpdajxefbh}; Fabrice Rastello {Fabrice Rastello Dblphgxiei}; Gerald Sabin {Gerald Sabin Dblpiixbfca}; Ponnuswamy Sadayappan {Ponnuswamy Sadayappan Dblpsxpsadayappan}

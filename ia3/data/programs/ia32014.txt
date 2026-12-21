@@ -1,0 +1,11 @@
+# IA3 2014 (workshop no. 4), held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014ia3; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Fast triangle counting on the GPU | Oded Green {Oded Green Dblpbbgxaiac}; Pavan Yalamanchili {Pavan Yalamanchili Dblpcbxhbgj}; Lluís-Miquel Munguía {Lluís-Miquel Munguía Dblpbgbxgggg}
+Accelerating sparse cholesky factorization on GPUs | Steven C. Rennich {Steven C. Rennich Dblpbgbxggbb}; Darko Stosic {Darko Stosic Dblpbgbxgfhi}; Timothy A. Davis {Timothy A. Davis Dblpibxcieeyb}
+Distributed control: priority scheduling for single source shortest paths without synchronization | Marcin Zalewski {Marcin Zalewski Dblpcdxjff}; Thejaka Amila Kanewala {Thejaka Amila Kanewala Dblpbeixbcba}; Jesun Sahariar Firoz {Jesun Sahariar Firoz Dblpdcxheid}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
+Using vertex-centric programming platforms to implement SPARQL queries on large graphs | Eric L. Goodman {Eric L. Goodman Dblpbexjaid}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}
+When merging and branch predictors collide | Oded Green {Oded Green Dblpbbgxaiac}
+Data-driven techniques to overcome workload disparity | Dan Connors {Dan Connors Dblpcxdanielaconnors}; Skyler Saleh {Skyler Saleh Dblpbgbxgghb}; Tejas Joshi {Tejas Joshi Dblpbgbxgggd}; Ryan Bueter {Ryan Bueter Dblpbgbxggfb}
+Heterogeneous concurrent execution of Monte Carlo photon transport on CPU, GPU and MIC | Noah Wolfe {Noah Wolfe Dblpbgbxgghe}; Tianyu Liu {Tianyu Liu Dblpbdexbajj}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Xie George Xu {Xie George Xu Dblpafxhecg}
+An extremely fast algorithm for identifying high closeness centrality vertices in large-scale networks | Vladimir Ufimtsev {Vladimir Ufimtsev Dblpejxfgec}; Sanjukta Bhowmick {Sanjukta Bhowmick Dblpchxeeid}

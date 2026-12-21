@@ -1,0 +1,12 @@
+# EduHPC 2014, held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014eduhpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Using the pilot library to teach message-passing programming | William B. Gardner {William B. Gardner Dblphjxcgbb}; John D. Carter {John D. Carter Dblpbfxbccd}
+HPC/PDC immunization in the introductory computer science sequence | David Valentine {David Valentine Dblpidxdfcd}
+PDC education in the BGU ECE department | Guy Tel-Zur {Guy Tel-Zur Dblpbgbxggeb}
+Development of a computational and data-enabled science and engineering Ph.D. program | Paul T. Bauman {Paul T. Bauman Dblpghxbedf}; Varun Chandola {Varun Chandola Dblphexcaih}; Abani K. Patra {Abani K. Patra Dblpfcxfbcc}; Matthew D. Jones {Matthew D. Jones Dblpicxfifg}
+Trusted high-performance computing in the classroom | Helmar Burkhart {Helmar Burkhart Dblpbixdgga}; Danilo Guerrera {Danilo Guerrera Dblpbffxejhe}; Antonio Maffia {Antonio Maffia Dblpbffxejib}
+Teaching high performance computing: lessons from a flipped classroom, project-based course on finite element methods | Jill Zarestky {Jill Zarestky Dblpbgbxggfj}; Wolfgang Bangerth {Wolfgang Bangerth Dblpegxfhae}
+Teaching parallelism without programming: a data science curriculum for non-CS students | Yolanda Gil {Yolanda Gil Dblpiixcgig}
+The blue waters student internship program: promoting competence and confidence for next generation researchers in high-performance computing | Patricia Jacobs {Patricia Jacobs Dblpabxbgga}; Phillip List {Phillip List Dblpbgbxggcd}; Mobeen Ludin {Mobeen Ludin Dblpbdjxfdbf}; Aaron Weeden {Aaron Weeden Dblpbcgxjifj}; Robert M. Panoff {Robert M. Panoff Dblpicxgedi}
+Teaching parallel programming using Java | Aamir Shafi {Aamir Shafi Dblpdexdhea}; Aleem Akhtar {Aleem Akhtar Dblpbfaxgchh}; Ansar Javed {Ansar Javed Dblpbehxgibb}; Bryan Carpenter {Bryan Carpenter Dblpihxcejd}

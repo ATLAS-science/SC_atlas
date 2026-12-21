@@ -1,0 +1,8 @@
+# Memory Technologies 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+GPU Graph Processing on CXL-Based Microsecond-Latency External Memory | Shintaro Sano {Shintaro Sano Dblpibxbahga}; Yosuke Bando {Yosuke Bando Dblpjaxca}; Kazuhiro Hiwada {Kazuhiro Hiwada Dblphfxbiah}; Hirotsugu Kajihara {Hirotsugu Kajihara Dblpeixgbag}; Tomoya Suzuki {Tomoya Suzuki Dblpgaxidd}; Yu Nakanishi {Yu Nakanishi Dblpaaxeicg}; Daisuke Taki {Daisuke Taki Dblphjxjgh}; Akiyuki Kaneko {Akiyuki Kaneko Dblpdgaxddic}; Tatsuo Shiozawa {Tatsuo Shiozawa Dblpbdaxjigb}
+Dynamic Memory Provisioning on Disaggregated HPC Systems | Felippe Vieira Zacarias {Felippe Vieira Zacarias Dblpcffxchia}; Paul M. Carpenter {Paul M. Carpenter Dblpfbxhbic}; Vinicius Petrucci {Vinicius Petrucci Dblpiaxcaga}
+CXL Memory as Persistent Memory for Disaggregated HPC: A Practical Approach | Yehonatan Fridman {Yehonatan Fridman Dblpcgcxdjfi}; Suprasad Mutalik Desai {Suprasad Mutalik Desai Dblpdejxagdf}; Navneet Singh {Navneet Singh Dblpcbcxjiid}; Thomas Willhalm {Thomas Willhalm Dblphgxfgic}; Gal Oren {Gal Oren Dblpbidxahdf}
+Accelerating In Situ Analysis using Non-volatile Memory | Deepak B. Hegde {Deepak B. Hegde Dblpdgaxdbjg}; Preeti Malakar {Preeti Malakar Dblpafxjbdf}

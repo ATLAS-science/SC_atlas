@@ -1,0 +1,10 @@
+# ExaMPI 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+MPPI - Type safe C++ Datatypes for MPI | Mike Söhner {Mike Söhner Dblpecbxciej}; Christoph Niethammer {Christoph Niethammer Dblpjexbaggj}
+Accelerating Intra-Node GPU Communication: A Performance Model for Multi-Path Transfers | Amir Hossein Sojoodi {Amir Hossein Sojoodi Dblpcifxgcha}; Mohammad Akbari {Mohammad Akbari Dblpahxhcbc}; Hamed Sharifian {Hamed Sharifian Dblpdjaxbhbe}; Ali Farazdaghi {Ali Farazdaghi Dblpebexebcf}; Ryan E. Grant {Ryan E. Grant Dblpfbxgaag}; Ahmad Afsahi {Ahmad Afsahi Dblpbbxbbbc}
+Large-Message All-to-All Communication at Frontier Scale | James Buford White {James Buford White Dblpecbxcgeb}
+MPI Collectives with Programmable Smart Switches | Thomas Erbesdobler {Thomas Erbesdobler Dblpecbxchfa}; Amir Raoofy {Amir Raoofy Dblpbijxbccj}; Ehab Saleh {Ehab Saleh Dblpdffxbaah}; Josef Weidendorfer {Josef Weidendorfer Dblpbaxbbfc}
+Scaling All-to-All Operations Across Emerging Many-Core Supercomputers | Shannon Gayle Kinkead {Shannon Gayle Kinkead Dblpecbxcefc}; Jackson Wesley {Jackson Wesley Dblpecbxcice}; Whit Schonbein {Whit Schonbein Dblpbbhxbghb}; David Debonis {David Debonis Dblpbexfdhc}; Matthew G. F. Dosanjh {Matthew G. F. Dosanjh Dblpbcbxbiii}; Amanda Bienz {Amanda Bienz Dblpbhdxfbdd}
+On the integration of lightweight tasks with MPI using the C++26 std: : execution 'Senders' API | John Biddiscombe {John Biddiscombe Dblpgbxdedj}; Mikael Simberg {Mikael Simberg Dblpchjxeeic}; Auriane Reverdell {Auriane Reverdell Dblpchjxedib}; Raffaele Solcà {Raffaele Solcà Dblpbbhxdfee}; Alberto Invernizzi {Alberto Invernizzi Dblpbgexeghc}; Rocco Meli {Rocco Meli Dblpchdxjdaj}; Joseph Schuchart {Joseph Schuchart Dblpcdxihha}

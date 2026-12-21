@@ -1,0 +1,9 @@
+# CANOPIE-HPC 2020 (workshop no. 2), held with SC 2020
+# source: https://dblp.org/ (conf/sc/2020canopiehpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Extending the Control Plane of Container Orchestrators for I/O Virtualization | Garegin Grigoryan {Garegin Grigoryan Dblpcajxiggg}; Minseok Kwon {Minseok Kwon Dblpgixdjda}; M. Mustafa Rafique {M. Mustafa Rafique Dblpdcxfeae}
+Enabling Seamless Execution of Computational and Data Science Workflows on HPC and Cloud with the Popper Container-native Automation Engine | Jayjeet Chakraborty {Jayjeet Chakraborty Dblpcjdxhfdf}; Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}; Ivo Jimenez {Ivo Jimenez Dblpbhxeifi}
+The Role of Containers in Reproducibility | Shane Richard Canon {Shane Canon Dblphhxbhge}
+Containers for Massive Ensemble of I/O Bound Hierarchical Coupled Simulations | Wael R. Elwasif {Wael R. Elwasif Dblpajxebje}; Ross Whitfield {Ross Whitfield Dblpcjgxedci}; Jin Myung Park {Jin Myung Park Dblpcdhxdcga}; Mark R. Cianciosa {Mark R. Cianciosa Dblpbigxbbag}
+Design Considerations for Building and Running Containerized MPI Applications | Joshua Hursey {Joshua Hursey Dblpbaxfdaa}
+archspec: A library for detecting, labeling, and reasoning about microarchitectures | Massimiliano Culpo {Massimiliano Culpo Dblpcjgxdide}; Gregory Becker {Gregory Becker Dblpbjexbdgc}; Carlos Eduardo Arango Gutierrez {Carlos Eduardo Arango Gutierrez Dblpcjgxecee}; Kenneth Hoste {Kenneth Hoste Dblpchxeebh}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}

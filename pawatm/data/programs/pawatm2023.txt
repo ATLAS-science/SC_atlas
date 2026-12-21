@@ -1,0 +1,9 @@
+# PAW-ATM 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Implementing scalable matrix-vector products for the exact diagonalization methods in quantum many-body physics | Tom Westerhout {Tom Westerhout Dblpcibxfhgh}; Bradford L. Chamberlain {Bradford L. Chamberlain Dblpbfxcihd}
+Design and Analysis of the Network Software Stack of an Asynchronous Many-task System - The LCI parcelport of HPX | Jiakun Yan {Jiakun Yan Dblpcfaxcgji}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; Marc Snir {Marc Snir Dblpeaxdaeh}
+High-Performance Programming and Execution of a Coral Biodiversity Mapping Algorithm Using Chapel | Scott Bachman {Scott Bachman Dblpcjaxhcid}; Rebecca Green {Rebecca Green Dblpjixcggi}; Anna Bakker {Anna Bakker Dblpdgaxdcbi}; Helen Fox {Helen Fox Dblpbexjadh}; Sam Purkis {Sam Purkis Dblpbjgxjdab}; Ben Harshbarger {Ben Harshbarger Dblpbgdxdgfi}
+symPACK: A GPU-Capable Fan-Out Sparse Cholesky Solver | Julian Bellavita {Julian Bellavita Dblpdcaxegjd}; Mathias Jacquelin {Mathias Jacquelin Dblpbhxhhif}; Esmond G. Ng {Esmond G. Ng Dblpdfxgcjf}; Dan Bonachea {Dan Bonachea Dblpaixfafd}; Johnny Corbino {Johnny Corbino Dblpceixghfe}; Paul H. Hargrove {Paul H. Hargrove Dblpabxbhad}
+shmem4py: High-Performance One-Sided Communication for Python Applications | Marcin Rogowski {Marcin Rogowski Dblpbbixjcab}; Jeff R. Hammond {Jeff R. Hammond Dblpeaxbabaf}; David E. Keyes {David E. Keyes Dblpchxife}; Lisandro Dalcín {Lisandro Dalcín Dblpagxegcg}

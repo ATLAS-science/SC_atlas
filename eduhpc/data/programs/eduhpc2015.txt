@@ -1,0 +1,9 @@
+# EduHPC 2015, held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015eduhpc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+OnRamp to parallel and distributed computing | Samantha S. Foley {Samantha S. Foley Dblpdixhjbd}; Joshua Hursey {Joshua Hursey Dblpbaxfdaa}
+REU site: bio-grid initiatives for interdisciplinary research and education | Chun-Hsi Huang {Chun-Hsi Huang Dblpfaxfbag}
+Auto-grading for parallel programs | Maha Aziz {Maha Aziz Dblpbhfxgidh}; Heng Chi {Heng Chi Dblpbhfxgidi}; Anant Tibrewal {Anant Tibrewal Dblpbhfxgide}; Max Grossman {Max Grossman Dblpchxhebb}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Student cluster competition: a multi-disciplinary undergraduate HPC educational tool | Stephen Lien Harrell {Stephen Lien Harrell Dblpbhfxgieb}; Hai Ah Nam {Hai Ah Nam Dblpbcaxfcfh}; Verónica G. Vergara Larrea {Verónica G. Melesse Vergara Dblpbhfxgiea}; Kurt Keville {Kurt Keville Dblpfhxjjcj}; Dan Kamalic {Dan Kamalic Dblpbhfxgidd}
+A problem-based learning approach to GPU computing | Robert Geist {Robert Geist Dblpgxrobertgeist}; Joshua A. Levine {Joshua A. Levine Dblpdaxgbja}; James Westall {James Westall Dblpwxjameswestall}
+Introducing high performance computing concepts into engineering undergraduate curriculum: a success story | B. Neelima {B. Neelima Dblpbjjxbbci}; Jiajia Li {Jiajia Li Dblpijxjadcyb}

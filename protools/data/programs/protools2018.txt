@@ -1,0 +1,12 @@
+# ProTools 2018, held with SC 2018
+# source: https://dblp.org/ (conf/sc/2018espt; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: ESPT 2018, VPA 2018 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Understanding the Scalability of Molecular Simulation Using Empirical Performance Modeling | Sergei Shudler {Sergei Shudler Dblpeexidfh}; Jadran Vrabec {Jadran Vrabec Dblpjbxbagj}; Felix Wolf {Felix Wolf Dblpwxfelixwolf}
+Advanced Event-Sampling Support for PAPI | Forrest Smith {Forrest Smith Dblpcdjxeeih}; Vincent M. Weaver {Vincent M. Weaver Dblphixdfb}
+ParLoT: Efficient Whole-Program Call Tracing for HPC Applications | Saeed Taheri {Saeed Taheri Dblpcdjxeejg}; Sindhu Devale {Sindhu Devale Dblpcdfxgbee}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Martin Burtscher {Martin Burtscher Dblpjdxjad}
+Gotcha: An Function-Wrapping Interface for HPC Tools | David Poliakoff {David Poliakoff Dblpbgdxeijf}; Matt LeGendre {Matt LeGendre Dblpbcjxfhfb}
+Visual Analytics Challenges in Analyzing Calling Context Trees | Alexandre Bergel {Alexandre Bergel Dblpijxddcc}; Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}; David Böhme {David Böhme Dblpijxffbg}; Patrick Gralka {Patrick Gralka Dblpbedxgeje}; Kevin S. Griffin {Kevin S. Griffin Dblpbfjxbeae}; Marc-André Hermanns {Marc-André Hermanns Dblpiexbaja}; Dusan Okanovic {Dusan Okanovic Dblpbcgxdech}; Olga Pearce {Olga Pearce Dblpdaxicba}; Tom Vierjahn {Tom Vierjahn Dblphdxgeej}
+PaScal Viewer: A Tool for the Visualization of Parallel Scalability Trends | Anderson B. N. da Silva {Anderson B. N. da Silva Dblpcdjxefbh}; Daniel A. M. Cunha {Daniel A. M. Cunha Dblpcdjxefaj}; Vitor R. G. Silva {Vitor R. G. Silva Dblpcegxaffe}; Alex F. de A. Furtunato {Alex F. de A. Furtunato Dblpcagxhdfj}; Samuel Xavier de Souza {Samuel Xavier de Souza Dblpjgxdad}
+Using Deep Learning for Automated Communication Pattern Characterization: Little Steps and Big Challenges | Philip C. Roth {Philip C. Roth Dblpfhxgibe}; Kevin A. Huck {Kevin A. Huck Dblpcbxdedi}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Felix Wolf {Felix Wolf Dblpwxfelixwolf}
+Visualizing Multidimensional Health Status of Data Centers | Tommy Dang {Tommy Dang Dblpjixihfg}

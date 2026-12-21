@@ -1,0 +1,7 @@
+# ISAV 2023, held with SC 2023
+# source: https://dblp.org/ (conf/sc/2023w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2023; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Trigger Smart Data Saving Applied to CO2 Capture in Metal-Organic Frameworks | Estelle Dirand {Estelle Dirand Dblpcbgxhcac}; Ali Asad {Ali Asad Dblpceexgcjd}; Yann Magnin {Yann Magnin Dblpdgaxdabh}
+Scaling Computational Fluid Dynamics: In Situ Visualization of NekRS using SENSEI | Victor A. Mateevitsi {Victor A. Mateevitsi Dblpcgxbacdj}; Mathis Bode {Mathis Bode Dblpbihxahgf}; Nicola J. Ferrier {Nicola J. Ferrier Dblpbfxgaie}; Paul F. Fischer {Paul F. Fischer Dblphbxcjja}; Jens Henrik Göbbert {Jens Henrik Göbbert Dblpbdaxahbj}; Joseph A. Insley {Joseph A. Insley Dblpbaxjjh}; Yu-Hsiang Lan {Yu-Hsiang Lan Dblpcjaxbhce}; Misun Min {Misun Min Dblpaaxjhfd}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}; Saumil Patel {Saumil Patel Dblpbiixicfi}; Silvio Rizzi {Silvio Rizzi Dblpbeixgfbf}; Jonathan Windgassen {Jonathan Windgassen Dblpdgaxdebi}
+Extensions to the SENSEI In situ Framework for Heterogeneous Architectures | Burlen Loring {Burlen Loring Dblpbfcxacad}; E. Wes Bethel {E. Wes Bethel Dblpbxewesbethel}; Gunther H. Weber {Gunther H. Weber Dblpfgxfija}; Michael W. Mahoney {Michael W. Mahoney Dblpbaxgjhi}

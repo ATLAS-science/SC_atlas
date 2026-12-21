@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,programme
+1,2014,paper,Experimental multi-threading support for the Julia programming language,Tobias Knopp,,hptcdl2014.txt
+1,2014,paper,"Petascale Tcl with NAMD, VMD, and Swift/T",James C. Phillips; John E. Stone; Kirby L. Vandivort; Timothy G. Armstrong; Justin M. Wozniak; Michael Wilde; Klaus Schulten,,hptcdl2014.txt
+1,2014,paper,Convex optimization in Julia,Madeleine Udell; Karanveer Mohan; David Zeng; Jenny Hong; Steven Diamond; Stephen P. Boyd,,hptcdl2014.txt
+1,2014,paper,Parallel algebraic modeling for stochastic optimization,Joey Huchette; Miles Lubin; Cosmin G. Petra,,hptcdl2014.txt
+1,2014,paper,Julia and the numerical homogenization of PDEs,Clemens Heitzinger; Gerhard Tulzer,,hptcdl2014.txt
+1,2014,paper,Comparing a high and low-level deep neural network implementation for automatic speech recognition,Jessica Ray; Brian Thompson; Wade Shen,,hptcdl2014.txt
+1,2014,paper,"Parallel prefix polymorphism permits parallelization, presentation & proof",Jiahao Chen; Alan Edelman,,hptcdl2014.txt
+1,2014,paper,A practical framework for infinite-dimensional linear algebra,Sheehan Olver; Alex Townsend,,hptcdl2014.txt

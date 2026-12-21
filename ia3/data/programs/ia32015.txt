@@ -1,0 +1,17 @@
+# IA3 2015 (workshop no. 5), held with SC 2015
+# source: https://dblp.org/ (conf/sc/2015ia3; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+How to match in parallel: approximation algorithms and multicore machines | Alex Pothen {Alex Pothen Dblpadxife}
+A scalable architecture for ordered irregular parallelism | Daniel Sánchez {Daniel Sánchez Dblpghxcadayd}
+Data-centric GPU-based adaptive mesh refinement | Mohamed Wahib {Mohamed Wahib Dblpbaxgbfa}; Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}
+Scalable task-based algorithm for multiplication of block-rank-sparse matrices | Justus A. Calvin {Justus A. Calvin Dblpbgbxjief}; Cannada A. Lewis {Cannada A. Lewis Dblpbgixihch}; Edward F. Valeev {Edward F. Valeev Dblpegxcbej}
+Tensor-matrix products with a compressed sparse tensor | Shaden Smith {Shaden Smith Dblpgaxbaieb}; George Karypis {George Karypis Dblpkxgeorgekarypis}
+Generalised vectorisation for sparse matrix: vector multiplication | A. N. Yzelman {A. N. Yzelman Dblpbdhxigae}
+Hybrid memory cube performance characterization on data-centric workloads | Maya B. Gokhale {Maya B. Gokhale Dblphfxchd}; G. Scott Lloyd {G. Scott Lloyd Dblpbdfxfhhf}; Chris Macaraeg {Chris Macaraeg Dblpbbhxahec}
+PL2AP: fast parallel cosine similarity search | David C. Anastasiu {David C. Anastasiu Dblphjxhefh}; George Karypis {George Karypis Dblpkxgeorgekarypis}
+PathFinder: a signature-search miniapp and its runtime characteristics | Aditya M. Deshpande {Aditya M. Deshpande Dblpbggxgiii}; Jeffrey T. Draper {Jeffrey T. Draper Dblpihxdide}; J. Brian Rigdon {J. Brian Rigdon Dblphaxfdha}; Richard F. Barrett {Richard F. Barrett Dblpddxehje}
+A GPU-parallel construction of volumetric tree | Mohammad M. Hossain {Mohammad M. Hossain Dblpfbxbbbhj}; Thomas M. Tucker {Thomas M. Tucker Dblpgixbdca}; Thomas R. Kurfess {Thomas R. Kurfess Dblpibxcadi}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}
+Dynamic parallelism for simple and efficient GPU graph algorithms | Peter Zhang {Peter Zhang Dblphjxfiai}; Eric Holk {Eric Holk Dblpecxjbcg}; John Matty {John Matty Dblpbhexghde}; Samantha Misurda {Samantha Misurda Dblpbhexghed}; Marcin Zalewski {Marcin Zalewski Dblpcdxjff}; Jonathan Chu {Jonathan Chu Dblpfixjjhh}; Scott McMillan {Scott McMillan Dblpaexdbih}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
+Betweenness centrality on Multi-GPU systems | Massimo Bernaschi {Massimo Bernaschi Dblpibxbgae}; Giancarlo Carbone {Giancarlo Carbone Dblpbfbxidee}; Flavio Vella {Flavio Vella Dblpbbfxefid}
+GAIL: the graph algorithm iron law | Scott Beamer {Scott Beamer Dblpjfxhagb}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}; David A. Patterson {David A. Patterson Dblppxdapatterson}
+Improving graph partitioning for modern graphs and architectures | Dominique LaSalle {Dominique LaSalle Dblpbddxdhbg}; Md. Mostofa Ali Patwary {Md. Mostofa Ali Patwary Dblpeexgdha}; Nadathur Satish {Nadathur Satish Dblpcjxbajb}; Narayanan Sundaram {Narayanan Sundaram Dblpdaxdgdi}; Pradeep Dubey {Pradeep Dubey Dblpehxeedi}; George Karypis {George Karypis Dblpkxgeorgekarypis}

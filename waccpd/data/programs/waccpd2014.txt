@@ -1,0 +1,10 @@
+# WACCPD 2014 (workshop no. 1), held with SC 2014
+# source: https://dblp.org/ (conf/sc/2014waccpd; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+OpenARC: extensible OpenACC compiler framework for directive-based accelerator programming study | Seyong Lee {Seyong Lee Dblpedxbeii}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+An OpenACC extension for data layout transformation | Tetsuya Hoshino {Tetsuya Hoshino Dblpehxcgii}; Naoya Maruyama {Naoya Maruyama Dblpjjxffcj}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}
+Achieving portability and performance through OpenACC | J. A. Herdman {J. A. Herdman Dblpafxbagf}; W. P. Gaudin {W. P. Gaudin Dblpjexjega}; Oliver Perks {Oliver Perks Dblpbcfxgcdi}; D. A. Beckingsale {D. A. Beckingsale Dblpbcfxgcde}; Andrew C. Mallinson {Andrew C. Mallinson Dblpbcjxffia}; Stephen A. Jarvis {Stephen A. Jarvis Dblpgjxbcgi}
+XcalableACC: extension of XcalableMP PGAS language using OpenACC for accelerator clusters | Masahiro Nakao {Masahiro Nakao Dblpbgxeaic}; Hitoshi Murai {Hitoshi Murai Dblpdexhabj}; Takenori Shimosaka {Takenori Shimosaka Dblpbdexdadf}; Akihiro Tabuchi {Akihiro Tabuchi Dblpbeexcegi}; Toshihiro Hanawa {Toshihiro Hanawa Dblpjgxfdef}; Yuetsu Kodama {Yuetsu Kodama Dblpbbxdfhf}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}
+Accelerating Kirchhoff migration on GPU using directives | Rengan Xu {Rengan Xu Dblpbdhxagdh}; Maxime R. Hugues {Maxime R. Hugues Dblpfcxdije}; Henri Calandra {Henri Calandra Dblpaexcjjj}; Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+Accelerating a C++ CFD code with OpenACC | Jiri Kraus {Jiri Kraus Dblphaxjhhh}; Michael Schlottke {Michael Schlottke Dblpbgbxjbfh}; Andrew V. Adinetz {Andrew V. Adinetz Dblpfcxbaffb}; Dirk Pleiter {Dirk Pleiter Dblphaxdceb}
+Directive-based parallelization of the NIM weather model for GPUs | Mark W. Govett {Mark W. Govett Dblpfaxffdh}; Jacques Middlecoff {Jacques Middlecoff Dblpdgxefaf}; Tom Henderson {Tom Henderson Dblpahxdfed}

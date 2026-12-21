@@ -1,0 +1,14 @@
+# E2SC 2016 (workshop no. 4), held with SC 2016
+# source: https://dblp.org/ (conf/sc/2016e2sc; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Power-Constrained Performance Scheduling of Data Parallel Tasks | Eric Anger {Eric Anger Dblpbcjxffed}; Jeremiah J. Wilke {Jeremiah J. Wilke Dblpbdcxgjec}; Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}
+Economic Viability of Hardware Overprovisioning in Power-Constrained High Performance Computing | Tapasya Patki {Tapasya Patki Dblpcaxbcgd}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}; Barry L. Rountree {Barry Rountree Dblpjcxcgg}; Martin Schulz {Martin Schulz Dblpahxgffj}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}
+Quantifying Energy Use in Dense Shared Memory HPC Node | Milos Puzovic {Milos Puzovic Dblpbiexegdi}; Srilatha Manne {Srilatha Manne Dblpihxfach}; Shay GalOn {Shay GalOn Dblpbjexbdia}; Makoto Ono {Makoto Ono Dblpijxefie}
+A Unified Platform for Exploring Power Management Strategies | Daniel A. Ellsworth {Daniel A. Ellsworth Dblpbgdxffdg}; Tapasya Patki {Tapasya Patki Dblpcaxbcgd}; Martin Schulz {Martin Schulz Dblpahxgffj}; Barry Rountree {Barry Rountree Dblpjcxcgg}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}
+An ECM-based Energy-Efficiency Optimization Approach for Bandwidth-Limited Streaming Kernels on Recent Intel Xeon Processors | Johannes Hofmann {Johannes Hofmann Dblpbbhxiifbyb}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Runtime Power Limiting of Parallel Applications on Intel Xeon Phi Processors | Gary Lawson {Gary Lawson Dblpbeixidgi}; Vaibhav Sundriyal {Vaibhav Sundriyal Dblpehxbabac}; Masha Sosonkina {Masha Sosonkina Dblpsxmashasosonkina}; Yuzhong Shen {Yuzhong Shen Dblpjcxdjca}
+Characterizing Power and Performance of GPU Memory Access | Tyler N. Allen {Tyler N. Allen Dblpbhgxjbjb}; Rong Ge {Rong Ge Dblpijxgigjyc}
+Preliminary Investigation of Mobile System Features Potentially Relevant to HPC | David D. Pruitt {David D. Pruitt Dblpbjexbdfb}; Eric A. Freudenthal {Eric A. Freudenthal Dblpbjexbdhe}
+Energy Aware Scheduling Study on BlueWonder | Vadim V. Elisseev {Vadim V. Elisseev Dblpbjexbdic}; John Baker {John Baker Dblpgexedjd}; Neil Morgan {Neil Morgan Dblpbfixihcj}; Luigi Brochard {Luigi Brochard Dblpeexhadb}; Terry Hewitt {Terry Hewitt Dblpagxejc}
+Software Controlled Clock Modulation for Energy Efficiency Optimization on Intel Processors | Robert Schöne {Robert Schöne Dblphcxgbjc}; Thomas Ilsche {Thomas Ilsche Dblpgdxjije}; Mario Bielert {Mario Bielert Dblpbhhxabfd}; Daniel Molka {Daniel Molka Dblphfxhhfa}; Daniel Hackenberg {Daniel Hackenberg Dblpcixcdf}
+Neural Network-Based Task Scheduling with Preemptive Fan Control | Bilge Acun {Bilge Acun Dblpbcdxjgjb}; Eun Kyung Lee {Eun Kyung Lee Dblpdbxjhcg}; Yoonho Park {Yoonho Park Dblpfhxbfhe}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}

@@ -1,0 +1,12 @@
+# WHPCF 2011 (workshop no. 4), held with SC 2011
+# source: https://dblp.org/ (conf/sc/2011whpcf; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Domain specific languages and the acceleration of computational finance | Elaine Kant {Elaine Kant Dblphdxfdfb}
+Exascale computing challenges and their application to a production datacenter | Charles H. Finan {Charles H. Finan Dblpbcjxfejd}
+Algorithmic complexity in the heston model: an implementation view | Henning Marxen {Henning Marxen Dblpjixjigb}; Anton Kostiuk {Anton Kostiuk Dblpebxbabai}; Ralf Korn {Ralf Korn Dblphgxhjdd}; Christian de Schryver {Christian de Schryver Dblpgaxjigb}; Stephan Wurm {Stephan Wurm Dblpbfbxgiic}; Ivan Shcherbakov {Ivan Shcherbakov Dblpcixhfea}; Norbert Wehn {Norbert Wehn Dblpeixgjia}
+Finding the right level of abstraction for minimizing operational expenditure | Oskar Mencer {Oskar Mencer Dblpaixdcf}; Erik Vynckier {Erik Vynckier Dblpbfbxgjbd}; James Spooner {James Spooner Dblpajxbbeec}; Stephen Girdlestone {Stephen Girdlestone Dblpbfbxgjbi}; Oliver Charlesworth {Oliver Charlesworth Dblpbfbxgiid}
+Autotuning for high performance computing | David A. Padua {David A. Padua Dblppxdavidapadua}
+FinRC: challenges and opportunities for high-performance reconfigurable computing (HPRC) in computational finance | Herman Lam {Herman Lam Dblplxhermanlam}; Gregg Cooke {Gregg Cooke Dblpbfbxgihi}
+Federal market information technology in the post flash crash era: roles for supercomputing | E. Wes Bethel {E. Wes Bethel Dblpbxewesbethel}; David Leinweber {David Leinweber Dblpaixffhi}; Oliver Rübel {Oliver Rübel Dblpicxfgea}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+DSL programmable engine for high frequency trading acceleration | Heiner Litz {Heiner Litz Dblpijxfedc}; Christian Leber {Christian Leber Dblpcjxbadbd}; Benjamin Geib {Benjamin Geib Dblpaaxhjec}
+Practical experiences on the gridification of financial applications | Eduardo Javier Huerta Yero {Eduardo Javier Huerta Yero Dblpehxegcc}; Fabiano de Oliveira Lucchese {Fabiano de Oliveira Lucchese Dblpdaxbbcf}

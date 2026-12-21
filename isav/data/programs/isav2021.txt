@@ -1,0 +1,12 @@
+# ISAV 2021, held with SC 2021
+# source: https://dblp.org/ (conf/sc/2021isav; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+In Situ Data-Driven Analysis and Learning of Turbulence Closures at Scale | Riccardo Balin {Riccardo Balin Dblpdagxbeee}
+3D CFD In-situ Co-processing for Turbomachinery Design | Axel Gerstenberger {Axel Gerstenberger Dblpdagxaiig}
+Moderator | Sean Ziegeler {Sean Ziegeler Dblpaaxfcjd}
+LOOM: Interweaving tightly coupled visualization and numeric simulation framework | João Barbosa {João Barbosa Dblpghxjdih}; Paul A. Navrátil {Paul A. Navrátil Dblpahxhfja}; Luís Paulo Santos {Luís Paulo Santos Dblpbgxcegb}; Donald S. Fussell {Donald S. Fussell Dblpfxdonaldsfussell}
+Developing and Evaluating In Situ Visualization Algorithms using Containers | Michael Will {Michael Will Dblpcgfxhehe}; Quincy Wofford {Quincy Wofford Dblpcfcxgiic}; John Patchett {John Patchett Dblpeexgigg}; David H. Rogers {David H. Rogers Dblpjexcdie}; Jonas Lukasczyk {Jonas Lukasczyk Dblpbhgxbehg}; Christoph Garth {Christoph Garth Dblpijxeiga}
+Lightweight Interface for In Situ Analysis and Visualization of Particle Data | Pascal Grosset {Pascal Grosset Dblpcgcxdcfi}; James P. Ahrens {James P. Ahrens Dblpiixcfji}
+In Situ Climate Modeling for Analyzing Extreme Weather Events | Soumya Dutta {Soumya Dutta Dblpfixhgih}; Natalie Klein {Natalie Klein Dblpcjjxjdfa}; Li Tang {Li Tang Dblpjbxeicayh}; Jonathan David Wolfe {Jonathan David Wolfe Dblpdagxbgjh}; Luke Van Roekel {Luke Van Roekel Dblpdagxajda}; James Joseph Benedict {James Joseph Benedict Dblpdagxbhdb}; Ayan Biswas {Ayan Biswas Dblpbdhxcbahyb}; Earl Lawrence {Earl Lawrence Dblpfixeaff}; Nathan M. Urban {Nathan M. Urban Dblpggxbadhg}
+Automated In Situ Computational Steering Using Ascent's Capable Yes-No Machine | Margaret Lawson {Margaret Lawson Dblpcaixbiej}; Cyrus Harrison {Cyrus Harrison Dblpajxbgf}; Eric Brugger {Eric Brugger Dblpbcxcgeb}; Aaron Skinner {Aaron Skinner Dblpdagxaihb}; Matthew Larsen {Matthew Larsen Dblpbgdxaeei}
+In-Situ Spatial Inference on Climate Simulations with Sparse Gaussian Processes | Michael Grosskopf {Michael Grosskopf Dblpcbxbbddc}; Earl Lawrence {Earl Lawrence Dblpfixeaff}; Ayan Biswas {Ayan Biswas Dblpbdhxcbahyb}; Li Tang {Li Tang Dblpjbxeicayh}; Kelin Rumsey {Kelin Rumsey Dblpdagxbeej}; Luke Van Roekel {Luke Van Roekel Dblpdagxajda}; Nathan M. Urban {Nathan M. Urban Dblpggxbadhg}

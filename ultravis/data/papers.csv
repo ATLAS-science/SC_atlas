@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,programme
+1,2013,paper,An analytical framework for particle and volume data of large-scale combustion simulations,Franz Sauer; Hongfeng Yu; Kwan-Liu Ma,,ultravis2013.txt
+1,2013,paper,A classification of scientific visualization algorithms for massive threading,Kenneth Moreland; Berk Geveci; Kwan-Liu Ma; Robert Maynard,,ultravis2013.txt
+1,2013,paper,On-demand unstructured mesh translation for reducing memory pressure during in situ analysis,Jonathan Woodring; James P. Ahrens; Timothy J. Tautges; Tom Peterka; Venkatram Vishwanath; Berk Geveci,,ultravis2013.txt
+1,2013,paper,A model for optimizing file access patterns using spatio-temporal parallelism,Boonthanome Nouanesengsy; John Patchett; James P. Ahrens; Andrew C. Bauer; Aashish Chaudhary; Ross Miller; Berk Geveci; Galen M. Shipman; Dean N. Williams,,ultravis2013.txt
+1,2013,paper,Ray tracing and volume rendering large molecular data on multi-core and many-core architectures,Aaron Knoll; Ingo Wald; Paul A. Navrátil; Michael E. Papka; Kelly P. Gaither,,ultravis2013.txt
+1,2013,paper,GPU-accelerated molecular visualization on petascale supercomputing platforms,John E. Stone; Kirby L. Vandivort; Klaus Schulten,,ultravis2013.txt

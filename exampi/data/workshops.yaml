@@ -1,0 +1,24 @@
+# All ExaMPI workshops, held together with SC (the International Conference for High Performance
+# Computing, Networking, Storage and Analysis), at the same place, in the SC week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    dates from the dblp record of its proceedings (for 2023-2025: the days of SC);
+#          "" = not known yet
+# place    city and country: the place of SC that year
+# web      the dblp page of the proceedings (or the SC programme page of the workshops)
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when the dates were read on the record of the proceedings
+# host     the conference it was held together with: always SC, so in the joint atlas its galaxy
+#          lies inside the SC galaxy
+
+- {n: 1, year: 2014, dates: "November 16-21, 2014", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/exampi2014.html", program: "exampi2014.txt", checked: true, host: sc}
+- {n: 2, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/exampi2015.html", program: "exampi2015.txt", checked: true, host: sc}   # 3rd ExaMPI
+- {n: 3, year: 2018, dates: "", place: "Dallas, Texas, USA", web: "https://sc18.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}
+- {n: 4, year: 2019, dates: "", place: "Denver, Colorado, USA", web: "https://sc19.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}
+- {n: 5, year: 2020, dates: "November 13, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/exampi2020.html", program: "exampi2020.txt", checked: true, host: sc}
+- {n: 6, year: 2021, dates: "", place: "St. Louis, Missouri, USA", web: "https://sc21.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}
+- {n: 7, year: 2022, dates: "", place: "Dallas, Texas, USA", web: "https://sc22.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}
+- {n: 8, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "exampi2023.txt", checked: true, host: sc}
+- {n: 9, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "exampi2024.txt", checked: true, host: sc}
+- {n: 10, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "exampi2025.txt", checked: true, host: sc}

@@ -1,0 +1,7 @@
+# ISAV 2025, held with SC 2025
+# source: https://dblp.org/ (conf/sc/2025w; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# The papers are in the book of all SC Workshops 2025; the papers of this workshop are listed in data/sources/sc-w-workshops.tsv.
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+In-Transit Data Transport Strategies for Coupled AI-Simulation Workflow Patterns | Harikrishna Tummalapalli {Harikrishna Tummalapalli Dblpebhxijch}; Riccardo Balin {Riccardo Balin Dblpdagxbeee}; Christine M. Simpson {Christine M. Simpson Dblpebhxiihj}; Andrew Park {Andrew Park Dblpjexebhj}; Aymen Alsaadi {Aymen Alsaadi Dblpchgxfhhf}; Andrew E. Shao {Andrew E. Shao Dblpebhxjcff}; Wesley Brewer {Wesley Brewer Dblpgdxfhfe}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+From Exploration to Explanation: ML-Driven Causal Discovery for Datacenter Reliability at Scale | Pavana Prakash {Pavana Prakash Dblpceexjijh}; Rolando P. Hong Enriquez {Rolando P. Hong Enriquez Dblpbcdxbjhi}; Sergey Serebryakov {Sergey Serebryakov Dblpeaxcdja}; David Grant {David Grant Dblpfgxbfjh}; Wesley Brewer {Wesley Brewer Dblpgdxfhfe}; Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}
+A Data-Size Adaptive Approach to I/O of Poorly Load Balanced In Situ Data Extracts | Caitlin Ross {Caitlin Ross Dblpbiaxbiid}; Scott Wittenburg {Scott Wittenburg Dblpbiaxjbic}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Corey Wetterer-Nelson {Corey Wetterer-Nelson Dblpcgexejhe}

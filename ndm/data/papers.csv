@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,programme
+1,2013,paper,Characterizing the impact of end-system affinities on the end-to-end performance of high-speed flows,Nathan Hanford; Vishal Ahuja; Mehmet Balman; Matthew K. Farrens; Dipak Ghosal; Eric Pouyoul; Brian Tierney,,ndm2013.txt
+1,2013,paper,Evaluating I/O aware network management for scientific workflows on networked clouds,Anirban Mandal; Paul Ruth; Ilya Baldin; Yufeng Xin; Claris Castillo; Mats Rynge; Ewa Deelman,,ndm2013.txt
+1,2013,paper,Efficient wide area data transfer protocols for 100 Gbps networks and beyond,Ezra Kissel; Martin Swany; Brian Tierney; Eric Pouyoul,,ndm2013.txt
+1,2013,paper,Network-aware data caching and prefetching for cloud-hosted metadata retrieval,Bing Zhang; Brandon Ross; Sanatkumar Tripathi; Sonali Batra; Tevfik Kosar,,ndm2013.txt
+1,2013,paper,On causes of GridFTP transfer throughput variance,Zhengyang Liu; Malathi Veeraraghavan; Jianhui Zhou; Jason Hick; Yee-Ting Li,,ndm2013.txt
+1,2013,paper,Network-aware virtual machine consolidation for large data centers,Dharmesh Kakadia; Nandish Kopri; Vasudeva Varma,,ndm2013.txt
+1,2013,paper,The practical obstacles of data transfer: why researchers still love scp,Hai Ah Nam; Jason Hill; Suzanne Parete-Koon,,ndm2013.txt
+1,2013,paper,"In-network, push-based network resource monitoring: scalable, responsive network management",Taylor Groves; Dorian C. Arnold; Yihua He,,ndm2013.txt
+1,2013,paper,End-to-end data movement using MPI-IO over routed terabits infrastructures,Geoffroy Vallée; Scott Atchley; Youngjae Kim; Galen M. Shipman,,ndm2013.txt
+2,2014,paper,Adaptation and policy-based resource allocation for efficient bulk data transfers in high performance computing environments,Ann L. Chervenak; Alex Sim; Junmin Gu; Robert E. Schuler; Nandan Hirpathak,,ndm2014.txt
+2,2014,paper,Analysis of the effect of core affinity on high-throughput flows,Nathan Hanford; Vishal Ahuja; Matthew K. Farrens; Dipak Ghosal; Mehmet Balman; Eric Pouyoul; Brian Tierney,,ndm2014.txt
+2,2014,paper,Towards energy awareness in Hadoop,Krish K. R.; M. Safdar Iqbal; M. Mustafa Rafique; Ali Raza Butt,,ndm2014.txt
+2,2014,paper,Towards managed terabit/s scientific data flows,Artur Barczyk; Azher Mughal; Harvey B. Newman; Iosif Legrand; Michael Bredel; Ramiro Voicu; Vlad Lapadatescu; Tony Wildish,,ndm2014.txt
+2,2014,paper,Flexible scheduling and control of bandwidth and in-transit services for end-to-end application workflows,Mehmet Fatih Aktas; Georgiana Haldeman; Manish Parashar,,ndm2014.txt
+3,2015,paper,Managing scientific data with named data networking,Chengyu Fan; Susmit Shannigrahi; Steve DiBenedetto; Catherine Olschanowsky; Christos Papadopoulos; Harvey B. Newman,,ndm2015.txt
+3,2015,paper,A multi-domain SDN for dynamic layer-2 path service,Scott Tepsuporn; Fatma Alali; Malathi Veeraraghavan; Xiang Ji; Brian Cashman; Andrew J. Ragusa; Luke Fowler; Chin Guok; Tom Lehman; Xi Yang,,ndm2015.txt
+3,2015,paper,Approximate causal consistency for partially replicated geo-replicated cloud storage,Ajay D. Kshemkalyani; Ta Yuan Hsu,,ndm2015.txt
+3,2015,paper,Design and implementation of control sequence generator for SDN-enhanced MPI,Baatarsuren Munkhdorj; Keichi Takahashi; Dashdavaa Khureltulga; Yasuhiro Watashiba; Yoshiyuki Kido; Susumu Date; Shinji Shimojo,,ndm2015.txt
+3,2015,paper,Hysteresis-based optimization of data transfer throughput,Md. S. Q. Zulkar Nine; Kemal Guner; Tevfik Kosar,,ndm2015.txt

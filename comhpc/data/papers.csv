@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,programme
+1,2016,paper,Scalable Hierarchical Aggregation Protocol (SHArP): A Hardware Architecture for Efficient Data Reduction,Richard L. Graham; Devendar Bureddy; Pak Lui; Hal Rosenstock; Gilad Shainer; Gil Bloch; Dror Goldenberg; Mike Dubman; Sasha Kotchubievsky; Vladimir Koushnir; Lion Levi; Alex Margolin; Tamir Ronen; Alexander Shpiner; Oded Wertheim; Eitan Zahavi,,comhpc2016.txt
+1,2016,paper,"Extending a Message Passing Runtime to Support Partitioned, Global Logical Address Spaces",D. Brian Larkins; James Dinan,,comhpc2016.txt
+1,2016,paper,Topology-Aware Performance Optimization and Modeling of Adaptive Mesh Refinement Codes for Exascale,Cy P. Chan; John D. Bachan; Joseph P. Kenny; Jeremiah J. Wilke; Vincent E. Beckner; Ann S. Almgren; John B. Bell,,comhpc2016.txt
+1,2016,paper,Efficient Reliability Support for Hardware Multicast-Based Broadcast in GPU-enabled Streaming Applications,Ching-Hsiang Chu; Khaled Hamidouche; Hari Subramoni; Akshay Venkatesh; Bracy Elton; Dhabaleswar K. Panda,,comhpc2016.txt
+1,2016,paper,Network Topologies and Inevitable Contention,Grey Ballard; James Demmel; Andrew Gearhart; Benjamin Lipshitz; Yishai Oltchik; Oded Schwartz; Sivan Toledo,,comhpc2016.txt
+1,2016,paper,DISP: Optimizations towards Scalable MPI Startup,Huansong Fu; Swaroop Pophale; Manjunath Gorentla Venkata; Weikuan Yu,,comhpc2016.txt
+1,2016,paper,Topology and Affinity Aware Hierarchical and Distributed Load-Balancing in Charm++,Emmanuel Jeannot; Guillaume Mercier; Francois Tessier,,comhpc2016.txt
+1,2016,paper,Topology-Aware Data Aggregation for Intensive I/O on Large-Scale Supercomputers,Francois Tessier; Preeti Malakar; Venkatram Vishwanath; Emmanuel Jeannot; Florin Isaila,,comhpc2016.txt

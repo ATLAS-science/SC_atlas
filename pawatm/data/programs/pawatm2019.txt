@@ -1,0 +1,9 @@
+# PAW-ATM 2019, held with SC 2019
+# source: https://dblp.org/ (conf/sc/2019pawatm; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Exploring the Use of Novel Programming Models in Land Surface Models | Ethan T. Coon {Ethan T. Coon Dblpbhgxiiig}; Wael R. Elwasif {Wael R. Elwasif Dblpajxebje}; Himanshu Pillai {Himanshu Pillai Dblpcgdxdhdf}; Peter E. Thornton {Peter E. Thornton Dblpbbfxjahj}; Scott L. Painter {Scott L. Painter Dblpbfaxhgai}
+A UPC++ Actor Library and Its Evaluation On a Shallow Water Proxy Application | Alexander Pöppl {Alexander Pöppl Dblpbhdxafca}; Scott Baden {Scott Baden Dblpcgdxdheb}; Michael Bader {Michael Bader Dblpbexbddd}
+Evaluation of Programming Models to Address Load Imbalance on Distributed Multi-Core CPUs: A Case Study with Block Low-Rank Factorization | Yu Pei {Yu Pei Dblphgxidae}; George Bosilca {George Bosilca Dblpddxfgcd}; Ichitaro Yamazaki {Ichitaro Yamazaki Dblpdbxbjch}; Akihiro Ida {Akihiro Ida Dblpbfcxgbfb}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Designing, Implementing, and Evaluating the Upcoming OpenSHMEM Teams API | David Ozog {David Ozog Dblpbdaxccjd}; Md. Wasi-ur-Rahman {Md. Wasi-ur-Rahman Dblpbfxbaddc}; Gerard Taylor {Gerard Taylor Dblpcgdxdhea}; James Dinan {James Dinan Dblpadxfhbc}
+Enabling Low-Overhead Communication in Multi-threaded OpenSHMEM Applications using Contexts | Wenbin Lu {Wenbin Lu Dblpbixiffg}; Tony Curtis {Tony Curtis Dblpbdaxccgh}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+Pygion: Flexible, Scalable Task-Based Parallelism with Python | Elliott Slaughter {Elliott Slaughter Dblpbcbxccdc}; Alex Aiken {Alex Aiken Dblpaxaaiken}

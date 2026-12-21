@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,programme
+1,2014,paper,PACXX: Towards a Unified Programming Model for Programming Accelerators Using C++14,Michael Haidl; Sergei Gorlatch,,llvmhpc2014.txt
+1,2014,paper,Coordinating GPU threads for OpenMP 4.0 in LLVM,Carlo Bertolli; Samuel Antão; Alexandre E. Eichenberger; Kevin O'Brien; Zehra Sura; Arpith C. Jacob; Tong Chen; Olivier Sallenave,,llvmhpc2014.txt
+1,2014,paper,SamplePGO: the power of profile guided optimizations without the usability burden,Diego Novillo,,llvmhpc2014.txt
+1,2014,paper,Architecture-independent modeling of intra-node data movement,Eric Anger; Sudhakar Yalamanchili; Scott Pakin; Patrick S. McCormick,,llvmhpc2014.txt
+1,2014,paper,Towards providing low-overhead data race detection for large OpenMP applications,Joachim Protze; Simone Atzeni; Dong H. Ahn; Martin Schulz; Ganesh Gopalakrishnan; Matthias S. Müller; Ignacio Laguna; Zvonimir Rakamaric; Gregory L. Lee,,llvmhpc2014.txt
+2,2015,paper,LLVM-based communication optimizations for PGAS programs,Akihiro Hayashi; Jisheng Zhao; Michael Ferguson; Vivek Sarkar,,llvmhpc2015.txt
+2,2015,paper,LLVM parallel intermediate representation: design and evaluation using OpenSHMEM communications,Dounia Khaldi; Pierre Jouvelot; François Irigoin; Corinne Ancourt; Barbara M. Chapman,,llvmhpc2015.txt
+2,2015,paper,MPI-checker: static analysis for MPI,Alexander Droste; Michael Kuhn; Thomas Ludwig,,llvmhpc2015.txt
+2,2015,paper,FITL: extending LLVM for the translation of fault-injection directives,Joel E. Denny; Seyong Lee; Jeffrey S. Vetter,,llvmhpc2015.txt
+2,2015,paper,Integrating GPU support for OpenMP offloading directives into Clang,Carlo Bertolli; Samuel Antão; Gheorghe-Teodor Bercea; Arpith C. Jacob; Alexandre E. Eichenberger; Tong Chen; Zehra Sura; Hyojin Sung; Georgios Rokos; David Appelhans; Kevin O'Brien,,llvmhpc2015.txt
+2,2015,paper,SKA: static kernel analysis using LLVM IR,Kartik Ramkrishnan; Ben Bergen; Justin Tripp,,llvmhpc2015.txt
+2,2015,paper,Numba: a LLVM-based Python JIT compiler,Siu Kwan Lam; Antoine Pitrou; Stanley Seibert,,llvmhpc2015.txt
+3,2016,paper,Offloading Support for OpenMP in Clang and LLVM,Samuel Antão; Alexey Bataev; Arpith C. Jacob; Gheorghe-Teodor Bercea; Alexandre E. Eichenberger; Georgios Rokos; Matt Martineau; Tian Jin; Guray Ozen; Zehra Sura; Tong Chen; Hyojin Sung; Carlo Bertolli; Kevin O'Brien,,llvmhpc2016.txt
+3,2016,paper,Towards Automatic HBM Allocation Using LLVM: A Case Study with Knights Landing,Dounia Khaldi; Barbara M. Chapman,,llvmhpc2016.txt
+3,2016,paper,"LLVM Framework and IR Extensions for Parallelization, SIMD Vectorization and Offloading",Xinmin Tian; Hideki Saito; Ernesto Su; Abhinav Gaba; Matt Masten; Éric Garcia; Ayal Zaks,,llvmhpc2016.txt
+3,2016,paper,The ARES High-Level Intermediate Representation,Nick Moss; Kei Davis; Patrick S. McCormick,,llvmhpc2016.txt
+4,2017,paper,How The Flang Frontend Works: Introduction to the interior of the Open-Source Fortran frontend for LLVM,Paul Osmialowski,,llvmhpc2017.txt
+4,2017,paper,An LLVM Instrumentation Plug-in for Score-P,Ronny Tschüter; Johannes Ziegenbalg; Bert Wesarg; Matthias Weber; Christian Herold; Sebastian Döbel; Ronny Brendel,,llvmhpc2017.txt
+4,2017,paper,OpenMPIR: Implementing OpenMP Tasks with Tapir,George Stelle; William S. Moses; Stephen L. Olivier; Patrick S. McCormick,,llvmhpc2017.txt
+4,2017,paper,LLVM Compiler Implementation for Explicit Parallelization and SIMD Vectorization,Xinmin Tian; Hideki Saito; Ernesto Su; Jin Lin; Satish Guggilla; Diego Caballero; Matt Masten; Andrew Savonichev; Michael Rice; Elena Demikhovsky; Ayal Zaks; Gil Rapaport; Abhinav Gaba; Vasileios Porpodas; Éric Garcia,,llvmhpc2017.txt
+4,2017,paper,Implementing implicit OpenMP data sharing on GPUs,Gheorghe-Teodor Bercea; Carlo Bertolli; Arpith C. Jacob; Alexandre E. Eichenberger; Alexey Bataev; Georgios Rokos; Hyojin Sung; Tong Chen; Kevin O'Brien,,llvmhpc2017.txt
+4,2017,paper,Benchmarking and Evaluating Unified Memory for OpenMP GPU Offloading,Alok Mishra; Lingda Li; Martin Kong; Hal Finkel; Barbara M. Chapman,,llvmhpc2017.txt
+4,2017,paper,PACXXv2 + RV: An LLVM-based Portable High-Performance Programming Model,Michael Haidl; Simon Moll; Lars Klein; Huihui Sun; Sebastian Hack; Sergei Gorlatch,,llvmhpc2017.txt
+4,2017,paper,Applying Temporal Blocking with a Directive-based Approach,Shota Kuroda; Toshio Endo; Satoshi Matsuoka,,llvmhpc2017.txt
+4,2017,paper,QUARC: An Optimized DSL Framework using LLVM,Diptorup Deb; Robert J. Fowler; Allan Porterfield,,llvmhpc2017.txt
+9,2023,paper,OpenMP Kernel Language Extensions for Performance Portable GPU Codes,Shilei Tian; Tom Scogland; Barbara M. Chapman; Johannes Doerfert,,llvmhpc2023.txt
+9,2023,paper,DPU Offloading Programming with the OpenMP API,Muhammad Usman; Sergio Iserte; Roger Ferrer; Antonio José Peña,,llvmhpc2023.txt
+9,2023,paper,Precision and Performance Analysis of C Standard Math Library Functions on GPUs,Anton Rydahl; Joseph Huber; Ethan Luis Mcdonough; Johannes Doerfert,,llvmhpc2023.txt
+9,2023,paper,Fortran performance optimisation and auto-parallelisation by leveraging MLIR-based domain specific abstractions in Flang,Nick Brown; Maurice Jamieson; Anton Lydike; Emilien Bauer; Tobias Grosser,,llvmhpc2023.txt
+10,2024,paper,Evaluating Tuning Opportunities of the LLVM/OpenMP Runtime,Smeet Chheda; Gaurav Verma; Shilei Tian; Barbara M. Chapman; Johannes Doerfert,,llvmhpc2024.txt
+10,2024,paper,Pragma driven shared memory parallelism in Zig by supporting OpenMP loop directives,David Kacs; Joseph Lee; Justs Zarins; Nick Brown,,llvmhpc2024.txt
+10,2024,paper,Fully integrating the Flang Fortran compiler with standard MLIR,Nick Brown,,llvmhpc2024.txt
+10,2024,paper,Parallel Runtime Interface for Fortran (PRIF): A Multi-Image Solution for LLVM Flang,Dan Bonachea; Katherine Rasmussen; Brad Richardson; Damian W. I. Rouson,,llvmhpc2024.txt
+10,2024,paper,A Flang Plugin for Fortran Feature Characterization,Anthony M. Cabrera; David E. Bernholdt,,llvmhpc2024.txt
+11,2025,paper,Lessons Learned: Template-Heavy C++ in Production HPC Runtime Systems,Arne Hendricks,,llvmhpc2025.txt
+11,2025,paper,ASaP: Automatic Software Prefetching for Sparse Tensor Computations in MLIR,Konstantinos Sotiropoulos; Jonas Skeppstedt; Per Stenström,,llvmhpc2025.txt
+11,2025,paper,Implementing OpenMP Offload Support in the AMD Next Generation Fortran Compiler,Dominik Adamski; Sergio Afonso; Akash Banerjee; Pranav Bhandarkar; Kareem Ergawy; Andrew Gozillon; Michael Klemm; Jan Leyonberg; Dan Palermo,,llvmhpc2025.txt
+11,2025,paper,CIRE: LLVM Analysis for Floating-Point Rounding Error Affected by Precision and Optimizations,Tanmay Tirpankar; Cayden Lund; Ganesh Gopalakrishnan,,llvmhpc2025.txt
+11,2025,paper,"Lowering and Runtime Support for Fortran's Multi-Image Parallel Features using LLVM Flang, PRIF, and Caffeine",Dan Bonachea; Katherine Rasmussen; Damian W. I. Rouson; Jean-Didier Pailleux; Etienne Renault; Brad Richardson,,llvmhpc2025.txt
+11,2025,paper,Scabbard: LLVM Instrumentation-aided Race Checking in CPU/GPU Unified Memory for AMD GPUs,Andrew Osterhout; Ignacio Laguna; Ganesh Gopalakrishnan,,llvmhpc2025.txt
+11,2025,paper,Dynamic Thread Coarsening for CPU and GPU OpenMP Code,Ivan R. Ivanov; Jens Domke; Toshio Endo; Johannes Doerfert,,llvmhpc2025.txt
+11,2025,paper,OpenSHMEM MLIR: A Dialect for Compile-Time Optimization of One-Sided Communications,Michael Beebe; Benjamin Michalowicz; Andrew McNamara; Yash Kumar; Dhabaleswar K. Panda; Yong Chen; Wendy Poole; Steve Poole,,llvmhpc2025.txt
+11,2025,paper,Distributed Sparse Tensor Computations in MLIR,Miheer Vaidya; Shreya Singh; Devanshu Mantri; Michael Shannon Eydenberg; Brian Michael Kelley; Sivasankaran Rajamanickam; Atanas Rountev; P. Sadayappan,,llvmhpc2025.txt
+11,2025,paper,An MLIR pipeline for offloading Fortran to FPGAs via OpenMP,Gabriel Rodriguez-Canal; David Katz; Nick Brown,,llvmhpc2025.txt

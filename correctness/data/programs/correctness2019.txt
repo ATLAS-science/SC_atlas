@@ -1,0 +1,9 @@
+# Correctness 2019 (workshop no. 3), held with SC 2019
+# source: https://dblp.org/ (conf/sc/2019correctness; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Debugging and Optimization of HPC Programs with the Verrou Tool | François Févotte {François Févotte Dblpbidxaefc}; Bruno Lathuilière {Bruno Lathuilière Dblpiaxgedj}
+Exploring Regression of Data Race Detection Tools Using DataRaceBench | Pei-Hung Lin {Pei-Hung Lin Dblpgcxhfif}; Chunhua Liao {Chunhua Liao Dblpeexgehi}; Markus Schordan {Markus Schordan Dblpgjxdcbc}; Ian Karlin {Ian Karlin Dblpahxeaic}
+Toward Multi-Precision, Multi-Format Numerics | David Thien {David Thien Dblpcfhxfifi}; Bill Zorn {Bill Zorn Dblpcdcxdbdg}; Pavel Panchekha {Pavel Panchekha Dblpbdcxbhji}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+Tool Integration for Source-Level Mixed Precision | Michael O. Lam {Michael O. Lam Dblpbcixbhee}; Tristan Vanderbruggen {Tristan Vanderbruggen Dblpbfjxjdje}; Harshitha Menon {Harshitha Menon Dblpbcbxbech}; Markus Schordan {Markus Schordan Dblpgjxdcbc}
+Bounded Verification of Sparse Matrix Computations | Tristan Dyer {Tristan Dyer Dblpbhexgfbe}; Alper Altuntas {Alper Altuntas Dblpbhjxhebg}; John W. Baugh Jr. {John W. Baugh Jr. Dblpdaxdabe}
+Investigating the Impact of Mixed Precision on Correctness for a Large Climate Code | Daniel J. Milroy {Daniel J. Milroy Dblpbicxacgf}; Allison H. Baker {Allison H. Baker Dblpdcxcdgc}; John M. Dennis {John M. Dennis Dblpcjxbaja}; Andrew Gettelman {Andrew Gettelman Dblpcfhxgceb}
