@@ -110,6 +110,18 @@ edition,year,kind,title,people,session,programme
 9,2020,paper,Emulating I/O Behavior in Scientific Workflows on High Performance Computing Systems,Fahim Chowdhury; Yue Zhu; Francesco Di Natale; Adam Moody; Elsa Gonsiorowski; Kathryn Mohror; Weikuan Yu,,pdsw2020.txt
 9,2020,paper,Pangeo Benchmarking Analysis: Object Storage vs. POSIX File System,Haiying Xu; Kevin Paul; Anderson Banihirwe,,pdsw2020.txt
 9,2020,paper,Fingerprinting the Checker Policies of Parallel File Systems,Runzhou Han; Duo Zhang; Mai Zheng,,pdsw2020.txt
+10,2021,paper,New Challenges of Benchmarking All-Flash Storage for HPC,Glenn K. Lockwood; Alberto Chiusole; Nicholas J. Wright,,pdsw2021.txt
+10,2021,paper,Understanding the I/O Impact on the Performance of High-Throughput Molecular Docking,Stefano Markidis; Davide Gadioli; Emanuele Vitali; Gianluca Palermo,,pdsw2021.txt
+10,2021,paper,I/O Bottleneck Detection and Tuning: Connecting the Dots using Interactive Log Analysis,Jean Luca Bez; Houjun Tang; Bing Xie; David B. Williams-Young; Robert Latham; Robert B. Ross; Sarp Oral; Suren Byna,,pdsw2021.txt
+10,2021,paper,Data-Aware Storage Tiering for Deep Learning,Cong Xu; Suparna Bhattacharya; Martin Foltin; Suren Byna; Paolo Faraboschi,,pdsw2021.txt
+10,2021,paper,SCTuner: An Autotuner Addressing Dynamic I/O Needs on Supercomputer I/O Subsystems,Houjun Tang; Bing Xie; Suren Byna; Philip H. Carns; Quincey Koziol; Sudarsun Kannan; Jay F. Lofstead; Sarp Oral,,pdsw2021.txt
+10,2021,paper,User-Centric System Fault Identification Using IO500 Benchmark,Radita Liem; Dmytro Povaliaiev; Jay F. Lofstead; Julian M. Kunkel; Christian Terboven,,pdsw2021.txt
+10,2021,paper,Verifying IO Synchronization from MPI Traces,Sushma Yellapragada; Chen Wang; Marc Snir,,pdsw2021.txt
+11,2022,paper,Drishti: Guiding End-Users in the I/O Optimization Journey,Jean Luca Bez; Hammad Bin Ather; Suren Byna,,pdsw2022.txt
+11,2022,paper,Performance Comparison of DAOS and Lustre for Object Data Storage Approaches,Nicolau Manubens; Simon D. Smart; Tiago Quintino; Adrian Jackson,,pdsw2022.txt
+11,2022,paper,Accelerating Flash-X Simulations with Asynchronous I/O,Rajeev Jain; Houjun Tang; Akash Dhruv; James Austin Harris; Suren Byna,,pdsw2022.txt
+11,2022,paper,DenKv: Addressing Design Trade-offs of Key-value Stores for Scientific Applications,Safdar Jamil; Awais Khan; Kihyun Kim; Jae-Kook Lee; Dosik An; Taeyoung Hong; Sarp Oral; Youngjae Kim,,pdsw2022.txt
+11,2022,paper,BTS: Exploring Effects of Background Task-Aware Scheduling for Key-Value CSDs,Yeohyeon Park; Chang-Gyu Lee; Seungjin Lee; Inhyuk Park; Soonyeal Yang; Woosuk Chung; Youngjae Kim,,pdsw2022.txt
 12,2023,paper,GrIOt: Graph-based Modeling of HPC Application I/O Call Stacks for Predictive Prefetch,Louis-Marie Nicolas; Salim Mimouni; Philippe Couvée; Jalil Boukhobza,,pdsw2023.txt
 12,2023,paper,"PoliMOR: A Policy Engine ""Made-to-Order"" for Automated and Scalable Data Management in Lustre",Anjus George; Christopher Brumgard; Rick Mohr; Ketan Maheshwari; James Simmons; Sarp Oral; Jesse Hanley,,pdsw2023.txt
 12,2023,paper,IOMax: Maximizing Out-of-Core I/O Analysis Performance on HPC Systems,Izzet Yildirim; Hariharan Devarajan; Anthony Kougkas; Xian-He Sun; Kathryn Mohror,,pdsw2023.txt

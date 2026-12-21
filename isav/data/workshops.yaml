@@ -19,7 +19,7 @@
 - {n: 5, year: 2019, dates: "November 18, 2019", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/isav2019.html", program: "isav2019.txt", checked: true, host: sc}
 - {n: 6, year: 2020, dates: "", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/isav2020.html", program: "isav2020.txt", checked: false, host: sc}
 - {n: 7, year: 2021, dates: "15 November 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/isav2021.html", program: "isav2021.txt", checked: true, host: sc}
-- {n: 8, year: 2022, dates: "", place: "Dallas, Texas, USA", web: "https://sc22.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}
+- {n: 8, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/isav-ws/index.html", program: "isav2022.txt", checked: true, host: sc}
 - {n: 9, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "isav2023.txt", checked: true, host: sc}
 - {n: 10, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "isav2024.txt", checked: true, host: sc}
 - {n: 11, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "isav2025.txt", checked: true, host: sc}

@@ -1,0 +1,9 @@
+# LLVM-HPC 2021 (workshop no. 7), held with SC 2021
+# source: https://dblp.org/ (conf/llvmhpc/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+OpenMP aware MHP Analysis for Improved Static Data-Race Detection | Utpal Bora {Utpal Bora Dblpbghxbibgyb}; Shraiysh Vaishay {Shraiysh Vaishay Dblpcfbxhacg}; Saurabh Joshi {Saurabh Joshi Dblpbdxeebgyb}; Ramakrishna Upadrasta {Ramakrishna Upadrasta Dblpjbxbaifj}
+Flacc: Towards OpenACC support for Fortran in the LLVM Ecosystem | Valentin Clement {Valentin Clement Dblpccbxehgg}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+Extending LLVM IR for DPC++ Matrix Support: A Case Study with Intel® Advanced Matrix Extensions (Intel® AMX) | Dounia Khaldi {Dounia Khaldi Dblpbcjxeagi}; Yuanke Luo {Yuanke Luo Dblpdajxfaid}; Bing Yu {Bing Yu Dblpehxcbcj}; Alexey Sotkin {Alexey Sotkin Dblpdajxfbac}; Bruno Morais {Bruno Morais Dblpdajxfdgh}; Milind Girkar {Milind Girkar Dblpaaxcdad}
+A High Performance Sparse Tensor Algebra Compiler in MLIR | Ruiqin Tian {Ruiqin Tian Dblpbdjxbbfj}; Luanzheng Guo {Luanzheng Guo Dblpcaaxibij}; Jiajia Li {Jiajia Li Dblpijxjadcyb}; Bin Ren {Bin Ren Dblpacxgifeyc}; Gokcen Kestor {Gokcen Kestor Dblpjbxjgjb}
+Toward an Automated Hardware Pipelining LLVM Pass Infrastructure | John D. Leidel {John D. Leidel Dblpbcjxffdb}; Ryan Kabrick {Ryan Kabrick Dblpcifxefcb}; David Donofrio {David Donofrio Dblpefxhfid}
+Facilitating CoDesign with Automatic Code Similarity Learning | Tan Nguyen {Tan Nguyen Dblphexjhhfyb}; Erich Strohmaier {Erich Strohmaier Dblpgdxecgf}; John Shalf {John Shalf Dblpeaxcbjh}

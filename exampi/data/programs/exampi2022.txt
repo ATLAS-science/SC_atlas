@@ -1,0 +1,7 @@
+# ExaMPI 2022, held with SC 2022
+# source: https://dblp.org/ (conf/exampi/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Compiler-enabled optimization of persistent MPI Operations | Tim Jammer {Tim Jammer Dblpchcxhbdi}; Christian H. Bischof {Christian H. Bischof Dblpbxchristianhbischof}
+Improving Communication Asynchrony and Concurrency for Adaptive MPI Endpoints | Sam White {Sam White Dblpbcbxbjfg}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Accelerating Data Serialization/Deserialization Protocols with In-Network Compute | Shiyi Cao {Shiyi Cao Dblpbeaxficj}; Salvatore Di Girolamo {Salvatore Di Girolamo Dblpbgfxhdac}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+IPMPI: Improved MPI Communication Logger | Tushar Agrawal {Tushar Agrawal Dblpcixbahb}; Preeti Malakar {Preeti Malakar Dblpafxjbdf}

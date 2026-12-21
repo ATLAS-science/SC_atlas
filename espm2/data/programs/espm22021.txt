@@ -1,0 +1,9 @@
+# ESPM2 2021 (workshop no. 6), held with SC 2021
+# source: https://dblp.org/ (conf/espmm/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Scalable parallel algorithm for fast computation of Transitive Closure of Graphs on Shared Memory Architectures | Sarthak Patel {Sarthak Patel Dblpdajxefif}; Bhrugu Dave {Bhrugu Dave Dblpdajxeedf}; Smit Kumbhani {Smit Kumbhani Dblpdajxecjd}; Mihir Desai {Mihir Desai Dblpjgxhehf}; Sidharth Kumar {Sidharth Kumar Dblpejxbadgh}; Bhaskar Chaudhury {Bhaskar Chaudhury Dblpbggxbefe}
+Accelerating Messages by Avoiding Copies in an Asynchronous Task-based Programming Model | Nitin Bhat {Nitin Bhat Dblpcigxfabh}; Sam White {Sam White Dblpbcbxbjfg}; Evan Ramos {Evan Ramos Dblpdajxeehe}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Parallel SIMD - A Policy Based Solution for Free Speed-Up using C++ Data-Parallel Types | Srinivas Yadav {Srinivas Yadav Dblpdajxegcj}; Nikunj Gupta {Nikunj Gupta Dblpjexgbgc}; Auriane Reverdell {Auriane Reverdell Dblpchjxedib}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}
+Taskflow-San: Sanitizing Erroneous Control Flow in Taskflow Graphs | McKay Mower {McKay Mower Dblpdajxefef}; Luke Majors {Luke Majors Dblpdajxeeef}; Tsung-Wei Huang {Tsung-Wei Huang Dblpbdxhjdd}
+Performance Evaluation of Python Parallel Programming Models: and mpi4py | Zane Fink {Zane Fink Dblpcedxcfga}; Simeng Liu {Simeng Liu Dblpbgdxieag}; Jaemin Choi {Jaemin Choi Dblpjhxeceb}; Matthias Diener {Matthias Diener Dblpajxiffh}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Evaluation of Distributed Tasks in Stencil-based Application on GPUs | Eric Raut {Eric Raut Dblpchdxgfde}; Jonathon M. Anderson {Jonathon M. Anderson Dblpcfhxdced}; Mauricio Araya-Polo {Mauricio Araya-Polo Dblpfdxdgbh}; Jie Meng {Jie Meng Dblpiaxeif}

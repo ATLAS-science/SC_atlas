@@ -22,6 +22,13 @@ edition,year,kind,title,people,session,programme
 6,2020,paper,Automation of NERSC Application Usage Report,Benjamin Driscoll; Zhengji Zhao,,hust2020.txt
 6,2020,paper,Integrating Science Gateways with Secure Cloud Computing Resources: An Examination of Two Deployment Patterns and Their Requirements,Marlon E. Pierce; Suresh Marru,,hust2020.txt
 6,2020,paper,Demystifying Python Package Installation with conda-env-mod,Amiya K. Maji; Lev Gorenstein; Geoffrey Lentner,,hust2020.txt
+8,2022,paper,Containerized Bioinformatics Ecosystem for HPC,Yucheng Zhang; Lev Gorenstein; Payas Bhutra; Ryan T. DeRue,,hust2022.txt
+8,2022,paper,pyp2pcluster: A cluster discovery tool,Robert Tracey; Mobayode O. Akinsolu; Vadim V. Elisseev; Sultan Shoaib,,hust2022.txt
+8,2022,paper,Analysis of User-Support Tickets in the Lifetime of the Blue Waters System,Gregory H. Bauer; Albert Bode; Brett M. Bode; William T. Kramer; Celso L. Mendes; Aaron Saxton,,hust2022.txt
+8,2022,paper,Interactive NLU-Powered Ontology-Based Workflow Synthesis for FAIR Support of HPC,Zifan Nan; Mithil Dave; Xipeng Shen; Chunhua Liao; Tristan Vanderbruggen; Pei-Hung Lin; Murali Emani,,hust2022.txt
+8,2022,paper,NERSC Job Script Generator,Robin Shao; Thorsten Kurth; Zhengji Zhao,,hust2022.txt
+8,2022,paper,PMT: Power Measurement Toolkit,Stefano Corda; Bram Veenboer; Emma Tolley,,hust2022.txt
+8,2022,paper,CloudQ: A Secure AI / HPC Cloud Bursting System,Shin'ichiro Takizawa; Masaaki Shimizu; Hidemoto Nakada; Hiroya Matsuba; Ryousei Takano,,hust2022.txt
 9,2023,paper,"CaRV - Accelerating Program Optimization through Capture, Replay, Validate",Parinaz Barakhshan; Rudolf Eigenmann,,hust2023.txt
 9,2023,paper,"REMORA Resource Monitor: Usability, Performance and User Interface Improvements",Chun-Yaung Lu; Kent F. Milfeld,,hust2023.txt
 9,2023,paper,BaRRT: Buildtime and Runtime Reproducibility Tool for Software Development and Testing,Samuel Khuvis,,hust2023.txt

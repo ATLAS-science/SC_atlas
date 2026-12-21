@@ -11,6 +11,12 @@ edition,year,kind,title,people,session,programme
 2,2020,paper,Managing Event Oriented Workflows,David Marchant; Rasmus Munk; Elise Otterlei Brenne; Brian Vinter,,xloop2020.txt
 2,2020,paper,Interactive Parallel Workflows for Synchrotron Tomography,Dilworth Parkinson; Harinarayan Krishnan; Daniela Ushizima; Matthew L. Henderson; Shreyas Cholia,,xloop2020.txt
 2,2020,paper,Towards Online Steering of Flame Spray Pyrolysis Nanoparticle Synthesis,Maksim Levental; Ryan Chard; Joseph A. Libera; Kyle Chard; Aarthi Koripelly; Jakob R. Elias; Marcus Schwarting; Ben Blaiszik; Marius Stan; Santanu Chaudhuri; Ian T. Foster,,xloop2020.txt
+3,2021,paper,"ALS Share, a Lightweight Data Sharing Service for a Synchrotron Radiation Facility",Soren Bear; Dula Parkinson; Lisa Gerhardt; Mel Sibony; Bjoern Enders,,xloop2021.txt
+3,2021,paper,Designing a Streaming Data Coalescing Architecture for Scientific Detector ASICs with Variable Data Velocity,Sebastian Strempfer; Kazutomo Yoshii; Mike Hammer; Dawid Bycul; Antonino Miceli,,xloop2021.txt
+3,2021,paper,Bridging Data Center AI Systems with Edge Computing for Actionable Information Retrieval,Zhengchun Liu; Ahsan Ali; Peter Kenesei; Antonino Miceli; Hemant Sharma; Nicholas Schwarz; Dennis Trujillo; Hyunseung Yoo; Ryan N. Coffee; Naoufal Layad; Jana Thayer; Ryan Herbst; Chun Hong Yoon; Ian T. Foster,,xloop2021.txt
+3,2021,paper,High-Performance Hybrid-Global-Deflated-Local Optimization with Applications to Active Learning,Marcus Michael Noack; David Perryman; Harinarayan Krishnan; Petrus H. Zwart,,xloop2021.txt
+3,2021,paper,Adversarial Attacks against AI-driven Experimental Peptide Design Workflows,Arvind Ramanathan; Sumit Kumar Jha,,xloop2021.txt
+3,2021,paper,Optimizing High- Throughput Capabilities by Leveraging Reinforcement Learning Methods with the Bluesky Suite,Daniel Olds; Daniel B. Allan; Thomas A. Caswell; Joshua K. Lynch; Phillip M. Maffettone; Stuart I. Campbell,,xloop2021.txt
 5,2023,paper,Streaming Data from Experimental Facilities to Supercomputers for Real-Time Data Processing,Sinisa Veseli; John Hammonds; Steven Henke; Hannah Parraga; Nicholas Schwarz,,xloop2023.txt
 5,2023,paper,Cross-Facility Orchestration of Electrochemistry Experiments and Computations,Anees Al-Najjar; Nageswara S. V. Rao; Craig Bridges; Sheng Dai,,xloop2023.txt
 5,2023,paper,Empowering Scientific Discovery Through Computing at the Advanced Photon Source,Hannah Parraga; John Hammonds; Steven Henke; Sinisa Veseli; William E. Allcock; Benoît Côté; Ryan Chard; Suresh Narayanan; Nicholas Schwarz,,xloop2023.txt

@@ -1,0 +1,9 @@
+# INDIS 2021, held with SC 2021
+# source: https://dblp.org/ (conf/indis-ws/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+The Service Analysis and Network Diagnosis Data Pipeline | Derek Weitzel {Derek Weitzel Dblpbcjxffad}; Shawn McKee {Shawn McKee Dblpiixfbga}; Brian Paul Bockelman {Brian Paul Bockelman Dblpgixbdjb}; John Thiltges {John Thiltges Dblpbfjxbfej}; Marian Babik {Marian Babik Dblpaixbejd}; Ilija Vukotic {Ilija Vukotic Dblpcbdxibed}
+NetGraf: An End-to-End Learning Network Monitoring Service | Bashir Mohammed {Bashir Mohammed Dblpbffxjjgi}; Mariam Kiran {Mariam Kiran Dblpigxfhi}; Bjoern Enders {Bjoern Enders Dblpcecxfahf}
+Exploring the BBRv2 Congestion Control Algorithm for use on Data Transfer Nodes | Brian Tierney {Brian Tierney Dblpgaxghjf}; Eli Dart {Eli Dart Dblpacxdajj}; Ezra Kissel {Ezra Kissel Dblpdexdhja}; Eashan Adhikarla {Eashan Adhikarla Dblpcjjxiifd}
+Learning Transfers via Transfer Learning | Md. Arifuzzaman {Md. Arifuzzaman Dblpcixbabce}; Engin Arslan {Engin Arslan Dblpifxjegj}
+Deploying per-packet telemetry in a long-haul network: the AmLight use case | Jeronimo Bezerra {Jeronimo Bezerra Dblpbgexiaaj}; Italo Brito {Italo Brito Dblpbgixejhg}; Arturo Quintana {Arturo Quintana Dblpcexcidd}; Julio Ibarra {Julio Ibarra Dblpjgxdgeg}; Vasilka Chergarova {Vasilka Chergarova Dblpcehxdabf}; Renata Frez {Renata Frez Dblpdbaxbdfj}; Heidi Morgan {Heidi Morgan Dblpbgexiabg}; Marc LeClerc {Marc LeClerc Dblpbcbxdacc}; Arun Paneri {Arun Paneri Dblpdbaxbcfj}
+Bridging Network and Parallel I/O Research for Improving Data-Intensive Distributed Applications | Debasmita Biswas {Debasmita Biswas Dblpdbaxbcej}; Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}; Arnab Kumar Paul {Arnab Kumar Paul Dblpbjbxdajd}; Ali Raza Butt {Ali Raza Butt Dblpbxalirazabutt}

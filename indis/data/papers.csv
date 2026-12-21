@@ -26,6 +26,18 @@ edition,year,kind,title,people,session,programme
 4,2020,paper,"The NetSage Measurement Framework: Design, Development, and Discoveries",Katrina Turner; Mahesh Khanal; Tyson Seto-Mook; Alberto Gonzalez; Jason Leigh; Andrew Lake; Sartaj Singh Baveha; Samir Faci; Brian Tierney; Daniel Doyle; Lisa Ensman; Jennifer M. Schopf; Douglas Southworth; Edward Balas,,indis2020.txt
 4,2020,paper,An Evaluation of Ethernet Performance for Scientific Workloads,Joseph P. Kenny; Jeremiah J. Wilke; Craig D. Ulmer; Gavin M. Baker; Samuel Knight; Jerrold A. Friesen,,indis2020.txt
 4,2020,paper,Computing Bottleneck Structures at Scale for High-Precision Network Performance Analysis,Noah Amsel; Jordi Ros-Giralt; Sruthi Yellamraju; James R. Ezick; Brendan von Hofe; Alison Ryan; Richard Lethin,,indis2020.txt
+5,2021,paper,The Service Analysis and Network Diagnosis Data Pipeline,Derek Weitzel; Shawn McKee; Brian Paul Bockelman; John Thiltges; Marian Babik; Ilija Vukotic,,indis2021.txt
+5,2021,paper,NetGraf: An End-to-End Learning Network Monitoring Service,Bashir Mohammed; Mariam Kiran; Bjoern Enders,,indis2021.txt
+5,2021,paper,Exploring the BBRv2 Congestion Control Algorithm for use on Data Transfer Nodes,Brian Tierney; Eli Dart; Ezra Kissel; Eashan Adhikarla,,indis2021.txt
+5,2021,paper,Learning Transfers via Transfer Learning,Md. Arifuzzaman; Engin Arslan,,indis2021.txt
+5,2021,paper,Deploying per-packet telemetry in a long-haul network: the AmLight use case,Jeronimo Bezerra; Italo Brito; Arturo Quintana; Julio Ibarra; Vasilka Chergarova; Renata Frez; Heidi Morgan; Marc LeClerc; Arun Paneri,,indis2021.txt
+5,2021,paper,Bridging Network and Parallel I/O Research for Improving Data-Intensive Distributed Applications,Debasmita Biswas; Sarah Neuwirth; Arnab Kumar Paul; Ali Raza Butt,,indis2021.txt
+6,2022,paper,App2Net: Moving Application Functions to Network & a Case Study on Low-latency Feedback,Ganesh C. Sankaran; Joaquin Chung; Rajkumar Kettimuthu,,indis2022.txt
+6,2022,paper,User-driven Path Control through Intent-Based Networking,Anne-Ruth Meijer; Leonardo Boldrini; Ralph Koning; Paola Grosso,,indis2022.txt
+6,2022,paper,In-Network Caching Assisted Error Recovery For File Transfers,Nagmat Nazarov; Engin Arslan,,indis2022.txt
+6,2022,paper,Evaluating SciStream (Federated Scientific Data Streaming Architecture) on FABRIC,Chengyi Qu; Joaquin Chung; Zhengchun Liu; Tekin Bicer; Rajkumar Kettimuthu,,indis2022.txt
+6,2022,paper,EJ-FAT Joint ESnet JLab FPGA Accelerated Transport Load Balancer,Stacey Sheldon; Yatish Kumar; Michael Goodrich; Graham Heyes,,indis2022.txt
+6,2022,paper,Hecate: AI-driven WAN Traffic Engineering for Science,Mariam Kiran; Scott Campbell; Nick Buraglio,,indis2022.txt
 7,2023,paper,Experimental Study of TCP Throughput Profiles and Dynamics Over Dedicated Connections,Nageswara S. V. Rao,,indis2023.txt
 7,2023,paper,Evaluation of SCION for User-driven Path Control: a Usability Study,Antonio Battipaglia; Leonardo Boldrini; Ralph Koning; Paola Grosso,,indis2023.txt
 7,2023,paper,Throughput Optimization with a NUMA-Aware Runtime System for Efficient Scientific Data Streaming,Hasibul Jamil; Joaquin Chung; Tekin Bicer; Tevfik Kosar; Rajkumar Kettimuthu,,indis2023.txt
@@ -37,9 +49,9 @@ edition,year,kind,title,people,session,programme
 8,2024,paper,LIDC: A Location Independent Multi-Cluster Computing Framework for Data Intensive Science,Sankalpa Timilsina; Susmit Shannigrahi,,indis2024.txt
 8,2024,paper,SANReN's 100 Gbps Data Transfer Service: Transferring data fast!,Kasandra Pillay; Johann Hugo; Ajay Makan; Thokozani Khwela; Thuso Bogopa; Manqoba Shabalala,,indis2024.txt
 8,2024,paper,A Study of a Deterministic Networking Framework for Latency Critical Large Scientific Data Transfers,Vijeth Kumbarahally Lakshminarayana; Carolina Minami Oguchi; Alex Sim; Kesheng Wu; Dipak Ghosal,,indis2024.txt
-8,2024,paper,Recent Linux Improvements that Impact TCP Throughput: Insights from R&E Networks,Marcos F. Schwarz; Brian Tierney; Kiran Vasu; Eli Dart; Christian Esteve Rothenberg; Jeronimo Bezerra; Italo Valcy S. Brito,,indis2024.txt
+8,2024,paper,Recent Linux Improvements that Impact TCP Throughput: Insights from R&E Networks,Marcos F. Schwarz; Brian Tierney; Kiran Vasu; Eli Dart; Christian Esteve Rothenberg; Jeronimo Bezerra; Italo Brito,,indis2024.txt
 8,2024,paper,Improving transition to IPv6-only via RFC8925 and IPv4 DNS Interventions : A case study in implementing an IPv6-only testbed which informs IPv4-only clients why internet access is unavailable,Tom Costello; Nick Buraglio; Andy Fleming; Ben Tasker; Brandon Siegel,,indis2024.txt
-8,2024,paper,Leveraging In-band Network Telemetry for Automated DDoS Detection in Production Programmable Networks: The AmLight Use Case,Hadi Sahin; Jeronimo Bezerra; Italo Valcy S. Brito; Renata Frez; Vasilka Chergarova; Luis Fernandez Lopez; Julio Ibarra,,indis2024.txt
+8,2024,paper,Leveraging In-band Network Telemetry for Automated DDoS Detection in Production Programmable Networks: The AmLight Use Case,Hadi Sahin; Jeronimo Bezerra; Italo Brito; Renata Frez; Vasilka Chergarova; Luis Fernandez Lopez; Julio Ibarra,,indis2024.txt
 8,2024,paper,Entanglement Capacity Estimates and Throughput Measurements of Quantum Channels,Nageswara S. V. Rao; Muneer Alshowkan; Joseph C. Chapman; Nicholas A. Peters; Hsuan-Hao Lu; Joseph M. Lukens; Saikat Guha,,indis2024.txt
 8,2024,paper,QNTN: Establishing a Regional Quantum Network in Tennessee,Mohamed Shaban; Muhammad Ismail; Mariam Kiran,,indis2024.txt
 8,2024,paper,New Techniques to Route in Folded-Clos Topology Data Center Networks,Peter Willis; Nirmala Shenoy; Yin Pan; Bill Stackpole; John F. Hamilton,,indis2024.txt

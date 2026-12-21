@@ -16,4 +16,4 @@
 - {n: 2, year: 2016, dates: "November 14, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/pyhpc2016.html", program: "pyhpc2016.txt", checked: true, host: sc}   # 6th PyHPC
 - {n: 3, year: 2017, dates: "November 12, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/pyhpc2017.html", program: "pyhpc2017.txt", checked: true, host: sc}   # 7th PyHPC
 - {n: 4, year: 2018, dates: "", place: "Dallas, Texas, USA", web: "https://sc18.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 8th PyHPC
-- {n: 5, year: 2020, dates: "", place: "online (planned for Atlanta, Georgia), USA", web: "https://sc20.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 9th PyHPC
+- {n: 5, year: 2020, dates: "November 13, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/pyhpc-ws/index.html", program: "pyhpc2020.txt", checked: true, host: sc}   # 9th PyHPC

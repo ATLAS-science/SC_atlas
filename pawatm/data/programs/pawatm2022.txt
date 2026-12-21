@@ -1,0 +1,8 @@
+# PAW-ATM 2022, held with SC 2022
+# source: https://dblp.org/ (conf/pawatm-ws/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Extending OpenMP and OpenSHMEM for Efficient Heterogeneous Computing | Wenbin Lu {Wenbin Lu Dblpbixiffg}; Shilei Tian {Shilei Tian Dblpcadxaiec}; Tony Curtis {Tony Curtis Dblpbdaxccgh}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+Task Fusion in Distributed Runtimes | Shiv Sundram {Shiv Sundram Dblpcfcxegaj}; Wonchan Lee {Wonchan Lee Dblpbbxbihh}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+Composition of Algorithmic Building Blocks in Template Task Graphs | Thomas Hérault {Thomas Hérault Dblphixdfdc}; Joseph Schuchart {Joseph Schuchart Dblpcdxihha}; Edward F. Valeev {Edward F. Valeev Dblpegxcbej}; George Bosilca {George Bosilca Dblpddxfgcd}
+Asynchronous Workload Balancing through Persistent Work-Stealing and Offloading for a Distributed Actor Model Library | Yakup Budanaz {Yakup Budanaz Dblpddjxjfhi}; Mario Wille {Mario Wille Dblpcfcxdefb}; Michael Bader {Michael Bader Dblpbexbddd}
+Design and Performance Evaluation of UCX for Tofu-D Interconnect with OpenSHMEM-UCX on Fugaku | Yutaka Watanabe {Yutaka Watanabe Dblpgcxhfb}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}; Miwako Tsuji {Miwako Tsuji Dblpiaxfggd}; Hitoshi Murai {Hitoshi Murai Dblpdexhabj}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}

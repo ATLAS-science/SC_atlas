@@ -21,3 +21,6 @@ None open.
 
 Different people most likely, listed so that a slip of spelling is easy to spot.
 
+- Samuel Antão (2014, 2015, 2016) / Samuel F. Antao (2018)
+- Dibyendu Das (2020) / Dibyendu Das (2022)
+- Guray Ozen (2016) / Güray Özen (2018)

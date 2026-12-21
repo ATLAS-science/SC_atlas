@@ -1,10 +1,20 @@
 edition,year,kind,title,people,session,programme
 1,2020,paper,Extending the Control Plane of Container Orchestrators for I/O Virtualization,Garegin Grigoryan; Minseok Kwon; M. Mustafa Rafique,,canopiehpc2020.txt
 1,2020,paper,Enabling Seamless Execution of Computational and Data Science Workflows on HPC and Cloud with the Popper Container-native Automation Engine,Jayjeet Chakraborty; Carlos Maltzahn; Ivo Jimenez,,canopiehpc2020.txt
-1,2020,paper,The Role of Containers in Reproducibility,Shane Richard Canon,,canopiehpc2020.txt
+1,2020,paper,The Role of Containers in Reproducibility,Shane Canon,,canopiehpc2020.txt
 1,2020,paper,Containers for Massive Ensemble of I/O Bound Hierarchical Coupled Simulations,Wael R. Elwasif; Ross Whitfield; Jin Myung Park; Mark R. Cianciosa,,canopiehpc2020.txt
 1,2020,paper,Design Considerations for Building and Running Containerized MPI Applications,Joshua Hursey,,canopiehpc2020.txt
 1,2020,paper,"archspec: A library for detecting, labeling, and reasoning about microarchitectures",Massimiliano Culpo; Gregory Becker; Carlos Eduardo Arango Gutierrez; Kenneth Hoste; Todd Gamblin,,canopiehpc2020.txt
+2,2021,paper,Deploying Containerized QuanEX Quantum Simulation Software on HPC Systems,David Brayford; Momme Allalen; Luigi Iapichino; John Brennan; Niall Moran; Lee J. O'Riordan; Kenneth Hanley,,canopiehpc2021.txt
+2,2021,paper,It's a Scheduling Affair: GROMACS in the Cloud with the KubeFlux Scheduler,Claudia Misale; Maurizio Drocco; Daniel J. Milroy; Carlos Eduardo Arango Gutierrez; Stephen Herbein; Dong H. Ahn; Yoonho Park,,canopiehpc2021.txt
+2,2021,paper,Feasibility of Running Singularity Containers with Hybrid MPI on NASA High-End Computing Resources,Yan-Tyng Sherry Chang; Steve Heistand; Robert Hood; Henry Jin,,canopiehpc2021.txt
+2,2021,paper,RollingGantryCrane: Automation for unpacking containers into HPC environments,Gregory J. Zynda; Shweta Gopaulakrishnan; John M. Fonner,,canopiehpc2021.txt
+3,2022,paper,Multiscale scientific workflows on high-performance hybrid cloud,Vadim V. Elisseev; Robert Manson-Sawko; Carlos Peña-Monferrer; Guido Lupieri; Michael Seaton; Gianluca Boccardo; Jan-Willem Handgraaf; Ilian T. Todorov; Daniele L. Marchisio; Adam Kowalski,,canopiehpc2022.txt
+3,2022,paper,Complete Provenance for Application Experiments with Containers and Hardware Interface Metadata,Quincy Wofford; James Hurd; Hugh Greenberg; Patrick G. Bridges; James P. Ahrens,,canopiehpc2022.txt
+3,2022,paper,Scaling Podman on Perlmutter: Embracing a community-supported container ecosystem,Laurie Stephey; Shane Canon; Aditi Gaur; Daniel Fulton; Andrew J. Younge,,canopiehpc2022.txt
+3,2022,paper,"A separated model for running rootless, unprivileged PMIx-enabled HPC applications in Kubernetes",Joshua Hursey,,canopiehpc2022.txt
+3,2022,paper,Libfabric-based Injection Solutions for Portable Containerized MPI Applications,Alberto Madonna; Tomas Aliaga,,canopiehpc2022.txt
+3,2022,paper,One Step Closer to Converged Computing: Achieving Scalability with Cloud-Native HPC,Daniel J. Milroy; Claudia Misale; Giorgis Georgakoudis; Tonia Elengikal; Abhik Sarkar; Maurizio Drocco; Tapasya Patki; Jae-Seung Yeom; Carlos Eduardo Arango Gutierrez; Dong H. Ahn; Yoonho Park,,canopiehpc2022.txt
 4,2023,paper,"Charliecloud's layer-free, Git-based container build cache",Reid Priedhorsky; Jordan Ogas; Claude H. Davis IV; Z. Noah Hounshel; Ashlyn Lee; Benjamin Stormer; R. Shane Goff,,canopiehpc2023.txt
 4,2023,paper,Understanding Energy Performance of Containers Deployment on HPC-Based post-Moore Platforms,Pablo Josue Rojas Yepes; Carlos Jaime Barrios Hernández; Luiz Angelo Steffenel,,canopiehpc2023.txt
 4,2023,paper,Perspectives and Experiences Supporting Containers for Research Computing at the Texas Advanced Computing Center,Erik S. Ferlanti; William J. Allen; Ernesto A. B. F. Lima; Yinzhi Wang; John M. Fonner,,canopiehpc2023.txt
@@ -14,8 +24,8 @@ edition,year,kind,title,people,session,programme
 5,2024,paper,Zero-consistency root emulation for unprivileged container image build,Reid Priedhorsky; Michael Jennings; Megan Phinney,,canopiehpc2024.txt
 6,2025,paper,Experience Deploying Containerized GenAI Services at an HPC Center,Angel M. Beltre; Jeff Ogden; Kevin Pedretti,,canopiehpc2025.txt
 6,2025,paper,Engine-Agnostic Model Hot-Swapping for Cost-Effective LLM Inference,Radostin Stoyanov; Viktória Spisaková; Adrian Reber; Wesley Armour; Marcin Copik; Rodrigo Bruno,,canopiehpc2025.txt
-6,2025,paper,Seamless end-to-end containerized HPC environments,Brandon Cook; Shane Richard Canon; Adam Lavely; Daniel Margala,,canopiehpc2025.txt
-6,2025,paper,Usability Evaluation of Cloud for HPC Applications,Vanessa V. Sochat; Daniel Milroy; Abhik Sarkar; Aniruddha Marathe; Tapasya Patki,,canopiehpc2025.txt
+6,2025,paper,Seamless end-to-end containerized HPC environments,Brandon Cook; Shane Canon; Adam Lavely; Daniel Margala,,canopiehpc2025.txt
+6,2025,paper,Usability Evaluation of Cloud for HPC Applications,Vanessa V. Sochat; Daniel J. Milroy; Abhik Sarkar; Aniruddha Marathe; Tapasya Patki,,canopiehpc2025.txt
 6,2025,paper,An elastic job scheduler for HPC applications on the cloud,Aditya Bhosale; Kavitha Chandrasekar; Laxmikant V. Kalé; Sara Kokkila Schumacher,,canopiehpc2025.txt
 6,2025,paper,Evaluating HPK for Running Cloud-Native Workloads on Slurm Clusters,Antony Chazapis; Lefteris Vassilakis; Giannis Petsis; Manolis Marazakis; Angelos Bilas,,canopiehpc2025.txt
 6,2025,paper,Towards Enabling Hostile Multi-tenancy in Kubernetes,Ali Kanso; Slava Oks; Mostafa Elzeiny; Gurpreet Virdi,,canopiehpc2025.txt

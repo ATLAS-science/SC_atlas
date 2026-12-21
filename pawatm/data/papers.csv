@@ -29,6 +29,11 @@ edition,year,kind,title,people,session,programme
 5,2020,paper,An Implicitly Parallel Meshfree Solver in Regent,Rupanshu Soi; Nischay Ram Mamidi; Elliott Slaughter; Kumar Prasun; Anil Nemili; S. M. Deshpande,,pawatm2020.txt
 5,2020,paper,"HOOVER: Leveraging OpenSHMEM for High Performance, Flexible Streaming Graph Applications",Max Grossman; Howard Pritchard; Steve Poole; Vivek Sarkar,,pawatm2020.txt
 5,2020,paper,Exploring Hybrid MPI+Kokkos Tasks Programming Model,Samuel Khuvis; Karen Tomko; Jahanzeb Maqbool Hashmi; Dhabaleswar K. Panda,,pawatm2020.txt
+7,2022,paper,Extending OpenMP and OpenSHMEM for Efficient Heterogeneous Computing,Wenbin Lu; Shilei Tian; Tony Curtis; Barbara M. Chapman,,pawatm2022.txt
+7,2022,paper,Task Fusion in Distributed Runtimes,Shiv Sundram; Wonchan Lee; Alex Aiken,,pawatm2022.txt
+7,2022,paper,Composition of Algorithmic Building Blocks in Template Task Graphs,Thomas Hérault; Joseph Schuchart; Edward F. Valeev; George Bosilca,,pawatm2022.txt
+7,2022,paper,Asynchronous Workload Balancing through Persistent Work-Stealing and Offloading for a Distributed Actor Model Library,Yakup Budanaz; Mario Wille; Michael Bader,,pawatm2022.txt
+7,2022,paper,Design and Performance Evaluation of UCX for Tofu-D Interconnect with OpenSHMEM-UCX on Fugaku,Yutaka Watanabe; Mitsuhisa Sato; Miwako Tsuji; Hitoshi Murai; Taisuke Boku,,pawatm2022.txt
 8,2023,paper,Implementing scalable matrix-vector products for the exact diagonalization methods in quantum many-body physics,Tom Westerhout; Bradford L. Chamberlain,,pawatm2023.txt
 8,2023,paper,Design and Analysis of the Network Software Stack of an Asynchronous Many-task System - The LCI parcelport of HPX,Jiakun Yan; Hartmut Kaiser; Marc Snir,,pawatm2023.txt
 8,2023,paper,High-Performance Programming and Execution of a Coral Biodiversity Mapping Algorithm Using Chapel,Scott Bachman; Rebecca Green; Anna Bakker; Helen Fox; Sam Purkis; Ben Harshbarger,,pawatm2023.txt

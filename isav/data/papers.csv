@@ -55,6 +55,10 @@ edition,year,kind,title,people,session,programme
 7,2021,paper,In Situ Climate Modeling for Analyzing Extreme Weather Events,Soumya Dutta; Natalie Klein; Li Tang; Jonathan David Wolfe; Luke Van Roekel; James Joseph Benedict; Ayan Biswas; Earl Lawrence; Nathan M. Urban,,isav2021.txt
 7,2021,paper,Automated In Situ Computational Steering Using Ascent's Capable Yes-No Machine,Margaret Lawson; Cyrus Harrison; Eric Brugger; Aaron Skinner; Matthew Larsen,,isav2021.txt
 7,2021,paper,In-Situ Spatial Inference on Climate Simulations with Sparse Gaussian Processes,Michael Grosskopf; Earl Lawrence; Ayan Biswas; Li Tang; Kelin Rumsey; Luke Van Roekel; Nathan M. Urban,,isav2021.txt
+8,2022,paper,Conduit: A Successful Strategy for Describing and Sharing Data In Situ,Cyrus Harrison; Matthew Larsen; Brian S. Ryujin; Adam Kunen; Arlie G. Capps; Justin Privitera,,isav2022.txt
+8,2022,paper,Research Perspectives Toward Autonomic Optimization of In Situ Analysis and Visualization,Zhe Wang; Matthieu Dorier; Manish Parashar,,isav2022.txt
+8,2022,paper,A Trigger-Based Approach for Optimizing Camera Placement Over Time,Nicole Marsaglia; Meghanto Majumder; Hank Childs,,isav2022.txt
+8,2022,paper,Enabling Catalyst Adoption in SPARC,V. Gregory Weirs; Elaine M. Raybourn; Reed Milewicz; Killian Muollo; Jeffrey A. Mauldin; Thomas J. Otahal,,isav2022.txt
 9,2023,paper,Trigger Smart Data Saving Applied to CO2 Capture in Metal-Organic Frameworks,Estelle Dirand; Ali Asad; Yann Magnin,,isav2023.txt
 9,2023,paper,Scaling Computational Fluid Dynamics: In Situ Visualization of NekRS using SENSEI,Victor A. Mateevitsi; Mathis Bode; Nicola J. Ferrier; Paul F. Fischer; Jens Henrik Göbbert; Joseph A. Insley; Yu-Hsiang Lan; Misun Min; Michael E. Papka; Saumil Patel; Silvio Rizzi; Jonathan Windgassen,,isav2023.txt
 9,2023,paper,Extensions to the SENSEI In situ Framework for Heterogeneous Architectures,Burlen Loring; E. Wes Bethel; Gunther H. Weber; Michael W. Mahoney,,isav2023.txt

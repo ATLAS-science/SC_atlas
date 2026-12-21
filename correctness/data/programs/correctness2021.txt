@@ -1,0 +1,9 @@
+# Correctness 2021 (workshop no. 5), held with SC 2021
+# source: https://dblp.org/ (conf/correctness/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Finding large Poisson polynomials using four-level variable precision | David H. Bailey {David H. Bailey Dblphexcjcf}
+The MPI Bugs Initiative: a Framework for MPI Verification Tools Evaluation | Mathieu Laurent {Mathieu Laurent Dblpdajxedbh}; Emmanuelle Saillard {Emmanuelle Saillard Dblpbdexdbbi}; Martin Quinson {Martin Quinson Dblpqxmartinquinson}
+High-Precision Evaluation of Both Static and Dynamic Tools using DataRaceBench | Pei-Hung Lin {Pei-Hung Lin Dblpgcxhfif}; Chunhua Liao {Chunhua Liao Dblpeexgehi}
+Guarding Numerics Amidst Rising Heterogeneity | Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Ang Li {Ang Li Dblpddxciafyg}; Pavel Panchekha {Pavel Panchekha Dblpbdcxbhji}; Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+OpenRace: An Open Source Framework for Statically Detecting Data Races | Bradley Swain {Bradley Swain Dblpcdxgbbi}; Bozhen Liu {Bozhen Liu Dblpccaxjcce}; Peiming Liu {Peiming Liu Dblpcdixfeaf}; Yanze Li {Yanze Li Dblpcecxdjcf}; Addison Crump {Addison Crump Dblpdajxefej}; Rohan Khera {Rohan Khera Dblpcjjxgfbh}; Jeff Huang {Jeff Huang Dblpgixehagyb}
+Understanding the Performance of Dynamic Data Race Detection | Joachim Protze {Joachim Jenke Dblpbbixfdca}; Isabel Thärigen {Isabel Thärigen Dblpdajxedhd}; Jonas Wahle {Jonas Wahle Dblpdajxefec}

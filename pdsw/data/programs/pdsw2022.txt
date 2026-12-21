@@ -1,0 +1,8 @@
+# PDSW 2022, held with SC 2022
+# source: https://dblp.org/ (conf/pdsw/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Drishti: Guiding End-Users in the I/O Optimization Journey | Jean Luca Bez {Jean Luca Bez Dblpbhhxceic}; Hammad Ather {Hammad Ather Dblpddjxhidd}; Suren Byna {Suren Byna Dblpifxbhie}
+Performance Comparison of DAOS and Lustre for Object Data Storage Approaches | Nicolau Manubens {Nicolau Manubens Dblpcbgxjhjd}; Simon D. Smart {Simon D. Smart Dblpcbhxjdjf}; Tiago Quintino {Tiago Quintino Dblpagxbfhc}; Adrian Jackson {Adrian Jackson Dblpibxcjhe}
+Accelerating Flash-X Simulations with Asynchronous I/O | Rajeev Jain {Rajeev Jain Dblpeixgeigyb}; Houjun Tang {Houjun Tang Dblpbjxiedi}; Akash Dhruv {Akash Dhruv Dblpdchxdhbi}; James Austin Harris {James Austin Harris Dblpbgaxcbfa}; Suren Byna {Suren Byna Dblpifxbhie}
+DenKv: Addressing Design Trade-offs of Key-value Stores for Scientific Applications | Safdar Jamil {Safdar Jamil Dblpcghxjhdg}; Awais Khan {Awais Khan Dblpbiaxceejyc}; Kihyun Kim {Kihyun Kim Dblpcgxdahj}; Jae-Kook Lee {Jae-Kook Lee Dblpccfxaead}; Dosik An {Dosik An Dblpfbxbbahb}; Taeyoung Hong {Taeyoung Hong Dblphdxccjg}; Sarp Oral {Sarp Oral Dblpgbxfbhi}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}
+BTS: Exploring Effects of Background Task-Aware Scheduling for Key-Value CSDs | Yeohyeon Park {Yeohyeon Park Dblpdcexhacf}; Chang-Gyu Lee {Chang-Gyu Lee Dblpgfxbbega}; Seungjin Lee {Seungjin Lee Dblpihxchcd}; Inhyuk Park {Inhyuk Park Dblpddjxhjei}; Soonyeal Yang {Soonyeal Yang Dblpddjxicfe}; Woosuk Chung {Woosuk Chung Dblpcccxdfhj}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}

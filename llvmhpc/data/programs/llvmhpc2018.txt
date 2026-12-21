@@ -1,0 +1,12 @@
+# LLVM-HPC 2018 (workshop no. 5), held with SC 2018
+# source: https://dblp.org/ (conf/llvmhpc/2018; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+OpenMP GPU Offload in Flang and LLVM | Güray Özen {Güray Özen Dblpdaexfiij}; Simone Atzeni {Simone Atzeni Dblpebxhhfe}; Michael Wolfe {Michael Wolfe Dblpacxbce}; Annemarie Southwell {Annemarie Southwell Dblpdaexgdfi}; Gary Klimowicz {Gary Klimowicz Dblpcjixjhch}
+Pointers Inside Lambda Closure Objects in OpenMP Target Offload Regions | David Truby {David Truby Dblpccjxcddd}; Carlo Bertolli {Carlo Bertolli Dblpacxbbf}; Steven A. Wright {Steven A. Wright Dblpbbxbaicc}; Gheorghe-Teodor Bercea {Gheorghe-Teodor Bercea Dblpbejxceea}; Kevin O'Brien {Kevin O'Brien Dblpoxkevinobrien}; Stephen A. Jarvis {Stephen A. Jarvis Dblpgjxbcgi}
+CLACC: Translating OpenACC to OpenMP in Clang | Joel E. Denny {Joel E. Denny Dblpibxceca}; Seyong Lee {Seyong Lee Dblpedxbeii}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+LLVM and the Automatic Vectorization of Loops Invoking Math Routines: -FSIMDMATH | Francesco Petrogalli {Francesco Petrogalli Dblpcafxbghf}; Paul Walker {Paul Walker Dblpcaxfhfi}
+Function/Kernel Vectorization via Loop Vectorizer | Matt Masten {Matt Masten Dblpbdhxaegj}; Evgeniy Tyurin {Evgeniy Tyurin Dblpeecxaadj}; Konstantina Mitropoulou {Konstantina Mitropoulou Dblpbddxdghf}; Éric Garcia {Éric Garcia Dblpbdhxafbh}; Hideki Saito {Hideki Saito Dblpicxefgf}
+User-Directed Loop-Transformations in Clang | Michael Kruse {Michael Kruse Dblpaaxheaa}; Hal Finkel {Hal Finkel Dblpbcbxcbhf}
+OP2-Clang: A Source-to-Source Translator Using Clang/LLVM LibTooling | Gábor Dániel Balogh {Gábor Dániel Balogh Dblpcajxjhej}; Gihan R. Mudalige {Gihan R. Mudalige Dblpcgxbafj}; István Z. Reguly {István Z. Reguly Dblpbcjxffcd}; Samuel F. Antao {Samuel F. Antao Dblpeebxjffj}; Carlo Bertolli {Carlo Bertolli Dblpacxbbf}
+PInT: Pattern Instrumentation Tool for Analyzing and Classifying HPC Applications | Fabian Schlebusch {Fabian Schlebusch Dblpdadxcdje}; Yannik Müller {Yannik Müller Dblpddhxahgb}; Sandra Wienke {Sandra Wienke Dblphixjhhh}; Julian Miller {Julian Miller Dblpbihxagib}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}
+AIWC: OpenCL-Based Architecture-Independent Workload Characterization | Beau Johnston {Beau Johnston Dblpbdhxaged}; Josh Milthorpe {Josh Milthorpe Dblpjgxbccb}

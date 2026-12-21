@@ -60,6 +60,10 @@ edition,year,kind,title,people,session,programme
 8,2021,paper,Differential Performance Analysis Workflow for Algorithmic Changes,Isabel Thärigen; Joachim Protze; Fabian Orland; Marc-André Hermanns,,protools2021.txt
 8,2021,paper,Controlling the Runtime Overhead of Python Monitoring with Selective Instrumentation,Andreas Gocht; Alexander Grund; Robert Schöne,,protools2021.txt
 8,2021,paper,Measurement and Analysis of GPU-Accelerated OpenCL Computations on Intel GPUs,Aaron Cherian; Keren Zhou; Dejan Grubisic; Xiaozhu Meng; John M. Mellor-Crummey,,protools2021.txt
+9,2022,paper,Performance Debugging and Tuning of Flash-X with Data Analysis Tools,Kevin A. Huck; Xingfu Wu; Anshu Dubey; Antigoni Georgiadou; James Austin Harris; Tom Klosterman; Matthew Trappett; Klaus Weide,,protools2022.txt
+9,2022,paper,Conquering Noise With Hardware Counters on HPC Systems,Marcus Ritter; Ahmad Tarraf; Alexander Geiß; Nour Daoud; Bernd Mohr; Felix Wolf,,protools2022.txt
+9,2022,paper,Generating and Analyzing Program Call Graphs using Ontology,Ethan Dorta; Yonghong Yan; Chunhua Liao,,protools2022.txt
+9,2022,paper,Performance Analysis of the CFD Solver CODA - Harnessing Synergies between Application and Performance Tools Developers,Ronny Tschüter; Immo Huismann; Bert Wesarg; Maximilian Knespel,,protools2022.txt
 10,2023,paper,Extra-Deep: Automated Empirical Performance Modeling for Distributed Deep Learning,Marcus Ritter; Felix Wolf,,protools2023.txt
 10,2023,paper,An Event Model for Trace-Based Performance Analysis of MPI Partitioned Point-to-Point Communication,Isabel Thärigen; Marc-André Hermanns; Markus Geimer,,protools2023.txt
 10,2023,paper,Filtering and Ranking of Code Regions for Parallelization via Hotspot Detection and OpenMP Overhead Analysis,Seyed Ali Mohammadi; Lukas Rothenberger; Gustavo de Morais; Bertin Nico Görlich; Erik Lille; Hendrik Rüthers; Felix Wolf,,protools2023.txt

@@ -1,0 +1,7 @@
+# ISAV 2022, held with SC 2022
+# source: https://dblp.org/ (conf/isav-ws/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Conduit: A Successful Strategy for Describing and Sharing Data In Situ | Cyrus Harrison {Cyrus Harrison Dblpajxbgf}; Matthew Larsen {Matthew Larsen Dblpbgdxaeei}; Brian S. Ryujin {Brian S. Ryujin Dblpcfcxegab}; Adam Kunen {Adam Kunen Dblpijxedf}; Arlie G. Capps {Arlie G. Capps Dblpbjhxhdif}; Justin Privitera {Justin Privitera Dblpddjxjeab}
+Research Perspectives Toward Autonomic Optimization of In Situ Analysis and Visualization | Zhe Wang {Zhe Wang Dblphfxdbfiyfj}; Matthieu Dorier {Matthieu Dorier Dblpeexjaic}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+A Trigger-Based Approach for Optimizing Camera Placement Over Time | Nicole Marsaglia {Nicole Marsaglia Dblpccdxhefi}; Meghanto Majumder {Meghanto Majumder Dblpddfxhjgf}; Hank Childs {Hank Childs Dblpbjxbbcj}
+Enabling Catalyst Adoption in SPARC | V. Gregory Weirs {V. Gregory Weirs Dblpbbjxjgif}; Elaine M. Raybourn {Elaine M. Raybourn Dblpfcxffjd}; Reed Milewicz {Reed Milewicz Dblpbdixdhgf}; Killian Muollo {Killian Muollo Dblpcdhxggdg}; Jeffrey A. Mauldin {Jeffrey A. Mauldin Dblpbhaxibjg}; Thomas J. Otahal {Thomas J. Otahal Dblpcfdxbcdb}

@@ -1,0 +1,11 @@
+# IA3 2021 (workshop no. 11), held with SC 2021
+# source: https://dblp.org/ (conf/sc-iaaa/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Implementing Performance Portable Graph Algorithms Using Task-Based Execution | Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}
+Project 38: Innovative Architectures for High-Performance Computing Systems | Eric Cheng {Eric Cheng Dblpihxdbac}
+Mapping Irregular Computations for Molecular Docking to the SX-Aurora TSUBASA Vector Engine | Leonardo Solis-Vasquez {Leonardo Solis-Vasquez Dblpcbcxcdfh}; Erich Focht {Erich Focht Dblpagxgdje}; Andreas Koch {Andreas Koch Dblpiexbjeiyb}
+Greatly Accelerated Scaling of Streaming Problems with A Migrating Thread Architecture | Brian A. Page {Brian A. Page Dblpccjxcdjf}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+Accelerating unstructured-grid CFD algorithms on NVIDIA and AMD GPUs | Christopher P. Stone {Christopher P. Stone Dblpbcjxfejg}; Aaron Walden {Aaron Walden Dblpbfjxbbif}; Mohammad Zubair {Mohammad Zubair Dblpcixejgf}; Eric J. Nielsen {Eric J. Nielsen Dblpabxjheb}
+No More Leaky PageRank | Scott Sallinen {Scott Sallinen Dblpbgaxiibb}; Matei Ripeanu {Matei Ripeanu Dblpjdxce}
+Sparse Exact Factorization Update | Jinhao Chen {Jinhao Chen Dblpbbjxajai}; Timothy A. Davis {Timothy A. Davis Dblpibxcieeyb}; Christopher J. Lourenco {Christopher J. Lourenco Dblpcchxacag}; Erick Moreno-Centeno {Erick Moreno-Centeno Dblpccxibb}
+Towards Scalable Data Processing in Python with CLIPPy | Peter Pirkelbauer {Peter Pirkelbauer Dblpdbxbfhj}; Seth Bromberger {Seth Bromberger Dblpdajxjghg}; Keita Iwabuchi {Keita Iwabuchi Dblpbffxfegf}; Roger Pearce {Roger Pearce Dblpjgxgbbg}
