@@ -12,6 +12,7 @@
 # host     the conference it was held together with: always SC, so in the joint atlas its galaxy
 #          lies inside the SC galaxy
 
-- {n: 1, year: 2013, dates: "November 17-21, 2013", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ndm2013.html", program: "ndm2013.txt", checked: true, host: sc}   # 3rd NDM
-- {n: 2, year: 2014, dates: "November 16-21, 2014", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/ndm2014.html", program: "ndm2014.txt", checked: true, host: sc}   # 4th NDM
-- {n: 3, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/ndm2015.html", program: "ndm2015.txt", checked: true, host: sc}   # 5th NDM
+- {n: 1, year: 2012, dates: "November 10-16, 2012", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/c2012.html", program: "ndm2012.txt", checked: true, host: sc}
+- {n: 2, year: 2013, dates: "November 17-21, 2013", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ndm2013.html", program: "ndm2013.txt", checked: true, host: sc}   # 3rd NDM
+- {n: 3, year: 2014, dates: "November 16-21, 2014", place: "New Orleans, Louisiana, USA", web: "https://dblp.org/db/conf/sc/ndm2014.html", program: "ndm2014.txt", checked: true, host: sc}   # 4th NDM
+- {n: 4, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/ndm2015.html", program: "ndm2015.txt", checked: true, host: sc}   # 5th NDM

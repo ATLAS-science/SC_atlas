@@ -12,4 +12,5 @@
 # host     the conference it was held together with: always SC, so in the joint atlas its galaxy
 #          lies inside the SC galaxy
 
-- {n: 1, year: 2013, dates: "November 17-21, 2013", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ultravis2013.html", program: "ultravis2013.txt", checked: true, host: sc}   # 8th UltraVis
+- {n: 1, year: 2012, dates: "November 10-16, 2012", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/c2012.html", program: "ultravis2012.txt", checked: true, host: sc}
+- {n: 2, year: 2013, dates: "November 17-21, 2013", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/ultravis2013.html", program: "ultravis2013.txt", checked: true, host: sc}   # 8th UltraVis

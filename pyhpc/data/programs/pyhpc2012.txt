@@ -1,0 +1,8 @@
+# PyHPC 2012, held with SC 2012
+# source: https://dblp.org/ (conf/sc/2012c; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: PyHPC 2012 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+EasyBuild: Building Software with Ease | Kenneth Hoste {Kenneth Hoste Dblpchxeebh}; Jens Timmerman {Jens Timmerman Dblpbcjxfgcf}; Andy Georges {Andy Georges Dblpfgxgbde}; Stijn De Weirdt {Stijn De Weirdt Dblpfbxdbj}
+Efficient Dynamic Derived Field Generation on Many-Core Architectures Using Python | Cyrus Harrison {Cyrus Harrison Dblpajxbgf}; Paul A. Navrátil {Paul A. Navrátil Dblpahxhfja}; Maysam Moussalem {Maysam Moussalem Dblpbcjxfeda}; Ming Jiang {Ming Jiang Dblpjxmingjiangf}; Hank Childs {Hank Childs Dblpbjxbbcj}
+A Python HPC Framework: PyTrilinos, ODIN, and Seamless | K. W. Smith {K. W. Smith Dblpbcjxfhbc}; William F. Spotz {William F. Spotz Dblpjexegic}; S. Ross-Ross {S. Ross-Ross Dblpbcjxfghd}
+Mrs: MapReduce for Scientific Computing in Python | Andrew W. McNabb {Andrew W. McNabb Dblpbbxfcif}; Jeffrey Lund {Jeffrey Lund Dblpbcjxfeje}; Kevin D. Seppi {Kevin D. Seppi Dblpddxbiif}

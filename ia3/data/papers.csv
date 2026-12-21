@@ -7,139 +7,145 @@ edition,year,kind,title,people,session,programme
 1,2011,paper,Exploring irregular memory accesses on FPGAs,Robert J. Halstead; Jason R. Villarreal; Walid A. Najjar,,ia32011.txt
 1,2011,paper,A memory accelerator with gather functions for bandwidth-bound irregular applications,Noboru Tanabe; Boonyasitpichai Nuttapon; Hironori Nakajo; Yuka Ogawa; Junko Kogou; Masami Takata; Kazuki Joe,,ia32011.txt
 1,2011,paper,Towards efficient execution of irregular applications: panel outline,John Feo; Oreste Villa; Antonino Tumeo; Simone Secchi,,ia32011.txt
-2,2013,paper,A novel finite element method assembler for co-processors and accelerators,Nina Hanzlikova; Eduardo Rocha Rodrigues,,ia32013.txt
-2,2013,paper,The energy case for graph processing on hybrid CPU and GPU systems,Abdullah Gharaibeh; Elizeu Santos-Neto; Lauro Beltrão Costa; Matei Ripeanu,,ia32013.txt
-2,2013,paper,A synthetic task model for HPC-grade optical network performance evaluation,Sébastien Rumley; Lisa Pinals; Keren Bergman; Gilbert Hendry,,ia32013.txt
-2,2013,paper,"Maximizing the performance of irregular applications on multithreaded, NUMA systems",Guojing Cong; Hui-Fang Wen,,ia32013.txt
-2,2013,paper,"Analysis of computing and energy performance of multicore, NUMA, and manycore platforms for an irregular application",Márcio Castro; Emilio Francesquini; Thomas Messi Nguélé; Jean-François Méhaut,,ia32013.txt
-2,2013,paper,In-memory data compression for sparse matrices,Orion Sky Lawlor,,ia32013.txt
-2,2013,paper,On the GPU performance of cell-centered finite volume method over unstructured tetrahedral meshes,Johannes Langguth; Nan Wu; Jun Chai; Xing Cai,,ia32013.txt
-2,2013,paper,Nonzero pattern analysis and memory access optimization in GPU-based sparse LU factorization for circuit simulation,Xiaoming Chen; Du Su; Yu Wang; Huazhong Yang,,ia32013.txt
-2,2013,paper,Register level sort algorithm on multi-core SIMD processors,Tian Xiaochen; Kamil Rocki; Reiji Suda,,ia32013.txt
-2,2013,paper,Parallel sparse FFT,Cheng Wang; Mauricio Araya-Polo; Sunita Chandrasekaran; Amik St.-Cyr; Barbara M. Chapman; Detlef Hohl,,ia32013.txt
-2,2013,paper,A communications simulation methodology for AMR codes using task dependency analysis,Cy P. Chan; Joseph P. Kenny; Gilbert Hendry; Vincent E. Beckner; John B. Bell; John M. Shalf,,ia32013.txt
-2,2013,paper,Parallel implementations of ensemble data assimilation for atmospheric prediction,Jeffrey Anderson; Helen Kershaw; Nancy Collins,,ia32013.txt
-3,2014,paper,Fast triangle counting on the GPU,Oded Green; Pavan Yalamanchili; Lluís-Miquel Munguía,,ia32014.txt
-3,2014,paper,Accelerating sparse cholesky factorization on GPUs,Steven C. Rennich; Darko Stosic; Timothy A. Davis,,ia32014.txt
-3,2014,paper,Distributed control: priority scheduling for single source shortest paths without synchronization,Marcin Zalewski; Thejaka Amila Kanewala; Jesun Sahariar Firoz; Andrew Lumsdaine,,ia32014.txt
-3,2014,paper,Using vertex-centric programming platforms to implement SPARQL queries on large graphs,Eric L. Goodman; Dirk Grunwald,,ia32014.txt
-3,2014,paper,When merging and branch predictors collide,Oded Green,,ia32014.txt
-3,2014,paper,Data-driven techniques to overcome workload disparity,Dan Connors; Skyler Saleh; Tejas Joshi; Ryan Bueter,,ia32014.txt
-3,2014,paper,"Heterogeneous concurrent execution of Monte Carlo photon transport on CPU, GPU and MIC",Noah Wolfe; Tianyu Liu; Christopher D. Carothers; Xie George Xu,,ia32014.txt
-3,2014,paper,An extremely fast algorithm for identifying high closeness centrality vertices in large-scale networks,Vladimir Ufimtsev; Sanjukta Bhowmick,,ia32014.txt
-4,2015,paper,How to match in parallel: approximation algorithms and multicore machines,Alex Pothen,,ia32015.txt
-4,2015,paper,A scalable architecture for ordered irregular parallelism,Daniel Sánchez,,ia32015.txt
-4,2015,paper,Data-centric GPU-based adaptive mesh refinement,Mohamed Wahib; Naoya Maruyama,,ia32015.txt
-4,2015,paper,Scalable task-based algorithm for multiplication of block-rank-sparse matrices,Justus A. Calvin; Cannada A. Lewis; Edward F. Valeev,,ia32015.txt
-4,2015,paper,Tensor-matrix products with a compressed sparse tensor,Shaden Smith; George Karypis,,ia32015.txt
-4,2015,paper,Generalised vectorisation for sparse matrix: vector multiplication,A. N. Yzelman,,ia32015.txt
-4,2015,paper,Hybrid memory cube performance characterization on data-centric workloads,Maya B. Gokhale; G. Scott Lloyd; Chris Macaraeg,,ia32015.txt
-4,2015,paper,PL2AP: fast parallel cosine similarity search,David C. Anastasiu; George Karypis,,ia32015.txt
-4,2015,paper,PathFinder: a signature-search miniapp and its runtime characteristics,Aditya M. Deshpande; Jeffrey T. Draper; J. Brian Rigdon; Richard F. Barrett,,ia32015.txt
-4,2015,paper,A GPU-parallel construction of volumetric tree,Mohammad M. Hossain; Thomas M. Tucker; Thomas R. Kurfess; Richard W. Vuduc,,ia32015.txt
-4,2015,paper,Dynamic parallelism for simple and efficient GPU graph algorithms,Peter Zhang; Eric Holk; John Matty; Samantha Misurda; Marcin Zalewski; Jonathan Chu; Scott McMillan; Andrew Lumsdaine,,ia32015.txt
-4,2015,paper,Betweenness centrality on Multi-GPU systems,Massimo Bernaschi; Giancarlo Carbone; Flavio Vella,,ia32015.txt
-4,2015,paper,GAIL: the graph algorithm iron law,Scott Beamer; Krste Asanovic; David A. Patterson,,ia32015.txt
-4,2015,paper,Improving graph partitioning for modern graphs and architectures,Dominique LaSalle; Md. Mostofa Ali Patwary; Nadathur Satish; Narayanan Sundaram; Pradeep Dubey; George Karypis,,ia32015.txt
-5,2016,paper,High level abstractions and automatic optimization techniques for the programming of irregular algorithms,David A. Padua,,ia32016.txt
-5,2016,paper,Highly Scalable Near Memory Processing with Migrating Threads on the Emu System Architecture,Timothy J. Dysart; Peter M. Kogge; Martin M. Deneroff; Eric Bovell; Preston Briggs; Jay B. Brockman; Kenneth Jacobsen; Yujen Juan; Shannon K. Kuntz; Richard A. Lethin; Janice O. McMahon; Chandra Pawar; Martin Perrigo; Sarah Rucker; John Ruttenberg; Max Ruttenberg; Steve Stein,,ia32016.txt
-5,2016,paper,Parallel Interval Stabbing on the Automata Processor,Indranil Roy; Ankit Srivastava; Matt Grimm; Srinivas Aluru,,ia32016.txt
-5,2016,paper,An Optimized Multicolor Point-Implicit Solver for Unstructured Grid Applications on Graphics Processing Units,Mohammad Zubair; Eric J. Nielsen; Justin Luitjens; Dana Hammond,,ia32016.txt
-5,2016,paper,Optimizing Sparse Tensor Times Matrix on Multi-core and Many-Core Architectures,Jiajia Li; Yuchen Ma; Chenggang Yan; Richard W. Vuduc,,ia32016.txt
-5,2016,paper,Compiler Transformation to Generate Hybrid Sparse Computations,Huihui Zhang; Anand Venkat; Mary W. Hall,,ia32016.txt
-5,2016,paper,An OpenCL Framework for Distributed Apps on a Multidimensional Network of FPGAs,Abhijeet Lawande; Alan D. George; Herman Lam,,ia32016.txt
-5,2016,paper,Fast Parallel Cosine K-Nearest Neighbor Graph Construction,David C. Anastasiu; George Karypis,,ia32016.txt
-5,2016,paper,Performance Evaluation of Parallel Sparse Tensor Decomposition Implementations,Thomas B. Rolinger; Tyler A. Simon; Christopher D. Krieger,,ia32016.txt
-5,2016,paper,Implementation and Evaluation of Data-Compression Algorithms for Irregular-Grid Iterative Methods on the PEZY-SC Processor,Naoki Yoshifuji; Ryo Sakamoto; Keigo Nitadori; Jun Makino,,ia32016.txt
-5,2016,paper,Dynamic Load Balancing for High-Performance Graph Processing on Hybrid CPU-GPU Platforms,Stijn Heldens; Ana Lucia Varbanescu; Alexandru Iosup,,ia32016.txt
-5,2016,paper,A Fast Level-Set Segmentation Algorithm for Image Processing Designed For Parallel Architectures,Julian Gutierrez; Fanny Nina Paravecino; David R. Kaeli,,ia32016.txt
-5,2016,paper,HISC/R: An Efficient Hypersparse-Matrix Storage Format for Scalable Graph Processing,Robert Kirchgessner; Giovanni De La Torre; Alan D. George; Vitaliy Gleyzer,,ia32016.txt
-5,2016,paper,Optimized Distributed Work-Stealing,Vivek Kumar; Karthik Murthy; Vivek Sarkar; Yili Zheng,,ia32016.txt
-5,2016,paper,Fine-Grained Parallelism in Probabilistic Parsing with Habanero Java,Matthew Francis-Landau; Bing Xue; Jason Eisner; Vivek Sarkar,,ia32016.txt
-6,2017,paper,Quantum Computing and Irregular Applications,Fred Chong,,ia32017.txt
-6,2017,paper,Overcoming Load Imbalance for Irregular Sparse Matrices,Goran Flegar; Hartwig Anzt,,ia32017.txt
-6,2017,paper,Optimizing Word2Vec Performance on Multicore Systems,Vasudevan Rengasamy; Tao-Yang Fu; Wang-Chien Lee; Kamesh Madduri,,ia32017.txt
-6,2017,paper,Parallel Depth-First Search for Directed Acyclic Graphs,Maxim Naumov; Alysson Vrielink; Michael Garland,,ia32017.txt
-6,2017,paper,Progressive load balancing of asynchronous algorithms,Justs Zarins; Michèle Weiland,,ia32017.txt
-6,2017,paper,A Case for Migrating Execution for Irregular Applications,Peter M. Kogge; Shannon K. Kuntz,,ia32017.txt
-6,2017,paper,Pressure-Driven Hardware Managed Thread Concurrency for Irregular Applications,John D. Leidel; Xi Wang; Yong Chen,,ia32017.txt
-6,2017,paper,An Efficient Data Layout Transformation Algorithm for Locality-Aware Parallel Sparse FFT,Cheng Wang; Sunita Chandrasekaran; Barbara M. Chapman,,ia32017.txt
-6,2017,paper,Spherical Region Queries on Multicore Architectures,Hao Lu; Sudip K. Seal; Wei Guo; John Poplawsky,,ia32017.txt
-6,2017,paper,Evaluation of Knight Landing High Bandwidth Memory for HPC Workloads,Solmaz Salehian; Yonghong Yan,,ia32017.txt
-6,2017,paper,Enabling Work-Efficiency for High Performance Vertex-Centric Graph Analytics on GPUs,Farzad Khorasani; Keval Vora; Rajiv Gupta; Laxmi N. Bhuyan,,ia32017.txt
-6,2017,paper,Accelerating Energy Games Solvers on Modern Architectures,Andrea Formisano; Raffaella Gentilini; Flavio Vella,,ia32017.txt
-7,2018,paper,"A Block-Oriented, Parallel and Collective Approach to Sparse Indefinite Preconditioning on GPUs",Daniel Thuerck; Maxim Naumov; Michael Garland; Michael Goesele,,ia32018.txt
-7,2018,paper,Software Prefetching for Unstructured Mesh Applications,Ioan Hadade; Timothy M. Jones; Feng Wang; Luca di Mare,,ia32018.txt
-7,2018,paper,There are Trillions of Little Forks in the Road. Choose Wisely! - Estimating the Cost and Likelihood of Success of Constrained Walks to Optimize a Graph Pruning Pipeline,Nicolas Tripoul; Hassan Halawa; Tahsin Reza; Geoffrey Sanders; Roger Pearce; Matei Ripeanu,,ia32018.txt
-7,2018,paper,Scale-Free Graph Processing on a NUMA Machine,Tanuj Kr Aasawat; Tahsin Reza; Matei Ripeanu,,ia32018.txt
-7,2018,paper,A Fast and Simple Approach to Merge and Merge Sort Using Wide Vector Instructions,Alex Watkins; Oded Green,,ia32018.txt
-7,2018,paper,Impact of Traditional Sparse Optimizations on a Migratory Thread Architecture,Thomas B. Rolinger; Christopher D. Krieger,,ia32018.txt
-7,2018,paper,Mix-and-Match: A Model-Driven Runtime Optimisation Strategy for BFS on GPUs,Merijn Verstraaten; Ana Lucia Varbanescu; Cees de Laat,,ia32018.txt
-7,2018,paper,High-Performance GPU Implementation of PageRank with Reduced Precision Based on Mantissa Segmentation,Thomas Grützmacher; Hartwig Anzt; Florian Scheidegger; Enrique S. Quintana-Ortí,,ia32018.txt
-7,2018,keynote,1: Photonic Interconnects for Extreme Scale Computing,Madeleine Glick,,ia32018.txt
-7,2018,keynote,2: Versal: The new Xilinx Adaptive Compute Acceleration Platforms (ACAP),Kees A. Vissers,,ia32018.txt
-8,2019,paper,Conveyors for Streaming Many-To-Many Communication,F. Miller Maley; Jason G. DeVinney,,ia32019.txt
-8,2019,paper,Extending a Work-Stealing Framework with Priorities and Weights,Ryusuke Nakashima; Hiroshi Yoritaka; Masahiro Yasugi; Tasuku Hiraishi; Seiji Umatani,,ia32019.txt
-8,2019,paper,RDMA vs. RPC for Implementing Distributed Data Structures,Benjamin A. Brock; Yuxin Chen; Jiakun Yan; John D. Owens; Aydin Buluç; Katherine A. Yelick,,ia32019.txt
-8,2019,paper,A Mixed Precision Multicolor Point-Implicit Solver for Unstructured Grids on GPUs,Aaron Walden; Eric J. Nielsen; Boris Diskin; Mohammad Zubair,,ia32019.txt
-8,2019,paper,Mixed-Precision Tomographic Reconstructor Computations on Hardware Accelerators,Nicolas Doucet; Hatem Ltaief; Damien Gratadour; David E. Keyes,,ia32019.txt
-8,2019,paper,Metall: A Persistent Memory Allocator Enabling Graph Processing,Keita Iwabuchi; Lance Lebanoff; Maya B. Gokhale; Roger Pearce,,ia32019.txt
-8,2019,paper,iPregel: Strategies to Deal with an Extreme Form of Irregularity in Vertex-Centric Graph Processing,Ludovic Anthony Richard Capelli; Nick Brown; Jonathan Mark Bull,,ia32019.txt
-8,2019,paper,Stretching Jacobi: Two-Stage Pivoting in Block-Based Factorization,Daniel Thuerck,,ia32019.txt
-8,2019,paper,A Hardware Prefetching Mechanism for Vector Gather Instructions,Hikaru Takayashiki; Masayuki Sato; Kazuhiko Komatsu; Hiroaki Kobayashi,,ia32019.txt
-8,2019,paper,Performance Impact of Memory Channels on Sparse and Irregular Algorithms,Oded Green; James Fox; Jeffrey Young; Jun Shirako; David A. Bader,,ia32019.txt
-8,2019,paper,Cascaded DMA Controller for Speedup of Indirect Memory Access in Irregular Applications,Tomoya Kashimata; Toshiaki Kitamura; Keiji Kimura; Hironori Kasahara,,ia32019.txt
-9,2020,paper,Accelerating Domain Propagation: An Efficient GPU-Parallel Algorithm over Sparse Matrices,Boro Sofranac; Ambros M. Gleixner; Sebastian Pokutta,,ia32020.txt
-9,2020,paper,Parallelizing Irregular Computations for Molecular Docking,Leonardo Solis-Vasquez; Diogo Santos-Martins; Andreas F. Tillack; Andreas Koch; Jérôme Eberhardt; Stefano Forli,,ia32020.txt
-9,2020,paper,Reducing Queuing Impact in Irregular Data Streaming Applications,Stephen W. Timcheck; Jeremy D. Buhler,,ia32020.txt
-9,2020,paper,Supporting Irregularity in Throughput-Oriented Computing by SIMT-SIMD Integration,Daniel Thuerck,,ia32020.txt
-9,2020,paper,DistDGL: Distributed Graph Neural Network Training for Billion-Scale Graphs,Da Zheng; Chao Ma; Minjie Wang; Jinjing Zhou; Qidong Su; Xiang Song; Quan Gan; Zheng Zhang; George Karypis,,ia32020.txt
-9,2020,paper,Labeled Triangle Indexing for Efficiency Gains in Distributed Interactive Subgraph Search††This work was performed under the auspices of the U.S. Department of Energy by Lawrence Livermore National Laboratory under Contract DE-AC52-07NA27344 (LLNL-CONF-814976). Experiments were performed at the Livermore Computing facility,Tahsin Reza; Matei Ripeanu; Geoffrey Sanders; Roger Pearce,,ia32020.txt
-9,2020,paper,Distributed Memory Graph Coloring Algorithms for Multiple GPUs,Ian Bogle; Erik G. Boman; Karen D. Devine; Sivasankaran Rajamanickam; George M. Slota,,ia32020.txt
-9,2020,paper,Performance Evaluation of the Vectorizable Binary Search Algorithms on an FPGA Platform,Zheming Jin; Hal Finkel,,ia32020.txt
-9,2020,paper,Research Challenges in Compiler Technology for Sparse Tensors,Mary W. Hall,,ia32020.txt
-9,2020,paper,Memory Performance Optimization,Nuwan Jayasena,,ia32020.txt
-10,2021,paper,Implementing Performance Portable Graph Algorithms Using Task-Based Execution,Ümit V. Çatalyürek,,ia32021.txt
-10,2021,paper,Project 38: Innovative Architectures for High-Performance Computing Systems,Eric Cheng,,ia32021.txt
-10,2021,paper,Mapping Irregular Computations for Molecular Docking to the SX-Aurora TSUBASA Vector Engine,Leonardo Solis-Vasquez; Erich Focht; Andreas Koch,,ia32021.txt
-10,2021,paper,Greatly Accelerated Scaling of Streaming Problems with A Migrating Thread Architecture,Brian A. Page; Peter M. Kogge,,ia32021.txt
-10,2021,paper,Accelerating unstructured-grid CFD algorithms on NVIDIA and AMD GPUs,Christopher P. Stone; Aaron Walden; Mohammad Zubair; Eric J. Nielsen,,ia32021.txt
-10,2021,paper,No More Leaky PageRank,Scott Sallinen; Matei Ripeanu,,ia32021.txt
-10,2021,paper,Sparse Exact Factorization Update,Jinhao Chen; Timothy A. Davis; Christopher J. Lourenco; Erick Moreno-Centeno,,ia32021.txt
-10,2021,paper,Towards Scalable Data Processing in Python with CLIPPy,Peter Pirkelbauer; Seth Bromberger; Keita Iwabuchi; Roger Pearce,,ia32021.txt
-11,2022,paper,Page-Address Coalescing of Vector Gather Instructions for Efficient Address Translation,Hikaru Takayashiki; Masayuki Sato; Kazuhiko Komatsu; Hiroaki Kobayashi,,ia32022.txt
-11,2022,paper,The Evolution of a New Model of Computation,Brian A. Page; Peter M. Kogge,,ia32022.txt
-11,2022,paper,Blocking Sparse Matrices to Leverage Dense-Specific Multiplication,Paolo Sylos Labini; Massimo Bernaschi; Werner Nutt; Francesco Silvestri; Flavio Vella,,ia32022.txt
-11,2022,paper,"SparseLU, A Novel Algorithm and Math Library for Sparse LU Factorization",Pedro Valero-Lara; Cameron Greenwalt; Jeffrey S. Vetter,,ia32022.txt
-11,2022,paper,Compressed In-memory Graphs for Accelerating GPU-based Analytics,Noushin Azami; Martin Burtscher,,ia32022.txt
-11,2022,paper,Accelerating Datalog applications with cuDF,Ahmedur Rahman Shovon; Landon Richard Dyken; Oded Green; Thomas Gilray; Sidharth Kumar,,ia32022.txt
-12,2023,paper,Towards A Massive-scale Distributed Neighborhood Graph Construction,Keita Iwabuchi; Trevor Steil; Benjamin W. Priest; Roger Pearce; Geoffrey Sanders,,ia32023.txt
-12,2023,paper,A Parallel Algorithm for Updating a Multi-objective Shortest Path in Large Dynamic Networks,Arindam Khanda; S. M. Shovan; Sajal K. Das,,ia32023.txt
-12,2023,paper,cuAlign: Scalable Network Alignment on GPU Accelerators,Lizhi Xiang; Arif M. Khan; S M Ferdous; Aravind Sukumaran-Rajam; Mahantesh Halappanavar,,ia32023.txt
-12,2023,paper,A New Sparse GEneral Matrix-matrix Multiplication Method for Long Vector Architecture by Hierarchical Row Merging,Hikaru Takayashiki; Hotaka Yagi; Hiroki Nishimoto; Naoki Yoshifuji,,ia32023.txt
-12,2023,paper,TANGO: A GPU optimized traceback approach for sequence alignment algorithms,LeAnn Lindsey; Muhammad Haseeb; Hari Sundar; Muaaz Gul Awan,,ia32023.txt
-12,2023,paper,Accelerating Deep Neural Network guided MCTS using Adaptive Parallelism,Yuan Meng; Qian Wang; Tianxin Zu; Viktor K. Prasanna,,ia32023.txt
-12,2023,paper,Filtering Wasteful Vertex Visits in Breadth-First Search,Prachatos Mitra; Alexandros Daglis,,ia32023.txt
-13,2024,paper,Batch Updates of Distributed Streaming Graphs using Linear Algebra,Elaheh Hassani; Md Taufique Hussain; Ariful Azad,,ia32024.txt
-13,2024,paper,Establish the basis for Breadth-First Search on Frontier System: XBFS on AMD GPUs,Haoshen Yang; Hao Lu; Naw Safrin Sattar; Hang Liu; Feiyi Wang,,ia32024.txt
-13,2024,paper,xBS-GNN: Accelerating Billion-Scale GNNTraining on FPGA,Yi-Chien Lin; Zhijie Xu; Viktor K. Prasanna,,ia32024.txt
-13,2024,paper,Enhancing Scalability and Performance in Influence Maximization with Optimized Parallel Processing,Hanjiang Wu; Huan Xu; Joongun Park; Jesmin Jahan Tithi; Fabio Checconi; Jordi Wolfson-Pou; Fabrizio Petrini; Tushar Krishna,,ia32024.txt
-13,2024,paper,Enhancing Small Message Aggregation with Directive-Based Deferred Execution,Aaron Welch; Oscar R. Hernandez; Stephen W. Poole; Wendy Poole,,ia32024.txt
-13,2024,paper,Shared Memory-Aware Latency-Sensitive Message Aggregation for Fine-Grained Communication,Kavitha Chandrasekar; Laxmikant V. Kalé,,ia32024.txt
-13,2024,paper,NEO-DNND: Communication-Optimized Distributed Nearest Neighbor Graph Construction,Keita Iwabuchi; Trevor Steil; Benjamin W. Priest; Roger Pearce; Geoffrey Sanders,,ia32024.txt
-13,2024,paper,An Adaptive Asynchronous Approach for the Single-Source Shortest Paths Problem,Ritvik Rao; Kavitha Chandrasekar; Laxmikant V. Kalé,,ia32024.txt
-13,2024,paper,GPU Accelerated Sparse Cholesky Factorization,M. Ozan Karsavuran; Esmond G. Ng; Barry W. Peyton,,ia32024.txt
-13,2024,paper,Efficient Tree-based Parallel Algorithms for N-Body Simulations Using C++ Standard Parallelism,Thomas Lane Cassell; Tom Deakin; Aksel Alpay; Vincent Heuveline; Gonzalo Brito Gadeschi,,ia32024.txt
-13,2024,paper,Linear Algebra Approach for Directed Triad Counting and Enumeration,Yuttapichai Kerdcharoen; Upasana Sridhar; Orathai Sangpetch; Tze Meng Low,,ia32024.txt
-13,2024,paper,Performance evaluation and modelling of single-precision matrix multiplication on Cerebras CS-2,Ryunosuke Matsuzaki; Daichi Mukunoki; Takaaki Miyajima,,ia32024.txt
-13,2024,paper,Performance Analysis of the NICAM Benchmark on MN-Core Processor,Hikaru Takayashiki; Natsuko Saito; Hiroto Imachi; Ryo Sakamoto; Junichiro Makino,,ia32024.txt
-13,2024,paper,Predicting Compute Node Unavailability in HPC: A Graph-Based Machine Learning Approach,Roy Krumpak; Joze M. Rozanec; Martin Molan; Matteo Angelinelli; Andrea Bartolini,,ia32024.txt
-14,2025,paper,eIM: GPU-Accelerated Efficient Influence Maximization in Large-Scale Social Networks,Jacob Doney; Xin Huang; Chul-Ho Lee,,ia32025.txt
-14,2025,paper,Generating Permutations at Scale,Oded Green; Joe Eaton; Alok Tripathy; Corey Nolet; Justin Luitjens,,ia32025.txt
-14,2025,paper,An Optimized Generalized Multi-Color Point Implicit Solver for Intel GPUs using OneAPI ESIMD,Joseph Wassell; Mohammad Zubair; Aaron Walden; Gabriel Nastac; Eric J. Nielsen; Timothée Ewart,,ia32025.txt
-14,2025,paper,Profiling Application-Specific Properties of Irregular Graph Algorithms on GPUs,Bishal Sharma; Martin Burtscher,,ia32025.txt
-14,2025,paper,Architecting Tensor Core-Based Reductions for Irregular Molecular Docking Kernels,Leonardo Solis-Vasquez; Andreas F. Tillack; Diogo Santos-Martins; Andreas Koch; Stefano Forli,,ia32025.txt
-14,2025,paper,Performance-Portable Symbolic Factorization through Common Graph Operations,Oguz Selvitopi; Xiaoye S. Li; Aydin Buluç,,ia32025.txt
-14,2025,paper,Comparing Graph Algorithm Styles on NVIDIA and AMD GPUs,Avery Vanausdal; Martin Burtscher,,ia32025.txt
-14,2025,paper,Benchmarking the Cerebras Wafer Scale Engine-2 Architecture,Takaaki Miyajima; Leon Fukuoka,,ia32025.txt
-14,2025,paper,How effective is matrix reordering for improving performance of sparse matrix-vector multiplication?,Omid Asudeh; Sina Mahdipour Saravani; Fabrice Rastello; Gerald Sabin; Ponnuswamy Sadayappan,,ia32025.txt
+2,2012,paper,"CHOMP: A Framework and Instruction Set for Latency Tolerant, Massively Multithreaded Processors",John D. Leidel; Kevin Wadleigh; Joe Bolding; Tony M. Brewer; Dean Walker,,ia32012.txt
+2,2012,paper,Exploiting Coarse-Grained Parallelism in B+ Tree Searches on an APU,Mayank Daga; Mark Nutter,,ia32012.txt
+2,2012,paper,Breadth First Search on APEnet+,Massimo Bernaschi; Mauro Bisson; Enrico Mastrostefano; Davide Rossetti,,ia32012.txt
+2,2012,paper,An Irregular Approach to Large-Scale Computed Tomography on Multiple Graphics Processors Improves Voxel Processing Throughput,Edward S. Jimenez; Laurel J. Orr; Kyle R. Thompson,,ia32012.txt
+2,2012,paper,Executing Optimized Irregular Applications Using Task Graphs within Existing Parallel Models,Christopher D. Krieger; Michelle Mills Strout; Jonathan Roelofs; Amanreet Bajwa,,ia32012.txt
+2,2012,paper,Position Paper: Logic Programming for Parallel Irregular Applications,Jeremiah Willcock; Andrew Lumsdaine,,ia32012.txt
+3,2013,paper,A novel finite element method assembler for co-processors and accelerators,Nina Hanzlikova; Eduardo Rocha Rodrigues,,ia32013.txt
+3,2013,paper,The energy case for graph processing on hybrid CPU and GPU systems,Abdullah Gharaibeh; Elizeu Santos-Neto; Lauro Beltrão Costa; Matei Ripeanu,,ia32013.txt
+3,2013,paper,A synthetic task model for HPC-grade optical network performance evaluation,Sébastien Rumley; Lisa Pinals; Keren Bergman; Gilbert Hendry,,ia32013.txt
+3,2013,paper,"Maximizing the performance of irregular applications on multithreaded, NUMA systems",Guojing Cong; Hui-Fang Wen,,ia32013.txt
+3,2013,paper,"Analysis of computing and energy performance of multicore, NUMA, and manycore platforms for an irregular application",Márcio Castro; Emilio Francesquini; Thomas Messi Nguélé; Jean-François Méhaut,,ia32013.txt
+3,2013,paper,In-memory data compression for sparse matrices,Orion Sky Lawlor,,ia32013.txt
+3,2013,paper,On the GPU performance of cell-centered finite volume method over unstructured tetrahedral meshes,Johannes Langguth; Nan Wu; Jun Chai; Xing Cai,,ia32013.txt
+3,2013,paper,Nonzero pattern analysis and memory access optimization in GPU-based sparse LU factorization for circuit simulation,Xiaoming Chen; Du Su; Yu Wang; Huazhong Yang,,ia32013.txt
+3,2013,paper,Register level sort algorithm on multi-core SIMD processors,Tian Xiaochen; Kamil Rocki; Reiji Suda,,ia32013.txt
+3,2013,paper,Parallel sparse FFT,Cheng Wang; Mauricio Araya-Polo; Sunita Chandrasekaran; Amik St.-Cyr; Barbara M. Chapman; Detlef Hohl,,ia32013.txt
+3,2013,paper,A communications simulation methodology for AMR codes using task dependency analysis,Cy P. Chan; Joseph P. Kenny; Gilbert Hendry; Vincent E. Beckner; John B. Bell; John M. Shalf,,ia32013.txt
+3,2013,paper,Parallel implementations of ensemble data assimilation for atmospheric prediction,Jeffrey Anderson; Helen Kershaw; Nancy Collins,,ia32013.txt
+4,2014,paper,Fast triangle counting on the GPU,Oded Green; Pavan Yalamanchili; Lluís-Miquel Munguía,,ia32014.txt
+4,2014,paper,Accelerating sparse cholesky factorization on GPUs,Steven C. Rennich; Darko Stosic; Timothy A. Davis,,ia32014.txt
+4,2014,paper,Distributed control: priority scheduling for single source shortest paths without synchronization,Marcin Zalewski; Thejaka Amila Kanewala; Jesun Sahariar Firoz; Andrew Lumsdaine,,ia32014.txt
+4,2014,paper,Using vertex-centric programming platforms to implement SPARQL queries on large graphs,Eric L. Goodman; Dirk Grunwald,,ia32014.txt
+4,2014,paper,When merging and branch predictors collide,Oded Green,,ia32014.txt
+4,2014,paper,Data-driven techniques to overcome workload disparity,Dan Connors; Skyler Saleh; Tejas Joshi; Ryan Bueter,,ia32014.txt
+4,2014,paper,"Heterogeneous concurrent execution of Monte Carlo photon transport on CPU, GPU and MIC",Noah Wolfe; Tianyu Liu; Christopher D. Carothers; Xie George Xu,,ia32014.txt
+4,2014,paper,An extremely fast algorithm for identifying high closeness centrality vertices in large-scale networks,Vladimir Ufimtsev; Sanjukta Bhowmick,,ia32014.txt
+5,2015,paper,How to match in parallel: approximation algorithms and multicore machines,Alex Pothen,,ia32015.txt
+5,2015,paper,A scalable architecture for ordered irregular parallelism,Daniel Sánchez,,ia32015.txt
+5,2015,paper,Data-centric GPU-based adaptive mesh refinement,Mohamed Wahib; Naoya Maruyama,,ia32015.txt
+5,2015,paper,Scalable task-based algorithm for multiplication of block-rank-sparse matrices,Justus A. Calvin; Cannada A. Lewis; Edward F. Valeev,,ia32015.txt
+5,2015,paper,Tensor-matrix products with a compressed sparse tensor,Shaden Smith; George Karypis,,ia32015.txt
+5,2015,paper,Generalised vectorisation for sparse matrix: vector multiplication,A. N. Yzelman,,ia32015.txt
+5,2015,paper,Hybrid memory cube performance characterization on data-centric workloads,Maya B. Gokhale; G. Scott Lloyd; Chris Macaraeg,,ia32015.txt
+5,2015,paper,PL2AP: fast parallel cosine similarity search,David C. Anastasiu; George Karypis,,ia32015.txt
+5,2015,paper,PathFinder: a signature-search miniapp and its runtime characteristics,Aditya M. Deshpande; Jeffrey T. Draper; J. Brian Rigdon; Richard F. Barrett,,ia32015.txt
+5,2015,paper,A GPU-parallel construction of volumetric tree,Mohammad M. Hossain; Thomas M. Tucker; Thomas R. Kurfess; Richard W. Vuduc,,ia32015.txt
+5,2015,paper,Dynamic parallelism for simple and efficient GPU graph algorithms,Peter Zhang; Eric Holk; John Matty; Samantha Misurda; Marcin Zalewski; Jonathan Chu; Scott McMillan; Andrew Lumsdaine,,ia32015.txt
+5,2015,paper,Betweenness centrality on Multi-GPU systems,Massimo Bernaschi; Giancarlo Carbone; Flavio Vella,,ia32015.txt
+5,2015,paper,GAIL: the graph algorithm iron law,Scott Beamer; Krste Asanovic; David A. Patterson,,ia32015.txt
+5,2015,paper,Improving graph partitioning for modern graphs and architectures,Dominique LaSalle; Md. Mostofa Ali Patwary; Nadathur Satish; Narayanan Sundaram; Pradeep Dubey; George Karypis,,ia32015.txt
+6,2016,paper,High level abstractions and automatic optimization techniques for the programming of irregular algorithms,David A. Padua,,ia32016.txt
+6,2016,paper,Highly Scalable Near Memory Processing with Migrating Threads on the Emu System Architecture,Timothy J. Dysart; Peter M. Kogge; Martin M. Deneroff; Eric Bovell; Preston Briggs; Jay B. Brockman; Kenneth Jacobsen; Yujen Juan; Shannon K. Kuntz; Richard A. Lethin; Janice O. McMahon; Chandra Pawar; Martin Perrigo; Sarah Rucker; John Ruttenberg; Max Ruttenberg; Steve Stein,,ia32016.txt
+6,2016,paper,Parallel Interval Stabbing on the Automata Processor,Indranil Roy; Ankit Srivastava; Matt Grimm; Srinivas Aluru,,ia32016.txt
+6,2016,paper,An Optimized Multicolor Point-Implicit Solver for Unstructured Grid Applications on Graphics Processing Units,Mohammad Zubair; Eric J. Nielsen; Justin Luitjens; Dana Hammond,,ia32016.txt
+6,2016,paper,Optimizing Sparse Tensor Times Matrix on Multi-core and Many-Core Architectures,Jiajia Li; Yuchen Ma; Chenggang Yan; Richard W. Vuduc,,ia32016.txt
+6,2016,paper,Compiler Transformation to Generate Hybrid Sparse Computations,Huihui Zhang; Anand Venkat; Mary W. Hall,,ia32016.txt
+6,2016,paper,An OpenCL Framework for Distributed Apps on a Multidimensional Network of FPGAs,Abhijeet Lawande; Alan D. George; Herman Lam,,ia32016.txt
+6,2016,paper,Fast Parallel Cosine K-Nearest Neighbor Graph Construction,David C. Anastasiu; George Karypis,,ia32016.txt
+6,2016,paper,Performance Evaluation of Parallel Sparse Tensor Decomposition Implementations,Thomas B. Rolinger; Tyler A. Simon; Christopher D. Krieger,,ia32016.txt
+6,2016,paper,Implementation and Evaluation of Data-Compression Algorithms for Irregular-Grid Iterative Methods on the PEZY-SC Processor,Naoki Yoshifuji; Ryo Sakamoto; Keigo Nitadori; Jun Makino,,ia32016.txt
+6,2016,paper,Dynamic Load Balancing for High-Performance Graph Processing on Hybrid CPU-GPU Platforms,Stijn Heldens; Ana Lucia Varbanescu; Alexandru Iosup,,ia32016.txt
+6,2016,paper,A Fast Level-Set Segmentation Algorithm for Image Processing Designed For Parallel Architectures,Julian Gutierrez; Fanny Nina Paravecino; David R. Kaeli,,ia32016.txt
+6,2016,paper,HISC/R: An Efficient Hypersparse-Matrix Storage Format for Scalable Graph Processing,Robert Kirchgessner; Giovanni De La Torre; Alan D. George; Vitaliy Gleyzer,,ia32016.txt
+6,2016,paper,Optimized Distributed Work-Stealing,Vivek Kumar; Karthik Murthy; Vivek Sarkar; Yili Zheng,,ia32016.txt
+6,2016,paper,Fine-Grained Parallelism in Probabilistic Parsing with Habanero Java,Matthew Francis-Landau; Bing Xue; Jason Eisner; Vivek Sarkar,,ia32016.txt
+7,2017,paper,Quantum Computing and Irregular Applications,Fred Chong,,ia32017.txt
+7,2017,paper,Overcoming Load Imbalance for Irregular Sparse Matrices,Goran Flegar; Hartwig Anzt,,ia32017.txt
+7,2017,paper,Optimizing Word2Vec Performance on Multicore Systems,Vasudevan Rengasamy; Tao-Yang Fu; Wang-Chien Lee; Kamesh Madduri,,ia32017.txt
+7,2017,paper,Parallel Depth-First Search for Directed Acyclic Graphs,Maxim Naumov; Alysson Vrielink; Michael Garland,,ia32017.txt
+7,2017,paper,Progressive load balancing of asynchronous algorithms,Justs Zarins; Michèle Weiland,,ia32017.txt
+7,2017,paper,A Case for Migrating Execution for Irregular Applications,Peter M. Kogge; Shannon K. Kuntz,,ia32017.txt
+7,2017,paper,Pressure-Driven Hardware Managed Thread Concurrency for Irregular Applications,John D. Leidel; Xi Wang; Yong Chen,,ia32017.txt
+7,2017,paper,An Efficient Data Layout Transformation Algorithm for Locality-Aware Parallel Sparse FFT,Cheng Wang; Sunita Chandrasekaran; Barbara M. Chapman,,ia32017.txt
+7,2017,paper,Spherical Region Queries on Multicore Architectures,Hao Lu; Sudip K. Seal; Wei Guo; John Poplawsky,,ia32017.txt
+7,2017,paper,Evaluation of Knight Landing High Bandwidth Memory for HPC Workloads,Solmaz Salehian; Yonghong Yan,,ia32017.txt
+7,2017,paper,Enabling Work-Efficiency for High Performance Vertex-Centric Graph Analytics on GPUs,Farzad Khorasani; Keval Vora; Rajiv Gupta; Laxmi N. Bhuyan,,ia32017.txt
+7,2017,paper,Accelerating Energy Games Solvers on Modern Architectures,Andrea Formisano; Raffaella Gentilini; Flavio Vella,,ia32017.txt
+8,2018,paper,"A Block-Oriented, Parallel and Collective Approach to Sparse Indefinite Preconditioning on GPUs",Daniel Thuerck; Maxim Naumov; Michael Garland; Michael Goesele,,ia32018.txt
+8,2018,paper,Software Prefetching for Unstructured Mesh Applications,Ioan Hadade; Timothy M. Jones; Feng Wang; Luca di Mare,,ia32018.txt
+8,2018,paper,There are Trillions of Little Forks in the Road. Choose Wisely! - Estimating the Cost and Likelihood of Success of Constrained Walks to Optimize a Graph Pruning Pipeline,Nicolas Tripoul; Hassan Halawa; Tahsin Reza; Geoffrey Sanders; Roger Pearce; Matei Ripeanu,,ia32018.txt
+8,2018,paper,Scale-Free Graph Processing on a NUMA Machine,Tanuj Kr Aasawat; Tahsin Reza; Matei Ripeanu,,ia32018.txt
+8,2018,paper,A Fast and Simple Approach to Merge and Merge Sort Using Wide Vector Instructions,Alex Watkins; Oded Green,,ia32018.txt
+8,2018,paper,Impact of Traditional Sparse Optimizations on a Migratory Thread Architecture,Thomas B. Rolinger; Christopher D. Krieger,,ia32018.txt
+8,2018,paper,Mix-and-Match: A Model-Driven Runtime Optimisation Strategy for BFS on GPUs,Merijn Verstraaten; Ana Lucia Varbanescu; Cees de Laat,,ia32018.txt
+8,2018,paper,High-Performance GPU Implementation of PageRank with Reduced Precision Based on Mantissa Segmentation,Thomas Grützmacher; Hartwig Anzt; Florian Scheidegger; Enrique S. Quintana-Ortí,,ia32018.txt
+8,2018,keynote,1: Photonic Interconnects for Extreme Scale Computing,Madeleine Glick,,ia32018.txt
+8,2018,keynote,2: Versal: The new Xilinx Adaptive Compute Acceleration Platforms (ACAP),Kees A. Vissers,,ia32018.txt
+9,2019,paper,Conveyors for Streaming Many-To-Many Communication,F. Miller Maley; Jason G. DeVinney,,ia32019.txt
+9,2019,paper,Extending a Work-Stealing Framework with Priorities and Weights,Ryusuke Nakashima; Hiroshi Yoritaka; Masahiro Yasugi; Tasuku Hiraishi; Seiji Umatani,,ia32019.txt
+9,2019,paper,RDMA vs. RPC for Implementing Distributed Data Structures,Benjamin A. Brock; Yuxin Chen; Jiakun Yan; John D. Owens; Aydin Buluç; Katherine A. Yelick,,ia32019.txt
+9,2019,paper,A Mixed Precision Multicolor Point-Implicit Solver for Unstructured Grids on GPUs,Aaron Walden; Eric J. Nielsen; Boris Diskin; Mohammad Zubair,,ia32019.txt
+9,2019,paper,Mixed-Precision Tomographic Reconstructor Computations on Hardware Accelerators,Nicolas Doucet; Hatem Ltaief; Damien Gratadour; David E. Keyes,,ia32019.txt
+9,2019,paper,Metall: A Persistent Memory Allocator Enabling Graph Processing,Keita Iwabuchi; Lance Lebanoff; Maya B. Gokhale; Roger Pearce,,ia32019.txt
+9,2019,paper,iPregel: Strategies to Deal with an Extreme Form of Irregularity in Vertex-Centric Graph Processing,Ludovic Anthony Richard Capelli; Nick Brown; Jonathan Mark Bull,,ia32019.txt
+9,2019,paper,Stretching Jacobi: Two-Stage Pivoting in Block-Based Factorization,Daniel Thuerck,,ia32019.txt
+9,2019,paper,A Hardware Prefetching Mechanism for Vector Gather Instructions,Hikaru Takayashiki; Masayuki Sato; Kazuhiko Komatsu; Hiroaki Kobayashi,,ia32019.txt
+9,2019,paper,Performance Impact of Memory Channels on Sparse and Irregular Algorithms,Oded Green; James Fox; Jeffrey Young; Jun Shirako; David A. Bader,,ia32019.txt
+9,2019,paper,Cascaded DMA Controller for Speedup of Indirect Memory Access in Irregular Applications,Tomoya Kashimata; Toshiaki Kitamura; Keiji Kimura; Hironori Kasahara,,ia32019.txt
+10,2020,paper,Accelerating Domain Propagation: An Efficient GPU-Parallel Algorithm over Sparse Matrices,Boro Sofranac; Ambros M. Gleixner; Sebastian Pokutta,,ia32020.txt
+10,2020,paper,Parallelizing Irregular Computations for Molecular Docking,Leonardo Solis-Vasquez; Diogo Santos-Martins; Andreas F. Tillack; Andreas Koch; Jérôme Eberhardt; Stefano Forli,,ia32020.txt
+10,2020,paper,Reducing Queuing Impact in Irregular Data Streaming Applications,Stephen W. Timcheck; Jeremy D. Buhler,,ia32020.txt
+10,2020,paper,Supporting Irregularity in Throughput-Oriented Computing by SIMT-SIMD Integration,Daniel Thuerck,,ia32020.txt
+10,2020,paper,DistDGL: Distributed Graph Neural Network Training for Billion-Scale Graphs,Da Zheng; Chao Ma; Minjie Wang; Jinjing Zhou; Qidong Su; Xiang Song; Quan Gan; Zheng Zhang; George Karypis,,ia32020.txt
+10,2020,paper,Labeled Triangle Indexing for Efficiency Gains in Distributed Interactive Subgraph Search††This work was performed under the auspices of the U.S. Department of Energy by Lawrence Livermore National Laboratory under Contract DE-AC52-07NA27344 (LLNL-CONF-814976). Experiments were performed at the Livermore Computing facility,Tahsin Reza; Matei Ripeanu; Geoffrey Sanders; Roger Pearce,,ia32020.txt
+10,2020,paper,Distributed Memory Graph Coloring Algorithms for Multiple GPUs,Ian Bogle; Erik G. Boman; Karen D. Devine; Sivasankaran Rajamanickam; George M. Slota,,ia32020.txt
+10,2020,paper,Performance Evaluation of the Vectorizable Binary Search Algorithms on an FPGA Platform,Zheming Jin; Hal Finkel,,ia32020.txt
+10,2020,paper,Research Challenges in Compiler Technology for Sparse Tensors,Mary W. Hall,,ia32020.txt
+10,2020,paper,Memory Performance Optimization,Nuwan Jayasena,,ia32020.txt
+11,2021,paper,Implementing Performance Portable Graph Algorithms Using Task-Based Execution,Ümit V. Çatalyürek,,ia32021.txt
+11,2021,paper,Project 38: Innovative Architectures for High-Performance Computing Systems,Eric Cheng,,ia32021.txt
+11,2021,paper,Mapping Irregular Computations for Molecular Docking to the SX-Aurora TSUBASA Vector Engine,Leonardo Solis-Vasquez; Erich Focht; Andreas Koch,,ia32021.txt
+11,2021,paper,Greatly Accelerated Scaling of Streaming Problems with A Migrating Thread Architecture,Brian A. Page; Peter M. Kogge,,ia32021.txt
+11,2021,paper,Accelerating unstructured-grid CFD algorithms on NVIDIA and AMD GPUs,Christopher P. Stone; Aaron Walden; Mohammad Zubair; Eric J. Nielsen,,ia32021.txt
+11,2021,paper,No More Leaky PageRank,Scott Sallinen; Matei Ripeanu,,ia32021.txt
+11,2021,paper,Sparse Exact Factorization Update,Jinhao Chen; Timothy A. Davis; Christopher J. Lourenco; Erick Moreno-Centeno,,ia32021.txt
+11,2021,paper,Towards Scalable Data Processing in Python with CLIPPy,Peter Pirkelbauer; Seth Bromberger; Keita Iwabuchi; Roger Pearce,,ia32021.txt
+12,2022,paper,Page-Address Coalescing of Vector Gather Instructions for Efficient Address Translation,Hikaru Takayashiki; Masayuki Sato; Kazuhiko Komatsu; Hiroaki Kobayashi,,ia32022.txt
+12,2022,paper,The Evolution of a New Model of Computation,Brian A. Page; Peter M. Kogge,,ia32022.txt
+12,2022,paper,Blocking Sparse Matrices to Leverage Dense-Specific Multiplication,Paolo Sylos Labini; Massimo Bernaschi; Werner Nutt; Francesco Silvestri; Flavio Vella,,ia32022.txt
+12,2022,paper,"SparseLU, A Novel Algorithm and Math Library for Sparse LU Factorization",Pedro Valero-Lara; Cameron Greenwalt; Jeffrey S. Vetter,,ia32022.txt
+12,2022,paper,Compressed In-memory Graphs for Accelerating GPU-based Analytics,Noushin Azami; Martin Burtscher,,ia32022.txt
+12,2022,paper,Accelerating Datalog applications with cuDF,Ahmedur Rahman Shovon; Landon Richard Dyken; Oded Green; Thomas Gilray; Sidharth Kumar,,ia32022.txt
+13,2023,paper,Towards A Massive-scale Distributed Neighborhood Graph Construction,Keita Iwabuchi; Trevor Steil; Benjamin W. Priest; Roger Pearce; Geoffrey Sanders,,ia32023.txt
+13,2023,paper,A Parallel Algorithm for Updating a Multi-objective Shortest Path in Large Dynamic Networks,Arindam Khanda; S. M. Shovan; Sajal K. Das,,ia32023.txt
+13,2023,paper,cuAlign: Scalable Network Alignment on GPU Accelerators,Lizhi Xiang; Arif M. Khan; S M Ferdous; Aravind Sukumaran-Rajam; Mahantesh Halappanavar,,ia32023.txt
+13,2023,paper,A New Sparse GEneral Matrix-matrix Multiplication Method for Long Vector Architecture by Hierarchical Row Merging,Hikaru Takayashiki; Hotaka Yagi; Hiroki Nishimoto; Naoki Yoshifuji,,ia32023.txt
+13,2023,paper,TANGO: A GPU optimized traceback approach for sequence alignment algorithms,LeAnn Lindsey; Muhammad Haseeb; Hari Sundar; Muaaz Gul Awan,,ia32023.txt
+13,2023,paper,Accelerating Deep Neural Network guided MCTS using Adaptive Parallelism,Yuan Meng; Qian Wang; Tianxin Zu; Viktor K. Prasanna,,ia32023.txt
+13,2023,paper,Filtering Wasteful Vertex Visits in Breadth-First Search,Prachatos Mitra; Alexandros Daglis,,ia32023.txt
+14,2024,paper,Batch Updates of Distributed Streaming Graphs using Linear Algebra,Elaheh Hassani; Md Taufique Hussain; Ariful Azad,,ia32024.txt
+14,2024,paper,Establish the basis for Breadth-First Search on Frontier System: XBFS on AMD GPUs,Haoshen Yang; Hao Lu; Naw Safrin Sattar; Hang Liu; Feiyi Wang,,ia32024.txt
+14,2024,paper,xBS-GNN: Accelerating Billion-Scale GNNTraining on FPGA,Yi-Chien Lin; Zhijie Xu; Viktor K. Prasanna,,ia32024.txt
+14,2024,paper,Enhancing Scalability and Performance in Influence Maximization with Optimized Parallel Processing,Hanjiang Wu; Huan Xu; Joongun Park; Jesmin Jahan Tithi; Fabio Checconi; Jordi Wolfson-Pou; Fabrizio Petrini; Tushar Krishna,,ia32024.txt
+14,2024,paper,Enhancing Small Message Aggregation with Directive-Based Deferred Execution,Aaron Welch; Oscar R. Hernandez; Stephen W. Poole; Wendy Poole,,ia32024.txt
+14,2024,paper,Shared Memory-Aware Latency-Sensitive Message Aggregation for Fine-Grained Communication,Kavitha Chandrasekar; Laxmikant V. Kalé,,ia32024.txt
+14,2024,paper,NEO-DNND: Communication-Optimized Distributed Nearest Neighbor Graph Construction,Keita Iwabuchi; Trevor Steil; Benjamin W. Priest; Roger Pearce; Geoffrey Sanders,,ia32024.txt
+14,2024,paper,An Adaptive Asynchronous Approach for the Single-Source Shortest Paths Problem,Ritvik Rao; Kavitha Chandrasekar; Laxmikant V. Kalé,,ia32024.txt
+14,2024,paper,GPU Accelerated Sparse Cholesky Factorization,M. Ozan Karsavuran; Esmond G. Ng; Barry W. Peyton,,ia32024.txt
+14,2024,paper,Efficient Tree-based Parallel Algorithms for N-Body Simulations Using C++ Standard Parallelism,Thomas Lane Cassell; Tom Deakin; Aksel Alpay; Vincent Heuveline; Gonzalo Brito Gadeschi,,ia32024.txt
+14,2024,paper,Linear Algebra Approach for Directed Triad Counting and Enumeration,Yuttapichai Kerdcharoen; Upasana Sridhar; Orathai Sangpetch; Tze Meng Low,,ia32024.txt
+14,2024,paper,Performance evaluation and modelling of single-precision matrix multiplication on Cerebras CS-2,Ryunosuke Matsuzaki; Daichi Mukunoki; Takaaki Miyajima,,ia32024.txt
+14,2024,paper,Performance Analysis of the NICAM Benchmark on MN-Core Processor,Hikaru Takayashiki; Natsuko Saito; Hiroto Imachi; Ryo Sakamoto; Junichiro Makino,,ia32024.txt
+14,2024,paper,Predicting Compute Node Unavailability in HPC: A Graph-Based Machine Learning Approach,Roy Krumpak; Joze M. Rozanec; Martin Molan; Matteo Angelinelli; Andrea Bartolini,,ia32024.txt
+15,2025,paper,eIM: GPU-Accelerated Efficient Influence Maximization in Large-Scale Social Networks,Jacob Doney; Xin Huang; Chul-Ho Lee,,ia32025.txt
+15,2025,paper,Generating Permutations at Scale,Oded Green; Joe Eaton; Alok Tripathy; Corey Nolet; Justin Luitjens,,ia32025.txt
+15,2025,paper,An Optimized Generalized Multi-Color Point Implicit Solver for Intel GPUs using OneAPI ESIMD,Joseph Wassell; Mohammad Zubair; Aaron Walden; Gabriel Nastac; Eric J. Nielsen; Timothée Ewart,,ia32025.txt
+15,2025,paper,Profiling Application-Specific Properties of Irregular Graph Algorithms on GPUs,Bishal Sharma; Martin Burtscher,,ia32025.txt
+15,2025,paper,Architecting Tensor Core-Based Reductions for Irregular Molecular Docking Kernels,Leonardo Solis-Vasquez; Andreas F. Tillack; Diogo Santos-Martins; Andreas Koch; Stefano Forli,,ia32025.txt
+15,2025,paper,Performance-Portable Symbolic Factorization through Common Graph Operations,Oguz Selvitopi; Xiaoye S. Li; Aydin Buluç,,ia32025.txt
+15,2025,paper,Comparing Graph Algorithm Styles on NVIDIA and AMD GPUs,Avery Vanausdal; Martin Burtscher,,ia32025.txt
+15,2025,paper,Benchmarking the Cerebras Wafer Scale Engine-2 Architecture,Takaaki Miyajima; Leon Fukuoka,,ia32025.txt
+15,2025,paper,How effective is matrix reordering for improving performance of sparse matrix-vector multiplication?,Omid Asudeh; Sina Mahdipour Saravani; Fabrice Rastello; Gerald Sabin; Ponnuswamy Sadayappan,,ia32025.txt

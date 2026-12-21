@@ -11,7 +11,7 @@ intro: >-
   Every circle is a person who gave a paper or a talk at PMBS, the International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems:
   a workshop on predicting, measuring and simulating how fast supercomputers and their programs run.
   It was held together with SC, the International Conference for High Performance Computing,
-  Networking, Storage and Analysis (2013-2025), and has its own organizers and programme committee.
+  Networking, Storage and Analysis (2012-2025), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   The papers and their authors come from dblp, which gives every author an id of their own.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;

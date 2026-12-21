@@ -12,8 +12,9 @@
 # host     the conference it was held together with: always SC, so in the joint atlas its galaxy
 #          lies inside the SC galaxy
 
-- {n: 1, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/pyhpc2015.html", program: "pyhpc2015.txt", checked: true, host: sc}   # 5th PyHPC
-- {n: 2, year: 2016, dates: "November 14, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/pyhpc2016.html", program: "pyhpc2016.txt", checked: true, host: sc}   # 6th PyHPC
-- {n: 3, year: 2017, dates: "November 12, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/pyhpc2017.html", program: "pyhpc2017.txt", checked: true, host: sc}   # 7th PyHPC
-- {n: 4, year: 2018, dates: "", place: "Dallas, Texas, USA", web: "https://sc18.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 8th PyHPC
-- {n: 5, year: 2020, dates: "November 13, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/pyhpc-ws/index.html", program: "pyhpc2020.txt", checked: true, host: sc}   # 9th PyHPC
+- {n: 1, year: 2012, dates: "November 10-16, 2012", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/c2012.html", program: "pyhpc2012.txt", checked: true, host: sc}
+- {n: 2, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/pyhpc2015.html", program: "pyhpc2015.txt", checked: true, host: sc}   # 5th PyHPC
+- {n: 3, year: 2016, dates: "November 14, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/pyhpc2016.html", program: "pyhpc2016.txt", checked: true, host: sc}   # 6th PyHPC
+- {n: 4, year: 2017, dates: "November 12, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/pyhpc2017.html", program: "pyhpc2017.txt", checked: true, host: sc}   # 7th PyHPC
+- {n: 5, year: 2018, dates: "", place: "Dallas, Texas, USA", web: "https://sc18.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 8th PyHPC
+- {n: 6, year: 2020, dates: "November 13, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/pyhpc-ws/index.html", program: "pyhpc2020.txt", checked: true, host: sc}   # 9th PyHPC

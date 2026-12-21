@@ -1,0 +1,12 @@
+# NDM 2012, held with SC 2012
+# source: https://dblp.org/ (conf/sc/2012c; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: NDM 2012 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+How GridFTP Pipelining, Parallelism and Concurrency Work: A Guide for Optimizing Large Dataset Transfers | Esma Yildirim {Esma Yildirim Dblpjdxghgi}; JangYoung Kim {JangYoung Kim Dblpbcjxfeif}; Tevfik Kosar {Tevfik Kosar Dblpcjxdadg}
+Accelerating Data Movement Leveraging End-System and Network Parallelism | Jun Yi {Jun Yi Dblpdbxbicb}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Venkatram Vishwanath {Venkatram Vishwanath Dblpdaxgdgj}
+A Dynamic Virtual Networks Solution for Cloud Computing | Davide Salomoni {Davide Salomoni Dblpbcjxfebi}; Marco Caberletti {Marco Caberletti Dblpbcjxfghg}
+Hadoop Acceleration in an OpenFlow-Based Cluster | Sandhya Narayan {Sandhya Narayan Dblpfexfhde}; Stuart Bailey {Stuart Bailey Dblpgfxgab}; Anand Daga {Anand Daga Dblpifxjgbb}
+A New Framework for Publishing and Sharing Network and Security Datasets | Mohammed S. Gadelrab {Mohammed S. Gadelrab Dblpijxcjjg}; Ali A. Ghorbani {Ali A. Ghorbani Dblpgxaliaghorbani}
+Adaptive Data Transfers that Utilize Policies for Resource Sharing | Junmin Gu {Junmin Gu Dblphaxbaec}; David E. Smith {David E. Smith Dblpjfxcehhyd}; Ann L. Chervenak {Ann L. Chervenak Dblpbhxbgej}; Alex Sim {Alex Sim Dblphfxeggg}
+A Network-Aware Object Storage Service | Shigetoshi Yokoyama {Shigetoshi Yokoyama Dblpgbxbaga}; Nobukazu Yoshioka {Nobukazu Yoshioka Dblpbcxcehf}; Motonobu Ichimura {Motonobu Ichimura Dblpbcjxffeh}
+Efficient Attribute-Based Data Access in Astronomy Analysis | Benson Ma {Benson Ma Dblpcdcxiiia}; Arie Shoshani {Arie Shoshani Dblpsxarieshoshani}; Alexander Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Yong-Ik Byun {Yong-Ik Byun Dblpcdcxiiie}; Jaegyoon Hahm {Jaegyoon Hahm Dblpbcxcfhe}; Min-Su Shin {Min-Su Shin Dblpbixbeeg}

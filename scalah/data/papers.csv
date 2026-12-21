@@ -9,97 +9,101 @@ edition,year,kind,title,people,session,programme
 1,2011,paper,Fault tolerant matrix-matrix multiplication: correcting soft errors on-line,Panruo Wu; Chong Ding; Longxiang Chen; Feng Gao; Teresa Davies; Christer Karlsson; Zizhong Chen,,scalah2011.txt
 1,2011,paper,Performance analysis of a cardiac simulation code using IPM,Peter Strazdins; Markus Hegland,,scalah2011.txt
 1,2011,paper,Investigating scaling behaviour of monte carlo codes for dense matrix inversion,Janko Straßburg; Vassil Alexandrov,,scalah2011.txt
-2,2013,paper,Using HPX and LibGeoDecomp for scaling HPC applications on heterogeneous supercomputers,Thomas Heller; Hartmut Kaiser; Andreas Schäfer; Dietmar Fey,,scalah2013.txt
-2,2013,paper,CPU-GPU hybrid bidiagonal reduction with soft error resilience,Yulu Jia; Piotr Luszczek; George Bosilca; Jack J. Dongarra,,scalah2013.txt
-2,2013,paper,A study of application-level recovery methods for transient network faults,Ignacio Laguna; Edgar A. León; Martin Schulz; Mark Stephenson,,scalah2013.txt
-2,2013,paper,Self-stabilizing iterative solvers,Piyush Sao; Richard W. Vuduc,,scalah2013.txt
-2,2013,paper,CUDA acceleration of a matrix-free Rosenbrock-K method applied to the shallow water equations,Paul Tranquilli; Ross Glandon; Adrian Sandu,,scalah2013.txt
-2,2013,paper,On scalability behaviour of Monte Carlo sparse approximate inverse for matrix computations,Janko Straßburg; Vassil Alexandrov,,scalah2013.txt
-3,2014,paper,Scaling parallel 3-D FFT with non-blocking MPI collectives,Sukhyun Song; Jeffrey K. Hollingsworth,,scalah2014.txt
-3,2014,paper,Exploiting data representation for fault tolerance,James Elliott; Mark Hoemmen; Frank Mueller,,scalah2014.txt
-3,2014,paper,VCube: a provably scalable distributed diagnosis algorithm,Elias P. Duarte Jr.; Luis Carlos Erpen De Bona; Vinicius K. Ruoso,,scalah2014.txt
-3,2014,paper,TX: algorithmic energy saving for distributed dense matrix factorizations,Li Tan; Zizhong Chen,,scalah2014.txt
-3,2014,paper,CholeskyQR2: a simple and communication-avoiding algorithm for computing a tall-skinny QR factorization on a large-scale parallel system,Takeshi Fukaya; Yuji Nakatsukasa; Yuka Yanagisawa; Yusaku Yamamoto,,scalah2014.txt
-3,2014,paper,Deflation strategies to improve the convergence of communication-avoiding GMRES,Ichitaro Yamazaki; Stanimire Tomov; Jack J. Dongarra,,scalah2014.txt
-3,2014,paper,A framework for parallel genetic algorithms for distributed memory architectures,Dobromir Georgiev; Emanouil I. Atanassov; Vassil Alexandrov,,scalah2014.txt
-3,2014,paper,The anatomy of Mr. Scan: a dissection of performance of an extreme scale GPU-based clustering algorithm,Benjamin Welton; Barton P. Miller,,scalah2014.txt
-3,2014,paper,"Performance and portability with OpenCL for throughput-oriented HPC workloads across accelerators, coprocessors, and multicore processors",Chongxiao Cao; Mark Gates; Azzam Haidar; Piotr Luszczek; Stanimire Tomov; Ichitaro Yamazaki; Jack J. Dongarra,,scalah2014.txt
-3,2014,paper,A hierarchical tridiagonal system solver for heterogenous supercomputers,Xinliang Wang; Yangtong Xu; Wei Xue,,scalah2014.txt
-4,2015,paper,Tuning stationary iterative solvers for fault resilience,Hartwig Anzt; Jack J. Dongarra; Enrique S. Quintana-Ortí,,scalah2015.txt
-4,2015,paper,Mixed-precision block gram Schmidt orthogonalization,Ichitaro Yamazaki; Stanimire Tomov; Jakub Kurzak; Jack J. Dongarra; Jesse L. Barlow,,scalah2015.txt
-4,2015,paper,A scalable randomized least squares solver for dense overdetermined systems,Chander Iyer; Haim Avron; Georgios Kollias; Yves Ineichen; Christopher D. Carothers; Petros Drineas,,scalah2015.txt
-4,2015,paper,A parallel ensemble Kalman filter implementation based on modified Cholesky decomposition,Elias David Niño Ruiz; Adrian Sandu; Xinwei Deng,,scalah2015.txt
-4,2015,paper,Weighted dynamic scheduling with many parallelism grains for offloading of numerical workloads to multiple varied accelerators,Azzam Haidar; Yulu Jia; Piotr Luszczek; Stanimire Tomov; Asim YarKhan; Jack J. Dongarra,,scalah2015.txt
-4,2015,paper,On efficient Monte Carlo preconditioners and hybrid Monte Carlo methods for linear algebra,Vassil Alexandrov; Oscar A. Esquivel-Flores,,scalah2015.txt
-5,2016,paper,Effective Dynamic Load Balance using Space-Filling Curves for Large-Scale SPH Simulations on GPU-rich Supercomputers,Satori Tsuzuki; Takayuki Aoki,,scalah2016.txt
-5,2016,paper,Towards Fast Scalable Solvers for Charge Equilibration in Molecular Dynamics Applications,Kurt A. O'Hearn; Hasan Metin Aktulga,,scalah2016.txt
-5,2016,paper,Left-Preconditioned Communication-Avoiding Conjugate Gradient Methods for Multiphase CFD Simulations on the K Computer,Akie Mayumi; Yasuhiro Idomura; Takuya Ina; Susumu Yamada; Toshiyuki Imamura,,scalah2016.txt
-5,2016,paper,The Gyrokinetic Particle Simulation of Fusion Plasmas on Tianhe-2 Supercomputer,Endong Wang; Shaohua Wu; Qing Zhang; Jun Liu; Wenlu Zhang; Zhihong Lin; Yutong Lu; Yunfei Du; Xiaoqian Zhu,,scalah2016.txt
-5,2016,paper,Extremely Scalable Algorithm for 108-atom Quantum Material Simulation on the Full System of the K Computer,Takeo Hoshi; Hiroto Imachi; Kiyoshi Kumahata; Masaaki Terai; Kengo Miyamoto; Kazuo Minami; Fumiyoshi Shoji,,scalah2016.txt
-5,2016,paper,Performance Scaling Variability and Energy Analysis for a Resilient ULFM-based PDE Solver,Karla Morris; Francesco Rizzi; Brendan Cook; Paul Mycek; Olivier P. Le Maître; Omar M. Knio; Khachik Sargsyan; Kathryn Dahlgren; Bert J. Debusschere,,scalah2016.txt
-5,2016,paper,Batched Generation of Incomplete Sparse Approximate Inverses on GPUs,Hartwig Anzt; Edmond Chow; Thomas Huckle; Jack J. Dongarra,,scalah2016.txt
-5,2016,paper,A Massively Parallel Distributed N-body Application Implemented with HPX,Zahra Khatami; Hartmut Kaiser; Patricia Grubel; Adrian Serio; J. Ramanujam,,scalah2016.txt
-5,2016,paper,Randomized Sketching for Large-Scale Sparse Ridge Regression Problems,Chander Iyer; Christopher D. Carothers; Petros Drineas,,scalah2016.txt
-5,2016,paper,Optimizing PLASMA Eigensolver on Large Shared Memory Systems,Cheng Liao,,scalah2016.txt
-5,2016,paper,On Monte Carlo Hybrid Methods for Linear Algebra,Diego Davila; Vassil Alexandrov; Oscar A. Esquivel-Flores,,scalah2016.txt
-6,2017,paper,Analyzing the criticality of transient faults-induced SDCS on GPU applications,Fernando Fernandes dos Santos; Paolo Rech,,scalah2017.txt
-6,2017,paper,"A highly scalable, algorithm-based fault-tolerant solver for gyrokinetic plasma simulations",Michael Obersteiner; Alfredo Parra-Hinojosa; Mario Heene; Hans-Joachim Bungartz; Dirk Pflüger,,scalah2017.txt
-6,2017,paper,Flexible batched sparse matrix-vector product on GPUs,Hartwig Anzt; Gary Collins; Jack J. Dongarra; Goran Flegar; Enrique S. Quintana-Ortí,,scalah2017.txt
-6,2017,paper,Parallel jaccard and related graph clustering techniques,Alexandre Fender; Nahid Emad; Serge G. Petiton; Joe Eaton; Maxim Naumov,,scalah2017.txt
-6,2017,paper,Leveraging NVLINK and asynchronous data transfer to scale beyond the memory capacity of GPUs,David Appelhans; Bob Walkup,,scalah2017.txt
-6,2017,paper,Dynamic task discovery in PaRSEC: a data-flow task-based runtime,Reazul Hoque; Thomas Hérault; George Bosilca; Jack J. Dongarra,,scalah2017.txt
-6,2017,paper,Application of a communication-avoiding generalized minimal residual method to a gyrokinetic five dimensional eulerian code on many core platforms,Yasuhiro Idomura; Takuya Ina; Akie Mayumi; Susumu Yamada; Kazuya Matsumoto; Yuuichi Asahi; Toshiyuki Imamura,,scalah2017.txt
-6,2017,paper,Snowpack: efficient parameter choice for GPU kernels via static analysis and statistical prediction,Ranvijay Singh; Paul Wood; Ravi Gupta; Saurabh Bagchi; Ignacio Laguna,,scalah2017.txt
-6,2017,paper,Dynamic load balancing of massively parallel unstructured meshes,Gerrett Diamond; Cameron W. Smith; Mark S. Shephard,,scalah2017.txt
-6,2017,paper,Investigating half precision arithmetic to accelerate dense linear system solvers,Azzam Haidar; Panruo Wu; Stanimire Tomov; Jack J. Dongarra,,scalah2017.txt
-8,2019,paper,GPU Acceleration of Communication Avoiding Chebyshev Basis Conjugate Gradient Solver for Multiphase CFD Simulations,Yussuf Ali; Naoyuki Onodera; Yasuhiro Idomura; Takuya Ina,,scalah2019.txt
-8,2019,paper,Optimization of a Solver for Computational Materials and Structures Problems on NVIDIA Volta and AMD Instinct GPUs,Mohammad Zubair; James Warner; David Wagner,,scalah2019.txt
-8,2019,paper,Towards Half-Precision Computation for Complex Matrices: A Case Study for Mixed Precision Solvers on GPUs,Ahmad Abdelfattah; Stanimire Tomov; Jack J. Dongarra,,scalah2019.txt
-8,2019,paper,Extreme Scale Phase-Field Simulation of Sintering Processes,Henrik Hierl; Johannes Hötzer; Marco Seiz; Andreas Reiter; Britta Nestler,,scalah2019.txt
-8,2019,paper,Generic Matrix Multiplication for Multi-GPU Accelerated Distributed-Memory Platforms over PaRSEC,Thomas Hérault; Yves Robert; George Bosilca; Jack J. Dongarra,,scalah2019.txt
-8,2019,paper,Towards Accelerated Unstructured Mesh Particle-in-Cell,Gerrett Diamond; Cameron W. Smith; Mark S. Shephard,,scalah2019.txt
-8,2019,paper,Parallel Multigrid Methods on Manycore Clusters with IHK/McKernel,Kengo Nakajima; Balazs Gerofi; Yutaka Ishikawa; Masashi Horikoshi,,scalah2019.txt
-8,2019,paper,Making Speculative Scheduling Robust to Incomplete Data,Ana Gainaru; Guillaume Pallez,,scalah2019.txt
-8,2019,paper,Parallel SFC-based mesh partitioning and load balancing,Ricard Borrell; Guillermo Oyarzun; Damien Dosimont; Guillaume Houzeaux,,scalah2019.txt
-9,2020,paper,An Integer Arithmetic-Based Sparse Linear Solver Using a GMRES Method and Iterative Refinement,Takeshi Iwashita; Kengo Suzuki; Takeshi Fukaya,,scalah2020.txt
-9,2020,paper,Two-stage Asynchronous Iterative Solvers for multi-GPU Clusters,Pratik Nayak; Terry Cojean; Hartwig Anzt,,scalah2020.txt
-9,2020,paper,Revisiting exponential integrator methods for HPC with a mini-application,James Douglas Shanks; Wei Liu; Richard P. Smedley-Stevenson,,scalah2020.txt
-9,2020,paper,A Survey of Singular Value Decomposition Methods for Distributed Tall/Skinny Data,Drew Schmidt,,scalah2020.txt
-9,2020,paper,Replacing Pivoting in Distributed Gaussian Elimination with Randomized Techniques,Neil Lindquist; Piotr Luszczek; Jack J. Dongarra,,scalah2020.txt
-9,2020,paper,Basic Linear Algebra Operations on TensorCore GPU,Shaoshuai Zhang; Vivek Karihaloo; Panruo Wu,,scalah2020.txt
-9,2020,paper,High-Order Finite Element Method using Standard and Device-Level Batch GEMM on GPUs,Natalie Beams; Ahmad Abdelfattah; Stanimire Tomov; Jack J. Dongarra; Tzanio V. Kolev; Yohann Dudouit,,scalah2020.txt
-9,2020,paper,A Fast Scalable Iterative Implicit Solver with Green's function-based Neural Networks,Tsuyoshi Ichimura; Kohei Fujita; Muneo Hori; Lalith Maddegedara; Naonori Ueda; Yuma Kikuchi,,scalah2020.txt
-9,2020,paper,Implementation and Numerical Techniques for One EFlop/s HPL-AI Benchmark on Fugaku,Shuhei Kudo; Keigo Nitadori; Takuya Ina; Toshiyuki Imamura,,scalah2020.txt
-9,2020,paper,Performance Analysis of a Quantum Monte Carlo Application on Multiple Hardware Architectures Using the HPX Runtime,Weile Wei; Arghya Chatterjee; Kevin A. Huck; Oscar R. Hernandez; Hartmut Kaiser,,scalah2020.txt
-10,2021,paper,Iterative methods with mixed-precision preconditioning for ill-conditioned linear systems in multiphase CFD simulations,Takuya Ina; Yasuhiro Idomura; Toshiyuki Imamura; Susumu Yamashita; Naoyuki Onodera,,scalah2021.txt
-10,2021,paper,Optimized Cascadic Multigrid Parareal Method for Explicit Time-Marching Schemes,Yen-Chen Chen; Kengo Nakajima,,scalah2021.txt
-10,2021,paper,Unleashing the performance of bmSparse for the sparse matrix multiplication in GPUs,Gonzalo Berger; Manuel Freire; Renzo Marini; Ernesto Dufrechou; Pablo Ezzatti,,scalah2021.txt
-10,2021,paper,Passel: Improved Scalability and Efficiency of Distributed SVM using a Cacheless PGAS Migrating Thread Architecture,Brian A. Page; Peter M. Kogge,,scalah2021.txt
-10,2021,paper,Batched Sparse Iterative Solvers for Computational Chemistry Simulations on GPUs,Isha Aggarwal; Aditya Kashi; Pratik Nayak; Cody J. Balos; Carol S. Woodward; Hartwig Anzt,,scalah2021.txt
-10,2021,paper,Usability of Markov Chain Monte Carlo Preconditioners in Practical Problems,Mustafa Emre Sahin; Anton Lebedev; Maksims Abalenkovs; Vassil Alexandrov,,scalah2021.txt
-11,2022,paper,Implementing Asynchronous Jacobi Iteration on GPUs,Yu-Hsiang Mike Tsai; Pratik Nayak; Edmond Chow; Hartwig Anzt,,scalah2022.txt
-11,2022,paper,GPU Optimization of Lattice Boltzmann Method with Local Ensemble Transform Kalman Filter,Yuta Hasegawa; Toshiyuki Imamura; Takuya Ina; Naoyuki Onodera; Yuuichi Asahi; Yasuhiro Idomura,,scalah2022.txt
-11,2022,paper,Scalable Finite-Element Viscoelastic Crustal Deformation Analysis Accelerated with Data-Driven Method,Kohei Fujita; Sota Murakami; Tsuyoshi Ichimura; Takane Hori; Muneo Hori; Lalith Maddegedara; Naonori Ueda,,scalah2022.txt
-11,2022,paper,MARs: Memory Access Rearrangements in Open MPI,Yicheng Li; Joseph Schuchart; George Bosilca,,scalah2022.txt
-11,2022,paper,Threshold Pivoting for Dense LU Factorization,Neil Lindquist; Mark Gates; Piotr Luszczek; Jack J. Dongarra,,scalah2022.txt
-11,2022,paper,Mixed-Precision Algorithm for Finding Selected Eigenvalues and Eigenvectors of Symmetric and Hermitian Matrices1,Yaohung M. Tsai; Piotr Luszczek; Jack J. Dongarra,,scalah2022.txt
-12,2023,paper,GPU-based LU Factorization and Solve on Batches of Matrices with Band Structure,Ahmad Abdelfattah; Stanimire Tomov; Piotr Luszczek; Hartwig Anzt; Jack J. Dongarra,,scalah2023.txt
-12,2023,paper,Task-Based Polar Decomposition Using SLATE on Massively Parallel Systems with Hardware Accelerators,Dalal Sukkari; Mark Gates; Mohammed A. Al Farhan; Hartwig Anzt; Jack J. Dongarra,,scalah2023.txt
-12,2023,paper,Advancing the distributed Multi-GPU ChASE library through algorithm optimization and NCCL library,Xinzhe Wu; Edoardo Di Napoli,,scalah2023.txt
-12,2023,paper,Moment Representation of Regularized Lattice Boltzmann Methods on NVIDIA and AMD GPUs,Pedro Valero-Lara; Jeffrey S. Vetter; John Gounley; Amanda Randles,,scalah2023.txt
-12,2023,paper,Optimization of Ported CFD Kernels on Intel Data Center GPU Max 1550 using oneAPI ESIMD,Mohammad Zubair; Aaron Walden; Gabriel Nastac; Eric J. Nielsen; Christoph Bauinger; Xiao Zhu,,scalah2023.txt
-12,2023,paper,Massively Distributed Finite-Volume Flux Computation,Ryuichi Sai; Mathias Jacquelin; François P. Hamon; Mauricio Araya-Polo; Randolph R. Settgast,,scalah2023.txt
-12,2023,paper,Parallel Symbolic Cholesky Factorization,Tobias Ribizel; Hartwig Anzt,,scalah2023.txt
-13,2024,paper,High-Performance Eigensolver Combining EigenExa and Iterative Refinement,Yuki Uchino; Toshiyuki Imamura,,scalah2024.txt
-13,2024,paper,Leveraging Hybrid Classical-Quantum Methods for Efficient Load Rebalancing in HPC,Justyna Zawalska; Minh Chung; Katarzyna Rycerz; Laura Brandon Schulz; Martin Schulz; Dieter Kranzlmüller,,scalah2024.txt
-13,2024,paper,A Performance-Portable MultiGPU Implementation of 3D Euler Equations using ProtoX and IRIS,Het Mankad; Mohammad Alaul Haque Monil; Sanil Rao; Phillip Colella; Brian van Straalen; Franz Franchetti; Jeffrey S. Vetter,,scalah2024.txt
-13,2024,paper,Accelerating an overhead-sensitive atmospheric model on GPUs using asynchronous execution and kernel fusion,Kazuya Yamazaki,,scalah2024.txt
-13,2024,paper,Sequences of Distributed Matrix-Vector Product for Very Large and Very Sparse Irregular Matrices,Maxence Vandromme; Nicolas Hochart; Serge G. Petiton; Jérôme Gurhem; Miwako Tsuji; Mitsuhisa Sato,,scalah2024.txt
-13,2024,paper,An Ising-based Decision Method for Intra Prediction Mode in Video Coding,Takuto Momominami; Naoya Niwa; Masahito Kumagai; Kazuhiko Komatsu; Hiroaki Kobayashi; Hiroe Iwasaki,,scalah2024.txt
-14,2025,paper,Numerical Properties and Scalability of s-Step Preconditioned Conjugate Gradient Methods,Viktoria Mayer; Wilfried N. Gansterer,,scalah2025.txt
-14,2025,paper,Efficient Embedding Initialization via Dominant Eigenvector Projections,Quentin R. Petit; Chong Li; Nahid Emad; Jack J. Dongarra,,scalah2025.txt
-14,2025,paper,Fast Linear Solvers via AI-Tuned Markov Chain Monte Carlo-based Matrix Inversion,Anton Lebedev; Won Kyung Lee; Soumyadip Ghosh; Olha Ivanyshyn Yaman; Vassilis Kalantzis; Yingdong Lu; Tomasz Nowicki; Shashanka Ubaru; Lior Horesh; Vassil Alexandrov,,scalah2025.txt
-14,2025,paper,A High Performance GPU CountSketch Implementation and Its Application to Multisketching and Least Squares Problems,Andrew J. Higgins; Erik G. Boman; Ichitaro Yamazaki,,scalah2025.txt
-14,2025,paper,Post-Variational Quantum Neural Networks on a Hybrid HPC-QC System,Maxence Vandromme; Miwako Tsuji,,scalah2025.txt
-14,2025,paper,High-Performance and Power-Efficient Emulation of Matrix Multiplication using INT8 Matrix Engines,Yuki Uchino; Katsuhisa Ozaki; Toshiyuki Imamura,,scalah2025.txt
-14,2025,paper,Scalable Hydrodynamics on multiple Field-Programmable Gate Arrays (FPGAs),François-Xavier Mordant; Charles Prouveur; Pascal Tremblin; Nicolas Gac,,scalah2025.txt
+2,2012,paper,A Task Parallel Implementation of Fast Multipole Methods,Kenjiro Taura; Jun Nakashima; Rio Yokota; Naoya Maruyama,,scalah2012.txt
+2,2012,paper,Performance and Power Characteristics of Matrix Multiplication Algorithms on Multicore and Shared Memory Machines,Yonghong Yan; Jeremy Kemp; Xiaonan Tian; Abid Muslim Malik; Barbara M. Chapman,,scalah2012.txt
+2,2012,paper,GPU-Based Parallelization of Kernel Polynomial Method for Solving LDOS,Shixun Zhang; Shinichi Yamagiwa; Seiji Yunoki,,scalah2012.txt
+2,2012,paper,Improving Fault Tolerance and Accuracy of a Distributed Reduction Algorithm,Gerhard Niederbrucker; Hana Straková; Wilfried N. Gansterer,,scalah2012.txt
+3,2013,paper,Using HPX and LibGeoDecomp for scaling HPC applications on heterogeneous supercomputers,Thomas Heller; Hartmut Kaiser; Andreas Schäfer; Dietmar Fey,,scalah2013.txt
+3,2013,paper,CPU-GPU hybrid bidiagonal reduction with soft error resilience,Yulu Jia; Piotr Luszczek; George Bosilca; Jack J. Dongarra,,scalah2013.txt
+3,2013,paper,A study of application-level recovery methods for transient network faults,Ignacio Laguna; Edgar A. León; Martin Schulz; Mark Stephenson,,scalah2013.txt
+3,2013,paper,Self-stabilizing iterative solvers,Piyush Sao; Richard W. Vuduc,,scalah2013.txt
+3,2013,paper,CUDA acceleration of a matrix-free Rosenbrock-K method applied to the shallow water equations,Paul Tranquilli; Ross Glandon; Adrian Sandu,,scalah2013.txt
+3,2013,paper,On scalability behaviour of Monte Carlo sparse approximate inverse for matrix computations,Janko Straßburg; Vassil Alexandrov,,scalah2013.txt
+4,2014,paper,Scaling parallel 3-D FFT with non-blocking MPI collectives,Sukhyun Song; Jeffrey K. Hollingsworth,,scalah2014.txt
+4,2014,paper,Exploiting data representation for fault tolerance,James Elliott; Mark Hoemmen; Frank Mueller,,scalah2014.txt
+4,2014,paper,VCube: a provably scalable distributed diagnosis algorithm,Elias P. Duarte Jr.; Luis Carlos Erpen De Bona; Vinicius K. Ruoso,,scalah2014.txt
+4,2014,paper,TX: algorithmic energy saving for distributed dense matrix factorizations,Li Tan; Zizhong Chen,,scalah2014.txt
+4,2014,paper,CholeskyQR2: a simple and communication-avoiding algorithm for computing a tall-skinny QR factorization on a large-scale parallel system,Takeshi Fukaya; Yuji Nakatsukasa; Yuka Yanagisawa; Yusaku Yamamoto,,scalah2014.txt
+4,2014,paper,Deflation strategies to improve the convergence of communication-avoiding GMRES,Ichitaro Yamazaki; Stanimire Tomov; Jack J. Dongarra,,scalah2014.txt
+4,2014,paper,A framework for parallel genetic algorithms for distributed memory architectures,Dobromir Georgiev; Emanouil I. Atanassov; Vassil Alexandrov,,scalah2014.txt
+4,2014,paper,The anatomy of Mr. Scan: a dissection of performance of an extreme scale GPU-based clustering algorithm,Benjamin Welton; Barton P. Miller,,scalah2014.txt
+4,2014,paper,"Performance and portability with OpenCL for throughput-oriented HPC workloads across accelerators, coprocessors, and multicore processors",Chongxiao Cao; Mark Gates; Azzam Haidar; Piotr Luszczek; Stanimire Tomov; Ichitaro Yamazaki; Jack J. Dongarra,,scalah2014.txt
+4,2014,paper,A hierarchical tridiagonal system solver for heterogenous supercomputers,Xinliang Wang; Yangtong Xu; Wei Xue,,scalah2014.txt
+5,2015,paper,Tuning stationary iterative solvers for fault resilience,Hartwig Anzt; Jack J. Dongarra; Enrique S. Quintana-Ortí,,scalah2015.txt
+5,2015,paper,Mixed-precision block gram Schmidt orthogonalization,Ichitaro Yamazaki; Stanimire Tomov; Jakub Kurzak; Jack J. Dongarra; Jesse L. Barlow,,scalah2015.txt
+5,2015,paper,A scalable randomized least squares solver for dense overdetermined systems,Chander Iyer; Haim Avron; Georgios Kollias; Yves Ineichen; Christopher D. Carothers; Petros Drineas,,scalah2015.txt
+5,2015,paper,A parallel ensemble Kalman filter implementation based on modified Cholesky decomposition,Elias David Niño Ruiz; Adrian Sandu; Xinwei Deng,,scalah2015.txt
+5,2015,paper,Weighted dynamic scheduling with many parallelism grains for offloading of numerical workloads to multiple varied accelerators,Azzam Haidar; Yulu Jia; Piotr Luszczek; Stanimire Tomov; Asim YarKhan; Jack J. Dongarra,,scalah2015.txt
+5,2015,paper,On efficient Monte Carlo preconditioners and hybrid Monte Carlo methods for linear algebra,Vassil Alexandrov; Oscar A. Esquivel-Flores,,scalah2015.txt
+6,2016,paper,Effective Dynamic Load Balance using Space-Filling Curves for Large-Scale SPH Simulations on GPU-rich Supercomputers,Satori Tsuzuki; Takayuki Aoki,,scalah2016.txt
+6,2016,paper,Towards Fast Scalable Solvers for Charge Equilibration in Molecular Dynamics Applications,Kurt A. O'Hearn; Hasan Metin Aktulga,,scalah2016.txt
+6,2016,paper,Left-Preconditioned Communication-Avoiding Conjugate Gradient Methods for Multiphase CFD Simulations on the K Computer,Akie Mayumi; Yasuhiro Idomura; Takuya Ina; Susumu Yamada; Toshiyuki Imamura,,scalah2016.txt
+6,2016,paper,The Gyrokinetic Particle Simulation of Fusion Plasmas on Tianhe-2 Supercomputer,Endong Wang; Shaohua Wu; Qing Zhang; Jun Liu; Wenlu Zhang; Zhihong Lin; Yutong Lu; Yunfei Du; Xiaoqian Zhu,,scalah2016.txt
+6,2016,paper,Extremely Scalable Algorithm for 108-atom Quantum Material Simulation on the Full System of the K Computer,Takeo Hoshi; Hiroto Imachi; Kiyoshi Kumahata; Masaaki Terai; Kengo Miyamoto; Kazuo Minami; Fumiyoshi Shoji,,scalah2016.txt
+6,2016,paper,Performance Scaling Variability and Energy Analysis for a Resilient ULFM-based PDE Solver,Karla Morris; Francesco Rizzi; Brendan Cook; Paul Mycek; Olivier P. Le Maître; Omar M. Knio; Khachik Sargsyan; Kathryn Dahlgren; Bert J. Debusschere,,scalah2016.txt
+6,2016,paper,Batched Generation of Incomplete Sparse Approximate Inverses on GPUs,Hartwig Anzt; Edmond Chow; Thomas Huckle; Jack J. Dongarra,,scalah2016.txt
+6,2016,paper,A Massively Parallel Distributed N-body Application Implemented with HPX,Zahra Khatami; Hartmut Kaiser; Patricia Grubel; Adrian Serio; J. Ramanujam,,scalah2016.txt
+6,2016,paper,Randomized Sketching for Large-Scale Sparse Ridge Regression Problems,Chander Iyer; Christopher D. Carothers; Petros Drineas,,scalah2016.txt
+6,2016,paper,Optimizing PLASMA Eigensolver on Large Shared Memory Systems,Cheng Liao,,scalah2016.txt
+6,2016,paper,On Monte Carlo Hybrid Methods for Linear Algebra,Diego Davila; Vassil Alexandrov; Oscar A. Esquivel-Flores,,scalah2016.txt
+7,2017,paper,Analyzing the criticality of transient faults-induced SDCS on GPU applications,Fernando Fernandes dos Santos; Paolo Rech,,scalah2017.txt
+7,2017,paper,"A highly scalable, algorithm-based fault-tolerant solver for gyrokinetic plasma simulations",Michael Obersteiner; Alfredo Parra-Hinojosa; Mario Heene; Hans-Joachim Bungartz; Dirk Pflüger,,scalah2017.txt
+7,2017,paper,Flexible batched sparse matrix-vector product on GPUs,Hartwig Anzt; Gary Collins; Jack J. Dongarra; Goran Flegar; Enrique S. Quintana-Ortí,,scalah2017.txt
+7,2017,paper,Parallel jaccard and related graph clustering techniques,Alexandre Fender; Nahid Emad; Serge G. Petiton; Joe Eaton; Maxim Naumov,,scalah2017.txt
+7,2017,paper,Leveraging NVLINK and asynchronous data transfer to scale beyond the memory capacity of GPUs,David Appelhans; Bob Walkup,,scalah2017.txt
+7,2017,paper,Dynamic task discovery in PaRSEC: a data-flow task-based runtime,Reazul Hoque; Thomas Hérault; George Bosilca; Jack J. Dongarra,,scalah2017.txt
+7,2017,paper,Application of a communication-avoiding generalized minimal residual method to a gyrokinetic five dimensional eulerian code on many core platforms,Yasuhiro Idomura; Takuya Ina; Akie Mayumi; Susumu Yamada; Kazuya Matsumoto; Yuuichi Asahi; Toshiyuki Imamura,,scalah2017.txt
+7,2017,paper,Snowpack: efficient parameter choice for GPU kernels via static analysis and statistical prediction,Ranvijay Singh; Paul Wood; Ravi Gupta; Saurabh Bagchi; Ignacio Laguna,,scalah2017.txt
+7,2017,paper,Dynamic load balancing of massively parallel unstructured meshes,Gerrett Diamond; Cameron W. Smith; Mark S. Shephard,,scalah2017.txt
+7,2017,paper,Investigating half precision arithmetic to accelerate dense linear system solvers,Azzam Haidar; Panruo Wu; Stanimire Tomov; Jack J. Dongarra,,scalah2017.txt
+9,2019,paper,GPU Acceleration of Communication Avoiding Chebyshev Basis Conjugate Gradient Solver for Multiphase CFD Simulations,Yussuf Ali; Naoyuki Onodera; Yasuhiro Idomura; Takuya Ina,,scalah2019.txt
+9,2019,paper,Optimization of a Solver for Computational Materials and Structures Problems on NVIDIA Volta and AMD Instinct GPUs,Mohammad Zubair; James Warner; David Wagner,,scalah2019.txt
+9,2019,paper,Towards Half-Precision Computation for Complex Matrices: A Case Study for Mixed Precision Solvers on GPUs,Ahmad Abdelfattah; Stanimire Tomov; Jack J. Dongarra,,scalah2019.txt
+9,2019,paper,Extreme Scale Phase-Field Simulation of Sintering Processes,Henrik Hierl; Johannes Hötzer; Marco Seiz; Andreas Reiter; Britta Nestler,,scalah2019.txt
+9,2019,paper,Generic Matrix Multiplication for Multi-GPU Accelerated Distributed-Memory Platforms over PaRSEC,Thomas Hérault; Yves Robert; George Bosilca; Jack J. Dongarra,,scalah2019.txt
+9,2019,paper,Towards Accelerated Unstructured Mesh Particle-in-Cell,Gerrett Diamond; Cameron W. Smith; Mark S. Shephard,,scalah2019.txt
+9,2019,paper,Parallel Multigrid Methods on Manycore Clusters with IHK/McKernel,Kengo Nakajima; Balazs Gerofi; Yutaka Ishikawa; Masashi Horikoshi,,scalah2019.txt
+9,2019,paper,Making Speculative Scheduling Robust to Incomplete Data,Ana Gainaru; Guillaume Pallez,,scalah2019.txt
+9,2019,paper,Parallel SFC-based mesh partitioning and load balancing,Ricard Borrell; Guillermo Oyarzun; Damien Dosimont; Guillaume Houzeaux,,scalah2019.txt
+10,2020,paper,An Integer Arithmetic-Based Sparse Linear Solver Using a GMRES Method and Iterative Refinement,Takeshi Iwashita; Kengo Suzuki; Takeshi Fukaya,,scalah2020.txt
+10,2020,paper,Two-stage Asynchronous Iterative Solvers for multi-GPU Clusters,Pratik Nayak; Terry Cojean; Hartwig Anzt,,scalah2020.txt
+10,2020,paper,Revisiting exponential integrator methods for HPC with a mini-application,James Douglas Shanks; Wei Liu; Richard P. Smedley-Stevenson,,scalah2020.txt
+10,2020,paper,A Survey of Singular Value Decomposition Methods for Distributed Tall/Skinny Data,Drew Schmidt,,scalah2020.txt
+10,2020,paper,Replacing Pivoting in Distributed Gaussian Elimination with Randomized Techniques,Neil Lindquist; Piotr Luszczek; Jack J. Dongarra,,scalah2020.txt
+10,2020,paper,Basic Linear Algebra Operations on TensorCore GPU,Shaoshuai Zhang; Vivek Karihaloo; Panruo Wu,,scalah2020.txt
+10,2020,paper,High-Order Finite Element Method using Standard and Device-Level Batch GEMM on GPUs,Natalie Beams; Ahmad Abdelfattah; Stanimire Tomov; Jack J. Dongarra; Tzanio V. Kolev; Yohann Dudouit,,scalah2020.txt
+10,2020,paper,A Fast Scalable Iterative Implicit Solver with Green's function-based Neural Networks,Tsuyoshi Ichimura; Kohei Fujita; Muneo Hori; Lalith Maddegedara; Naonori Ueda; Yuma Kikuchi,,scalah2020.txt
+10,2020,paper,Implementation and Numerical Techniques for One EFlop/s HPL-AI Benchmark on Fugaku,Shuhei Kudo; Keigo Nitadori; Takuya Ina; Toshiyuki Imamura,,scalah2020.txt
+10,2020,paper,Performance Analysis of a Quantum Monte Carlo Application on Multiple Hardware Architectures Using the HPX Runtime,Weile Wei; Arghya Chatterjee; Kevin A. Huck; Oscar R. Hernandez; Hartmut Kaiser,,scalah2020.txt
+11,2021,paper,Iterative methods with mixed-precision preconditioning for ill-conditioned linear systems in multiphase CFD simulations,Takuya Ina; Yasuhiro Idomura; Toshiyuki Imamura; Susumu Yamashita; Naoyuki Onodera,,scalah2021.txt
+11,2021,paper,Optimized Cascadic Multigrid Parareal Method for Explicit Time-Marching Schemes,Yen-Chen Chen; Kengo Nakajima,,scalah2021.txt
+11,2021,paper,Unleashing the performance of bmSparse for the sparse matrix multiplication in GPUs,Gonzalo Berger; Manuel Freire; Renzo Marini; Ernesto Dufrechou; Pablo Ezzatti,,scalah2021.txt
+11,2021,paper,Passel: Improved Scalability and Efficiency of Distributed SVM using a Cacheless PGAS Migrating Thread Architecture,Brian A. Page; Peter M. Kogge,,scalah2021.txt
+11,2021,paper,Batched Sparse Iterative Solvers for Computational Chemistry Simulations on GPUs,Isha Aggarwal; Aditya Kashi; Pratik Nayak; Cody J. Balos; Carol S. Woodward; Hartwig Anzt,,scalah2021.txt
+11,2021,paper,Usability of Markov Chain Monte Carlo Preconditioners in Practical Problems,Mustafa Emre Sahin; Anton Lebedev; Maksims Abalenkovs; Vassil Alexandrov,,scalah2021.txt
+12,2022,paper,Implementing Asynchronous Jacobi Iteration on GPUs,Yu-Hsiang Mike Tsai; Pratik Nayak; Edmond Chow; Hartwig Anzt,,scalah2022.txt
+12,2022,paper,GPU Optimization of Lattice Boltzmann Method with Local Ensemble Transform Kalman Filter,Yuta Hasegawa; Toshiyuki Imamura; Takuya Ina; Naoyuki Onodera; Yuuichi Asahi; Yasuhiro Idomura,,scalah2022.txt
+12,2022,paper,Scalable Finite-Element Viscoelastic Crustal Deformation Analysis Accelerated with Data-Driven Method,Kohei Fujita; Sota Murakami; Tsuyoshi Ichimura; Takane Hori; Muneo Hori; Lalith Maddegedara; Naonori Ueda,,scalah2022.txt
+12,2022,paper,MARs: Memory Access Rearrangements in Open MPI,Yicheng Li; Joseph Schuchart; George Bosilca,,scalah2022.txt
+12,2022,paper,Threshold Pivoting for Dense LU Factorization,Neil Lindquist; Mark Gates; Piotr Luszczek; Jack J. Dongarra,,scalah2022.txt
+12,2022,paper,Mixed-Precision Algorithm for Finding Selected Eigenvalues and Eigenvectors of Symmetric and Hermitian Matrices1,Yaohung M. Tsai; Piotr Luszczek; Jack J. Dongarra,,scalah2022.txt
+13,2023,paper,GPU-based LU Factorization and Solve on Batches of Matrices with Band Structure,Ahmad Abdelfattah; Stanimire Tomov; Piotr Luszczek; Hartwig Anzt; Jack J. Dongarra,,scalah2023.txt
+13,2023,paper,Task-Based Polar Decomposition Using SLATE on Massively Parallel Systems with Hardware Accelerators,Dalal Sukkari; Mark Gates; Mohammed A. Al Farhan; Hartwig Anzt; Jack J. Dongarra,,scalah2023.txt
+13,2023,paper,Advancing the distributed Multi-GPU ChASE library through algorithm optimization and NCCL library,Xinzhe Wu; Edoardo Di Napoli,,scalah2023.txt
+13,2023,paper,Moment Representation of Regularized Lattice Boltzmann Methods on NVIDIA and AMD GPUs,Pedro Valero-Lara; Jeffrey S. Vetter; John Gounley; Amanda Randles,,scalah2023.txt
+13,2023,paper,Optimization of Ported CFD Kernels on Intel Data Center GPU Max 1550 using oneAPI ESIMD,Mohammad Zubair; Aaron Walden; Gabriel Nastac; Eric J. Nielsen; Christoph Bauinger; Xiao Zhu,,scalah2023.txt
+13,2023,paper,Massively Distributed Finite-Volume Flux Computation,Ryuichi Sai; Mathias Jacquelin; François P. Hamon; Mauricio Araya-Polo; Randolph R. Settgast,,scalah2023.txt
+13,2023,paper,Parallel Symbolic Cholesky Factorization,Tobias Ribizel; Hartwig Anzt,,scalah2023.txt
+14,2024,paper,High-Performance Eigensolver Combining EigenExa and Iterative Refinement,Yuki Uchino; Toshiyuki Imamura,,scalah2024.txt
+14,2024,paper,Leveraging Hybrid Classical-Quantum Methods for Efficient Load Rebalancing in HPC,Justyna Zawalska; Minh Chung; Katarzyna Rycerz; Laura Brandon Schulz; Martin Schulz; Dieter Kranzlmüller,,scalah2024.txt
+14,2024,paper,A Performance-Portable MultiGPU Implementation of 3D Euler Equations using ProtoX and IRIS,Het Mankad; Mohammad Alaul Haque Monil; Sanil Rao; Phillip Colella; Brian van Straalen; Franz Franchetti; Jeffrey S. Vetter,,scalah2024.txt
+14,2024,paper,Accelerating an overhead-sensitive atmospheric model on GPUs using asynchronous execution and kernel fusion,Kazuya Yamazaki,,scalah2024.txt
+14,2024,paper,Sequences of Distributed Matrix-Vector Product for Very Large and Very Sparse Irregular Matrices,Maxence Vandromme; Nicolas Hochart; Serge G. Petiton; Jérôme Gurhem; Miwako Tsuji; Mitsuhisa Sato,,scalah2024.txt
+14,2024,paper,An Ising-based Decision Method for Intra Prediction Mode in Video Coding,Takuto Momominami; Naoya Niwa; Masahito Kumagai; Kazuhiko Komatsu; Hiroaki Kobayashi; Hiroe Iwasaki,,scalah2024.txt
+15,2025,paper,Numerical Properties and Scalability of s-Step Preconditioned Conjugate Gradient Methods,Viktoria Mayer; Wilfried N. Gansterer,,scalah2025.txt
+15,2025,paper,Efficient Embedding Initialization via Dominant Eigenvector Projections,Quentin R. Petit; Chong Li; Nahid Emad; Jack J. Dongarra,,scalah2025.txt
+15,2025,paper,Fast Linear Solvers via AI-Tuned Markov Chain Monte Carlo-based Matrix Inversion,Anton Lebedev; Won Kyung Lee; Soumyadip Ghosh; Olha Ivanyshyn Yaman; Vassilis Kalantzis; Yingdong Lu; Tomasz Nowicki; Shashanka Ubaru; Lior Horesh; Vassil Alexandrov,,scalah2025.txt
+15,2025,paper,A High Performance GPU CountSketch Implementation and Its Application to Multisketching and Least Squares Problems,Andrew J. Higgins; Erik G. Boman; Ichitaro Yamazaki,,scalah2025.txt
+15,2025,paper,Post-Variational Quantum Neural Networks on a Hybrid HPC-QC System,Maxence Vandromme; Miwako Tsuji,,scalah2025.txt
+15,2025,paper,High-Performance and Power-Efficient Emulation of Matrix Multiplication using INT8 Matrix Engines,Yuki Uchino; Katsuhisa Ozaki; Toshiyuki Imamura,,scalah2025.txt
+15,2025,paper,Scalable Hydrodynamics on multiple Field-Programmable Gate Arrays (FPGAs),François-Xavier Mordant; Charles Prouveur; Pascal Tremblin; Nicolas Gac,,scalah2025.txt
