@@ -14,6 +14,8 @@
 
 - {n: 1, year: 2019, dates: "November 22, 2019", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/p3hpc2019.html", program: "p3hpc2019.txt", checked: true, host: sc}
 - {n: 2, year: 2020, dates: "November 13, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/p3hpc2020.html", program: "p3hpc2020.txt", checked: true, host: sc}
-- {n: 3, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "p3hpc2023.txt", checked: true, host: sc}
-- {n: 4, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "p3hpc2024.txt", checked: true, host: sc}
-- {n: 5, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "p3hpc2025.txt", checked: true, host: sc}
+- {n: 3, year: 2021, dates: "November 14, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/p3hpc-ws/index.html", program: "p3hpc2021.txt", checked: true, host: sc}
+- {n: 4, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/p3hpc-ws/index.html", program: "p3hpc2022.txt", checked: true, host: sc}
+- {n: 5, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "p3hpc2023.txt", checked: true, host: sc}
+- {n: 6, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "p3hpc2024.txt", checked: true, host: sc}
+- {n: 7, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "p3hpc2025.txt", checked: true, host: sc}

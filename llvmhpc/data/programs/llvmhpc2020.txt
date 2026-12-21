@@ -1,0 +1,11 @@
+# LLVM-HPC 2020, held with SC 2020
+# source: https://dblp.org/ (conf/llvmhpc/2020; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# Part(s) of a book shared with other workshops, split by pages: LLVM-HPC 2020 (see tools/import_workshops.py).
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Static Neural Compiler Optimization via Deep Reinforcement Learning | Rahim Mammadli {Rahim Mammadli Dblpcddxigba}; Ali Jannesari {Ali Jannesari Dblphexbchh}; Felix Wolf {Felix Wolf Dblpwxfelixwolf}
+Autotuning Search Space for Loop Transformations | Michael Kruse {Michael Kruse Dblpaaxheaa}; Hal Finkel {Hal Finkel Dblpbcbxcbhf}; Xingfu Wu {Xingfu Wu Dblpwxxingfuwu}
+Deep Learning-based Approximate Graph-Coloring Algorithm for Register Allocation | Dibyendu Das {Dibyendu Das Dblpcexdbif}; Shahid Asghar Ahmad {Shahid Asghar Ahmad Dblpcffxeihb}; Kumar Venkataramanan {Kumar Venkataramanan Dblpcffxfcdh}
+Extending the LLVM/Clang Framework for OpenMP Metadirective Support | Alok Mishra {Alok Mishra Dblpdbfxaigjyc}; Abid M. Malik {Abid M. Malik Dblpfdxccih}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+Towards Automated Kernel Fusion for the Optimisation of Scientific Applications | Andrew Lamzed-Short {Andrew Lamzed-Short Dblpeebxjjge}; Timothy R. Law {Timothy R. Law Dblpbjcxhefe}; Andrew C. Mallinson {Andrew C. Mallinson Dblpbcjxffia}; Gihan R. Mudalige {Gihan R. Mudalige Dblpcgxbafj}; Stephen A. Jarvis {Stephen A. Jarvis Dblpgjxbcgi}
+Robust Practical Binary Optimization at Run-time using LLVM | Alexis Engelke {Alexis Engelke Dblpcacxggbi}; Martin Schulz {Martin Schulz Dblpahxgffj}
+Really Embedding Domain-Specific Languages into C++ | Hal Finkel {Hal Finkel Dblpbcbxcbhf}; Alex McCaskey {Alex McCaskey Dblpbidxgbjj}; Tobi Popoola {Tobi Popoola Dblpchgxgedh}; Dmitry I. Lyakh {Dmitry I. Lyakh Dblpcfcxfdjb}; Johannes Doerfert {Johannes Doerfert Dblpbdcxgjce}

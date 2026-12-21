@@ -1,0 +1,9 @@
+# INDIS 2022, held with SC 2022
+# source: https://dblp.org/ (conf/indis-ws/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+App2Net: Moving Application Functions to Network & a Case Study on Low-latency Feedback | Ganesh C. Sankaran {Ganesh C. Sankaran Dblpdexbafig}; Joaquin Chung {Joaquin Chung Dblpbcdxddef}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}
+User-driven Path Control through Intent-Based Networking | Anne-Ruth Meijer {Anne-Ruth Meijer Dblpddjxfjad}; Leonardo Boldrini {Leonardo Boldrini Dblpcjgxaiab}; Ralph Koning {Ralph Koning Dblphfxiihf}; Paola Grosso {Paola Grosso Dblpfaxdcbi}
+In-Network Caching Assisted Error Recovery For File Transfers | Nagmat Nazarov {Nagmat Nazarov Dblpcicxeccj}; Engin Arslan {Engin Arslan Dblpifxjegj}
+Evaluating SciStream (Federated Scientific Data Streaming Architecture) on FABRIC | Chengyi Qu {Chengyi Qu Dblpcejxhfeg}; Joaquin Chung {Joaquin Chung Dblpbcdxddef}; Zhengchun Liu {Zhengchun Liu Dblpbdixieie}; Tekin Bicer {Tekin Bicer Dblpdaxjaid}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}
+EJ-FAT Joint ESnet JLab FPGA Accelerated Transport Load Balancer | Stacey Sheldon {Stacey Sheldon Dblpdbixajfi}; Yatish Kumar {Yatish Kumar Dblpffxcdcd}; Michael Goodrich {Michael Goodrich Dblpddjxgaie}; Graham Heyes {Graham Heyes Dblpaaxdfe}
+Hecate: AI-driven WAN Traffic Engineering for Science | Mariam Kiran {Mariam Kiran Dblpigxfhi}; Scott Campbell {Scott Campbell Dblphhxecdd}; Nick Buraglio {Nick Buraglio Dblpcbbxhddh}

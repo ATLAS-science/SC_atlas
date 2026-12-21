@@ -1,0 +1,7 @@
+# MCHPC 2021, held with SC 2021
+# source: https://dblp.org/ (conf/mchpc/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+FreeLunch: Compression-based GPU Memory Management for Convolutional Neural Networks | Shaurya Patel {Shaurya Patel Dblpdajxfdid}; Tongping Liu {Tongping Liu Dblpbfxehcf}; Hui Guan {Hui Guan Dblphhxggefyb}
+Using Bandwidth Throttling to Quantify Application Sensitivity to Heterogeneous Memory | Clément Foyer {Clément Foyer Dblpcaexffhd}; Brice Goglin {Brice Goglin Dblpfjxedic}
+Performance and Energy Improvement of ECP Proxy App SW4lite under Various Workloads | Xingfu Wu {Xingfu Wu Dblpwxxingfuwu}; Valerie Taylor {Valerie Taylor Dblpfaxbdia}; Zhiling Lan {Zhiling Lan Dblpahxcaah}
+Memory Optimizations for Sparse Linear Algebra on GPU Hardware | Aaron Walden {Aaron Walden Dblpbfjxbbif}; Mohammad Zubair {Mohammad Zubair Dblpcixejgf}; Christopher P. Stone {Christopher P. Stone Dblpbcjxfejg}; Eric J. Nielsen {Eric J. Nielsen Dblpabxjheb}

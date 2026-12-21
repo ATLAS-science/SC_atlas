@@ -24,6 +24,33 @@ edition,year,kind,title,people,session,programme
 4,2017,paper,PACXXv2 + RV: An LLVM-based Portable High-Performance Programming Model,Michael Haidl; Simon Moll; Lars Klein; Huihui Sun; Sebastian Hack; Sergei Gorlatch,,llvmhpc2017.txt
 4,2017,paper,Applying Temporal Blocking with a Directive-based Approach,Shota Kuroda; Toshio Endo; Satoshi Matsuoka,,llvmhpc2017.txt
 4,2017,paper,QUARC: An Optimized DSL Framework using LLVM,Diptorup Deb; Robert J. Fowler; Allan Porterfield,,llvmhpc2017.txt
+5,2018,paper,OpenMP GPU Offload in Flang and LLVM,Güray Özen; Simone Atzeni; Michael Wolfe; Annemarie Southwell; Gary Klimowicz,,llvmhpc2018.txt
+5,2018,paper,Pointers Inside Lambda Closure Objects in OpenMP Target Offload Regions,David Truby; Carlo Bertolli; Steven A. Wright; Gheorghe-Teodor Bercea; Kevin O'Brien; Stephen A. Jarvis,,llvmhpc2018.txt
+5,2018,paper,CLACC: Translating OpenACC to OpenMP in Clang,Joel E. Denny; Seyong Lee; Jeffrey S. Vetter,,llvmhpc2018.txt
+5,2018,paper,LLVM and the Automatic Vectorization of Loops Invoking Math Routines: -FSIMDMATH,Francesco Petrogalli; Paul Walker,,llvmhpc2018.txt
+5,2018,paper,Function/Kernel Vectorization via Loop Vectorizer,Matt Masten; Evgeniy Tyurin; Konstantina Mitropoulou; Éric Garcia; Hideki Saito,,llvmhpc2018.txt
+5,2018,paper,User-Directed Loop-Transformations in Clang,Michael Kruse; Hal Finkel,,llvmhpc2018.txt
+5,2018,paper,OP2-Clang: A Source-to-Source Translator Using Clang/LLVM LibTooling,Gábor Dániel Balogh; Gihan R. Mudalige; István Z. Reguly; Samuel F. Antao; Carlo Bertolli,,llvmhpc2018.txt
+5,2018,paper,PInT: Pattern Instrumentation Tool for Analyzing and Classifying HPC Applications,Fabian Schlebusch; Yannik Müller; Sandra Wienke; Julian Miller; Matthias S. Müller,,llvmhpc2018.txt
+5,2018,paper,AIWC: OpenCL-Based Architecture-Independent Workload Characterization,Beau Johnston; Josh Milthorpe,,llvmhpc2018.txt
+6,2020,paper,Static Neural Compiler Optimization via Deep Reinforcement Learning,Rahim Mammadli; Ali Jannesari; Felix Wolf,,llvmhpc2020.txt
+6,2020,paper,Autotuning Search Space for Loop Transformations,Michael Kruse; Hal Finkel; Xingfu Wu,,llvmhpc2020.txt
+6,2020,paper,Deep Learning-based Approximate Graph-Coloring Algorithm for Register Allocation,Dibyendu Das; Shahid Asghar Ahmad; Kumar Venkataramanan,,llvmhpc2020.txt
+6,2020,paper,Extending the LLVM/Clang Framework for OpenMP Metadirective Support,Alok Mishra; Abid M. Malik; Barbara M. Chapman,,llvmhpc2020.txt
+6,2020,paper,Towards Automated Kernel Fusion for the Optimisation of Scientific Applications,Andrew Lamzed-Short; Timothy R. Law; Andrew C. Mallinson; Gihan R. Mudalige; Stephen A. Jarvis,,llvmhpc2020.txt
+6,2020,paper,Robust Practical Binary Optimization at Run-time using LLVM,Alexis Engelke; Martin Schulz,,llvmhpc2020.txt
+6,2020,paper,Really Embedding Domain-Specific Languages into C++,Hal Finkel; Alex McCaskey; Tobi Popoola; Dmitry I. Lyakh; Johannes Doerfert,,llvmhpc2020.txt
+7,2021,paper,OpenMP aware MHP Analysis for Improved Static Data-Race Detection,Utpal Bora; Shraiysh Vaishay; Saurabh Joshi; Ramakrishna Upadrasta,,llvmhpc2021.txt
+7,2021,paper,Flacc: Towards OpenACC support for Fortran in the LLVM Ecosystem,Valentin Clement; Jeffrey S. Vetter,,llvmhpc2021.txt
+7,2021,paper,Extending LLVM IR for DPC++ Matrix Support: A Case Study with Intel® Advanced Matrix Extensions (Intel® AMX),Dounia Khaldi; Yuanke Luo; Bing Yu; Alexey Sotkin; Bruno Morais; Milind Girkar,,llvmhpc2021.txt
+7,2021,paper,A High Performance Sparse Tensor Algebra Compiler in MLIR,Ruiqin Tian; Luanzheng Guo; Jiajia Li; Bin Ren; Gokcen Kestor,,llvmhpc2021.txt
+7,2021,paper,Toward an Automated Hardware Pipelining LLVM Pass Infrastructure,John D. Leidel; Ryan Kabrick; David Donofrio,,llvmhpc2021.txt
+7,2021,paper,Facilitating CoDesign with Automatic Code Similarity Learning,Tan Nguyen; Erich Strohmaier; John Shalf,,llvmhpc2021.txt
+8,2022,paper,Reinforcement Learning assisted Loop Distribution for Locality and Vectorization,Shalini Jain; S. VenkataKeerthy; Rohit Aggarwal; Tharun Kumar Dangeti; Dibyendu Das; Ramakrishna Upadrasta,,llvmhpc2022.txt
+8,2022,paper,Reinforcement Learning Strategies for Compiler Optimization in High level Synthesis,Hafsah Shahzad; Ahmed Sanaullah; Sanjay Arora; Robert Munafo; Xiteng Yao; Ulrich Drepper; Martin C. Herbordt,,llvmhpc2022.txt
+8,2022,paper,Automatic Asynchronous Execution of Synchronously Offloaded OpenMP Target Regions,Rafael A. Herrera Guaitero; Jose Manuel Monsalve Diaz; Thomas Applencourt; Xiaoming Li; Johannes Doerfert,,llvmhpc2022.txt
+8,2022,paper,Caffeine: CoArray Fortran Framework of Efficient Interfaces to Network Environments,Damian W. I. Rouson; Dan Bonachea,,llvmhpc2022.txt
+8,2022,paper,Direct GPU Compilation and Execution for Host Applications with OpenMP Parallelism,Shilei Tian; Joseph Huber; Konstantinos Parasyris; Barbara M. Chapman; Johannes Doerfert,,llvmhpc2022.txt
 9,2023,paper,OpenMP Kernel Language Extensions for Performance Portable GPU Codes,Shilei Tian; Tom Scogland; Barbara M. Chapman; Johannes Doerfert,,llvmhpc2023.txt
 9,2023,paper,DPU Offloading Programming with the OpenMP API,Muhammad Usman; Sergio Iserte; Roger Ferrer; Antonio José Peña,,llvmhpc2023.txt
 9,2023,paper,Precision and Performance Analysis of C Standard Math Library Functions on GPUs,Anton Rydahl; Joseph Huber; Ethan Luis Mcdonough; Johannes Doerfert,,llvmhpc2023.txt

@@ -19,9 +19,9 @@
 - {n: 5, year: 2017, dates: "November 13, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/pmbs2017.html", program: "pmbs2017.txt", checked: true, host: sc}   # 8th PMBS
 - {n: 6, year: 2018, dates: "November 12, 2018", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/pmbs2018.html", program: "pmbs2018.txt", checked: true, host: sc}
 - {n: 7, year: 2019, dates: "November 18, 2019", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/pmbs2019.html", program: "pmbs2019.txt", checked: true, host: sc}
-- {n: 8, year: 2020, dates: "", place: "online (planned for Atlanta, Georgia), USA", web: "https://sc20.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 11th PMBS
-- {n: 9, year: 2021, dates: "", place: "St. Louis, Missouri, USA", web: "https://sc21.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 12th PMBS
-- {n: 10, year: 2022, dates: "", place: "Dallas, Texas, USA", web: "https://sc22.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 13th PMBS
+- {n: 8, year: 2020, dates: "November 12, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/pmbs-ws/index.html", program: "pmbs2020.txt", checked: true, host: sc}
+- {n: 9, year: 2021, dates: "November 15, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/pmbs-ws/index.html", program: "pmbs2021.txt", checked: true, host: sc}
+- {n: 10, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/pmbs-ws/index.html", program: "pmbs2022.txt", checked: true, host: sc}
 - {n: 11, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "pmbs2023.txt", checked: true, host: sc}
 - {n: 12, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "pmbs2024.txt", checked: true, host: sc}
 - {n: 13, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "pmbs2025.txt", checked: true, host: sc}

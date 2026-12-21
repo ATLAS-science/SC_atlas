@@ -16,5 +16,5 @@
 - {n: 2, year: 2018, dates: "November 11, 2018", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/mchpc2018.html", program: "mchpc2018.txt", checked: true, host: sc}
 - {n: 3, year: 2019, dates: "November 18, 2019", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/mchpc2019.html", program: "mchpc2019.txt", checked: true, host: sc}
 - {n: 4, year: 2020, dates: "November 11, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/mchpc2020.html", program: "mchpc2020.txt", checked: true, host: sc}
-- {n: 5, year: 2021, dates: "", place: "St. Louis, Missouri, USA", web: "https://sc21.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}
-- {n: 6, year: 2022, dates: "", place: "Dallas, Texas, USA", web: "https://sc22.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}
+- {n: 5, year: 2021, dates: "November 14, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/mchpc/index.html", program: "mchpc2021.txt", checked: true, host: sc}
+- {n: 6, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/mchpc/index.html", program: "mchpc2022.txt", checked: true, host: sc}

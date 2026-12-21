@@ -31,7 +31,9 @@ info:
   - {id: name:anderson-b-n-da-silva-dblpcdjxefbh, dblp: "239/4517"}
   - {id: name:andreas-gocht-dblpbjjxighe, dblp: "199/8674"}
   - {id: name:andreas-knupfer-dblpdcxggei, dblp: "32/6648"}
+  - {id: name:anshu-dubey-dblphjxgdee, dblp: "79/6344"}
   - {id: name:anthony-skjellum-dblpeaxgffi, dblp: "40/6558"}
+  - {id: name:antigoni-georgiadou-dblpdcdxchdf, dblp: "323/2735"}
   - {id: name:apurv-deepak-kulkarni-dblpdgaxcjfc, dblp: "360/2952"}
   - {id: name:aravind-sankaran-dblpbidxbfji, dblp: "183/1598"}
   - {id: name:arnaud-legrand-dblpgixgjdh, dblp: "68/6937"}
@@ -59,6 +61,7 @@ info:
   - {id: name:christian-iwainsky-dblpicxgab, dblp: "82/601"}
   - {id: name:christian-terboven-dblpjjxgjbj, dblp: "99/6919"}
   - {id: name:chun-yaung-lu-dblpcjfxbhdg, dblp: "295/1736"}
+  - {id: name:chunhua-liao-dblpeexgehi, dblp: "44/6478"}
   - {id: name:clinton-l-jeffery-dblpjxclintonljeffery, dblp: "j/ClintonLJeffery"}
   - {id: name:collin-m-mccarthy-dblpbgbxjahh, dblp: "161/9077"}
   - {id: name:connor-scully-allison-dblpcdbxfgjd, dblp: "231/5693"}
@@ -85,6 +88,7 @@ info:
   - {id: name:dusan-okanovic-dblpbcgxdech, dblp: "126/3427"}
   - {id: name:elisa-ngan-dblpdcaxaiia, dblp: "320/0880"}
   - {id: name:erik-lille-dblpdgaxddae, dblp: "360/3304"}
+  - {id: name:ethan-dorta-dblpdeaxcgba, dblp: "340/2610"}
   - {id: name:fabian-orland-dblpchdxgcjd, dblp: "273/6293"}
   - {id: name:fatih-tasyaran-dblpcdhxjgae, dblp: "237/9604"}
   - {id: name:felix-schmitt-dblpdifxhhefye, dblp: "385/7745-4"}
@@ -114,12 +118,14 @@ info:
   - {id: name:huu-tan-nguyen-dblpbjexhbbf, dblp: "194/7115"}
   - {id: name:ian-lumsden-dblpcifxfgca, dblp: "285/5620"}
   - {id: name:ilya-zhukov-dblpbdixehah, dblp: "138/4707"}
+  - {id: name:immo-huismann-dblpbhfxbcci, dblp: "175/1228"}
   - {id: name:isabel-tharigen-dblpdajxedhd, dblp: "309/4373"}
   - {id: name:jack-c-wells-dblpabxfge, dblp: "01/564"}
   - {id: name:jack-j-dongarra-dblpdxjackdongarra, dblp: "d/JackDongarra"}
   - {id: name:jadran-vrabec-dblpjbxbagj, dblp: "91/1069"}
   - {id: name:jakob-luttgau-dblpbegxcjei, dblp: "146/2948"}
   - {id: name:jakub-kurzak-dblpidxfcej, dblp: "83/5249"}
+  - {id: name:james-austin-harris-dblpbgaxcbfa, dblp: "160/2150"}
   - {id: name:jan-frenzel-dblpcccxidgj, dblp: "222/8369"}
   - {id: name:jan-patrick-lehr-dblpbgcxejjh, dblp: "162/4997"}
   - {id: name:jean-luca-bez-dblpbhhxceic, dblp: "177/2482"}
@@ -159,6 +165,7 @@ info:
   - {id: name:kevin-s-griffin-dblpbfjxbeae, dblp: "159/1404"}
   - {id: name:khaled-z-ibrahim-dblpgcxdghg, dblp: "62/3676"}
   - {id: name:klaus-mueller-dblpcgxgeje, dblp: "26/6494"}
+  - {id: name:klaus-weide-dblpejxehbb, dblp: "49/4711"}
   - {id: name:kristin-potter-dblpcexdjfh, dblp: "24/3957"}
   - {id: name:kwan-liu-ma-dblpjdxfidi, dblp: "93/5838"}
   - {id: name:lai-wei-dblpdgxebgi, dblp: "36/4168"}
@@ -182,6 +189,7 @@ info:
   - {id: name:martin-schulz-dblpahxgffj, dblp: "07/6559"}
   - {id: name:matt-legendre-dblpbcjxfhfb, dblp: "129/5751"}
   - {id: name:matthew-larsen-dblpbgdxaeei, dblp: "163/0448"}
+  - {id: name:matthew-trappett-dblpbbgxajah, dblp: "116/0907"}
   - {id: name:matthias-diener-dblpajxiffh, dblp: "09/8557"}
   - {id: name:matthias-s-muller-dblpbdxbiai, dblp: "13/1808"}
   - {id: name:matthias-weber-dblpccxfjicyc, dblp: "22/5982-2"}
@@ -263,6 +271,7 @@ info:
   - {id: name:thomas-ilsche-dblpgdxjije, dblp: "63/9894"}
   - {id: name:tobias-hilbrich-dblpfixehhc, dblp: "58/4772"}
   - {id: name:todd-gamblin-dblpbjxgfaf, dblp: "19/6505"}
+  - {id: name:tom-klosterman-dblpcihxedjb, dblp: "287/4391"}
   - {id: name:tom-vierjahn-dblphdxgeej, dblp: "73/6449"}
   - {id: name:tommy-dang-dblpjixihfg, dblp: "98/8756"}
   - {id: name:toni-nguyen-dblpdaixdjea, dblp: "308/3940"}
@@ -286,9 +295,11 @@ info:
   - {id: name:xiaoqing-luo-dblphbxbabej, dblp: "71/10149"}
   - {id: name:xiaozhu-meng-dblpbdhxijhj, dblp: "137/8979"}
   - {id: name:xin-jiang-dblpecxebec, dblp: "42/4142"}
+  - {id: name:xingfu-wu-dblpwxxingfuwu, dblp: "w/XingfuWu"}
   - {id: name:yan-liu-dblpbfaxecjf, dblp: "150/4295"}
   - {id: name:yan-tyng-sherry-chang-dblpbjexbdid, dblp: "194/1383"}
   - {id: name:yinzhi-wang-dblpccdxbifb, dblp: "223/1851"}
+  - {id: name:yonghong-yan-dblpjgxcfhayb, dblp: "96/2570-1"}
   - {id: name:yu-pei-dblphgxidae, dblp: "76/8304"}
   - {id: name:yuheng-chen-dblpbehxbddh, dblp: "147/1337"}
   - {id: name:zhaojuan-bian-dblpbfexdeai, dblp: "154/3408"}

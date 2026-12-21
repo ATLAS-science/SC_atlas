@@ -1,0 +1,6 @@
+# ESPM2 2022 (workshop no. 7), held with SC 2022
+# source: https://dblp.org/ (conf/espmm/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+A Selective Nesting Approach for the Sparse Multi-threaded Cholesky Factorization | Valentin Le Fèvre {Valentin Le Fèvre Dblpbigxdajj}; Tetsuzo Usui {Tetsuzo Usui Dblpcfjxaaec}; Marc Casas {Marc Casas Dblpgixgdfc}
+From Merging Frameworks to Merging Stars: Experiences using HPX, Kokkos and SIMD Types | Gregor Daiß {Gregor Daiß Dblpcbjxidej}; Srinivas Yadav Singanaboina {Srinivas Yadav Dblpdajxegcj}; Patrick Diehl {Patrick Diehl Dblpbihxagic}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; Dirk Pflüger {Dirk Pflüger Dblpjgxfacj}
+Broad Performance Measurement Support for Asynchronous Multi-Tasking with APEX | Kevin A. Huck {Kevin A. Huck Dblpcbxdedi}

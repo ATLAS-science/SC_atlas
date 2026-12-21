@@ -16,10 +16,10 @@
 - {n: 2, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://dblp.org/db/conf/sc/llvm2015.html", program: "llvmhpc2015.txt", checked: true, host: sc}   # 2nd LLVM-HPC
 - {n: 3, year: 2016, dates: "November 14, 2016", place: "Salt Lake City, Utah, USA", web: "https://dblp.org/db/conf/sc/llvm2016.html", program: "llvmhpc2016.txt", checked: true, host: sc}   # 3rd LLVM-HPC
 - {n: 4, year: 2017, dates: "November 13, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/llvm2017.html", program: "llvmhpc2017.txt", checked: true, host: sc}   # 4th LLVM-HPC
-- {n: 5, year: 2018, dates: "", place: "Dallas, Texas, USA", web: "https://sc18.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 5th LLVM-HPC
-- {n: 6, year: 2020, dates: "", place: "online (planned for Atlanta, Georgia), USA", web: "https://sc20.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 6th LLVM-HPC
-- {n: 7, year: 2021, dates: "", place: "St. Louis, Missouri, USA", web: "https://sc21.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 7th LLVM-HPC
-- {n: 8, year: 2022, dates: "", place: "Dallas, Texas, USA", web: "https://sc22.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 8th LLVM-HPC
+- {n: 5, year: 2018, dates: "November 12, 2018", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/llvmhpc/index.html", program: "llvmhpc2018.txt", checked: true, host: sc}   # 5th LLVM-HPC
+- {n: 6, year: 2020, dates: "November 12, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/llvmhpc/index.html", program: "llvmhpc2020.txt", checked: true, host: sc}
+- {n: 7, year: 2021, dates: "November 14, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/llvmhpc/index.html", program: "llvmhpc2021.txt", checked: true, host: sc}   # 7th LLVM-HPC
+- {n: 8, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/llvmhpc/index.html", program: "llvmhpc2022.txt", checked: true, host: sc}   # 8th LLVM-HPC
 - {n: 9, year: 2023, dates: "November 12-17, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/sc2023w.html", program: "llvmhpc2023.txt", checked: true, host: sc}
 - {n: 10, year: 2024, dates: "November 17-22, 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/sc2024w.html", program: "llvmhpc2024.txt", checked: true, host: sc}
 - {n: 11, year: 2025, dates: "November 16-21, 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/sc2025w.html", program: "llvmhpc2025.txt", checked: true, host: sc}

@@ -67,7 +67,7 @@ edition,year,kind,title,people,session,programme
 6,2018,paper,Algorithm Selection of MPI Collectives Using Machine Learning Techniques,Sascha Hunold; Alexandra Carpen-Amarie,,pmbs2018.txt
 6,2018,paper,MiniVite: A Graph Analytics Benchmarking Tool for Massively Parallel Systems,Sayan Ghosh; Mahantesh Halappanavar; Antonino Tumeo; Ananth Kalyanaraman; Assefaw H. Gebremedhin,,pmbs2018.txt
 6,2018,paper,Unified Cross-Platform Profiling of Parallel C++ Applications,Vladyslav Kucher; Florian Fey; Sergei Gorlatch,,pmbs2018.txt
-6,2018,paper,A Metric for Evaluating Supercomputer Performance in the Era of Extreme Heterogeneity,Brian Austin; Christopher S. Daley; Douglas Doerfler; Jack Deslippe; Brandon Cook; Brian Friesen; Thorsten Kurth; Charlene Yang; Nicholas J. Wright,,pmbs2018.txt
+6,2018,paper,A Metric for Evaluating Supercomputer Performance in the Era of Extreme Heterogeneity,Brian Austin; Christopher S. Daley; Douglas Doerfler; Jack Deslippe; Brandon Cook; Brian Friesen; Thorsten Kurth; Charlene J. Yang; Nicholas J. Wright,,pmbs2018.txt
 6,2018,paper,Evaluating SLURM Simulator with Real-Machine SLURM and Vice Versa,Ana Jokanovic; Marco D'Amico; Julita Corbalán,,pmbs2018.txt
 6,2018,paper,Is Data Placement Optimization Still Relevant on Newer GPUs?,Md Abdullah Shahneous Bari; Larisa Stoltzfus; Pei-Hung Lin; Chunhua Liao; Murali Emani; Barbara M. Chapman,,pmbs2018.txt
 6,2018,paper,Approximating a Multi-Grid Solver,Valentin Le Fèvre; Leonardo Arturo Bautista-Gomez; Osman S. Unsal; Marc Casas,,pmbs2018.txt
@@ -85,6 +85,45 @@ edition,year,kind,title,people,session,programme
 7,2019,paper,"OMB-UM: Design, Implementation, and Evaluation of CUDA Unified Memory Aware MPI Benchmarks",Karthik Vadambacheri Manian; Ching-Hsiang Chu; Ammar Ahmad Awan; Kawthar Shafie Khorassani; Hari Subramoni,,pmbs2019.txt
 7,2019,paper,Fine-Grained Analysis of Communication Similarity between Real and Proxy Applications,Omar Aaziz; Courtenay Vaughan; Jonathan E. Cook; Jeanine E. Cook; Jeffery Kuehn; David Richards,,pmbs2019.txt
 7,2019,paper,Performance Analysis of Deep Learning Workloads on Leading-edge Systems,Yihui Ren; Shinjae Yoo; Adolfy Hoisie,,pmbs2019.txt
+8,2020,paper,Performance Modeling of Streaming Kernels and Sparse Matrix-Vector Multiplication on A64FX,Christie L. Alappat; Jan Laukemann; Thomas Gruber; Georg Hager; Gerhard Wellein; Nils Meyer; Tilo Wettig,,pmbs2020.txt
+8,2020,paper,The Performance and Energy Efficiency Potential of FPGAs in Scientific Computing,Tan Nguyen; Samuel Williams; Marco Siracusa; Colin MacLean; Douglas Doerfler; Nicholas J. Wright,,pmbs2020.txt
+8,2020,paper,Benchmarking Julia's Communication Performance: Is Julia HPC ready or Full HPC?,Sascha Hunold; Sebastian Steiner,,pmbs2020.txt
+8,2020,paper,Evaluating the Performance of NVIDIA's A100 Ampere GPU for Sparse and Batched Computations,Hartwig Anzt; Yuhsiang M. Tsai; Ahmad Abdelfattah; Terry Cojean; Jack J. Dongarra,,pmbs2020.txt
+8,2020,paper,Exploiting the Potentials of the Second Generation SX-Aurora TSUBASA,Ryusuke Egawa; Souya Fujimoto; Tsuyoshi Yamashita; Daisuke Sasaki; Yoko Isobe; Yoichi Shimomura; Hiroyuki Takizawa,,pmbs2020.txt
+8,2020,paper,Lightweight Measurement and Analysis of HPC Performance Variability,Jered Dominguez-Trujillo; Keira Haskins; Soheila Jafari Khouzani; Christopher Leap; Sahba Tashakkori; Quincy Wofford; Trilce Estrada; Patrick G. Bridges; Patrick M. Widener,,pmbs2020.txt
+8,2020,paper,Autotuning PolyBench Benchmarks with LLVM Clang/Polly Loop Optimization Pragmas Using Bayesian Optimization,Xingfu Wu; Michael Kruse; Prasanna Balaprakash; Hal Finkel; Paul D. Hovland; Valerie Taylor; Mary W. Hall,,pmbs2020.txt
+8,2020,paper,Warwick Data Store: A Data Structure Abstraction Library,Richard O. Kirk; Martin Nolten; Robert Kevis; Timothy R. Law; Satheesh Maheswaran; Steven A. Wright; Seimon Powell; Gihan R. Mudalige; Stephen A. Jarvis,,pmbs2020.txt
+8,2020,paper,Accelerating High-Order Stencils on GPUs,Ryuichi Sai; John M. Mellor-Crummey; Xiaozhu Meng; Mauricio Araya-Polo; Jie Meng,,pmbs2020.txt
+8,2020,paper,Developing Models for the Runtime of Programs With Exponential Runtime Behavior,Michael Burger; Giang Nam Nguyen; Christian H. Bischof,,pmbs2020.txt
+8,2020,paper,Performance Trade-offs in GPU Communication: A Study of Host and Device-initiated Approaches,Taylor Groves; Ben Brock; Yuxin Chen; Khaled Z. Ibrahim; Leonid Oliker; Nicholas J. Wright; Samuel Williams; Katherine A. Yelick,,pmbs2020.txt
+8,2020,paper,Evaluation of the Communication Motif for a Distributed Eigensolver using the SST Network Simulation Tool,Md. Afibuzzaman; Pieter Maris; Taylor Groves; Dossay Oryspayev; Brandon Cook; Chao Yang; Hasan Metin Aktulga,,pmbs2020.txt
+9,2021,paper,Memory Demands in Disaggregated HPC: How Accurate Do We Need to Be?,Felippe Vieira Zacarias; Paul M. Carpenter; Vinicius Petrucci,,pmbs2021.txt
+9,2021,paper,Architectural Requirements for Deep Learning Workloads in HPC Environments,Khaled Z. Ibrahim; Tan Nguyen; Hai Ah Nam; Wahid Bhimji; Steven Farrell; Leonid Oliker; Michael Rowan; Nicholas J. Wright; Samuel Williams,,pmbs2021.txt
+9,2021,paper,Multilevel simulation-based co-design of next generation HPC microprocessors,Lilia Zaourar; Mohamed Benazouz; Ayoub Mouhagir; Fatma Jebali; Tanguy Sassolas; Jean-Christophe Weill; Carlos Falquez; Nam Ho; Dirk Pleiter; Antoni Portero; Estela Suarez; Polydoros Petrakis; Vassilis Papaefstathiou; Manolis Marazakis; Milan Radulovic; Francesc Martínez; Adrià Armejach; Marc Casas; Alejandro Nocua; Romain Dolbeau,,pmbs2021.txt
+9,2021,paper,An Extended Roofline Performance Model with PCI-E and Network Ceilings,Amanda S. Dufek; Jack Deslippe; Paul T. Lin; Charlene J. Yang; Brandon Cook; Jonathan Madsen,,pmbs2021.txt
+9,2021,paper,Exploration of Congestion Control Techniques on Dragonfly-class HPC Networks Through Simulation,Neil McGlohon; Christopher D. Carothers; K. Scott Hemmert; Michael J. Levenhagen; Kevin A. Brown; Sudheer Chunduri; Robert B. Ross,,pmbs2021.txt
+9,2021,paper,Understanding power variation and its implications on performance optimization on the Cori supercomputer,Sridutt Bhalachandra; Brian Austin; Nicholas J. Wright,,pmbs2021.txt
+9,2021,paper,Using the Semi-Stencil Algorithm to Accelerate High-Order Stencils on GPUs,Ryuichi Sai; John M. Mellor-Crummey; Xiaozhu Meng; Mauricio Araya-Polo; Jie Meng,,pmbs2021.txt
+9,2021,paper,"MicroBench Maker: Reproduce, Reuse, Improve",Sascha Hunold; Jordy I. Ajanohoun; Alexandra Carpen-Amarie,,pmbs2021.txt
+9,2021,paper,Enabling Cache Aware Roofline analysis with Portable Hardware Counter Metrics,Brian J. Gravelle; William David Nystrom; Dewi Yokelson; Boyana Norris,,pmbs2021.txt
+9,2021,paper,Customized Monte Carlo Tree Search for LLVM/Polly's Composable Loop Optimization Transformations,Jaehoon Koo; Prasanna Balaprakash; Michael Kruse; Xingfu Wu; Paul D. Hovland; Mary W. Hall,,pmbs2021.txt
+9,2021,paper,Comparing Julia to Performance Portable Parallel Programming Models for HPC,Wei-Chen Lin; Simon McIntosh-Smith,,pmbs2021.txt
+9,2021,paper,Bayesian Optimization for auto-tuning GPU kernels,Floris-Jan Willemsen; Rob van Nieuwpoort; Ben van Werkhoven,,pmbs2021.txt
+9,2021,paper,Narrowing the Search Space of Applications Mapping on Hierarchical Topologies,Nicolas Denoyelle; Swann Perarnau; Brice Videau; Pete Beckman; Emmanuel Jeannot,,pmbs2021.txt
+10,2022,paper,ML-based Performance Portability for Time-Dependent Density Functional Theory in HPC Environments,Adrián Pérez Diéguez; Min Choi; Xinran Zhu; Bryan M. Wong; Khaled Z. Ibrahim,,pmbs2022.txt
+10,2022,paper,A Comprehensive Evaluation of Novel AI Accelerators for Deep Learning Workloads,Murali Emani; Zhen Xie; Siddhisanket Raskar; Varuni Sastry; William Arnold; Bruce Wilson; Rajeev Thakur; Venkatram Vishwanath; Zhengchun Liu; Michael E. Papka; Cindy Orozco Bohorquez; Rick Weisner; Karen Li; Yongning Sheng; Yun Du; Jian Zhang; Alexander Tsyplikhin; Gurdaman Khaira; Jeremy Fowers; Ramakrishnan Sivakumar; Victoria Godsoe; Adrián Macías; Chetan Tekur; Matthew Boyd,,pmbs2022.txt
+10,2022,paper,Frontier vs the Exascale Report: Why so long? and Are We Really There Yet?,Peter M. Kogge; William J. Dally,,pmbs2022.txt
+10,2022,paper,Evaluating ISO C++ Parallel Algorithms on Heterogeneous HPC Systems,Wei-Chen Lin; Tom Deakin; Simon McIntosh-Smith,,pmbs2022.txt
+10,2022,paper,Going green: optimizing GPUs for energy efficiency through model-steered auto-tuning,Richard Schoonhoven; Bram Veenboer; Ben van Werkhoven; Kees Joost Batenburg,,pmbs2022.txt
+10,2022,paper,Performance Analysis with Unified Hardware Counter Metrics,Brian J. Gravelle; William David Nystrom; Boyana Norris,,pmbs2022.txt
+10,2022,paper,A Methodology for Evaluating Tightly-integrated and Disaggregated Accelerated Architectures,Taylor Groves; Christopher S. Daley; Rahulkumar Gayatri; Hai Ah Nam; Nan Ding; Leonid Oliker; Nicholas J. Wright; Samuel Williams,,pmbs2022.txt
+10,2022,paper,Benchmarking Fortran DO CONCURRENT on CPUs and GPUs Using BabelStream,Jeff R. Hammond; Tom Deakin; James Cownie; Simon McIntosh-Smith,,pmbs2022.txt
+10,2022,paper,WfBench: Automated Generation of Scientific Workflow Benchmarks,Tainã Coleman; Henri Casanova; Ketan Maheshwari; Loic Pottier; Sean R. Wilkinson; Justin M. Wozniak; Frédéric Suter; Mallikarjun Shankar; Rafael Ferreira da Silva,,pmbs2022.txt
+10,2022,paper,"High-Performance GMRES Multi-Precision Benchmark: Design, Performance, and Challenges",Ichitaro Yamazaki; Christian Glusa; Jennifer A. Loe; Piotr Luszczek; Sivasankaran Rajamanickam; Jack J. Dongarra,,pmbs2022.txt
+10,2022,paper,OMPICollTune: Autotuning MPI Collectives by Incremental Online Learning,Sascha Hunold; Sebastian Steiner,,pmbs2022.txt
+10,2022,paper,AppEKG: A Simple Unifying View of HPC Applications in Production,Mohammad Al-Tahat; Strahinja Trecakov; Jonathan E. Cook,,pmbs2022.txt
+10,2022,paper,An Initial Evaluation of Arm's Scalable Matrix Extension,Finn Wilkinson; Simon McIntosh-Smith,,pmbs2022.txt
+10,2022,paper,Time-series ML-regression on Graphcore IPU-M2000 and Nvidia A100,Jan Balewski; Zhenying Liu; Alexander Tsyplikhin; Manuel Lopez Roland; Kristofer E. Bouchard,,pmbs2022.txt
 11,2023,paper,Physical Oscillator Model for Supercomputing,Ayesha Afzal; Georg Hager; Gerhard Wellein,,pmbs2023.txt
 11,2023,paper,Comparative evaluation of bandwidth-bound applications on the Intel Xeon CPU MAX Series,István Z. Reguly,,pmbs2023.txt
 11,2023,paper,SPEChpc 2021 Benchmarks on Ice Lake and Sapphire Rapids Infiniband Clusters: A Performance and Energy Case Study,Ayesha Afzal; Georg Hager; Gerhard Wellein,,pmbs2023.txt

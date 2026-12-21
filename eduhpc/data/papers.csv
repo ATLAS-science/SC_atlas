@@ -47,6 +47,13 @@ edition,year,kind,title,people,session,programme
 6,2020,paper,Extending FreeCompilerCamp.org as an Online Self-Learning Platform for Compiler Development,Justin Gosselin; Anjia Wang; Peter Pirkelbauer; Chunhua Liao; Yonghong Yan; Damian Dechev,,eduhpc2020.txt
 6,2020,paper,Peachy Parallel Assignments (EduHPC 2020),Henri Casanova; Rafael Ferreira da Silva; Arturo González-Escribano; William Koch; Yuri Torres; David P. Bunde,,eduhpc2020.txt
 6,2020,paper,Lightning Talks of EduHPC 2020,Joel C. Adams; Godmar Back; Piotr Bala; Michael K. Bane; Kirk W. Cameron; Henri Casanova; Margaret Ellis; Rafael Ferreira da Silva; Gautam Jethwani; William Koch; Tabitha Lee; Tongyu Zhu,,eduhpc2020.txt
+7,2021,paper,Experience and Practice Teaching an Undergraduate Course on Diverse Heterogeneous Architectures,Eitan Frachtenberg,,eduhpc2021.txt
+7,2021,paper,The Hour of Cyberinfrastructure (Hour of CI): Early Findings from Pilot Study to Build Cyber Literacy for GIScience,Eric Shook; Forrest J. Bowlick; Anand Padmanabhan; Karen K. Kemp,,eduhpc2021.txt
+7,2021,paper,Educating HPC Users in the use of advanced computing technology,Eva Siegmann; Alan C. Calder; Catherine Feldman; Robert J. Harrison,,eduhpc2021.txt
+7,2021,paper,Visualizing Parallel Dynamic Programming using the Thread Safe Graphics Library,Grey Ballard; Sarah Parsons,,eduhpc2021.txt
+7,2021,paper,Automating Testing of Visual Observed Concurrency,Prasun Dewan; Andrew Wortas; Zhizhou Liu; Samuel D. George; Bowen Gu; Hao Wang,,eduhpc2021.txt
+7,2021,paper,Lightning Talks of EduHPC 2021,Henry A. Gabb; Alexandru Nicolau; Satish Puri; Michael D. Shah; Rahul Toppur; Neftali Watkinson; Weijia Xu; Hui Zhang,,eduhpc2021.txt
+7,2021,paper,Peachy Parallel Assignments (EduHPC 2021),Henri Casanova; Rafael Ferreira da Silva; Arturo González-Escribano; Herman Li; Yuri Torres; David P. Bunde,,eduhpc2021.txt
 9,2023,paper,Teaching Heterogeneous and Parallel Computing with Google Colab and Raspberry Pi Clusters,Zhiguang Xu,,eduhpc2023.txt
 9,2023,paper,Faculty Development Workshops for Integrating PDC in Early Undergraduate Curricula: An Experience Report,David W. Brown; Sheikh K. Ghafoor; Mike Rogers; Ada Haynes,,eduhpc2023.txt
 9,2023,paper,Infrastructure for Writing Fork-Join Tests,Prasun Dewan,,eduhpc2023.txt

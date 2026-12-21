@@ -1,0 +1,10 @@
+# HUST 2022, held with SC 2022
+# source: https://dblp.org/ (conf/hust-ws/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Containerized Bioinformatics Ecosystem for HPC | Yucheng Zhang {Yucheng Zhang Dblpihxfeef}; Lev Gorenstein {Lev Gorenstein Dblpbeexagfi}; Payas Bhutra {Payas Bhutra Dblpdeaxfhge}; Ryan T. DeRue {Ryan T. DeRue Dblpdeaxgahc}
+pyp2pcluster: A cluster discovery tool | Robert Tracey {Robert Tracey Dblpchgxgdbi}; Mobayode O. Akinsolu {Mobayode O. Akinsolu Dblpcahxejbi}; Vadim V. Elisseev {Vadim V. Elisseev Dblpbjexbdic}; Sultan Shoaib {Sultan Shoaib Dblpcdcxfbcg}
+Analysis of User-Support Tickets in the Lifetime of the Blue Waters System | Gregory H. Bauer {Gregory H. Bauer Dblpbcaxajbe}; Albert Bode {Albert Bode Dblpdeaxgaad}; Brett M. Bode {Brett M. Bode Dblpejxbeig}; William T. Kramer {William T. Kramer Dblpcixfcae}; Celso L. Mendes {Celso L. Mendes Dblpdgxejeb}; Aaron Saxton {Aaron Saxton Dblpcdgxfjjg}
+Interactive NLU-Powered Ontology-Based Workflow Synthesis for FAIR Support of HPC | Zifan Nan {Zifan Nan Dblpchixadbe}; Mithil Dave {Mithil Dave Dblpdeaxfcfa}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}; Chunhua Liao {Chunhua Liao Dblpeexgehi}; Tristan Vanderbruggen {Tristan Vanderbruggen Dblpbfjxjdje}; Pei-Hung Lin {Pei-Hung Lin Dblpgcxhfif}; Murali Emani {Murali Emani Dblpbchxjfje}
+NERSC Job Script Generator | Robin Shao {Robin Shao Dblpchhxdjad}; Thorsten Kurth {Thorsten Kurth Dblpbigxcied}; Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}
+PMT: Power Measurement Toolkit | Stefano Corda {Stefano Corda Dblpccixceib}; Bram Veenboer {Bram Veenboer Dblpbjcxbdaf}; Emma Tolley {Emma Tolley Dblpddaxjgef}
+CloudQ: A Secure AI / HPC Cloud Bursting System | Shin'ichiro Takizawa {Shin'ichiro Takizawa Dblpiaxfib}; Masaaki Shimizu {Masaaki Shimizu Dblpjaxgajg}; Hidemoto Nakada {Hidemoto Nakada Dblpcexgied}; Hiroya Matsuba {Hiroya Matsuba Dblpddxcebe}; Ryousei Takano {Ryousei Takano Dblpecxghj}

@@ -27,6 +27,19 @@ edition,year,kind,title,people,session,programme
 4,2020,paper,PARCOACH Extension for Static MPI Nonblocking and Persistent Communication Validation,Van Man Nguyen; Emmanuelle Saillard; Julien Jaeger; Denis Barthou; Patrick Carribault,,correctness2020.txt
 4,2020,paper,Towards compiler-aided correctness checking of adjoint MPI applications,Alexander Hück; Joachim Jenke; Jan-Patrick Lehr; Christian Terboven; Christian H. Bischof; Matthias S. Müller,,correctness2020.txt
 4,2020,paper,A Statistical Analysis of Error in MPI Reduction Operations,Samuel D. Pollard; Boyana Norris,,correctness2020.txt
+5,2021,paper,Finding large Poisson polynomials using four-level variable precision,David H. Bailey,,correctness2021.txt
+5,2021,paper,The MPI Bugs Initiative: a Framework for MPI Verification Tools Evaluation,Mathieu Laurent; Emmanuelle Saillard; Martin Quinson,,correctness2021.txt
+5,2021,paper,High-Precision Evaluation of Both Static and Dynamic Tools using DataRaceBench,Pei-Hung Lin; Chunhua Liao,,correctness2021.txt
+5,2021,paper,Guarding Numerics Amidst Rising Heterogeneity,Ganesh Gopalakrishnan; Ignacio Laguna; Ang Li; Pavel Panchekha; Cindy Rubio-González; Zachary Tatlock,,correctness2021.txt
+5,2021,paper,OpenRace: An Open Source Framework for Statically Detecting Data Races,Bradley Swain; Bozhen Liu; Peiming Liu; Yanze Li; Addison Crump; Rohan Khera; Jeff Huang,,correctness2021.txt
+5,2021,paper,Understanding the Performance of Dynamic Data Race Detection,Joachim Jenke; Isabel Thärigen; Jonas Wahle,,correctness2021.txt
+6,2022,paper,Proposed Consistent Exception Handling for the BLAS and LAPACK,James Demmel; Jack J. Dongarra; Mark Gates; Greg Henry; Julien Langou; Xiaoye S. Li; Piotr Luszczek; Weslley S. Pereira; E. Jason Riedy; Cindy Rubio-González,,correctness2022.txt
+6,2022,paper,Towards Verified Rounding Error Analysis for Stationary Iterative Methods,Ariel Kellison; Mohit Tekriwal; Jean-Baptiste Jeannin; Geoffrey C. Hulette,,correctness2022.txt
+6,2022,paper,Static Local Concurrency Errors Detection in MPI-RMA Programs,Emmanuelle Saillard; Marc Sergent; Célia Tassadit Ait Kaci; Denis Barthou,,correctness2022.txt
+6,2022,paper,On-the-Fly Data Race Detection for MPI RMA Programs with MUST,Simon Schwitanski; Joachim Jenke; Felix Tomski; Christian Terboven; Matthias S. Müller,,correctness2022.txt
+6,2022,paper,MiniKokkos: A Calculus of Portable Parallelism,Feiyang Jin; John Jacobson; Samuel D. Pollard; Vivek Sarkar,,correctness2022.txt
+6,2022,paper,Early Experience with Transformer-Based Similarity Analysis for DataRaceBench,Winson Chen; Tristan Vanderbruggen; Pei-Hung Lin; Chunhua Liao; Murali Emani,,correctness2022.txt
+6,2022,paper,Leveraging the Dynamic Program Structure Tree to Detect Data Races in OpenMP Programs,Lechen Yu; Feiyang Jin; Joachim Jenke; Vivek Sarkar,,correctness2022.txt
 7,2023,paper,Mixed-Precision S/DGEMM Using the TF32 and TF64 Frameworks on Low-Precision AI Tensor Cores,Pedro Valero-Lara; Ian Jorquera; Frank Liu; Jeffrey S. Vetter,,correctness2023.txt
 7,2023,paper,Mapping High-Level Concurrency from OpenMP and MPI to ThreadSanitizer Fibers,Joachim Jenke; Simon Schwitanski; Isabel Thärigen; Matthias S. Müller,,correctness2023.txt
 7,2023,paper,Rethinking Data Race Detection in MPI-RMA Programs,Radjasouria Vinayagame; Emmanuelle Saillard; Samuel Thibault; Van Man Nguyen; Marc Sergent,,correctness2023.txt

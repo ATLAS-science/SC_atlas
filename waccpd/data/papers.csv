@@ -1,7 +1,7 @@
 edition,year,kind,title,people,session,programme
 1,2014,paper,OpenARC: extensible OpenACC compiler framework for directive-based accelerator programming study,Seyong Lee; Jeffrey S. Vetter,,waccpd2014.txt
 1,2014,paper,An OpenACC extension for data layout transformation,Tetsuya Hoshino; Naoya Maruyama; Satoshi Matsuoka,,waccpd2014.txt
-1,2014,paper,Achieving portability and performance through OpenACC,J. A. Herdman; W. P. Gaudin; Oliver Perks; D. A. Beckingsale; Andrew C. Mallinson; Stephen A. Jarvis,,waccpd2014.txt
+1,2014,paper,Achieving portability and performance through OpenACC,J. A. Herdman; W. P. Gaudin; Oliver Perks; David Beckingsale; Andrew C. Mallinson; Stephen A. Jarvis,,waccpd2014.txt
 1,2014,paper,XcalableACC: extension of XcalableMP PGAS language using OpenACC for accelerator clusters,Masahiro Nakao; Hitoshi Murai; Takenori Shimosaka; Akihiro Tabuchi; Toshihiro Hanawa; Yuetsu Kodama; Taisuke Boku; Mitsuhisa Sato,,waccpd2014.txt
 1,2014,paper,Accelerating Kirchhoff migration on GPU using directives,Rengan Xu; Maxime R. Hugues; Henri Calandra; Sunita Chandrasekaran; Barbara M. Chapman,,waccpd2014.txt
 1,2014,paper,Accelerating a C++ CFD code with OpenACC,Jiri Kraus; Michael Schlottke; Andrew V. Adinetz; Dirk Pleiter,,waccpd2014.txt
@@ -48,6 +48,19 @@ edition,year,kind,title,people,session,programme
 7,2020,paper,GPU Acceleration of the FINE/FR CFD Solver in a Heterogeneous Environment with OpenACC Directives,X. M. Shine Zhai; David Gutzwiller; Kunal Puri; Charles Hirsch,,waccpd2020.txt
 7,2020,paper,Performance and Portability of a Linear Solver Across Emerging Architectures,Aaron C. Walden; Mohammad Zubair; Eric J. Nielsen,,waccpd2020.txt
 7,2020,paper,ADELUS: A Performance-Portable Dense LU Solver for Distributed-Memory Hardware-Accelerated Systems,Vinh Q. Dang; Joseph D. Kotulski; Sivasankaran Rajamanickam,,waccpd2020.txt
+8,2021,paper,Can Fortran's 'do concurrent' Replace Directives for Accelerated Computing?,Miko M. Stulajter; Ronald M. Caplan; Jon A. Linker,,waccpd2021.txt
+8,2021,paper,Achieving Near-Native Runtime Performance and Cross-Platform Performance Portability for Random Number Generation Through SYCL Interoperability,Vincent R. Pascuzzi; Mehdi Goli,,waccpd2021.txt
+8,2021,paper,Extending OpenMP for Machine Learning-Driven Adaptation,Chunhua Liao; Anjia Wang; Giorgis Georgakoudis; Bronis R. de Supinski; Yonghong Yan; David Beckingsale; Todd Gamblin,,waccpd2021.txt
+8,2021,paper,GPU Porting of Scalable Implicit Solver with Green's Function-Based Neural Networks by OpenACC,Kohei Fujita; Yuma Kikuchi; Tsuyoshi Ichimura; Muneo Hori; Lalith Maddegedara; Naonori Ueda,,waccpd2021.txt
+8,2021,paper,Challenges Porting a C++ Template-Metaprogramming Abstraction Layer to Directive-Based Offloading,Jeffrey Kelling; Sergey I. Bastrakov; Alexander Debus; Thomas Kluge; Matt Leinhauser; Richard Pausch; Klaus Steiniger; Jan Stephan; René Widera; Jeff Young; Michael Bussmann; Sunita Chandrasekaran; Guido Juckeland,,waccpd2021.txt
+8,2021,paper,Accelerating Quantum Many-Body Configuration Interaction with Directives,Brandon Cook; Patrick J. Fasano; Pieter Maris; Chao Yang; Dossay Oryspayev,,waccpd2021.txt
+8,2021,paper,GPU Offloading of a Large-Scale Gyrokinetic Particle-in-Cell Fortran Code on Summit: From OpenACC to OpenMP,Qiheng Cai; Junyi Cheng; Yang Chen; Marcus Wagner; Christopher S. Daley; Dossay Oryspayev; Stefan Tirkas; Sophie Redd; Scott E. Parker,,waccpd2021.txt
+9,2022,paper,Analysis of Validating and Verifying OpenACC Compilers 3.0 and Above,Aaron Jarmusch; Aaron Liu; Christian Munley; Daniel Horta; Vaidhyanathan Ravichandran; Joel E. Denny; Kyle Friedline; Sunita Chandrasekaran,,waccpd2022.txt
+9,2022,paper,OmpSs-2 and OpenACC Interoperation,Orestis Korakitis; Simon Garcia De Gonzalo; Nicolas L. Guidotti; João Barreto; José Monteiro; Antonio J. Peña,,waccpd2022.txt
+9,2022,paper,Extending MAGMA Portability with OneAPI,Anna Fortenberry; Stanimire Tomov,,waccpd2022.txt
+9,2022,paper,KokkACC: Enhancing Kokkos with OpenACC,Pedro Valero-Lara; Seyong Lee; Marc González Tallada; Joel E. Denny; Jeffrey S. Vetter,,waccpd2022.txt
+9,2022,paper,SPEL: Software tool for Porting E3SM Land Model with OpenACC in a Function Unit Test Framework,Peter Schwartz; Dali Wang; Fengming Yuan; Peter E. Thornton,,waccpd2022.txt
+9,2022,paper,GPU-Accelerated Sparse Matrix Vector Product based on Element-by-Element Method for Unstructured FEM using OpenACC,Ryota Kusakabe; Kohei Fujita; Tsuyoshi Ichimura; Muneo Hori; Lalith Maddegedara,,waccpd2022.txt
 10,2023,paper,Porting and optimizing Meso-NH to AMD MI250X GPUs,Naima Alaoui Ismaili; Philippe Wautelet; Juan Escobar Munoz; Gabriel Hautreux,,waccpd2023.txt
 10,2023,paper,Comparing a Naive and a Tree-Based N-Body Algorithm using Different Standard SYCL Implementations on Various Hardware,Tim Thüring; Marcel Breyer; Dirk Pflüger,,waccpd2023.txt
 10,2023,paper,Specialized Kernels for Optimizing GPU Offload in OpenMP,Dhruva R. Chakrabarti; Gregory Rodgers; Carlo Bertolli; Gheorghe-Teodor Bercea; Jan-Patrick Lehr; Lynd Stringer; Jan Leyonberg; Dan Palermo; Ron Lieberman,,waccpd2023.txt

@@ -35,3 +35,12 @@ edition,year,kind,title,people,session,programme
 5,2020,paper,Compiler Abstractions and Runtime for Extreme-scale SAR and CFD Workloads,Connor Imes; Alexei Colin; Naifeng Zhang; Ajitesh Srivastava; Viktor K. Prasanna; John Paul Walters,,espm22020.txt
 5,2020,paper,Refining Fortran Failed Images,Nathan T. Weeks; Glenn R. Luecke; Gurpur M. Prabhu,,espm22020.txt
 5,2020,paper,Deploying a Task-based Runtime System on Raspberry Pi Clusters,Nikunj Gupta; Steven R. Brandt; Bibek Wagle; Nanmiao Wu; Alireza Kheirkhahan; Patrick Diehl; Felix W. Baumann; Hartmut Kaiser,,espm22020.txt
+6,2021,paper,Scalable parallel algorithm for fast computation of Transitive Closure of Graphs on Shared Memory Architectures,Sarthak Patel; Bhrugu Dave; Smit Kumbhani; Mihir Desai; Sidharth Kumar; Bhaskar Chaudhury,,espm22021.txt
+6,2021,paper,Accelerating Messages by Avoiding Copies in an Asynchronous Task-based Programming Model,Nitin Bhat; Sam White; Evan Ramos; Laxmikant V. Kalé,,espm22021.txt
+6,2021,paper,Parallel SIMD - A Policy Based Solution for Free Speed-Up using C++ Data-Parallel Types,Srinivas Yadav Singanaboina; Nikunj Gupta; Auriane Reverdell; Hartmut Kaiser,,espm22021.txt
+6,2021,paper,Taskflow-San: Sanitizing Erroneous Control Flow in Taskflow Graphs,McKay Mower; Luke Majors; Tsung-Wei Huang,,espm22021.txt
+6,2021,paper,Performance Evaluation of Python Parallel Programming Models: and mpi4py,Zane Fink; Simeng Liu; Jaemin Choi; Matthias Diener; Laxmikant V. Kalé,,espm22021.txt
+6,2021,paper,Evaluation of Distributed Tasks in Stencil-based Application on GPUs,Eric Raut; Jonathon M. Anderson; Mauricio Araya-Polo; Jie Meng,,espm22021.txt
+7,2022,paper,A Selective Nesting Approach for the Sparse Multi-threaded Cholesky Factorization,Valentin Le Fèvre; Tetsuzo Usui; Marc Casas,,espm22022.txt
+7,2022,paper,"From Merging Frameworks to Merging Stars: Experiences using HPX, Kokkos and SIMD Types",Gregor Daiß; Srinivas Yadav Singanaboina; Patrick Diehl; Hartmut Kaiser; Dirk Pflüger,,espm22022.txt
+7,2022,paper,Broad Performance Measurement Support for Asynchronous Multi-Tasking with APEX,Kevin A. Huck,,espm22022.txt

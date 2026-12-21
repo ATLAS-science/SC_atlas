@@ -24,3 +24,9 @@ edition,year,kind,title,people,session,programme
 3,2017,paper,GPUMap: A Transparently GPU-accelerated Python Map Function,Ivan Pachev; Chris Lupo,,pyhpc2017.txt
 3,2017,paper,nbodykit: A Python Toolkit for Cosmology Simulations and Data Analysis on Parallel HPC Systems,Nick Hand; Yu Feng,,pyhpc2017.txt
 3,2017,paper,Python and HPC for High Energy Physics Data Analyses,Saba Sehrish; James B. Kowalkowski; Marc F. Paterno; Chris Green,,pyhpc2017.txt
+5,2020,paper,Experiences in Developing a Distributed Agent-based Modeling Toolkit with Python,Nicholson T. Collier; Jonathan Ozik; Eric R. Tatara,,pyhpc2020.txt
+5,2020,paper,Data Engineering for HPC with Python,Vibhatha Abeykoon; Niranda Perera; Chathura Widanage; Supun Kamburugamuve; Thejaka Amila Kanewala; Hasara Maithree; Pulasthi Wickramasinghe; Ahmet Uyar; Geoffrey C. Fox,,pyhpc2020.txt
+5,2020,paper,Enabling System Wide Shared Memory for Performance Improvement in PyCOMPSs Applications,Clément Foyer; Javier Conejero; Jorge Ejarque; Rosa M. Badia; Adrian Tate; Simon McIntosh-Smith,,pyhpc2020.txt
+5,2020,paper,Python Workflows on HPC Systems,Dominik Straßel; Philipp Reusch; Janis Keuper,,pyhpc2020.txt
+5,2020,paper,Accelerating Microstructural Analytics with Dask for Volumetric X-ray Images,Daniela Ushizima; Matthew McCormick; Dilworth Parkinson,,pyhpc2020.txt
+5,2020,paper,Distributed Asynchronous Array Computing with the JetLag Environment,Steven R. Brandt; Bita Hasheminezhad; Nanmiao Wu; Sayef Azad Sakin; Alex R. Bigelow; Katherine E. Isaacs; Kevin A. Huck; Hartmut Kaiser,,pyhpc2020.txt

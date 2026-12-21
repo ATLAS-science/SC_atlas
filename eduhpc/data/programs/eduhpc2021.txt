@@ -1,0 +1,10 @@
+# EduHPC 2021 (workshop no. 9), held with SC 2021
+# source: https://dblp.org/ (conf/eduhpc/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Experience and Practice Teaching an Undergraduate Course on Diverse Heterogeneous Architectures | Eitan Frachtenberg {Eitan Frachtenberg Dblpjaxjdj}
+The Hour of Cyberinfrastructure (Hour of CI): Early Findings from Pilot Study to Build Cyber Literacy for GIScience | Eric Shook {Eric Shook Dblpbcxcfhh}; Forrest J. Bowlick {Forrest J. Bowlick Dblpbhjxjfgj}; Anand Padmanabhan {Anand Padmanabhan Dblphixbe}; Karen K. Kemp {Karen K. Kemp Dblpgjxgfif}
+Educating HPC Users in the use of advanced computing technology | Eva Siegmann {Eva Siegmann Dblpcjfxigec}; Alan C. Calder {Alan C. Calder Dblpdfxhfif}; Catherine Feldman {Catherine Feldman Dblpcjfxjaeb}; Robert J. Harrison {Robert J. Harrison Dblphaxdgeg}
+Visualizing Parallel Dynamic Programming using the Thread Safe Graphics Library | Grey Ballard {Grey Ballard Dblpjfxdahf}; Sarah Parsons {Sarah Parsons Dblpahxbcfg}
+Automating Testing of Visual Observed Concurrency | Prasun Dewan {Prasun Dewan Dblpdxprasundewan}; Andrew Wortas {Andrew Wortas Dblpdabxhdhi}; Zhizhou Liu {Zhizhou Liu Dblpigxbafib}; Samuel D. George {Samuel D. George Dblpdhcxfgii}; Bowen Gu {Bowen Gu Dblpcjhxaiff}; Hao Wang {Hao Wang Dblpbibxcibc}
+Lightning Talks of EduHPC 2021 | Henry A. Gabb {Henry A. Gabb Dblpagxgdg}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Satish Puri {Satish Puri Dblpbbixffgi}; Michael D. Shah {Michael D. Shah Dblpbidxbfhg}; Rahul Toppur {Rahul Toppur Dblpdajxeecc}; Neftali Watkinson {Neftali Watkinson Dblpdjfxgiea}; Weijia Xu {Weijia Xu Dblpgixeiig}; Hui Zhang {Hui Zhang Dblpzxhuizhangg}
+Peachy Parallel Assignments (EduHPC 2021) | Henri Casanova {Henri Casanova Dblpcfxggag}; Rafael Ferreira da Silva {Rafael Ferreira da Silva Dblpaixbaaea}; Arturo González-Escribano {Arturo González-Escribano Dblpdfxhadj}; Herman Li {Herman Li Dblpdajxeeig}; Yuri Torres {Yuri Torres Dblpbbhxgjig}; David P. Bunde {David P. Bunde Dblpdaxcfjb}

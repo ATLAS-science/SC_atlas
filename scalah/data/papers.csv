@@ -61,9 +61,25 @@ edition,year,kind,title,people,session,programme
 8,2019,paper,Parallel Multigrid Methods on Manycore Clusters with IHK/McKernel,Kengo Nakajima; Balazs Gerofi; Yutaka Ishikawa; Masashi Horikoshi,,scalah2019.txt
 8,2019,paper,Making Speculative Scheduling Robust to Incomplete Data,Ana Gainaru; Guillaume Pallez,,scalah2019.txt
 8,2019,paper,Parallel SFC-based mesh partitioning and load balancing,Ricard Borrell; Guillermo Oyarzun; Damien Dosimont; Guillaume Houzeaux,,scalah2019.txt
+9,2020,paper,An Integer Arithmetic-Based Sparse Linear Solver Using a GMRES Method and Iterative Refinement,Takeshi Iwashita; Kengo Suzuki; Takeshi Fukaya,,scalah2020.txt
+9,2020,paper,Two-stage Asynchronous Iterative Solvers for multi-GPU Clusters,Pratik Nayak; Terry Cojean; Hartwig Anzt,,scalah2020.txt
+9,2020,paper,Revisiting exponential integrator methods for HPC with a mini-application,James Douglas Shanks; Wei Liu; Richard P. Smedley-Stevenson,,scalah2020.txt
+9,2020,paper,A Survey of Singular Value Decomposition Methods for Distributed Tall/Skinny Data,Drew Schmidt,,scalah2020.txt
+9,2020,paper,Replacing Pivoting in Distributed Gaussian Elimination with Randomized Techniques,Neil Lindquist; Piotr Luszczek; Jack J. Dongarra,,scalah2020.txt
+9,2020,paper,Basic Linear Algebra Operations on TensorCore GPU,Shaoshuai Zhang; Vivek Karihaloo; Panruo Wu,,scalah2020.txt
+9,2020,paper,High-Order Finite Element Method using Standard and Device-Level Batch GEMM on GPUs,Natalie Beams; Ahmad Abdelfattah; Stanimire Tomov; Jack J. Dongarra; Tzanio V. Kolev; Yohann Dudouit,,scalah2020.txt
+9,2020,paper,A Fast Scalable Iterative Implicit Solver with Green's function-based Neural Networks,Tsuyoshi Ichimura; Kohei Fujita; Muneo Hori; Lalith Maddegedara; Naonori Ueda; Yuma Kikuchi,,scalah2020.txt
+9,2020,paper,Implementation and Numerical Techniques for One EFlop/s HPL-AI Benchmark on Fugaku,Shuhei Kudo; Keigo Nitadori; Takuya Ina; Toshiyuki Imamura,,scalah2020.txt
+9,2020,paper,Performance Analysis of a Quantum Monte Carlo Application on Multiple Hardware Architectures Using the HPX Runtime,Weile Wei; Arghya Chatterjee; Kevin A. Huck; Oscar R. Hernandez; Hartmut Kaiser,,scalah2020.txt
+10,2021,paper,Iterative methods with mixed-precision preconditioning for ill-conditioned linear systems in multiphase CFD simulations,Takuya Ina; Yasuhiro Idomura; Toshiyuki Imamura; Susumu Yamashita; Naoyuki Onodera,,scalah2021.txt
+10,2021,paper,Optimized Cascadic Multigrid Parareal Method for Explicit Time-Marching Schemes,Yen-Chen Chen; Kengo Nakajima,,scalah2021.txt
+10,2021,paper,Unleashing the performance of bmSparse for the sparse matrix multiplication in GPUs,Gonzalo Berger; Manuel Freire; Renzo Marini; Ernesto Dufrechou; Pablo Ezzatti,,scalah2021.txt
+10,2021,paper,Passel: Improved Scalability and Efficiency of Distributed SVM using a Cacheless PGAS Migrating Thread Architecture,Brian A. Page; Peter M. Kogge,,scalah2021.txt
+10,2021,paper,Batched Sparse Iterative Solvers for Computational Chemistry Simulations on GPUs,Isha Aggarwal; Aditya Kashi; Pratik Nayak; Cody J. Balos; Carol S. Woodward; Hartwig Anzt,,scalah2021.txt
+10,2021,paper,Usability of Markov Chain Monte Carlo Preconditioners in Practical Problems,Mustafa Emre Sahin; Anton Lebedev; Maksims Abalenkovs; Vassil Alexandrov,,scalah2021.txt
 11,2022,paper,Implementing Asynchronous Jacobi Iteration on GPUs,Yu-Hsiang Mike Tsai; Pratik Nayak; Edmond Chow; Hartwig Anzt,,scalah2022.txt
 11,2022,paper,GPU Optimization of Lattice Boltzmann Method with Local Ensemble Transform Kalman Filter,Yuta Hasegawa; Toshiyuki Imamura; Takuya Ina; Naoyuki Onodera; Yuuichi Asahi; Yasuhiro Idomura,,scalah2022.txt
-11,2022,paper,Scalable Finite-Element Viscoelastic Crustal Deformation Analysis Accelerated with Data-Driven Method,Kohei Fujita; Sota Murakami; Tsuyoshi Ichimura; Takane Hori; Muneo Hori; Maddegedara Lalith; Naonori Ueda,,scalah2022.txt
+11,2022,paper,Scalable Finite-Element Viscoelastic Crustal Deformation Analysis Accelerated with Data-Driven Method,Kohei Fujita; Sota Murakami; Tsuyoshi Ichimura; Takane Hori; Muneo Hori; Lalith Maddegedara; Naonori Ueda,,scalah2022.txt
 11,2022,paper,MARs: Memory Access Rearrangements in Open MPI,Yicheng Li; Joseph Schuchart; George Bosilca,,scalah2022.txt
 11,2022,paper,Threshold Pivoting for Dense LU Factorization,Neil Lindquist; Mark Gates; Piotr Luszczek; Jack J. Dongarra,,scalah2022.txt
 11,2022,paper,Mixed-Precision Algorithm for Finding Selected Eigenvalues and Eigenvectors of Symmetric and Hermitian Matrices1,Yaohung M. Tsai; Piotr Luszczek; Jack J. Dongarra,,scalah2022.txt

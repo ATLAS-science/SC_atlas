@@ -99,6 +99,20 @@ edition,year,kind,title,people,session,programme
 9,2020,paper,Performance Evaluation of the Vectorizable Binary Search Algorithms on an FPGA Platform,Zheming Jin; Hal Finkel,,ia32020.txt
 9,2020,paper,Research Challenges in Compiler Technology for Sparse Tensors,Mary W. Hall,,ia32020.txt
 9,2020,paper,Memory Performance Optimization,Nuwan Jayasena,,ia32020.txt
+10,2021,paper,Implementing Performance Portable Graph Algorithms Using Task-Based Execution,Ümit V. Çatalyürek,,ia32021.txt
+10,2021,paper,Project 38: Innovative Architectures for High-Performance Computing Systems,Eric Cheng,,ia32021.txt
+10,2021,paper,Mapping Irregular Computations for Molecular Docking to the SX-Aurora TSUBASA Vector Engine,Leonardo Solis-Vasquez; Erich Focht; Andreas Koch,,ia32021.txt
+10,2021,paper,Greatly Accelerated Scaling of Streaming Problems with A Migrating Thread Architecture,Brian A. Page; Peter M. Kogge,,ia32021.txt
+10,2021,paper,Accelerating unstructured-grid CFD algorithms on NVIDIA and AMD GPUs,Christopher P. Stone; Aaron Walden; Mohammad Zubair; Eric J. Nielsen,,ia32021.txt
+10,2021,paper,No More Leaky PageRank,Scott Sallinen; Matei Ripeanu,,ia32021.txt
+10,2021,paper,Sparse Exact Factorization Update,Jinhao Chen; Timothy A. Davis; Christopher J. Lourenco; Erick Moreno-Centeno,,ia32021.txt
+10,2021,paper,Towards Scalable Data Processing in Python with CLIPPy,Peter Pirkelbauer; Seth Bromberger; Keita Iwabuchi; Roger Pearce,,ia32021.txt
+11,2022,paper,Page-Address Coalescing of Vector Gather Instructions for Efficient Address Translation,Hikaru Takayashiki; Masayuki Sato; Kazuhiko Komatsu; Hiroaki Kobayashi,,ia32022.txt
+11,2022,paper,The Evolution of a New Model of Computation,Brian A. Page; Peter M. Kogge,,ia32022.txt
+11,2022,paper,Blocking Sparse Matrices to Leverage Dense-Specific Multiplication,Paolo Sylos Labini; Massimo Bernaschi; Werner Nutt; Francesco Silvestri; Flavio Vella,,ia32022.txt
+11,2022,paper,"SparseLU, A Novel Algorithm and Math Library for Sparse LU Factorization",Pedro Valero-Lara; Cameron Greenwalt; Jeffrey S. Vetter,,ia32022.txt
+11,2022,paper,Compressed In-memory Graphs for Accelerating GPU-based Analytics,Noushin Azami; Martin Burtscher,,ia32022.txt
+11,2022,paper,Accelerating Datalog applications with cuDF,Ahmedur Rahman Shovon; Landon Richard Dyken; Oded Green; Thomas Gilray; Sidharth Kumar,,ia32022.txt
 12,2023,paper,Towards A Massive-scale Distributed Neighborhood Graph Construction,Keita Iwabuchi; Trevor Steil; Benjamin W. Priest; Roger Pearce; Geoffrey Sanders,,ia32023.txt
 12,2023,paper,A Parallel Algorithm for Updating a Multi-objective Shortest Path in Large Dynamic Networks,Arindam Khanda; S. M. Shovan; Sajal K. Das,,ia32023.txt
 12,2023,paper,cuAlign: Scalable Network Alignment on GPU Accelerators,Lizhi Xiang; Arif M. Khan; S M Ferdous; Aravind Sukumaran-Rajam; Mahantesh Halappanavar,,ia32023.txt

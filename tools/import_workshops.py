@@ -24,12 +24,16 @@ Where the papers come from (all from dblp, like the SC atlas itself, see tools/i
   VPA 2018 233-283; conf/sc/2019hust (Springer CCIS 1190): HUST 2019 pages 3-86 (then SE-HER and the
   Workshop on Interactive HPC, not here); conf/sc/2020hust (HUST/ProTools 2020): HUST pages 1-37,
   ProTools 38-88;
+- 2018-2022: some workshop books are kept by dblp under the workshop's own name, outside conf/sc/
+  (conf/pmbs-ws/2021, conf/sc-iaaa/2022 ..., see OTHER); conf/llvmhpc/2020 holds LLVM-HPC (pages 1-73)
+  and HiPar (74-103);
 - 2023-2025: one book "SC Workshops" a year (conf/sc/2023w ...); the workshop of every paper is in
   data/sources/sc-w-workshops.tsv, made from the workshop pages of the SC programmes.
 Editions without papers in dblp (2018-2022) are listed from the SC programmes (LISTED below), so that the
 gaps can be seen and filled later.
 
-Run:  python3 tools/import_workshops.py --dblp dblp-sc-all.tsv --books dblp-sc-proceedings.tsv
+Run:  python3 tools/import_workshops.py --dblp dblp-sc-all.tsv --dblp dblp-sc-ws-other.tsv
+          --books dblp-sc-proceedings.tsv --books dblp-sc-ws-other-proceedings.tsv
 (the same TAB-separated dblp files as tools/import_dblp.py; they are not kept in this repository).
 It writes, for every workshop, <id>/data/atlas.yaml, workshops.yaml, programs/<id><year>.txt and the dblp
 ids of its people at the end of <id>/data/people.yaml.
@@ -64,16 +68,28 @@ IN_BOOK = {
     ("conf/sc/2019hust", 87, 204): (None, 2019, "SE-HER and WIHPC 2019"),
     ("conf/sc/2020hust", 1, 37): ("hust", 2020, "HUST 2020"),
     ("conf/sc/2020hust", 38, 88): ("protools", 2020, "ProTools 2020"),
+    # LLVM-HPC 2020 and HiPar 2020 share one book; by their topics the compiler papers (pages 1-73) are
+    # LLVM-HPC and the last three (74-103, parallel platforms and overlays) are HiPar (not here)
+    ("conf/llvmhpc/2020", 1, 73): ("llvmhpc", 2020, "LLVM-HPC 2020"),
+    ("conf/llvmhpc/2020", 74, 103): (None, 2020, "HiPar 2020"),
 }
+# 2018-2022: some workshop books are kept by dblp outside conf/sc/, under the workshop's own name
+# (conf/pmbs-ws/2021, conf/sc-iaaa/2022 ...): dblp venue -> workshop id (found 2026-12-21 by the titles
+# "...@SC 2021" and the days and places of SC in the dblp list of proceedings)
+OTHER = {"canopie-hpc": "canopiehpc", "correctness": "correctness", "eduhpc": "eduhpc", "espmm": "espm2",
+         "exampi": "exampi", "hust-ws": "hust", "indis-ws": "indis", "isav-ws": "isav", "llvmhpc": "llvmhpc",
+         "mchpc": "mchpc", "mlhpc-ws": "ai4s", "p3hpc-ws": "p3hpc", "pawatm-ws": "pawatm", "pdsw": "pdsw",
+         "pmbs-ws": "pmbs", "protool-ws": "protools", "pyhpc-ws": "pyhpc", "sc-iaaa": "ia3", "scala-ws": "scalah",
+         "waccpd-ws": "waccpd", "xloop-ws": "xloop"}
 # Editions held at SC18-SC22 whose papers are not in dblp: workshop -> {year: own number or None}
+# (the books found later under other dblp names, see OTHER, filled pdsw 2021-22, pmbs 2020-22, scalah 2020-21,
+# ia3 2021-22, eduhpc 2021, exampi 2021-22, hust 2022, llvmhpc 2018, 2020-22, protools 2022, waccpd 2021-22,
+# espm2 2021-22, indis 2021-22, isav 2022, ai4s 2021, pyhpc 2020, pawatm 2022, correctness 2021-22,
+# mchpc 2021-22, xloop 2021, canopiehpc 2021-22)
 LISTED = {
-    "pdsw": {2021: 6, 2022: 7}, "pmbs": {2020: 11, 2021: 12, 2022: 13}, "scalah": {2018: 9, 2020: 11, 2021: 12},
-    "ia3": {2021: 11, 2022: 12}, "eduhpc": {2021: None, 2022: None}, "exampi": {2018: None, 2019: None, 2021: None, 2022: None},
-    "hust": {2018: 5, 2021: 8, 2022: 9}, "llvmhpc": {2018: 5, 2020: 6, 2021: 7, 2022: 8}, "protools": {2022: 4},
-    "waccpd": {2021: 8, 2022: 9}, "espm2": {2021: 6, 2022: 7}, "indis": {2021: 8, 2022: 9}, "isav": {2022: None},
-    "ai4s": {2018: None, 2021: None}, "pyhpc": {2018: 8, 2020: 9}, "pawatm": {2021: 4, 2022: 5},
-    "correctness": {2021: 5, 2022: 6}, "mchpc": {2021: None, 2022: None}, "dls": {2018: None},
-    "xloop": {2021: 3, 2022: 4}, "canopiehpc": {2021: 3, 2022: 4}, "hpcsyspros": {y: None for y in range(2018, 2023)},
+    "scalah": {2018: 9}, "eduhpc": {2022: None}, "exampi": {2018: None, 2019: None},
+    "hust": {2018: 5, 2021: 8}, "ai4s": {2018: None}, "pyhpc": {2018: 8}, "pawatm": {2021: 4},
+    "dls": {2018: None}, "xloop": {2022: 4}, "hpcsyspros": {y: None for y in range(2018, 2023)},
 }
 LISTED_WEB = {y: f"https://sc{y % 100}.supercomputing.org/proceedings/workshops/" for y in range(2018, 2023)}
 
@@ -212,6 +228,13 @@ def number(titles):
 
 def which(f, by_suffix, scw):
     """(workshop id, year, part name or "") of a dblp record, or None."""
+    m = re.match(r"conf/([a-z0-9-]+)/(\d{4})$", f[7])
+    if m and m.group(1) in OTHER:
+        first = pages_of(f[5])[0]
+        for (book, a, b), (w, y, part) in IN_BOOK.items():
+            if book == f[7] and a <= first <= b:
+                return (w, y, part) if w else None
+        return OTHER[m.group(1)], int(m.group(2)), ""
     m = re.match(r"conf/sc/(\d{4})([a-z][a-z0-9]*)$", f[7])
     if not m:
         return None
@@ -241,6 +264,9 @@ def date_of(text, year):
 
 
 def dblp_page(key):
+    m = re.match(r"conf/([a-z0-9-]+)/\d{4}$", key)
+    if m and m.group(1) in OTHER:          # a book kept under the workshop's own name
+        return f"https://dblp.org/db/conf/{m.group(1)}/index.html"
     year, suffix = re.match(r"conf/sc/(\d{4})([a-z0-9]+)$", key).groups()
     return f"https://dblp.org/db/conf/sc/{'sc' + year + 'w' if suffix == 'w' else suffix + year}.html"
 

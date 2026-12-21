@@ -1,0 +1,7 @@
+# ProTools 2022, held with SC 2022
+# source: https://dblp.org/ (conf/protool-ws/2022; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Performance Debugging and Tuning of Flash-X with Data Analysis Tools | Kevin A. Huck {Kevin A. Huck Dblpcbxdedi}; Xingfu Wu {Xingfu Wu Dblpwxxingfuwu}; Anshu Dubey {Anshu Dubey Dblphjxgdee}; Antigoni Georgiadou {Antigoni Georgiadou Dblpdcdxchdf}; James Austin Harris {James Austin Harris Dblpbgaxcbfa}; Tom Klosterman {Tom Klosterman Dblpcihxedjb}; Matthew Trappett {Matthew Trappett Dblpbbgxajah}; Klaus Weide {Klaus Weide Dblpejxehbb}
+Conquering Noise With Hardware Counters on HPC Systems | Marcus Ritter {Marcus Ritter Dblpbixdbbg}; Ahmad Tarraf {Ahmad Tarraf Dblpcebxajgj}; Alexander Geiß {Alexander Geiß Dblpceixhcaf}; Nour Daoud {Nour Daoud Dblpdadxjjbf}; Bernd Mohr {Bernd Mohr Dblpmxberndmohr}; Felix Wolf {Felix Wolf Dblpwxfelixwolf}
+Generating and Analyzing Program Call Graphs using Ontology | Ethan Dorta {Ethan Dorta Dblpdeaxcgba}; Yonghong Yan {Yonghong Yan Dblpjgxcfhayb}; Chunhua Liao {Chunhua Liao Dblpeexgehi}
+Performance Analysis of the CFD Solver CODA - Harnessing Synergies between Application and Performance Tools Developers | Ronny Tschüter {Ronny Tschüter Dblpjbxjije}; Immo Huismann {Immo Huismann Dblpbhfxbcci}; Bert Wesarg {Bert Wesarg Dblpbbixfefj}; Maximilian Knespel {Maximilian Knespel Dblpcfgxgfjd}

@@ -1,0 +1,9 @@
+# ScalAH 2021 (workshop no. 12), held with SC 2021
+# source: https://dblp.org/ (conf/scala-ws/2021; dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-21)
+# GAP: no sessions, session chairs or keynotes yet (programme not read).
+Iterative methods with mixed-precision preconditioning for ill-conditioned linear systems in multiphase CFD simulations | Takuya Ina {Takuya Ina Dblpbjexggdi}; Yasuhiro Idomura {Yasuhiro Idomura Dblpabxhdja}; Toshiyuki Imamura {Toshiyuki Imamura Dblpfgxecif}; Susumu Yamashita {Susumu Yamashita Dblpcidxdach}; Naoyuki Onodera {Naoyuki Onodera Dblpeaxjhfb}
+Optimized Cascadic Multigrid Parareal Method for Explicit Time-Marching Schemes | Yen-Chen Chen {Yen-Chen Chen Dblpdhxiaab}; Kengo Nakajima {Kengo Nakajima Dblphexeddd}
+Unleashing the performance of bmSparse for the sparse matrix multiplication in GPUs | Gonzalo Berger {Gonzalo Berger Dblpdajxjjig}; Manuel Freire {Manuel Freire Dblpdadxhech}; Renzo Marini {Renzo Marini Dblpdbaxaacb}; Ernesto Dufrechou {Ernesto Dufrechou Dblpbdcxhejd}; Pablo Ezzatti {Pablo Ezzatti Dblphbxicdj}
+Passel: Improved Scalability and Efficiency of Distributed SVM using a Cacheless PGAS Migrating Thread Architecture | Brian A. Page {Brian A. Page Dblpccjxcdjf}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+Batched Sparse Iterative Solvers for Computational Chemistry Simulations on GPUs | Isha Aggarwal {Isha Aggarwal Dblpdajxjgag}; Aditya Kashi {Aditya Kashi Dblpcffxfcde}; Pratik Nayak {Pratik Nayak Dblpcecxjgaa}; Cody J. Balos {Cody J. Balos Dblpcejxiaia}; Carol S. Woodward {Carol S. Woodward Dblpdaxbdcd}; Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}
+Usability of Markov Chain Monte Carlo Preconditioners in Practical Problems | Mustafa Emre Sahin {Mustafa Emre Sahin Dblpcghxidga}; Anton Lebedev {Anton Lebedev Dblpbibxeifd}; Maksims Abalenkovs {Maksims Abalenkovs Dblpcacxafch}; Vassil Alexandrov {Vassil Alexandrov Dblpifxcjab}

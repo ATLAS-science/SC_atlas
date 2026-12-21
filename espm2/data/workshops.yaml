@@ -17,5 +17,5 @@
 - {n: 3, year: 2017, dates: "November 12-17, 2017", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/espm2017.html", program: "espm22017.txt", checked: true, host: sc}   # 3rd ESPM2
 - {n: 4, year: 2018, dates: "November 11-16, 2018", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/sc/espm2018.html", program: "espm22018.txt", checked: true, host: sc}   # 4th ESPM2
 - {n: 5, year: 2020, dates: "November 11, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://dblp.org/db/conf/sc/espm2020.html", program: "espm22020.txt", checked: true, host: sc}   # 5th ESPM2
-- {n: 6, year: 2021, dates: "", place: "St. Louis, Missouri, USA", web: "https://sc21.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 6th ESPM2
-- {n: 7, year: 2022, dates: "", place: "Dallas, Texas, USA", web: "https://sc22.supercomputing.org/proceedings/workshops/", program: "", checked: false, host: sc}   # 7th ESPM2
+- {n: 6, year: 2021, dates: "November 15, 2021", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/espmm/index.html", program: "espm22021.txt", checked: true, host: sc}   # 6th ESPM2
+- {n: 7, year: 2022, dates: "November 13-18, 2022", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/espmm/index.html", program: "espm22022.txt", checked: true, host: sc}   # 7th ESPM2
