@@ -1,0 +1,1678 @@
+{
+ "year": 2022,
+ "source": "https://sc22.supercomputing.org/attend/schedule/ (full programme: opening session, invited talks, plenary, awards, panels, papers, tutorials)",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "SC22 Opening Session",
+   "chairs": [
+    "Candace Culhane {Candace Culhane Dblpdahxeiai}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "ACM A.M. Turing Award Lecture",
+     "authors": [
+      "Jack Dongarra {Jack J. Dongarra Dblpdxjackdongarra}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks - Tuesday Morning: Harrod & Asanović",
+   "chairs": [
+    "Robert Patti {Robert Patti Dblpiixjffd}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "AGILE: The Future of Data Centric Computing",
+     "authors": [
+      "William Harrod {William J. Harrod Dblpaixgcch}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Advancing HPC with RISC-V",
+     "authors": [
+      "Krste Asanović {Krste Asanovic Dblpaxkrsteasanovic}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks - Tuesday Afternoon: Michielsen & Metcalfe",
+   "chairs": [
+    "Scott Pakin {Scott Pakin Dblpabxdjh}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Integrating Quantum and High-Performance Computers for Practical Quantum Computing",
+     "authors": [
+      "Kristel Michielsen {Kristel Michielsen Dblphgxddhf}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "State of the Art: Quantum Technologies",
+     "authors": [
+      "Michael Metcalfe"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks - Wednesday Morning: Girone & Markowitz",
+   "chairs": [
+    "Giri Chukkapalli {Giri Chukkapalli Dblpceexjbch}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Exascale Science Challenges at CERN",
+     "authors": [
+      "Maria Girone {Maria Girone Dblpbiaxhjjc}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Biology Is All You Need",
+     "authors": [
+      "David Markowitz"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks - Wednesday Afternoon: Sanbonmatsu & Ganguly",
+   "chairs": [
+    "Timothy C. Germann {Timothy C. Germann Dblpchxebed}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Supercomputing in the Biological Sciences: Toward Zettascale and Yottascale Simulations",
+     "authors": [
+      "Karissa Sanbonmatsu"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "A Convergence of Complexities in Climate Systems and the Role of High-Performance Computing",
+     "authors": [
+      "Auroop Ganguly"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks - Plenary: Wedi & Benini",
+   "chairs": [
+    "Michèle Weiland {Michèle Weiland Dblphjxiajf}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Destination Earth – High Performance Computing for Weather and Climate",
+     "authors": [
+      "Nils Wedi {Nils Wedi Dblpbecxjgae}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Open Platforms for Energy-Efficient Scalable Computing",
+     "authors": [
+      "Luca Benini {Luca Benini Dblpbxlucabenini}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks - Thursday morning: Ceze & Thompson",
+   "chairs": [
+    "Steve Wallach {Steve Wallach Dblpbhxej}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Improving ML Model Portability, Productivity, and Performance with Apache TVM and the OctoML Platform",
+     "authors": [
+      "Luis Ceze {Luis Ceze Dblpjfxfcgd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "HPC Accelerates Plenary",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The Many Dimensions of HPC Acceleration",
+     "authors": [
+      "Addison Snell {Addison Snell Dblpebdxahhf}",
+      "Jim Cherry",
+      "Shubho Sengupta {Shubho Sengupta Dblpbehxbcca}",
+      "Georgia Tourassi {Georgia Tourassi Dblpedaxaahi}",
+      "Thomas Schulthess {Thomas C. Schulthess Dblpjixcgec}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gordon Bell Prize Finalist Session 1",
+   "chairs": [
+    "John Taylor"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extreme-Scale Many-against-Many Protein Similarity Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reshaping Geostatistical Modeling and Prediction for Extreme-Scale Environmental Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pushing the Frontier in the Design of Laser-Based Electron Accelerators with Groundbreaking Mesh-Refined Particle-In-Cell Simulations on Exascale-Class Supercomputers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Gordon Bell Prize Finalist Session 2",
+   "chairs": [
+    "Barbara Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extreme Scale Earthquake Simulation with Uncertainty Quantification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "2.5 Million-Atom Ab Initio Electronic-Structure Simulation of Complex Metallic Heterostructures with DGDFT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exaflops Biomedical Knowledge Graph Analytics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACM and IEEE-CS Award Presentations",
+   "chairs": [
+    "William D. Gropp {William Gropp Dblpgxwilliamgropp}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "2022 ACM/IEEE-CS Ken Kennedy Award",
+     "authors": [
+      "Ian Foster {Ian T. Foster Dblpfxiantfoster}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "2022 IEEE Sidney Fernbach Award",
+     "authors": [
+      "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "2022 IEEE-CS Seymour Cray Computer Engineering Award",
+     "authors": [
+      "Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gordon Bell COVID-19 Finalist Session 1",
+   "chairs": [
+    "Edmond Chow {Edmond Chow Dblpjgxcfac}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "GenSLMs: Genome-scale language models reveal SARS-CoV-2 evolutionary dynamics",
+     "authors": [
+      "Maxim Zvyagin {Maxim Zvyagin Dblpcjdxcbed}",
+      "Alexander Brace {Alexander Brace Dblpchgxgbid}",
+      "Kyle Hippe {Kyle Hippe Dblpcifxgfed}",
+      "Yuntian Deng {Yuntian Deng Dblpbggxbhca}",
+      "Bin Zhang",
+      "Cindy Bohorquez",
+      "Austin Clyde {Austin Clyde Dblpcgexfaed}",
+      "Bharat Kale {Bharat Kale Dblpcacxbjgf}",
+      "Danilo Perez-Rivera {Danilo Perez-Rivera Dblpdfixgjjc}",
+      "Heng Ma {Heng Ma Dblpijxggge}",
+      "Carla M. Mann {Carla M. Mann Dblpbgbxfggi}",
+      "Michael Irvin",
+      "J. Gregory Pauloski {J. Gregory Pauloski Dblpcdfxdehe}",
+      "Logan Ward {Logan T. Ward Dblpcajxcged}",
+      "Valerie Hayot-Sasson {Valérie Hayot-Sasson Dblpcbaxcdhg}",
+      "Murali Emani {Murali Emani Dblpbchxjfje}",
+      "Sam Foreman {Sam Foreman Dblpcjcxdihi}",
+      "Zhen Xie {Zhen Xie Dblpjaxedgg}",
+      "Diangen Lin {Diangen Lin Dblpdfixhace}",
+      "Maulik Shukla {Maulik Shukla Dblpeexcfgc}",
+      "Weili Nie {Weili Nie Dblpbehxehig}",
+      "Josh Romero {Josh Romero Dblpddixeafh}",
+      "Christian Dallago {Christian Dallago Dblpcebxccha}",
+      "Arash Vahdat {Arash Vahdat Dblpjcxibai}",
+      "Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}",
+      "Thomas Gibbs {Thomas Gibbs Dblpdfixhaaf}",
+      "Ian Foster {Ian T. Foster Dblpfxiantfoster}",
+      "James J. Davis {James J. Davis Dblpbeaxceccyb}",
+      "Michael Papka {Michael E. Papka Dblpcbxfgcd}",
+      "Thomas Brettin {Thomas S. Brettin Dblpibxfajb}",
+      "Rick Stevens {Rick Stevens Dblpsxricklstevens}",
+      "Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}",
+      "Venkatram Vishwanath {Venkatram Vishwanath Dblpdaxgdgj}",
+      "Arvind Ramanathan {Arvind Ramanathan Dblpfbxfghf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Running Ahead of Evolution - AI Based Simulation for Predicting Future High-Risk SARS-CoV-2 Variants",
+     "authors": [
+      "Jie Chen",
+      "Zhiwei Nie {Zhiwei Nie Dblpdgcxgiff}",
+      "Yu Wang {Yu Wang Dblpwxyuwangc}",
+      "Kai Wang {Kai Wang Dblphixcacc}",
+      "Fan Xu {Fan Xu Dblpffxgbdeyg}",
+      "Zhennan Wang",
+      "Guoli Song {Guoli Song Dblpbedxaeeh}",
+      "Xiansong Huang {Xiansong Huang Dblpcfgxieff}",
+      "Zhixiang Ren {Zhixiang Ren Dblpcbxigjc}",
+      "Bin Zhou",
+      "Chao Yang {Chao Yang Dblpaaxfighyb}",
+      "Yonghong Tian {Yonghong Tian Dblpigxfifh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "TwoFold: highly accurate structure and affinity prediction for protein-ligand complexes from sequences",
+     "authors": [
+      "Darren J. Hsu {Darren Hsu Dblpdhgxjbjc}",
+      "Hao Lu {Hao Lu Dblphcxfeccyb}",
+      "Aditya Kashi {Aditya Kashi Dblpcffxfcde}",
+      "Michael Matheson {Michael A. Matheson Dblpajxcgfj}",
+      "John Gounley {John Gounley Dblpbiixcegc}",
+      "Feiyi Wang {Feiyi Wang Dblpijxbbba}",
+      "Wayne Joubert {Wayne Joubert Dblpjaxcjjd}",
+      "Jens Glaser {Jens Glaser Dblpbgdxaijc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Composable Systems Opportunities and Challenges",
+     "authors": [
+      "I-Hsin Chung {I-Hsin Chung Dblphexbhcd} [moderator]",
+      "Wen-mei Hwu {Wen-mei W. Hwu Dblpadxegda}",
+      "Carl Pearson {Carl Pearson Dblpbejxffaj}",
+      "Brian Pan",
+      "Kaoutar El Maghraoui {Kaoutar El Maghraoui Dblpbjxcgfi}",
+      "Christian Pinto {Christian Pinto Dblphjxidga}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Empowering STEM Women with Skills for Success: How to Offset the Paradoxical Skills Asymmetry at a Workplace",
+     "authors": [
+      "Olga Scrivner {Olga Scrivner Dblpbegxeaff} [moderator]",
+      "Anju Singh {Anju Singh Dblpbdgxeghi}",
+      "Janet Sebastian",
+      "Priya Sarathy",
+      "Doaa Taha",
+      "Mary Ann Leung {Mary Ann Leung Dblpebcxghjj}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Smackdown! Does HPC Need Composable Infrastructures Now?",
+     "authors": [
+      "Dan Olds [moderator]",
+      "Addison Snell {Addison Snell Dblpebdxahhf}",
+      "Gary Grider {Gary Grider Dblpdbxghfd}",
+      "Dan Stanzione {Dan Stanzione Dblpiixgjac}",
+      "Andrew Jones",
+      "Maria del Carmen Ruiz Varela {Maria Ruiz Varela Dblpafxbecb}",
+      "Ruth Marinshaw {Ruth Marinshaw Dblpbdcxhgbd}",
+      "William Scullin {William Scullin Dblpfhxeadg}",
+      "Alan Sill {Alan Sill Dblpbddxcfea}",
+      "Frank Würthwein {Frank Würthwein Dblpgjxfaaa}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Memory Heterogeneity in High Performance Computing",
+     "authors": [
+      "Dong Li {Dong Li Dblpehxeicgyb} [moderator]",
+      "Gokcen Kestor {Gokcen Kestor Dblpjbxjgjb}",
+      "Sudharshan Vazhkudai {Sudharshan S. Vazhkudai Dblpvxsudharshansvazhkudai}",
+      "Sergey Blagodurov {Sergey Blagodurov Dblpfexhhjf}",
+      "Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}",
+      "Piotr Balcer {Piotr Balcer Dblpdgfxicie}",
+      "Antonio Peña {Antonio J. Peña Dblpjbxicdj}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Relaxing Correctness via Approximate Computing: Is It Feasible in HPC?",
+     "authors": [
+      "Ignacio Laguna {Ignacio Laguna Dblphixfdac} [moderator]",
+      "David H. Bailey {David H. Bailey Dblphexcjcf}",
+      "Osman Unsal {Osman S. Unsal Dblphjxbiaj}",
+      "Harshitha Menon {Harshitha Menon Dblpbcbxbech}",
+      "Hartwig Anzt {Hartwig Anzt Dblpgjxigfc}",
+      "Radha Venkatagiri {Radha Venkatagiri Dblpbeixjfih}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Runtimes Systems for Extreme Heterogeneity: Challenges and Opportunities",
+     "authors": [
+      "Pedro Valero-Lara {Pedro Valero-Lara Dblpahxjhge} [moderator]",
+      "Jeffrey Vetter {Jeffrey S. Vetter Dblpbdxfcia}",
+      "Michael Wong {Michael Wong Dblpggxbeaj}",
+      "Johannes Doerfert {Johannes Doerfert Dblpbdcxgjce}",
+      "Rosa Badia {Rosa M. Badia Dblpiixjcj}",
+      "George Bosilca {George Bosilca Dblpddxfgcd}",
+      "Olivier Aumage {Olivier Aumage Dblpigxhag}",
+      "Sunita Chandrasekaran {Sunita Chandrasekaran Dblpcixcicg}",
+      "Jesus Labarta {Jesús Labarta Dblpihxejde}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Computing at the Edge: A Discussion about Supporting Recent US Space Missions",
+     "authors": [
+      "Daniel Duffy {Daniel Duffy Dblpbhdxjeaf} [moderator]",
+      "William Thigpen {William Thigpen Dblpgaxebce}",
+      "Mark Fernandez",
+      "Jennifer Ott"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Reinventing High-Performance Computing",
+     "authors": [
+      "Daniel Reed {Daniel A. Reed Dblpihxcbab} [moderator]",
+      "Dorian Arnold {Dorian Arnold Dblpdebxieag}",
+      "Jack Dongarra {Jack J. Dongarra Dblpdxjackdongarra}",
+      "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}",
+      "Katherine Yelick {Katherine A. Yelick Dblpyxkayelick}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Transforming the Future of HPC with Silicon Photonics",
+     "authors": [
+      "John Shalf {John Shalf Dblpeaxcbjh} [moderator]",
+      "Keren Bergman {Keren Bergman Dblpdexdcfh}",
+      "Mark Wade {Mark Wade Dblpbchxiahc}",
+      "Gordon Keeler",
+      "Larry Dennison {Larry Dennison Dblpfexbajcg}",
+      "Richard Carlson {Richard Carlson Dblpfgxfigf}",
+      "Fabrizio Petrini {Fabrizio Petrini Dblpibxfbcd}",
+      "Mike Haney {Mike Haney Dblpadxghje}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Do Domain-Specific Processors Need a Domain-Specific Networks?",
+     "authors": [
+      "Dennis Abts {Dennis Abts Dblpfixcjij} [moderator]",
+      "Steve Scott {Steve Scott Dblpjcxhbj}",
+      "Duncan Roweth {Duncan Roweth Dblphixcb}",
+      "Larry Dennison {Larry Dennison Dblpfexbajcg}",
+      "Jeffrey Vetter {Jeffrey S. Vetter Dblpbdxfcia}",
+      "Venkatram Vishwanath {Venkatram Vishwanath Dblpdaxgdgj}",
+      "Alireza Ghaffarkhah {Alireza Ghaffarkhah Dblpfaxcaia}",
+      "Brian Towles {Brian Towles Dblpfixccee}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Pain of Porting: Lowering the Barrier to Emerging Technologies",
+     "authors": [
+      "Johannes de Fine Licht {Johannes de Fine Licht Dblpcbexhbbi} [moderator]",
+      "Christian Trott {Christian R. Trott Dblpicxifhf}",
+      "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}",
+      "Anshu Dubey {Anshu Dubey Dblphjxgdee}",
+      "Erik Draeger {Erik W. Draeger Dblpabxhaeh}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Facing the Unexpected: Disaster Management Capabilities",
+     "authors": [
+      "Daniel Reed {Daniel A. Reed Dblpihxcbab} [moderator]",
+      "Anna Maria Bailey {Anna Maria Bailey Dblpbdhxafbj}",
+      "Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}",
+      "Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}",
+      "David Martinez {David J. Martinez Dblpbdaxhedc}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Quantum Computing: A Future for HPC Acceleration?",
+     "authors": [
+      "Sven Karlsson {Sven Karlsson Dblpbdxgfa} [moderator]",
+      "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}",
+      "Anne Matsuura {Anne Matsuura Dblpajxbahjc}",
+      "Travis Humble {Travis Humble Dblpefaxffie}",
+      "Natalia Vassilieva {Natalia Vassilieva Dblpjhxbcai}",
+      "Laura Schulz {Laura Brandon Schulz Dblpcjixfeci}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "The oneAPI Software Abstraction for Accelerated Computing",
+     "authors": [
+      "Henry Gabb {Henry Gabb Dblpcjfxebia} [moderator]",
+      "James Reinders {James Reinders Dblpibxgifg}",
+      "Aksel Alpay {Aksel Alpay Dblpcgdxhjde}",
+      "Kumudha Narasimhan {Kumudha Narasimhan Dblpcaixbihd}",
+      "Ronan Keryell {Ronan Keryell Dblpiixfhah}",
+      "Zheming Jin {Zheming Jin Dblpbcexjece}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Computational Biology Applications",
+   "chairs": [
+    "Daniela Ushizima {Daniela Mayumi Ushizima Dblphjxfbic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Correlated Fragment Molecular Orbital Calculations on Summit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image Gradient Decomposition for Parallel and Memory-Efficient Ptychographic Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "P-Massive: A Real-Time Search Engine for a Multi-Terabyte Mass Spectrometry Database",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPC Network Architecture",
+   "chairs": [
+    "Mariam Kiran {Mariam Kiran Dblpigxfhi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Building Blocks for Network-Accelerated Distributed File Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HammingMesh: A Network Topology for Large-Scale Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PolarFly: A Cost-Effective and Flexible Low-Diameter Topology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Quantum Computing and Simulation",
+   "chairs": [
+    "John Shalf {John Shalf Dblpeaxcbjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining Hard and Soft Constraints in Quantum Constraint-Satisfaction Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large-Scale Simulation of Quantum Computational Chemistry on a New Sunway Supercomputer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Charter: Identifying the Most-Critical Gate Operations in Quantum Circuits via Amplified Gate Reversibility",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algebraic Applications",
+   "chairs": [
+    "Dingwen Tao {Dingwen Tao Dblpbgcxaiac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deinsum: Practically I/O Optimal Multi-Linear Algebra",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Addressing Irregular Patterns of Matrix Computations on GPUs and Their Impact on Applications Powered by Sparse Direct Solvers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Elliptic Curve Digital Signature Algorithms on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic Computing and Inference",
+   "chairs": [
+    "Xipeng Shen {Xipeng Shen Dblpdgxebhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate Computing Through the Lens of Uncertainty Quantification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Positive-Phase Temperature Scaling for Quantum-Assisted Boltzmann Machine Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS-Aware Irregular Collaborative Inference for Improving Throughput of DNN Services",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Management",
+   "chairs": [
+    "Kento Sato {Kento Sato Dblphbxdagj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DayDream: Executing Dynamic Scientific Workflows on Serverless Platforms with Hot Starts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LabStor: A Modular and Extensible Platform for Developing High-Performance, Customized I/O Stacks in Userspace",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Scalable Resource Management for Supercomputers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault-Tolerance and Data Compression",
+   "chairs": [
+    "Frank Mueller {Frank Mueller Dblpegxcjddyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mitigating Silent Data Corruptions in HPC Applications across Multiple Program Inputs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Taxonomy of Error Sources in HPC I/O Machine Learning Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Random Access to Hierarchically-Compressed Data on GPU",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix Computation Algorithms I",
+   "chairs": [
+    "Ramakrishnan Kannan {Ramakrishnan Kannan Dblpjixfjjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CA3DMM: A New Algorithm Based on a Unified View of Parallel Matrix Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Distributed High-Order Stencil Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symmetric Block-Cyclic Distribution: Fewer Communications Leads to Faster Dense Cholesky Factorization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Correctness and Optimization",
+   "chairs": [
+    "Nicholas Malaya {Nicholas Malaya Dblpbdexfbea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memory Optimizations in an Array Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vectorizing Sparse Matrix Computations with Partially-Strided Codelets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding Inputs that Trigger Floating-Point Exceptions in GPUs via Bayesian Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware-Efficient Machine Learning",
+   "chairs": [
+    "Didem Unat {Didem Unat Dblpjgxcjjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Quantized Sparse Matrix Operations on Tensor Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LightSeq2: Accelerated Training for Transformer-Based Models on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoGNN: Efficient Scheduling for Concurrent GNN Training on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Modeling, Scaling, and Characterization",
+   "chairs": [
+    "Georg Hager {Georg Hager Dblpidxgcac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Graph 500 SSSP to 140 Trillion Edges with over 40 Million Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Study of Workload Interference with Intelligent Routing on Dragonfly",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SERVIZ: A Shared In Situ Visualization Service",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Serverless Computing",
+   "chairs": [
+    "Probir Roy {Probir Roy Dblpbbhxjcbi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Unused: Non-Invasive Dynamic FaaS Infrastructure with HPC-Whisk",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Canary: Fault-Tolerant FaaS for Stateful Time-Sensitive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SFS: Smart OS Scheduling for Serverless Functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dealing with Software Dependencies and Federated Learning",
+   "chairs": [
+    "Silvina Caino-Lores {Silvina Caino-Lores Dblpbffxejeb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mapping Out the HPC Dependency Chaos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Answer Set Programming for HPC Dependency Solving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPATL: Salient Parameter Aggregation and Transfer Learning for Heterogeneous Federated Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms",
+   "chairs": [
+    "Hang Liu {Hang Liu Dblpedxggjayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ProbGraph: High-Performance and High-Accuracy Graph Mining with Probabilistic Set Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Blaze: Fast Graph Processing on Fast SSDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GraphFly: Efficient Asynchronous Streaming Graphs Processing via Dependency-Flow",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPC and ML",
+   "chairs": [
+    "Nikoli Dryden {Nikoli Dryden Dblpbeixbchd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DeepSpeed- Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HyLo: A Hybrid Low-Rank Natural Gradient Descent Method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AI for Quantum Mechanics: High Performance Quantum Many-Body Simulations via Deep Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphs and GPUs",
+   "chairs": [
+    "Toyotaro Suzumura {Toyotaro Suzumura Dblpjjxiee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VSGM: View-Based GPU-Accelerated Subgraph Matching on Large Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STMatch: Accelerating Graph Pattern Matching on GPU with Stack-Based Loop Optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WholeGraph: A Fast Graph Neural Network Training Framework with Multi-GPU Distributed Shared Memory Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Storage",
+   "chairs": [
+    "Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SeqDLM: A Sequencer-Based Distributed Lock Manager for Efficient Shared File Access in a Parallel File System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MetaWBC: POSIX-Compliant Metadata Write-Back Caching for Distributed File Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GUFI: Fast, Secure File System Metadata Search for Both Privileged and Unprivileged Users",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Using Compilers for Optimization",
+   "chairs": [
+    "Tan Nguyen {Tan Nguyen Dblphexjhhfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AD for an Array Language with Nested Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SpDISTAL: Compiling Distributed Sparse Tensor Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Automatic Differentiation of Multiple Parallel Paradigms through Compiler Augmentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compression",
+   "chairs": [
+    "Philippe Bonnet {Philippe Bonnet Dblpbxpbonnet}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accelerating Parallel Write via Deeply Integrating Predictive Lossy Compression with HDF5",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Quality Metric Oriented Error Bounded Lossy Compression for Scientific Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "vGraph: Memory-Efficient Multicore Graph Processing for Traversal-Centric Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Improvement",
+   "chairs": [
+    "Michèle Weiland {Michèle Weiland Dblphjxiajf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Boosting Performance Optimization with Interactive Data Movement Visualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Not All GPUs Are Created Equal: Characterizing Variability in Large-Scale, Accelerator-Rich Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AlphaSparse: Generating High Performance SpMV Codes Directly from Sparse Matrices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Task Scheduling",
+   "chairs": [
+    "Olga Pearce {Olga Pearce Dblpdaxicba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "UniQ: A Unified Programming Model for Efficient Quantum Circuit Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Irregular Parallelism with GPUs: Getting CPUs Out of the Way",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parla: A Python Orchestration System for Heterogeneous Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fast and Efficient Model Training",
+   "chairs": [
+    "Nikoli Dryden {Nikoli Dryden Dblpbeixbchd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EL-Rec: Efficient Large-Scale Recommendation Model Training via Tensor-Train Embedding Table",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STRONGHOLD: Fast and Affordable Billion-Scale Deep Learning Model Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HGL: Accelerating Heterogeneous GNN Training with Holistic Representation and Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulations and Modeling",
+   "chairs": [
+    "Xiaohu Guo {Xiaohu Guo Dblpgixfdjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Productive Performance Engineering for Weather and Climate Modeling with Python",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of Full-Core Reactor Simulations on Summit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A GPU-Accelerated AMR Solver for Gravitational Wave Propagation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "State of the Practice",
+   "chairs": [
+    "Martin Schulz {Martin Schulz Dblpahxgffj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From Correctable Memory Errors to Uncorrectable Memory Errors: What Error Bits Tell",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lessons Learned on MPI+Threads Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Climbing the Summit and Pushing the Frontier of Mixed Precision Benchmarks at Extreme Scale",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HPC Architecture and Architectural Support",
+   "chairs": [
+    "Ana Lucia Varbanescu {Ana Lucia Varbanescu Dblpgcxddba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable Deep Learning-Based Microarchitecture Simulation on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TD-NUCA: Runtime Driven Management of NUCA Caches in Task Dataflow Programming Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReSemble: Reinforced Ensemble Framework for Data Prefetching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix Computation Algorithms II",
+   "chairs": [
+    "Sameh Abdulah {Sameh Abdulah Dblpcafxdcdj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "W-Cycle SVD: A Multilevel Algorithm for Batched SVD on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Linear Time Dense Direct Solver for 3-D Problems without Trailing Sub-Matrix Dependencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Linear Systems on a GPU with Hierarchically Off-Diagonal Low-Rank Approximations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and Storage Performance",
+   "chairs": [
+    "Min Si {Min Si Dblpbbixffdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Graph Neural Networks Based Memory Inefficiency Detection Using Selective Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Reuse Interval for Optimized Web Caching: An LSTM-Based Machine Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Out of Hypervisor (OoH): Efficient Dirty Page Tracking in Userspace Using Hardware Virtualization Features",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Advanced MPI Programming",
+     "authors": [
+      "Pavan Balaji {Pavan Balaji Dblphaxcejb}",
+      "William Gropp {William Gropp Dblpgxwilliamgropp}",
+      "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}",
+      "Rajeev Thakur {Rajeev Thakur Dblpbjxfdfb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Advanced OpenMP: Host Performance and 5.2 Features",
+     "authors": [
+      "Christian Terboven {Christian Terboven Dblpjjxgjbj}",
+      "Michael Klemm {Michael Klemm Dblpaexfcca}",
+      "Ruud van der Pas {Ruud van der Pas Dblpdfxbdeg}",
+      "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Deep Learning at Scale",
+     "authors": [
+      "Steven Farrell {Steven Farrell Dblpcdcxfgde}",
+      "Peter Harrington {Peter Harrington Dblpcchxhegc}",
+      "Thorsten Kurth {Thorsten Kurth Dblpbigxcied}",
+      "Josh Romero {Josh Romero Dblpddixeafh}",
+      "Aristeidis Tsaris {Aristeidis Tsaris Dblpcgixhhjg}",
+      "Junqi Yin {Junqi Yin Dblpfhxbbchd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Networking Technologies for High-Performance Computing",
+     "authors": [
+      "Dhabaleswar Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}",
+      "Hari Subramoni {Hari Subramoni Dblpgfxbjfi}",
+      "Kaushik Kandadi Suresh {Kaushik Kandadi Suresh Dblpcfixhebd}",
+      "Bharath Ramesh {Bharath Ramesh Dblpcfixhbgh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Quantum Computing",
+     "authors": [
+      "Scott Pakin {Scott Pakin Dblpabxdjh}",
+      "Eleanor G. Rieffel {Eleanor G. Rieffel Dblpgfxbdef}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Managing HPC Software Complexity with Spack",
+     "authors": [
+      "Todd Gamblin {Todd Gamblin Dblpbjxgfaf}",
+      "Gregory Becker {Gregory Becker Dblpbjexbdgc}",
+      "Massimiliano Culpo {Massimiliano Culpo Dblpcjgxdide}",
+      "Tamara Dahlgren {Tamara Dahlgren Dblpcexhg}",
+      "Adam J. Stewart {Adam J. Stewart Dblpcijxfbjd}",
+      "Harmen Stoppels"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Node-Level Performance Engineering",
+     "authors": [
+      "Georg Hager {Georg Hager Dblpidxgcac}",
+      "Thomas Gruber {Thomas Gruber Dblpiaxfaajye}",
+      "Gerhard Wellein {Gerhard Wellein Dblpaaxdhba}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Parallel Computing 101",
+     "authors": [
+      "Quentin Stout {Quentin F. Stout Dblpsxquentinfstout}",
+      "Christiane Jablonowski {Christiane Jablonowski Dblpdjxefji}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Parallel I/O In Practice",
+     "authors": [
+      "Rob Latham",
+      "Robert Ross {Robert B. Ross Dblprxrbross}",
+      "Brent Welch {Brent Welch Dblpdjxghab}",
+      "Glenn Lockwood {Glenn K. Lockwood Dblpbeixbccj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "The OpenMP Common Core: A \"Hands-On\" Introduction",
+     "authors": [
+      "Tim Mattson {Timothy G. Mattson Dblpfgxhje}",
+      "Yun He {Yun He Dblpacxghdbyc}",
+      "Alice Koniges {Alice E. Koniges Dblpbcxejba}",
+      "David Eder {David C. Eder Dblpifxbbea}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Using Containers to Accelerate HPC",
+     "authors": [
+      "Shane Canon {Shane Richard Canon Dblphhxbhge}",
+      "Eduardo Arango Gutierrez",
+      "Sameer Shende {Sameer Shende Dblpfhxgedb}",
+      "Alexis Espinosa {Alexis Espinosa Dblpdigxdibj}",
+      "Andrew Younge {Andrew J. Younge Dblpgdxhgie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Accelerating Portable HPC Applications with Standard C++",
+     "authors": [
+      "Gonzalo Brito Gadeschi {Gonzalo Brito Gadeschi Dblpcjdxiafh}",
+      "Jonas Latt {Jonas Lätt Dblpcgxffda}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Better Scientific Software",
+     "authors": [
+      "David E. Bernholdt {David E. Bernholdt Dblpahxfbhd}",
+      "Anshu Dubey {Anshu Dubey Dblphjxgdee}",
+      "Patricia A. Grubel {Patricia A. Grubel Dblpbhaxcbcj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Mastering Tasking with OpenMP",
+     "authors": [
+      "Christian Terboven {Christian Terboven Dblpjjxgjbj}",
+      "Michael Klemm {Michael Klemm Dblpaexfcca}",
+      "Xavier Teruel {Xavier Teruel Dblpiexcegb}",
+      "Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "ADIOS-2: A Framework to Enable HPC Tools for Extreme Scale I/O, in situ Visualization, and Performance Analysis",
+     "authors": [
+      "Norbert Podhorszki {Norbert Podhorszki Dblpcixcha}",
+      "Scott Klasky {Scott Klasky Dblpedxbhfd}",
+      "Sameer Shende {Sameer Shende Dblpfhxgedb}",
+      "Kevin Huck {Kevin A. Huck Dblpcbxdedi}",
+      "Caitlin Ross {Caitlin Ross Dblpbiaxbiid}",
+      "Ana Gainaru {Ana Gainaru Dblpfhxibjf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Best Practices for HPC in the Cloud",
+     "authors": [
+      "Maxime Hugues",
+      "Kelly Werner",
+      "Pierre-Yves Aquilanti {Pierre-Yves Aquilanti Dblpdhxjgdh}",
+      "Karthik Raman {Karthik Raman Dblpabxhahb}",
+      "Lowell Wofford {Lowell Wofford Dblpdcexjggg}",
+      "Jyothi Venkatesh",
+      "Timothy Brown {Timothy Brown Dblpdfxhccc}",
+      "Alex Iankoulski",
+      "Francesco Ruffino {Francesco Ruffino Dblpbedxegfd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Efficient Distributed GPU Programming for Exascale",
+     "authors": [
+      "Andreas Herten {Andreas Herten Dblpbehxgibj}",
+      "Simon Garcia de Gonzalo {Simon Garcia De Gonzalo Dblpbdjxejdb}",
+      "Jiri Kraus",
+      "Markus Hrywniak {Markus Hrywniak Dblpbhgxfbba}",
+      "Lena Oden {Lena Oden Dblpbdjxfabd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Emerging Storage Interfaces: DAOS and PMDK",
+     "authors": [
+      "Adrian Jackson {Adrian Jackson Dblpibxcjhe}",
+      "Johann Lombardi {Johann Lombardi Dblpcbbxghfc}",
+      "Mohamad Chaarawi {Mohamad Chaarawi Dblpjhxdjgc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Fault-Tolerance for High-Performance and Big Data Applications: Theory and Practice",
+     "authors": [
+      "George Bosilca {George Bosilca Dblpddxfgcd}",
+      "Aurelien Bouteiller {Aurélien Bouteiller Dblpjgxffej}",
+      "Thomas Herault {Thomas Hérault Dblphixdfdc}",
+      "Yves Robert {Yves Robert Dblprxyvesrobert}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Hands-On HPC Application Development Using C++ and SYCL",
+     "authors": [
+      "Rod Burns {Rod Burns Dblpcdjxfbhf}",
+      "Dounia Khaldi {Dounia Khaldi Dblpbcjxeagi}",
+      "Michael Wong {Michael Wong Dblpggxbeaj}",
+      "James Reinders {James Reinders Dblpibxgifg}",
+      "Ronan Keryell {Ronan Keryell Dblpiixfhah}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Hands-On Practical Hybrid Parallel Application Performance Engineering",
+     "authors": [
+      "Sameer Shende {Sameer Shende Dblpfhxgedb}",
+      "Anke Visser {Anke Visser Dblpbgexjhij}",
+      "Bert Wesarg {Bert Wesarg Dblpbbixfefj}",
+      "Brian J. N. Wylie {Brian J. N. Wylie Dblpwxbrianjnwylie}",
+      "Marc Schlütter {Marc Schlütter Dblpbefxdbed}",
+      "Bill Williams {Bill Williams Dblpgixfeab}",
+      "Frank Winkler"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Lossy Compression for Scientific Data",
+     "authors": [
+      "Franck Cappello {Franck Cappello Dblpcxfranckcappello}",
+      "Peter Lindstrom {Peter Lindstrom Dblpijxedbc}",
+      "Sheng Di {Sheng Di Dblphgxgeej}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Performance Tuning with the Roofline Model on GPUs and CPUs",
+     "authors": [
+      "Samuel Williams {Samuel Williams Dblpfhxec}",
+      "JaeHyuk Kwack {JaeHyuk Kwack Dblpcbaxhcaj}",
+      "Neil Mehta {Neil Mehta Dblphbxbacga}",
+      "David Eberius {David Eberius Dblpcaexjeac}",
+      "Magnus Strengert {Magnus Strengert Dblpbhxdgcf}",
+      "Xiaomin Lu {Xiaomin Lu Dblpfcxefcj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Programming Your GPU with OpenMP: A Hands-On Introduction",
+     "authors": [
+      "Simon McIntosh-Smith {Simon McIntosh-Smith Dblpbfxifga}",
+      "Tom Deakin {Tom Deakin Dblpbhaxcbhc}",
+      "Tim Mattson {Timothy G. Mattson Dblpfgxhje}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Scientific Computing with Kubernetes",
+     "authors": [
+      "Igor Sfiligoi {Igor Sfiligoi Dblpeexbfha}",
+      "Dmitry Mishin {Dmitry Mishin Dblpbgxfbja}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Colossal-AI: Scaling Large AI Models on Distributed Systems and Supercomputers",
+     "authors": [
+      "James Demmel {James Demmel Dblpdxjdemmel}",
+      "Yang You {Yang You Dblpddxibghyb}",
+      "Shenggui Li {Shenggui Li Dblpcjaxbbji}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Hybrid Quantum-Classical Programming Using C++ Quantum Extension",
+     "authors": [
+      "Xin-Chuan Wu {Xin-Chuan Wu Dblpcdaxeeig}",
+      "Mohannad Ibrahim {Mohannad Ibrahim Dblpcbjxcaef}",
+      "Kevin Rasch {Kevin Rasch Dblpdfjxcgce}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Programming New AI Accelerators for Scientific Computing",
+     "authors": [
+      "Murali Emani {Murali Emani Dblpbchxjfje}",
+      "Petro Junior Milan {Petro Junior Milan Dblpdabxdcbg}",
+      "Cindy Orozco Bohorquez {Cindy Orozco Bohorquez Dblpccixjcbb}",
+      "Alex Tsyplikhin {Alex Tsyplikhin Dblpdcexbcdg}",
+      "Victoria Godsoe {Victoria Godsoe Dblpddjxibha}",
+      "Jiunn-yeu Chen",
+      "Varuni Sastry {Varuni K. Sastry Dblpddjxiehfyb}",
+      "Zhen Xie {Zhen Xie Dblpjaxedgg}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxdhba": "00/3710",
+  "Dblpaaxfighyb": "00/5867-1",
+  "Dblpabxdjh": "01/397",
+  "Dblpabxhaeh": "01/7047",
+  "Dblpabxhahb": "01/7071",
+  "Dblpacxghdbyc": "02/6731-2",
+  "Dblpadxegda": "03/4630",
+  "Dblpadxghje": "03/6794",
+  "Dblpaexfcca": "04/5220",
+  "Dblpafxbecb": "05/1421",
+  "Dblpahxfbhd": "07/5173",
+  "Dblpahxgffj": "07/6559",
+  "Dblpahxjhge": "07/9764",
+  "Dblpaixgcch": "08/6227",
+  "Dblpajxbahjc": "09/10792",
+  "Dblpajxcgfj": "09/2659",
+  "Dblpaxkrsteasanovic": "a/KrsteAsanovic",
+  "Dblpbbhxjcbi": "117/9218",
+  "Dblpbbixfefj": "118/5459",
+  "Dblpbbixffdb": "118/5531",
+  "Dblpbcbxbech": "121/1427",
+  "Dblpbcexjece": "124/9424",
+  "Dblpbchxiahc": "127/8072",
+  "Dblpbchxjfje": "127/9594",
+  "Dblpbcjxeagi": "129/4068",
+  "Dblpbcxejba": "12/4910",
+  "Dblpbdaxhedc": "130/7432",
+  "Dblpbdcxgjce": "132/6924",
+  "Dblpbdcxhgbd": "132/7613",
+  "Dblpbddxcfea": "133/2540",
+  "Dblpbdexfbea": "134/5140",
+  "Dblpbdgxeghi": "136/4678",
+  "Dblpbdhxafbj": "137/0519",
+  "Dblpbdjxejdb": "139/4931",
+  "Dblpbdjxfabd": "139/5013",
+  "Dblpbdxfcia": "13/5280",
+  "Dblpbdxgfa": "13/650",
+  "Dblpbeaxceccyb": "140/2422-1",
+  "Dblpbecxjgae": "142/9604",
+  "Dblpbedxaeeh": "143/0447",
+  "Dblpbedxegfd": "143/4653",
+  "Dblpbefxdbed": "145/3143",
+  "Dblpbegxeaff": "146/4055",
+  "Dblpbehxbcca": "147/1220",
+  "Dblpbehxehig": "147/4786",
+  "Dblpbehxgibj": "147/6819",
+  "Dblpbeixbccj": "148/1229",
+  "Dblpbeixbchd": "148/1273",
+  "Dblpbeixjfih": "148/9587",
+  "Dblpbejxffaj": "149/5509",
+  "Dblpbfaxddbh": "150/3317",
+  "Dblpbffxejeb": "155/4941",
+  "Dblpbfxifga": "15/8560",
+  "Dblpbgaxagda": "160/0630",
+  "Dblpbgbxfggi": "161/5668",
+  "Dblpbgcxaiac": "162/0802",
+  "Dblpbgdxaijc": "163/0892",
+  "Dblpbgexjhij": "164/9789",
+  "Dblpbggxbhca": "166/1720",
+  "Dblpbgxdigj": "16/3869",
+  "Dblpbgxfbja": "16/5190",
+  "Dblpbhaxcbcj": "170/2129",
+  "Dblpbhaxcbhc": "170/2172",
+  "Dblpbhdxjeaf": "173/9405",
+  "Dblpbhgxfbba": "176/5110",
+  "Dblpbhxdgcf": "17/3625",
+  "Dblpbhxej": "17/49",
+  "Dblpbiaxbiid": "180/1883",
+  "Dblpbiaxhjjc": "180/7992",
+  "Dblpbigxcied": "186/2843",
+  "Dblpbiixcegc": "188/2462",
+  "Dblpbjexbdgc": "194/1362",
+  "Dblpbjxcgfi": "19/2658",
+  "Dblpbjxfdfb": "19/5351",
+  "Dblpbjxgfaf": "19/6505",
+  "Dblpbxlucabenini": "b/LucaBenini",
+  "Dblpbxpbonnet": "b/PBonnet",
+  "Dblpcacxbjgf": "202/1965",
+  "Dblpcaexjeac": "204/9402",
+  "Dblpcafxdcdj": "205/3239",
+  "Dblpcaixbihd": "208/1873",
+  "Dblpcajxcged": "209/2643",
+  "Dblpcbaxcdhg": "210/2376",
+  "Dblpcbaxhcaj": "210/7209",
+  "Dblpcbbxghfc": "211/6752",
+  "Dblpcbexhbbi": "214/7118",
+  "Dblpcbjxcaef": "219/2045",
+  "Dblpcbxdedi": "21/3438",
+  "Dblpcbxfgcd": "21/5623",
+  "Dblpcbxigjc": "21/8692",
+  "Dblpcchxhegc": "227/7462",
+  "Dblpccixjcbb": "228/9211",
+  "Dblpcdaxeeig": "230/4486",
+  "Dblpcdcxfgde": "232/5634",
+  "Dblpcdfxdehe": "235/3474",
+  "Dblpcdjxfbhf": "239/5175",
+  "Dblpcebxccha": "241/2270",
+  "Dblpceexjbch": "244/9127",
+  "Dblpcexhg": "24/76",
+  "Dblpcffxfcde": "255/5234",
+  "Dblpcfgxieff": "256/8455",
+  "Dblpcfixhbgh": "258/7167",
+  "Dblpcfixhebd": "258/7413",
+  "Dblpcfxbfcj": "25/1529",
+  "Dblpcgdxhjde": "263/7934",
+  "Dblpcgexfaed": "264/5043",
+  "Dblpcgixhhjg": "268/7796",
+  "Dblpcgxffda": "26/5530",
+  "Dblpchgxgbid": "276/6183",
+  "Dblpchxebed": "27/4143",
+  "Dblpcifxgfed": "285/6543",
+  "Dblpcijxfbjd": "289/5193",
+  "Dblpcixcha": "28/270",
+  "Dblpcixcicg": "28/2826",
+  "Dblpcjaxbbji": "290/1198",
+  "Dblpcjcxdihi": "292/3878",
+  "Dblpcjdxcbed": "293/2143",
+  "Dblpcjdxiafh": "293/8057",
+  "Dblpcjfxebia": "295/4180",
+  "Dblpcjgxdide": "296/3834",
+  "Dblpcjixfeci": "298/5428",
+  "Dblpcxbarbaramchapman": "c/BarbaraMChapman",
+  "Dblpcxfranckcappello": "c/FranckCappello",
+  "Dblpdabxdcbg": "301/3216",
+  "Dblpdahxeiai": "307/4808",
+  "Dblpdaxgdgj": "30/6369",
+  "Dblpdaxicba": "30/8210",
+  "Dblpdbxghfd": "31/6753",
+  "Dblpdcexbcdg": "324/1236",
+  "Dblpdcexjggg": "324/9666",
+  "Dblpddixeafh": "338/4057",
+  "Dblpddjxibha": "339/8170",
+  "Dblpddjxiehfyb": "339/8475-1",
+  "Dblpddxfgcd": "33/5623",
+  "Dblpddxibghyb": "33/8167-1",
+  "Dblpdebxieag": "341/8406",
+  "Dblpdexdcfh": "34/3257",
+  "Dblpdfixgjjc": "358/6992",
+  "Dblpdfixhaaf": "358/7005",
+  "Dblpdfixhace": "358/7024",
+  "Dblpdfjxcgce": "359/2624",
+  "Dblpdfxbdeg": "35/1346",
+  "Dblpdfxhccc": "35/7222",
+  "Dblpdgcxgiff": "362/6855",
+  "Dblpdgfxicie": "365/8284",
+  "Dblpdgxebhc": "36/4172",
+  "Dblpdhgxjbjc": "376/9192",
+  "Dblpdhxjgdh": "37/9637",
+  "Dblpdigxdibj": "386/3819",
+  "Dblpdjxefji": "39/4598",
+  "Dblpdjxghab": "39/6701",
+  "Dblpdxjackdongarra": "d/JackDongarra",
+  "Dblpdxjdemmel": "d/JDemmel",
+  "Dblpeaxcbjh": "40/2197",
+  "Dblpebcxghjj": "412/6799",
+  "Dblpebdxahhf": "413/0775",
+  "Dblpedaxaahi": "430/0078",
+  "Dblpedxbhfd": "43/1753",
+  "Dblpedxggjayb": "43/6690-1",
+  "Dblpeexbfha": "44/1570",
+  "Dblpeexcfgc": "44/2562",
+  "Dblpefaxffie": "450/5584",
+  "Dblpegxcjddyb": "46/2933-1",
+  "Dblpehxeicgyb": "47/4826-1",
+  "Dblpfaxcaia": "50/2080",
+  "Dblpfbxfghf": "51/5675",
+  "Dblpfcxefcj": "52/4529",
+  "Dblpfexbajcg": "54/10926",
+  "Dblpfexhhjf": "54/7795",
+  "Dblpffxgbdeyg": "55/6134-6",
+  "Dblpfgxfigf": "56/5865",
+  "Dblpfgxhje": "56/794",
+  "Dblpfhxbbchd": "57/11273",
+  "Dblpfhxeadg": "57/4036",
+  "Dblpfhxec": "57/42",
+  "Dblpfhxeege": "57/4464",
+  "Dblpfhxgedb": "57/6431",
+  "Dblpfhxibjf": "57/8195",
+  "Dblpfixccee": "58/2244",
+  "Dblpfixcjij": "58/2989",
+  "Dblpfxiantfoster": "f/IanTFoster",
+  "Dblpgaxebce": "60/4124",
+  "Dblpgcxddba": "62/3310",
+  "Dblpgdxhgie": "63/7684",
+  "Dblpgfxbdef": "65/1345",
+  "Dblpgfxbjfi": "65/1958",
+  "Dblpggxbeaj": "66/1409",
+  "Dblpgixfdjg": "68/5396",
+  "Dblpgixfeab": "68/5401",
+  "Dblpgjxfaaa": "69/5000",
+  "Dblpgjxigfc": "69/8652",
+  "Dblpgxwilliamgropp": "g/WilliamGropp",
+  "Dblphaxcejb": "70/2491",
+  "Dblphbxbacga": "71/10260",
+  "Dblphbxdagj": "71/3069",
+  "Dblphcxfeccyb": "72/5422-1",
+  "Dblphexbhcd": "74/1723",
+  "Dblphexcjcf": "74/2925",
+  "Dblphexjhhfyb": "74/9775-1",
+  "Dblphgxdccj": "76/3229",
+  "Dblphgxddhf": "76/3375",
+  "Dblphgxgeej": "76/6449",
+  "Dblphhxbhge": "77/1764",
+  "Dblphixcacc": "78/2022",
+  "Dblphixcb": "78/21",
+  "Dblphixdfdc": "78/3532",
+  "Dblphixfdac": "78/5302",
+  "Dblphjxbiaj": "79/1809",
+  "Dblphjxfbic": "79/5182",
+  "Dblphjxgdee": "79/6344",
+  "Dblphjxiajf": "79/8095",
+  "Dblphjxidga": "79/8360",
+  "Dblpiaxfaajye": "80/5009-4",
+  "Dblpibxcjhe": "81/2974",
+  "Dblpibxfajb": "81/5091",
+  "Dblpibxfbcd": "81/5123",
+  "Dblpibxgifg": "81/6856",
+  "Dblpicxifhf": "82/8575",
+  "Dblpidxgcac": "83/6202",
+  "Dblpiexcegb": "84/2461",
+  "Dblpifxbbea": "85/1140",
+  "Dblpifxfiea": "85/5840",
+  "Dblpigxfhi": "86/578",
+  "Dblpigxfifh": "86/5857",
+  "Dblpigxhag": "86/706",
+  "Dblpihxcbab": "87/2101",
+  "Dblpihxejde": "87/4934",
+  "Dblpiixfhah": "88/5707",
+  "Dblpiixgjac": "88/6902",
+  "Dblpiixjcj": "88/929",
+  "Dblpiixjffd": "88/9553",
+  "Dblpijxbbba": "89/1110",
+  "Dblpijxedbc": "89/4312",
+  "Dblpijxggge": "89/6664",
+  "Dblpjaxcjjd": "90/2993",
+  "Dblpjaxedgg": "90/4366",
+  "Dblpjbxicdj": "91/8239",
+  "Dblpjbxjgjb": "91/9691",
+  "Dblpjcxhbj": "92/719",
+  "Dblpjcxibai": "92/8108",
+  "Dblpjfxfcgd": "95/5263",
+  "Dblpjgxcfac": "96/2502",
+  "Dblpjgxcjjh": "96/2997",
+  "Dblpjgxffej": "96/5549",
+  "Dblpjhxbcai": "97/1208",
+  "Dblpjhxdjgc": "97/3962",
+  "Dblpjixcgec": "98/2642",
+  "Dblpjixfjjg": "98/5996",
+  "Dblpjjxgjbj": "99/6919",
+  "Dblpjjxiee": "99/844",
+  "Dblpkxdieterkranzlmuller": "k/DieterKranzlmuller",
+  "Dblppxdhabaleswarkpanda": "p/DhabaleswarKPanda",
+  "Dblprxrbross": "r/RBRoss",
+  "Dblprxyvesrobert": "r/YvesRobert",
+  "Dblpsxquentinfstout": "s/QuentinFStout",
+  "Dblpsxricklstevens": "s/RickLStevens",
+  "Dblpvxsudharshansvazhkudai": "v/SudharshanSVazhkudai",
+  "Dblpwxbrianjnwylie": "w/BrianJNWylie",
+  "Dblpwxyuwangc": "w/YuWang2",
+  "Dblpyxkayelick": "y/KAYelick"
+ }
+}
