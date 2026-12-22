@@ -1,14 +1,14 @@
-edition,year,kind,title,people,session,programme
-1,2012,paper,An Analysis of a Distributed GPU Implementation of Proton Computed Tomographic (pCT) Reconstruction,Kirk L. Duffin; Nicholas T. Karonis; Caesar E. Ordoñez; Michael E. Papka; George Coutrakon; Béla Erdélyi; Eric C. Olson; Thomas D. Uram,,ultravis2012.txt
-1,2012,paper,Stoachastic Approach for Integrated Rendering of Volumes and Semi-transparent Surfaces,Naohisa Sakamoto; Koji Koyamada,,ultravis2012.txt
-1,2012,paper,Meshing the Universe: Integrating Analysis in Cosmological Simulations,Tom Peterka; Juliana Kwan; Adrian Pope; Hal Finkel; Katrin Heitmann; Salman Habib; Jingyuan Wang; George Zagaris,,ultravis2012.txt
-1,2012,paper,"Scalable Visual Queries for Data Exploration on Large, High-Resolution 3D Displays",Khairi Reda; Andrew E. Johnson; Victor A. Mateevitsi; Catherine Offord; Jason Leigh,,ultravis2012.txt
-1,2012,paper,The SDAV Software Frameworks for Visualization and Analysis on Next-Generation Multi-Core and Many-Core Architectures,Christopher M. Sewell; Jeremy S. Meredith; Kenneth Moreland; Tom Peterka; David E. DeMarle; Li-Ta Lo; James P. Ahrens; Robert Maynard; Berk Geveci,,ultravis2012.txt
-1,2012,paper,Load Balanced Parallel GPU Out-of-Core for Continuous LOD Model Visualization,Chao Peng; Peng Mi; Yong Cao,,ultravis2012.txt
-1,2012,paper,"Oh, $#*@! Exascale! The Effect of Emerging Architectures on Scientific Discovery",Kenneth Moreland,,ultravis2012.txt
-2,2013,paper,An analytical framework for particle and volume data of large-scale combustion simulations,Franz Sauer; Hongfeng Yu; Kwan-Liu Ma,,ultravis2013.txt
-2,2013,paper,A classification of scientific visualization algorithms for massive threading,Kenneth Moreland; Berk Geveci; Kwan-Liu Ma; Robert Maynard,,ultravis2013.txt
-2,2013,paper,On-demand unstructured mesh translation for reducing memory pressure during in situ analysis,Jonathan Woodring; James P. Ahrens; Timothy J. Tautges; Tom Peterka; Venkatram Vishwanath; Berk Geveci,,ultravis2013.txt
-2,2013,paper,A model for optimizing file access patterns using spatio-temporal parallelism,Boonthanome Nouanesengsy; John Patchett; James P. Ahrens; Andrew C. Bauer; Aashish Chaudhary; Ross Miller; Berk Geveci; Galen M. Shipman; Dean N. Williams,,ultravis2013.txt
-2,2013,paper,Ray tracing and volume rendering large molecular data on multi-core and many-core architectures,Aaron Knoll; Ingo Wald; Paul A. Navrátil; Michael E. Papka; Kelly P. Gaither,,ultravis2013.txt
-2,2013,paper,GPU-accelerated molecular visualization on petascale supercomputing platforms,John E. Stone; Kirby L. Vandivort; Klaus Schulten,,ultravis2013.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,An Analysis of a Distributed GPU Implementation of Proton Computed Tomographic (pCT) Reconstruction,Kirk L. Duffin; Nicholas T. Karonis; Caesar E. Ordoñez; Michael E. Papka; George Coutrakon; Béla Erdélyi; Eric C. Olson; Thomas D. Uram,,,ultravis2012.txt
+1,2012,paper,Stoachastic Approach for Integrated Rendering of Volumes and Semi-transparent Surfaces,Naohisa Sakamoto; Koji Koyamada,,,ultravis2012.txt
+1,2012,paper,Meshing the Universe: Integrating Analysis in Cosmological Simulations,Tom Peterka; Juliana Kwan; Adrian Pope; Hal Finkel; Katrin Heitmann; Salman Habib; Jingyuan Wang; George Zagaris,,,ultravis2012.txt
+1,2012,paper,"Scalable Visual Queries for Data Exploration on Large, High-Resolution 3D Displays",Khairi Reda; Andrew E. Johnson; Victor A. Mateevitsi; Catherine Offord; Jason Leigh,,,ultravis2012.txt
+1,2012,paper,The SDAV Software Frameworks for Visualization and Analysis on Next-Generation Multi-Core and Many-Core Architectures,Christopher M. Sewell; Jeremy S. Meredith; Kenneth Moreland; Tom Peterka; David E. DeMarle; Li-Ta Lo; James P. Ahrens; Robert Maynard; Berk Geveci,,,ultravis2012.txt
+1,2012,paper,Load Balanced Parallel GPU Out-of-Core for Continuous LOD Model Visualization,Chao Peng; Peng Mi; Yong Cao,,,ultravis2012.txt
+1,2012,paper,"Oh, $#*@! Exascale! The Effect of Emerging Architectures on Scientific Discovery",Kenneth Moreland,,,ultravis2012.txt
+2,2013,paper,An analytical framework for particle and volume data of large-scale combustion simulations,Franz Sauer; Hongfeng Yu; Kwan-Liu Ma,,,ultravis2013.txt
+2,2013,paper,A classification of scientific visualization algorithms for massive threading,Kenneth Moreland; Berk Geveci; Kwan-Liu Ma; Robert Maynard,,,ultravis2013.txt
+2,2013,paper,On-demand unstructured mesh translation for reducing memory pressure during in situ analysis,Jonathan Woodring; James P. Ahrens; Timothy J. Tautges; Tom Peterka; Venkatram Vishwanath; Berk Geveci,,,ultravis2013.txt
+2,2013,paper,A model for optimizing file access patterns using spatio-temporal parallelism,Boonthanome Nouanesengsy; John Patchett; James P. Ahrens; Andrew C. Bauer; Aashish Chaudhary; Ross Miller; Berk Geveci; Galen M. Shipman; Dean N. Williams,,,ultravis2013.txt
+2,2013,paper,Ray tracing and volume rendering large molecular data on multi-core and many-core architectures,Aaron Knoll; Ingo Wald; Paul A. Navrátil; Michael E. Papka; Kelly P. Gaither,,,ultravis2013.txt
+2,2013,paper,GPU-accelerated molecular visualization on petascale supercomputing platforms,John E. Stone; Kirby L. Vandivort; Klaus Schulten,,,ultravis2013.txt

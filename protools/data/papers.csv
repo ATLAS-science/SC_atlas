@@ -1,86 +1,86 @@
-edition,year,kind,title,people,session,programme
-1,2014,paper,Visualization of performance data for MPI applications using circular hierarchies,Felix Schmitt; Robert Dietrich; René Kuß; Jens Doleschal; Andreas Knüpfer,,protools2014.txt
-1,2014,paper,TorusVisND: unraveling high-dimensional torus networks for network traffic visualizations,Shenghui Cheng; Pradipta De; Shaofeng H.-C. Jiang; Klaus Mueller,,protools2014.txt
-1,2014,paper,Down to earth: how to visualize traffic on high-dimensional torus networks,Lucas Theisen; Aamer Shah; Felix Wolf,,protools2014.txt
-1,2014,paper,Visualizing the five-dimensional torus network of the IBM blue gene/Q,Collin M. McCarthy; Katherine E. Isaacs; Abhinav Bhatele; Peer-Timo Bremer; Bernd Hamann,,protools2014.txt
-1,2014,paper,CommGram: a new visual analytics tool for large communication trace data,Jieting Wu; Jianping Zeng; Hongfeng Yu; Joseph P. Kenny,,protools2014.txt
-1,2014,paper,"Discovering barriers to efficient execution, both obvious and subtle, using instruction-level visualization",David M. Koppelman; Chris J. Michael,,protools2014.txt
-1,2014,paper,Visualization of memory access behavior on hierarchical NUMA architectures,Benjamin Weyers; Christian Terboven; Dirk Schmidl; Joachim Herber; Torsten W. Kuhlen; Matthias S. Müller; Bernd Hentschel,,protools2014.txt
-1,2014,paper,Linking performance data into scientific visualization tools,Kevin A. Huck; Kristin Potter; Doug W. Jacobsen; Hank Childs; Allen D. Malony,,protools2014.txt
-2,2015,paper,Preventing the explosion of exascale profile data with smart thread-level aggregation,Daniel Lorenz; Sergei Shudler; Felix Wolf,,protools2015.txt
-2,2015,paper,HPC I/O trace extrapolation,Xiaoqing Luo; Frank Mueller; Philip H. Carns; John Jenkins; Robert Latham; Robert B. Ross; Shane Snyder,,protools2015.txt
-2,2015,paper,TABARNAC: visualizing and resolving memory access issues on NUMA architectures,David Beniamine; Matthias Diener; Guillaume Huard; Philippe O. A. Navaux,,protools2015.txt
-2,2015,paper,Visualizing execution traces with task dependencies,Blake Haugen; Stephen Richmond; Jakub Kurzak; Chad A. Steed; Jack J. Dongarra,,protools2015.txt
-2,2015,paper,DAGViz: a DAG visualization tool for analyzing task-parallel program traces,An Huynh; Douglas Thain; Miquel Pericàs; Kenjiro Taura,,protools2015.txt
-2,2015,paper,Separating the wheat from the chaff: identifying relevant and similar performance data with visual analytics,Laura von Rüden; Marc-André Hermanns; Michael Behrisch; Daniel A. Keim; Bernd Mohr; Felix Wolf,,protools2015.txt
-2,2015,paper,Relating memory performance data to application domain data using an integration API,Benafsh Husain; Alfredo Giménez; Joshua A. Levine; Todd Gamblin; Peer-Timo Bremer,,protools2015.txt
-3,2016,paper,Methodology and Application of HPC: I/O Characterization with MPIProf and IOT,Yan-Tyng Sherry Chang; Henry Jin; John Bauer,,protools2016.txt
-3,2016,paper,Modular HPC I/O Characterization with Darshan,Shane Snyder; Philip H. Carns; Kevin Harms; Robert B. Ross; Glenn K. Lockwood; Nicholas J. Wright,,protools2016.txt
-3,2016,paper,Floating-Point Shadow Value Analysis,Michael O. Lam; Barry L. Rountree,,protools2016.txt
-3,2016,paper,Runtime Verification of Scientific Computing: Towards an Extreme Scale,Minh Ngoc Dinh; Chao Jin; David Abramson; Clinton L. Jeffery,,protools2016.txt
-3,2016,paper,Automatic Code Generation and Data Management for an Asynchronous Task-Based Runtime,Muthu Manikandan Baskaran; Benoît Pradelle; Benoît Meister; Athanasios Konstantinidis; Richard A. Lethin,,protools2016.txt
-3,2016,paper,A Scalable Observation System for Introspection and In Situ Analytics,Chad Wood; Sudhanshu Sane; Daniel A. Ellsworth; Alfredo Giménez; Kevin A. Huck; Todd Gamblin; Allen D. Malony,,protools2016.txt
-3,2016,paper,Edge Bundling for Visualizing Communication Behavior,Ronny Brendel; Michael Heyde; Holger Brunst; Tobias Hilbrich; Matthias Weber,,protools2016.txt
-3,2016,paper,Using Directed Variance to Identify Meaningful Views in Call-Path Performance Profiles,Tom Vierjahn; Marc-André Hermanns; Bernd Mohr; Matthias S. Müller; Torsten W. Kuhlen; Bernd Hentschel,,protools2016.txt
-3,2016,paper,Analyzing Dynamic Task-Based Applications on Hybrid Platforms: An Agile Scripting Approach,Vinícius Garcia Pinto; Luka Stanisic; Arnaud Legrand; Lucas Mello Schnorr; Samuel Thibault; Vincent Danjean,,protools2016.txt
-3,2016,paper,VIPACT: A Visualization Interface for Analyzing Calling Context Trees,Huu Tan Nguyen; Lai Wei; Abhinav Bhatele; Todd Gamblin; David Böhme; Martin Schulz; Kwan-Liu Ma; Peer-Timo Bremer,,protools2016.txt
-4,2017,paper,Enhancing PAPI with Low-Overhead rdpmc Reads,Yan Liu; Vincent M. Weaver,,protools2017.txt
-4,2017,paper,Generic Library Interception for Improved Performance Measurement and Insight,Ronny Brendel; Bert Wesarg; Ronny Tschüter; Matthias Weber; Thomas Ilsche; Sebastian Oeste,,protools2017.txt
-4,2017,paper,Improved Accuracy for Automated Communication Pattern Characterization Using Communication Graphs and Aggressive Search Space Pruning,Philip C. Roth,,protools2017.txt
-4,2017,paper,Moya - A JIT Compiler for HPC,Tarun Prabhu; William Gropp,,protools2017.txt
-4,2017,paper,Polyhedral Optimization of TensorFlow Computation Graphs,Benoît Pradelle; Benoît Meister; Muthu Manikandan Baskaran; Jonathan Springer; Richard A. Lethin,,protools2017.txt
-4,2017,paper,CAASCADE: A System for Static Analysis of HPC Software Application Portfolios,M. Graham Lopez; Oscar R. Hernandez; Reuben D. Budiardja; Jack C. Wells,,protools2017.txt
-4,2017,paper,Visual Comparison of Trace Files in Vampir,Matthias Weber; Ronny Brendel; Michael Wagner; Robert Dietrich; Ronny Tschüter; Holger Brunst,,protools2017.txt
-4,2017,paper,Projecting Performance Data over Simulation Geometry Using SOSflow and ALPINE,Chad Wood; Matthew Larsen; Alfredo Giménez; Kevin A. Huck; Cyrus Harrison; Todd Gamblin; Allen D. Malony,,protools2017.txt
-4,2017,paper,"Visualizing, Measuring, and Tuning Adaptive MPI Parameters",Matthias Diener; Sam White; Laxmikant V. Kalé,,protools2017.txt
-5,2018,paper,Understanding the Scalability of Molecular Simulation Using Empirical Performance Modeling,Sergei Shudler; Jadran Vrabec; Felix Wolf,,protools2018.txt
-5,2018,paper,Advanced Event-Sampling Support for PAPI,Forrest Smith; Vincent M. Weaver,,protools2018.txt
-5,2018,paper,ParLoT: Efficient Whole-Program Call Tracing for HPC Applications,Saeed Taheri; Sindhu Devale; Ganesh Gopalakrishnan; Martin Burtscher,,protools2018.txt
-5,2018,paper,Gotcha: An Function-Wrapping Interface for HPC Tools,David Poliakoff; Matt LeGendre,,protools2018.txt
-5,2018,paper,Visual Analytics Challenges in Analyzing Calling Context Trees,Alexandre Bergel; Abhinav Bhatele; David Böhme; Patrick Gralka; Kevin S. Griffin; Marc-André Hermanns; Dusan Okanovic; Olga Pearce; Tom Vierjahn,,protools2018.txt
-5,2018,paper,PaScal Viewer: A Tool for the Visualization of Parallel Scalability Trends,Anderson B. N. da Silva; Daniel A. M. Cunha; Vitor R. G. Silva; Alex F. de A. Furtunato; Samuel Xavier de Souza,,protools2018.txt
-5,2018,paper,Using Deep Learning for Automated Communication Pattern Characterization: Little Steps and Big Challenges,Philip C. Roth; Kevin A. Huck; Ganesh Gopalakrishnan; Felix Wolf,,protools2018.txt
-5,2018,paper,Visualizing Multidimensional Health Status of Data Centers,Tommy Dang,,protools2018.txt
-6,2019,paper,Understanding the Performance of GPGPU Applications from a Data-Centric View,Hui Zhang; Jeffrey K. Hollingsworth,,protools2019.txt
-6,2019,paper,Asvie: A Timing-Agnostic SVE Optimization Methodology,Miguel Tairum Cruz; Daniel Ruiz; Roxana Rusitoru,,protools2019.txt
-6,2019,paper,Designing Efficient Parallel Software via Compositional Performance Modeling,Alexandru Calotoiu; Thomas Höhl; Heiko Mantel; Toni Nguyen; Felix Wolf,,protools2019.txt
-6,2019,paper,Performance Analysis of Tile Low-Rank Cholesky Factorization Using PaRSEC Instrumentation Tools,Qinglei Cao; Yu Pei; Thomas Hérault; Kadir Akbudak; Aleksandr Mikhalev; George Bosilca; Hatem Ltaief; David E. Keyes; Jack J. Dongarra,,protools2019.txt
-6,2019,paper,The Case for a Common Instrumentation Interface for HPC Codes,David Böhme; Kevin A. Huck; Jonathan Madsen; Josef Weidendorfer,,protools2019.txt
-6,2019,paper,Automatic Instrumentation Refinement for Empirical Performance Modeling,Jan-Patrick Lehr; Alexandru Calotoiu; Christian H. Bischof; Felix Wolf,,protools2019.txt
-6,2019,paper,Multi-Level Performance Instrumentation for Kokkos Applications Using TAU,Sameer Shende; Nicholas Chaimov; Allen D. Malony; Neena Imam,,protools2019.txt
-6,2019,paper,CHAMPVis: Comparative Hierarchical Analysis of Microarchitectural Performance,Lillian Pentecost; Udit Gupta; Elisa Ngan; Johanna Beyer; Gu-Yeon Wei; David Brooks; Michael Behrisch,,protools2019.txt
-6,2019,paper,In Situ Visualization of Performance Metrics in Multiple Domains,Allen R. Sanderson; John A. Schmidt; Alan Humphrey; Michael E. Papka; Robert Sisneros,,protools2019.txt
-6,2019,paper,Toward a Programmable Analysis and Visualization Framework for Interactive Performance Analytics,Tanzima Z. Islam; Alexis Ayala; Quentin Jensen; Khaled Z. Ibrahim,,protools2019.txt
-7,2020,paper,OpenACC Profiling Support for Clang and LLVM using Clacc and TAU,Camille Coti; Joel E. Denny; Kevin A. Huck; Seyong Lee; Allen D. Malony; Sameer Shende; Jeffrey S. Vetter,,protools2020.txt
-7,2020,paper,Usability and Performance Improvements in Hatchet,Stephanie Brink; Ian Lumsden; Connor Scully-Allison; Katy Williams; Olga Pearce; Todd Gamblin; Michela Taufer; Katherine E. Isaacs; Abhinav Bhatele,,protools2020.txt
-7,2020,paper,Exascale potholes for HPC: Execution performance and variability analysis of the flagship application code HemeLB,Brian J. N. Wylie,,protools2020.txt
-7,2020,paper,Empirical Modeling of Spatially Diverging Performance,Alexandru Calotoiu; Markus Geisenhofer; Florian Kummer; Marcus Ritter; Jens Weber; Torsten Hoefler; Martin Oberlack; Felix Wolf,,protools2020.txt
-7,2020,paper,Simulation-Based Performance Prediction of HPC Applications: A Case Study of HPL,Gen Xu; Huda Ibeid; Xin Jiang; Vjekoslav Svilan; Zhaojuan Bian,,protools2020.txt
-8,2021,paper,TFProf: Profiling Large Taskflow Programs with Modern D3 and C++,Tsung-Wei Huang,,protools2021.txt
-8,2021,paper,Differential Performance Analysis Workflow for Algorithmic Changes,Isabel Thärigen; Joachim Protze; Fabian Orland; Marc-André Hermanns,,protools2021.txt
-8,2021,paper,Controlling the Runtime Overhead of Python Monitoring with Selective Instrumentation,Andreas Gocht; Alexander Grund; Robert Schöne,,protools2021.txt
-8,2021,paper,Measurement and Analysis of GPU-Accelerated OpenCL Computations on Intel GPUs,Aaron Cherian; Keren Zhou; Dejan Grubisic; Xiaozhu Meng; John M. Mellor-Crummey,,protools2021.txt
-9,2022,paper,Performance Debugging and Tuning of Flash-X with Data Analysis Tools,Kevin A. Huck; Xingfu Wu; Anshu Dubey; Antigoni Georgiadou; James Austin Harris; Tom Klosterman; Matthew Trappett; Klaus Weide,,protools2022.txt
-9,2022,paper,Conquering Noise With Hardware Counters on HPC Systems,Marcus Ritter; Ahmad Tarraf; Alexander Geiß; Nour Daoud; Bernd Mohr; Felix Wolf,,protools2022.txt
-9,2022,paper,Generating and Analyzing Program Call Graphs using Ontology,Ethan Dorta; Yonghong Yan; Chunhua Liao,,protools2022.txt
-9,2022,paper,Performance Analysis of the CFD Solver CODA - Harnessing Synergies between Application and Performance Tools Developers,Ronny Tschüter; Immo Huismann; Bert Wesarg; Maximilian Knespel,,protools2022.txt
-10,2023,paper,Extra-Deep: Automated Empirical Performance Modeling for Distributed Deep Learning,Marcus Ritter; Felix Wolf,,protools2023.txt
-10,2023,paper,An Event Model for Trace-Based Performance Analysis of MPI Partitioned Point-to-Point Communication,Isabel Thärigen; Marc-André Hermanns; Markus Geimer,,protools2023.txt
-10,2023,paper,Filtering and Ranking of Code Regions for Parallelization via Hotspot Detection and OpenMP Overhead Analysis,Seyed Ali Mohammadi; Lukas Rothenberger; Gustavo de Morais; Bertin Nico Görlich; Erik Lille; Hendrik Rüthers; Felix Wolf,,protools2023.txt
-10,2023,paper,Enabling Agile Analysis of I/O Performance Data with PyDarshan,Jakob Lüttgau; Shane Snyder; Tyler Reddy; Nikolaus Awtrey; Kevin Harms; Jean Luca Bez; Rui Wang; Robert Latham; Philip H. Carns,,protools2023.txt
-10,2023,paper,GPUscout: Locating Data Movement-related Bottlenecks on GPUs,Soumya Sen; Stepan Vanecek; Martin Schulz,,protools2023.txt
-10,2023,paper,FROOM: A Framework of Operators for OTF2 Modification,Jan Frenzel; Apurv Deepak Kulkarni; Sebastian Döbel; Bert Wesarg; Maximilian Knespel; Holger Brunst,,protools2023.txt
-11,2024,paper,Are Noise-Resilient Logical Timers Useful for Performance Analysis?,Gregor Corbin; Nour Daoud; Bernd Mohr; Gustavo de Morais; Felix Wolf,,protools2024.txt
-11,2024,paper,P-MoVE: Performance Monitoring and Visualization with Encoded Knowledge,Fatih Tasyaran; Osman Yasal; José A. Morgado; Aleksandar Ilic; Didem Unat; Kamer Kaya,,protools2024.txt
-11,2024,paper,Analyzing HPC Utilization with PIKA and Vampir,William R. Williams; Maximilian Knespel; Frank Winkler; Bert Wesarg,,protools2024.txt
-11,2024,paper,Performance Measurement on Heterogeneous Processors with PAPI,Willow E. Cunningham; Vincent M. Weaver,,protools2024.txt
-11,2024,paper,Inspection of I/O Operations from System Call Traces using Directly-Follows-Graph,Aravind Sankaran; Ilya Zhukov; Wolfgang Frings; Paolo Bientinesi,,protools2024.txt
-11,2024,paper,"An Incremental Multi-Level, Multi-Scale Approach to Assessment of Multifidelity HPC Systems",Shilpika; Bethany Lusch; Venkatram Vishwanath; Michael E. Papka,,protools2024.txt
-11,2024,paper,Overhead-Guided Instrumentation Refinement,Sebastian Kreutzer; Peter Arzt; Jonas Rickert; Jan-Patrick Lehr; Christian Iwainsky; Christian H. Bischof,,protools2024.txt
-11,2024,paper,ActorProf: A Framework for Profiling and Visualizing Fine-grained Asynchronous Bulk Synchronous Parallel Execution,Jiawei Yang; Shubhendra Pal Singhal; Jun Shirako; Akihiro Hayashi; Vivek Sarkar,,protools2024.txt
-12,2025,paper,A Cache Interaction Graph for Data Locality Optimization,Chao Jin; David Abramson; Mo'ath Qutaish; Mark Endrei; Bronis R. de Supinski,,protools2025.txt
-12,2025,paper,MT4G: A Tool for Reliable Auto-Discovery of NVIDIA and AMD GPU Compute and Memory Topologies,Stepan Vanecek; Manuel Walter Mußbacher; Dominik Größler; Urvij Saroliya; Martin Schulz,,protools2025.txt
-12,2025,paper,Fantastic Hardware Counters and How to Find Them: Automating the Detection of Noise-Resilient Performance Counters in HPC,Ahmad Tarraf; Alexander Geiß; Lukas Fuchs; Felix Wolf,,protools2025.txt
-12,2025,paper,Extending THAPI with CXI Hardware Counter Sampling for High Resolution NIC Telemetry,Nathan Nichols; Thomas Applencourt,,protools2025.txt
-12,2025,paper,"Scalable, High-Fidelity Monitoring of Application Communication Patterns in Vernier",Jered Dominguez-Trujillo; Derek Schafer; Riley Shipley; Ryan J. Marshall; Nicholas H. Bacon; Maxim Moraru; Galen M. Shipman; Anthony Skjellum; Patrick G. Bridges,,protools2025.txt
-12,2025,paper,PEAK: Cost-Adaptive Profiling in a Heartbeat,Yuheng Chen; Junjie Li; Chun-Yaung Lu; Yinzhi Wang,,protools2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Visualization of performance data for MPI applications using circular hierarchies,Felix Schmitt; Robert Dietrich; René Kuß; Jens Doleschal; Andreas Knüpfer,,,protools2014.txt
+1,2014,paper,TorusVisND: unraveling high-dimensional torus networks for network traffic visualizations,Shenghui Cheng; Pradipta De; Shaofeng H.-C. Jiang; Klaus Mueller,,,protools2014.txt
+1,2014,paper,Down to earth: how to visualize traffic on high-dimensional torus networks,Lucas Theisen; Aamer Shah; Felix Wolf,,,protools2014.txt
+1,2014,paper,Visualizing the five-dimensional torus network of the IBM blue gene/Q,Collin M. McCarthy; Katherine E. Isaacs; Abhinav Bhatele; Peer-Timo Bremer; Bernd Hamann,,,protools2014.txt
+1,2014,paper,CommGram: a new visual analytics tool for large communication trace data,Jieting Wu; Jianping Zeng; Hongfeng Yu; Joseph P. Kenny,,,protools2014.txt
+1,2014,paper,"Discovering barriers to efficient execution, both obvious and subtle, using instruction-level visualization",David M. Koppelman; Chris J. Michael,,,protools2014.txt
+1,2014,paper,Visualization of memory access behavior on hierarchical NUMA architectures,Benjamin Weyers; Christian Terboven; Dirk Schmidl; Joachim Herber; Torsten W. Kuhlen; Matthias S. Müller; Bernd Hentschel,,,protools2014.txt
+1,2014,paper,Linking performance data into scientific visualization tools,Kevin A. Huck; Kristin Potter; Doug W. Jacobsen; Hank Childs; Allen D. Malony,,,protools2014.txt
+2,2015,paper,Preventing the explosion of exascale profile data with smart thread-level aggregation,Daniel Lorenz; Sergei Shudler; Felix Wolf,,,protools2015.txt
+2,2015,paper,HPC I/O trace extrapolation,Xiaoqing Luo; Frank Mueller; Philip H. Carns; John Jenkins; Robert Latham; Robert B. Ross; Shane Snyder,,,protools2015.txt
+2,2015,paper,TABARNAC: visualizing and resolving memory access issues on NUMA architectures,David Beniamine; Matthias Diener; Guillaume Huard; Philippe O. A. Navaux,,,protools2015.txt
+2,2015,paper,Visualizing execution traces with task dependencies,Blake Haugen; Stephen Richmond; Jakub Kurzak; Chad A. Steed; Jack J. Dongarra,,,protools2015.txt
+2,2015,paper,DAGViz: a DAG visualization tool for analyzing task-parallel program traces,An Huynh; Douglas Thain; Miquel Pericàs; Kenjiro Taura,,,protools2015.txt
+2,2015,paper,Separating the wheat from the chaff: identifying relevant and similar performance data with visual analytics,Laura von Rüden; Marc-André Hermanns; Michael Behrisch; Daniel A. Keim; Bernd Mohr; Felix Wolf,,,protools2015.txt
+2,2015,paper,Relating memory performance data to application domain data using an integration API,Benafsh Husain; Alfredo Giménez; Joshua A. Levine; Todd Gamblin; Peer-Timo Bremer,,,protools2015.txt
+3,2016,paper,Methodology and Application of HPC: I/O Characterization with MPIProf and IOT,Yan-Tyng Sherry Chang; Henry Jin; John Bauer,,,protools2016.txt
+3,2016,paper,Modular HPC I/O Characterization with Darshan,Shane Snyder; Philip H. Carns; Kevin Harms; Robert B. Ross; Glenn K. Lockwood; Nicholas J. Wright,,,protools2016.txt
+3,2016,paper,Floating-Point Shadow Value Analysis,Michael O. Lam; Barry L. Rountree,,,protools2016.txt
+3,2016,paper,Runtime Verification of Scientific Computing: Towards an Extreme Scale,Minh Ngoc Dinh; Chao Jin; David Abramson; Clinton L. Jeffery,,,protools2016.txt
+3,2016,paper,Automatic Code Generation and Data Management for an Asynchronous Task-Based Runtime,Muthu Manikandan Baskaran; Benoît Pradelle; Benoît Meister; Athanasios Konstantinidis; Richard A. Lethin,,,protools2016.txt
+3,2016,paper,A Scalable Observation System for Introspection and In Situ Analytics,Chad Wood; Sudhanshu Sane; Daniel A. Ellsworth; Alfredo Giménez; Kevin A. Huck; Todd Gamblin; Allen D. Malony,,,protools2016.txt
+3,2016,paper,Edge Bundling for Visualizing Communication Behavior,Ronny Brendel; Michael Heyde; Holger Brunst; Tobias Hilbrich; Matthias Weber,,,protools2016.txt
+3,2016,paper,Using Directed Variance to Identify Meaningful Views in Call-Path Performance Profiles,Tom Vierjahn; Marc-André Hermanns; Bernd Mohr; Matthias S. Müller; Torsten W. Kuhlen; Bernd Hentschel,,,protools2016.txt
+3,2016,paper,Analyzing Dynamic Task-Based Applications on Hybrid Platforms: An Agile Scripting Approach,Vinícius Garcia Pinto; Luka Stanisic; Arnaud Legrand; Lucas Mello Schnorr; Samuel Thibault; Vincent Danjean,,,protools2016.txt
+3,2016,paper,VIPACT: A Visualization Interface for Analyzing Calling Context Trees,Huu Tan Nguyen; Lai Wei; Abhinav Bhatele; Todd Gamblin; David Böhme; Martin Schulz; Kwan-Liu Ma; Peer-Timo Bremer,,,protools2016.txt
+4,2017,paper,Enhancing PAPI with Low-Overhead rdpmc Reads,Yan Liu; Vincent M. Weaver,,,protools2017.txt
+4,2017,paper,Generic Library Interception for Improved Performance Measurement and Insight,Ronny Brendel; Bert Wesarg; Ronny Tschüter; Matthias Weber; Thomas Ilsche; Sebastian Oeste,,,protools2017.txt
+4,2017,paper,Improved Accuracy for Automated Communication Pattern Characterization Using Communication Graphs and Aggressive Search Space Pruning,Philip C. Roth,,,protools2017.txt
+4,2017,paper,Moya - A JIT Compiler for HPC,Tarun Prabhu; William Gropp,,,protools2017.txt
+4,2017,paper,Polyhedral Optimization of TensorFlow Computation Graphs,Benoît Pradelle; Benoît Meister; Muthu Manikandan Baskaran; Jonathan Springer; Richard A. Lethin,,,protools2017.txt
+4,2017,paper,CAASCADE: A System for Static Analysis of HPC Software Application Portfolios,M. Graham Lopez; Oscar R. Hernandez; Reuben D. Budiardja; Jack C. Wells,,,protools2017.txt
+4,2017,paper,Visual Comparison of Trace Files in Vampir,Matthias Weber; Ronny Brendel; Michael Wagner; Robert Dietrich; Ronny Tschüter; Holger Brunst,,,protools2017.txt
+4,2017,paper,Projecting Performance Data over Simulation Geometry Using SOSflow and ALPINE,Chad Wood; Matthew Larsen; Alfredo Giménez; Kevin A. Huck; Cyrus Harrison; Todd Gamblin; Allen D. Malony,,,protools2017.txt
+4,2017,paper,"Visualizing, Measuring, and Tuning Adaptive MPI Parameters",Matthias Diener; Sam White; Laxmikant V. Kalé,,,protools2017.txt
+5,2018,paper,Understanding the Scalability of Molecular Simulation Using Empirical Performance Modeling,Sergei Shudler; Jadran Vrabec; Felix Wolf,,,protools2018.txt
+5,2018,paper,Advanced Event-Sampling Support for PAPI,Forrest Smith; Vincent M. Weaver,,,protools2018.txt
+5,2018,paper,ParLoT: Efficient Whole-Program Call Tracing for HPC Applications,Saeed Taheri; Sindhu Devale; Ganesh Gopalakrishnan; Martin Burtscher,,,protools2018.txt
+5,2018,paper,Gotcha: An Function-Wrapping Interface for HPC Tools,David Poliakoff; Matt LeGendre,,,protools2018.txt
+5,2018,paper,Visual Analytics Challenges in Analyzing Calling Context Trees,Alexandre Bergel; Abhinav Bhatele; David Böhme; Patrick Gralka; Kevin S. Griffin; Marc-André Hermanns; Dusan Okanovic; Olga Pearce; Tom Vierjahn,,,protools2018.txt
+5,2018,paper,PaScal Viewer: A Tool for the Visualization of Parallel Scalability Trends,Anderson B. N. da Silva; Daniel A. M. Cunha; Vitor R. G. Silva; Alex F. de A. Furtunato; Samuel Xavier de Souza,,,protools2018.txt
+5,2018,paper,Using Deep Learning for Automated Communication Pattern Characterization: Little Steps and Big Challenges,Philip C. Roth; Kevin A. Huck; Ganesh Gopalakrishnan; Felix Wolf,,,protools2018.txt
+5,2018,paper,Visualizing Multidimensional Health Status of Data Centers,Tommy Dang,,,protools2018.txt
+6,2019,paper,Understanding the Performance of GPGPU Applications from a Data-Centric View,Hui Zhang; Jeffrey K. Hollingsworth,,,protools2019.txt
+6,2019,paper,Asvie: A Timing-Agnostic SVE Optimization Methodology,Miguel Tairum Cruz; Daniel Ruiz; Roxana Rusitoru,,,protools2019.txt
+6,2019,paper,Designing Efficient Parallel Software via Compositional Performance Modeling,Alexandru Calotoiu; Thomas Höhl; Heiko Mantel; Toni Nguyen; Felix Wolf,,,protools2019.txt
+6,2019,paper,Performance Analysis of Tile Low-Rank Cholesky Factorization Using PaRSEC Instrumentation Tools,Qinglei Cao; Yu Pei; Thomas Hérault; Kadir Akbudak; Aleksandr Mikhalev; George Bosilca; Hatem Ltaief; David E. Keyes; Jack J. Dongarra,,,protools2019.txt
+6,2019,paper,The Case for a Common Instrumentation Interface for HPC Codes,David Böhme; Kevin A. Huck; Jonathan Madsen; Josef Weidendorfer,,,protools2019.txt
+6,2019,paper,Automatic Instrumentation Refinement for Empirical Performance Modeling,Jan-Patrick Lehr; Alexandru Calotoiu; Christian H. Bischof; Felix Wolf,,,protools2019.txt
+6,2019,paper,Multi-Level Performance Instrumentation for Kokkos Applications Using TAU,Sameer Shende; Nicholas Chaimov; Allen D. Malony; Neena Imam,,,protools2019.txt
+6,2019,paper,CHAMPVis: Comparative Hierarchical Analysis of Microarchitectural Performance,Lillian Pentecost; Udit Gupta; Elisa Ngan; Johanna Beyer; Gu-Yeon Wei; David Brooks; Michael Behrisch,,,protools2019.txt
+6,2019,paper,In Situ Visualization of Performance Metrics in Multiple Domains,Allen R. Sanderson; John A. Schmidt; Alan Humphrey; Michael E. Papka; Robert Sisneros,,,protools2019.txt
+6,2019,paper,Toward a Programmable Analysis and Visualization Framework for Interactive Performance Analytics,Tanzima Z. Islam; Alexis Ayala; Quentin Jensen; Khaled Z. Ibrahim,,,protools2019.txt
+7,2020,paper,OpenACC Profiling Support for Clang and LLVM using Clacc and TAU,Camille Coti; Joel E. Denny; Kevin A. Huck; Seyong Lee; Allen D. Malony; Sameer Shende; Jeffrey S. Vetter,,,protools2020.txt
+7,2020,paper,Usability and Performance Improvements in Hatchet,Stephanie Brink; Ian Lumsden; Connor Scully-Allison; Katy Williams; Olga Pearce; Todd Gamblin; Michela Taufer; Katherine E. Isaacs; Abhinav Bhatele,,,protools2020.txt
+7,2020,paper,Exascale potholes for HPC: Execution performance and variability analysis of the flagship application code HemeLB,Brian J. N. Wylie,,,protools2020.txt
+7,2020,paper,Empirical Modeling of Spatially Diverging Performance,Alexandru Calotoiu; Markus Geisenhofer; Florian Kummer; Marcus Ritter; Jens Weber; Torsten Hoefler; Martin Oberlack; Felix Wolf,,,protools2020.txt
+7,2020,paper,Simulation-Based Performance Prediction of HPC Applications: A Case Study of HPL,Gen Xu; Huda Ibeid; Xin Jiang; Vjekoslav Svilan; Zhaojuan Bian,,,protools2020.txt
+8,2021,paper,TFProf: Profiling Large Taskflow Programs with Modern D3 and C++,Tsung-Wei Huang,,,protools2021.txt
+8,2021,paper,Differential Performance Analysis Workflow for Algorithmic Changes,Isabel Thärigen; Joachim Protze; Fabian Orland; Marc-André Hermanns,,,protools2021.txt
+8,2021,paper,Controlling the Runtime Overhead of Python Monitoring with Selective Instrumentation,Andreas Gocht; Alexander Grund; Robert Schöne,,,protools2021.txt
+8,2021,paper,Measurement and Analysis of GPU-Accelerated OpenCL Computations on Intel GPUs,Aaron Cherian; Keren Zhou; Dejan Grubisic; Xiaozhu Meng; John M. Mellor-Crummey,,,protools2021.txt
+9,2022,paper,Performance Debugging and Tuning of Flash-X with Data Analysis Tools,Kevin A. Huck; Xingfu Wu; Anshu Dubey; Antigoni Georgiadou; James Austin Harris; Tom Klosterman; Matthew Trappett; Klaus Weide,,,protools2022.txt
+9,2022,paper,Conquering Noise With Hardware Counters on HPC Systems,Marcus Ritter; Ahmad Tarraf; Alexander Geiß; Nour Daoud; Bernd Mohr; Felix Wolf,,,protools2022.txt
+9,2022,paper,Generating and Analyzing Program Call Graphs using Ontology,Ethan Dorta; Yonghong Yan; Chunhua Liao,,,protools2022.txt
+9,2022,paper,Performance Analysis of the CFD Solver CODA - Harnessing Synergies between Application and Performance Tools Developers,Ronny Tschüter; Immo Huismann; Bert Wesarg; Maximilian Knespel,,,protools2022.txt
+10,2023,paper,Extra-Deep: Automated Empirical Performance Modeling for Distributed Deep Learning,Marcus Ritter; Felix Wolf,,,protools2023.txt
+10,2023,paper,An Event Model for Trace-Based Performance Analysis of MPI Partitioned Point-to-Point Communication,Isabel Thärigen; Marc-André Hermanns; Markus Geimer,,,protools2023.txt
+10,2023,paper,Filtering and Ranking of Code Regions for Parallelization via Hotspot Detection and OpenMP Overhead Analysis,Seyed Ali Mohammadi; Lukas Rothenberger; Gustavo de Morais; Bertin Nico Görlich; Erik Lille; Hendrik Rüthers; Felix Wolf,,,protools2023.txt
+10,2023,paper,Enabling Agile Analysis of I/O Performance Data with PyDarshan,Jakob Lüttgau; Shane Snyder; Tyler Reddy; Nikolaus Awtrey; Kevin Harms; Jean Luca Bez; Rui Wang; Robert Latham; Philip H. Carns,,,protools2023.txt
+10,2023,paper,GPUscout: Locating Data Movement-related Bottlenecks on GPUs,Soumya Sen; Stepan Vanecek; Martin Schulz,,,protools2023.txt
+10,2023,paper,FROOM: A Framework of Operators for OTF2 Modification,Jan Frenzel; Apurv Deepak Kulkarni; Sebastian Döbel; Bert Wesarg; Maximilian Knespel; Holger Brunst,,,protools2023.txt
+11,2024,paper,Are Noise-Resilient Logical Timers Useful for Performance Analysis?,Gregor Corbin; Nour Daoud; Bernd Mohr; Gustavo de Morais; Felix Wolf,,,protools2024.txt
+11,2024,paper,P-MoVE: Performance Monitoring and Visualization with Encoded Knowledge,Fatih Tasyaran; Osman Yasal; José A. Morgado; Aleksandar Ilic; Didem Unat; Kamer Kaya,,,protools2024.txt
+11,2024,paper,Analyzing HPC Utilization with PIKA and Vampir,William R. Williams; Maximilian Knespel; Frank Winkler; Bert Wesarg,,,protools2024.txt
+11,2024,paper,Performance Measurement on Heterogeneous Processors with PAPI,Willow E. Cunningham; Vincent M. Weaver,,,protools2024.txt
+11,2024,paper,Inspection of I/O Operations from System Call Traces using Directly-Follows-Graph,Aravind Sankaran; Ilya Zhukov; Wolfgang Frings; Paolo Bientinesi,,,protools2024.txt
+11,2024,paper,"An Incremental Multi-Level, Multi-Scale Approach to Assessment of Multifidelity HPC Systems",Shilpika; Bethany Lusch; Venkatram Vishwanath; Michael E. Papka,,,protools2024.txt
+11,2024,paper,Overhead-Guided Instrumentation Refinement,Sebastian Kreutzer; Peter Arzt; Jonas Rickert; Jan-Patrick Lehr; Christian Iwainsky; Christian H. Bischof,,,protools2024.txt
+11,2024,paper,ActorProf: A Framework for Profiling and Visualizing Fine-grained Asynchronous Bulk Synchronous Parallel Execution,Jiawei Yang; Shubhendra Pal Singhal; Jun Shirako; Akihiro Hayashi; Vivek Sarkar,,,protools2024.txt
+12,2025,paper,A Cache Interaction Graph for Data Locality Optimization,Chao Jin; David Abramson; Mo'ath Qutaish; Mark Endrei; Bronis R. de Supinski,,,protools2025.txt
+12,2025,paper,MT4G: A Tool for Reliable Auto-Discovery of NVIDIA and AMD GPU Compute and Memory Topologies,Stepan Vanecek; Manuel Walter Mußbacher; Dominik Größler; Urvij Saroliya; Martin Schulz,,,protools2025.txt
+12,2025,paper,Fantastic Hardware Counters and How to Find Them: Automating the Detection of Noise-Resilient Performance Counters in HPC,Ahmad Tarraf; Alexander Geiß; Lukas Fuchs; Felix Wolf,,,protools2025.txt
+12,2025,paper,Extending THAPI with CXI Hardware Counter Sampling for High Resolution NIC Telemetry,Nathan Nichols; Thomas Applencourt,,,protools2025.txt
+12,2025,paper,"Scalable, High-Fidelity Monitoring of Application Communication Patterns in Vernier",Jered Dominguez-Trujillo; Derek Schafer; Riley Shipley; Ryan J. Marshall; Nicholas H. Bacon; Maxim Moraru; Galen M. Shipman; Anthony Skjellum; Patrick G. Bridges,,,protools2025.txt
+12,2025,paper,PEAK: Cost-Adaptive Profiling in a Heartbeat,Yuheng Chen; Junjie Li; Chun-Yaung Lu; Yinzhi Wang,,,protools2025.txt

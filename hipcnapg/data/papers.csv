@@ -1,16 +1,16 @@
-edition,year,kind,title,people,session,programme
-1,2012,paper,Towards Efficient N-x Contingency Selection Using Group betweenness Centrality,Mahantesh Halappanavar; Yousu Chen; Robert Adolf; David Haglin; Zhenyu Huang; Mark Rice,,hipcnapg2012.txt
-1,2012,paper,"Real-Time Simulation Using Transient Stability, ElectroMagnetic Transient and FPGA-Based High-Resolution Solvers",Christian Dufour; Vahid Jalili-Marandi; Jean Bélanger,,hipcnapg2012.txt
-1,2012,paper,EmPower: An Efficient Load Balancing Approach for Massive Dynamic Contingency Analysis in Power Systems,Siddhartha Kumar Khaitan; James D. McCalley,,hipcnapg2012.txt
-1,2012,paper,Real-Time Power System Dynamics Simulation Using a Parallel Block-Jacobi Preconditioned Newton-GMRES Scheme,Shrirang Abhyankar; Alexander J. Flueck,,hipcnapg2012.txt
-1,2012,paper,Towards Real-Time High Performance Computing for Power Grid Analysis,Peter Hui; Barry Lee; Satish Chikkagoudar,,hipcnapg2012.txt
-1,2012,paper,A High Performance Computing Network and System Simulator for the Power Grid: NGNS^2,Oreste Villa; Antonino Tumeo; Selim Ciraci; Jeff A. Daily; Jason C. Fuller,,hipcnapg2012.txt
-1,2012,paper,TDPSS: A Scalable Time Domain Power System Simulator for Dynamic Security Assessment,Siddhartha Kumar Khaitan; James D. McCalley,,hipcnapg2012.txt
-1,2012,paper,Improved Real-Time Computation Engine for a Dispatcher Training Center of the European Transmission Network,Bertrand Haut; Francois-Xavier Bouchez; Fortunato Villella,,hipcnapg2012.txt
-1,2012,paper,"Evaluation of Counter-Based Dynamic Load Balancing Schemes for Massive Contingency Analysis on over 10, 000 Cores",Yousu Chen; Zhenyu Huang; Mark Rice,,hipcnapg2012.txt
-1,2012,paper,Predictive Dynamic Simulation for Large-Scale Power Systems through High-Performance Computing,Zhenyu Huang; Shuangshuang Jin; Ruisheng Diao,,hipcnapg2012.txt
-2,2013,paper,Towards effective clustering techniques for the analysis of electric power grids,Emilie Hogan; Eduardo Cotilla Sanchez; Mahantesh Halappanavar; Shaobu Wang; Patrick Mackey; Paul Hines; Zhenyu Huang,,hipcnapg2013.txt
-2,2013,paper,Power system probabilistic and security analysis on commodity high performance computing systems,Tao Cui; Franz Franchetti,,hipcnapg2013.txt
-2,2013,paper,The GridPACK#8482; toolkit for developing power grid simulations on high performance computing platforms,Bruce Palmer; William A. Perkins; Kevin Glass; Yousu Chen; Shuangshuang Jin; David Callahan,,hipcnapg2013.txt
-2,2013,paper,"Large-scale exploratory analysis, cleaning, and modeling for event detection in real-world power systems data",Ryan Hafen; Tara D. Gibson; Kerstin Kleese van Dam; Terence Critchlow,,hipcnapg2013.txt
-2,2013,paper,Evaluation of overlapping restricted additive schwarz preconditioning for parallel solution of very large power flow problems,Shrirang Abhyankar; Barry Smith; Emil M. Constantinescu,,hipcnapg2013.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Towards Efficient N-x Contingency Selection Using Group betweenness Centrality,Mahantesh Halappanavar; Yousu Chen; Robert Adolf; David Haglin; Zhenyu Huang; Mark Rice,,,hipcnapg2012.txt
+1,2012,paper,"Real-Time Simulation Using Transient Stability, ElectroMagnetic Transient and FPGA-Based High-Resolution Solvers",Christian Dufour; Vahid Jalili-Marandi; Jean Bélanger,,,hipcnapg2012.txt
+1,2012,paper,EmPower: An Efficient Load Balancing Approach for Massive Dynamic Contingency Analysis in Power Systems,Siddhartha Kumar Khaitan; James D. McCalley,,,hipcnapg2012.txt
+1,2012,paper,Real-Time Power System Dynamics Simulation Using a Parallel Block-Jacobi Preconditioned Newton-GMRES Scheme,Shrirang Abhyankar; Alexander J. Flueck,,,hipcnapg2012.txt
+1,2012,paper,Towards Real-Time High Performance Computing for Power Grid Analysis,Peter Hui; Barry Lee; Satish Chikkagoudar,,,hipcnapg2012.txt
+1,2012,paper,A High Performance Computing Network and System Simulator for the Power Grid: NGNS^2,Oreste Villa; Antonino Tumeo; Selim Ciraci; Jeff A. Daily; Jason C. Fuller,,,hipcnapg2012.txt
+1,2012,paper,TDPSS: A Scalable Time Domain Power System Simulator for Dynamic Security Assessment,Siddhartha Kumar Khaitan; James D. McCalley,,,hipcnapg2012.txt
+1,2012,paper,Improved Real-Time Computation Engine for a Dispatcher Training Center of the European Transmission Network,Bertrand Haut; Francois-Xavier Bouchez; Fortunato Villella,,,hipcnapg2012.txt
+1,2012,paper,"Evaluation of Counter-Based Dynamic Load Balancing Schemes for Massive Contingency Analysis on over 10, 000 Cores",Yousu Chen; Zhenyu Huang; Mark Rice,,,hipcnapg2012.txt
+1,2012,paper,Predictive Dynamic Simulation for Large-Scale Power Systems through High-Performance Computing,Zhenyu Huang; Shuangshuang Jin; Ruisheng Diao,,,hipcnapg2012.txt
+2,2013,paper,Towards effective clustering techniques for the analysis of electric power grids,Emilie Hogan; Eduardo Cotilla Sanchez; Mahantesh Halappanavar; Shaobu Wang; Patrick Mackey; Paul Hines; Zhenyu Huang,,,hipcnapg2013.txt
+2,2013,paper,Power system probabilistic and security analysis on commodity high performance computing systems,Tao Cui; Franz Franchetti,,,hipcnapg2013.txt
+2,2013,paper,The GridPACK#8482; toolkit for developing power grid simulations on high performance computing platforms,Bruce Palmer; William A. Perkins; Kevin Glass; Yousu Chen; Shuangshuang Jin; David Callahan,,,hipcnapg2013.txt
+2,2013,paper,"Large-scale exploratory analysis, cleaning, and modeling for event detection in real-world power systems data",Ryan Hafen; Tara D. Gibson; Kerstin Kleese van Dam; Terence Critchlow,,,hipcnapg2013.txt
+2,2013,paper,Evaluation of overlapping restricted additive schwarz preconditioning for parallel solution of very large power flow problems,Shrirang Abhyankar; Barry Smith; Emil M. Constantinescu,,,hipcnapg2013.txt

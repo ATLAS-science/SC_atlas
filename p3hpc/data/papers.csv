@@ -1,66 +1,66 @@
-edition,year,kind,title,people,session,programme
-1,2019,paper,Performance Portability across Diverse Computer Architectures,Tom Deakin; Simon McIntosh-Smith; James Price; Andrei Poenaru; Patrick Atkinson; Codrin Popa; Justin Salmon,,p3hpc2019.txt
-1,2019,paper,Performance Portability of a Wilson Dslash Stencil Operator Mini-App Using Kokkos and SYCL,Bálint Joó; Thorsten Kurth; Michael A. Clark; Jeongnim Kim; Christian Robert Trott; Dan Ibanez; Daniel Sunderland; Jack Deslippe,,p3hpc2019.txt
-1,2019,paper,Performance Portability of Multi-Material Kernels,István Z. Reguly,,p3hpc2019.txt
-1,2019,paper,An Approach for Indirectly Adopting a Performance Portability Layer in Large Legacy Codes,John K. Holmen; Brad Peterson; Martin Berzins,,p3hpc2019.txt
-1,2019,paper,On Applying Performance Portability Metrics,Daniela Ferreira Daniel; Jairo Panetta,,p3hpc2019.txt
-1,2019,paper,mdspan in C++: A Case Study in the Integration of Performance Portable Features into International Language Standards,David S. Hollman; Bryce Lelbach; H. Carter Edwards; Mark Hoemmen; Daniel Sunderland; Christian Robert Trott,,p3hpc2019.txt
-1,2019,paper,RAJA: Portable Performance for Large-Scale Scientific Applications,David Beckingsale; Thomas R. W. Scogland; Jason Burmark; Rich Hornung; Holger Jones; William Killian; Adam J. Kunen; Olga Pearce; Peter Robinson; Brian S. Ryujin,,p3hpc2019.txt
-1,2019,paper,ClangJIT: Enhancing C++ with Just-in-Time Compilation,Hal Finkel; David Poliakoff; Jean-Sylvain Camier; David F. Richards,,p3hpc2019.txt
-2,2020,paper,Tracking Performance Portability on the Yellow Brick Road to Exascale,Tom Deakin; Andrei Poenaru; Tom Lin; Simon McIntosh-Smith,,p3hpc2020.txt
-2,2020,paper,Interpreting and Visualizing Performance Portability Metrics,Jason Sewall; Simon John Pennycook; Douglas Jacobsen; Tom Deakin; Simon McIntosh-Smith,,p3hpc2020.txt
-2,2020,paper,Towards Cross-Platform Performance Portability of DNN Models using SYCL,Mehdi Goli; Kumudha Narasimhan; Ruymán Reyes; Ben Tracy; Daniel Soutar; Svetlozar Georgiev; Evarist M. Fomenko; Eugene Chereshnev,,p3hpc2020.txt
-2,2020,paper,Performance Portability of Molecular Docking Miniapp On Leadership Computing Platforms,Mathialakan Thavappiragasam; Aaron Scheinberg; Wael R. Elwasif; Oscar R. Hernandez; Ada Sedova,,p3hpc2020.txt
-2,2020,paper,Evaluating the Performance and Portability of Contemporary SYCL Implementations,Beau Johnston; Jeffrey S. Vetter; Josh Milthorpe,,p3hpc2020.txt
-2,2020,paper,"Workflows are the New Applications: Challenges in Performance, Portability, and Productivity",Tal Ben-Nun; Todd Gamblin; Daisy S. Hollman; Hari Krishnan; Chris J. Newburn,,p3hpc2020.txt
-3,2021,paper,Revisiting a Metric for Performance Portability,Simon John Pennycook; Jason Sewall,,p3hpc2021.txt
-3,2021,paper,Mamba: Portable Array-based Abstractions for Heterogeneous High-Performance Systems,Tim Dykes; Clément Foyer; Harvey Richardson; Martin Svedin; Artur Podobas; Niclas Jansson; Stefano Markidis; Adrian Tate; Simon McIntosh-Smith,,p3hpc2021.txt
-3,2021,paper,oneAPI Open-Source Math Library Interface,Mariia Krainiuk; Mehdi Goli; Vincent R. Pascuzzi,,p3hpc2021.txt
-3,2021,paper,Analyzing Reduction Abstraction Capabilities,Tom Deakin; Simon McIntosh-Smith; Simon John Pennycook; Jason Sewall,,p3hpc2021.txt
-3,2021,paper,"Evaluation of Performance Portability of Applications and Mini-Apps across AMD, Intel and NVIDIA GPUs",JaeHyuk Kwack; John R. Tramm; Colleen Bertoni; Yasaman Ghadar; Brian Homerding; Esteban Miguel Rangel; Christopher Knight; Scott Parker,,p3hpc2021.txt
-3,2021,paper,"Case Study of Using Kokkos and SYCL as Performance-Portable Frameworks for Milc-Dslash Benchmark on NVIDIA, AMD and Intel GPUs",Amanda S. Dufek; Rahulkumar Gayatri; Neil A. Mehta; Douglas Doerfler; Brandon Cook; Yasaman Ghadar; Carleton DeTar,,p3hpc2021.txt
-3,2021,paper,Evaluating Performance and Portability of a core bioinformatics kernel on multiple vendor GPUs,Muhammad Haseeb; Nan Ding; Jack Deslippe; Muaaz Gul Awan,,p3hpc2021.txt
-3,2021,paper,Optimization strategy for a performance portable Vlasov code,Yuuichi Asahi; Guillaume Latu; Julien Bigot; Virginie Grandgirard,,p3hpc2021.txt
-4,2022,paper,Heterogeneous Programming for the Homogeneous Majority,Tom Deakin; James Cownie; Wei-Chen Lin; Simon McIntosh-Smith,,p3hpc2022.txt
-4,2022,paper,Leveraging Compiler-Based Translation to Evaluate a Diversity of Exascale Platforms,Jacob Lambert; Mohammad Alaul Haque Monil; Seyong Lee; Allen D. Malony; Jeffrey S. Vetter,,p3hpc2022.txt
-4,2022,paper,Understanding Strong Scaling on GPUs Using Empirical Performance Saturation Size,David Eberius; Philip C. Roth; David M. Rogers,,p3hpc2022.txt
-4,2022,paper,Portable and Efficient Dense Linear Algebra in the Beginning of the Exascale Era,Mark Gates; Asim YarKhan; Dalal Sukkari; Kadir Akbudak; Sébastien Cayrols; Daniel Bielich; Ahmad Abdelfattah; Mohammed A. Al Farhan; Jack J. Dongarra,,p3hpc2022.txt
-4,2022,paper,Exploiting dynamic sparse matrices for performance portable linear algebra operations,Christodoulos Stylianou; Michèle Weiland,,p3hpc2022.txt
-4,2022,paper,Performance Portability of Sparse Block Diagonal Matrix Multiple Vector Multiplications on GPUs,Khaled Z. Ibrahim; Chao Yang; Pieter Maris,,p3hpc2022.txt
-4,2022,paper,Performance portable Vlasov code with C++ parallel algorithm,Yuuichi Asahi; Thomas Padioleau; Guillaume Latu; Julien Bigot; Virginie Grandgirard; Kevin Obrejan,,p3hpc2022.txt
-4,2022,paper,Towards Cross-Platform Portability of Coupled-Cluster Methods with Perturbative Triples using SYCL,Abhishek Bagusetty; Ajay Panyala; Gordon Brown; Jack Kirk,,p3hpc2022.txt
-4,2022,paper,From Task-Based GPU Work Aggregation to Stellar Mergers: Turning Fine-Grained CPU Tasks into Portable GPU Kernels,Gregor Daiß; Patrick Diehl; Dominic Marcello; Alireza Kheirkhahan; Hartmut Kaiser; Dirk Pflüger,,p3hpc2022.txt
-4,2022,paper,Piper: Pipelining OpenMP Offloading Execution Through Compiler Optimization For Performance,Konstantinos Parasyris; Giorgis Georgakoudis; Johannes Doerfert; Ignacio Laguna; Thomas R. W. Scogland,,p3hpc2022.txt
-4,2022,paper,Towards performance portability of AI graphs using SYCL,Kumudha Narasimhan; Ouadie El Farouki; Mehdi Goli; Muhammad Tanvir; Svetlozar Georgiev; Isaac Ault,,p3hpc2022.txt
-4,2022,paper,ECP SOLLVE: Validation and Verification Testsuite Status Update and Compiler Insight for OpenMP,Thomas Huber; Swaroop Pophale; Nolan Baker; Michael Carr; Nikhil Rao; Jaydon Reap; Kristina Holsapple; Joshua Hoke Davis; Tobias Burnus; Seyong Lee; David E. Bernholdt; Sunita Chandrasekaran,,p3hpc2022.txt
-5,2023,paper,Performance Portability Evaluation of Blocked Stencil Computations on GPUs,Oscar Antepara; Samuel Williams; Hans Johansen; Tuowen Zhao; Samantha Hirsch; Priya Goyal; Mary W. Hall,,p3hpc2023.txt
-5,2023,paper,"Many Cores, Many Models: GPU Programming Model vs. Vendor Compatibility Overview",Andreas Herten,,p3hpc2023.txt
-5,2023,paper,Benchmarking a portable lattice quantum chromodynamics kernel written in Kokkos and MPI,Simon Schlepphorst; Stefan Krieg,,p3hpc2023.txt
-5,2023,paper,Evaluating the performance portability of SYCL across CPUs and GPUs on bandwidth-bound applications,István Z. Reguly,,p3hpc2023.txt
-5,2023,paper,Porting Batched Iterative Solvers onto Intel GPUs with SYCL,Phuong Nguyen; Pratik Nayak; Hartwig Anzt,,p3hpc2023.txt
-5,2023,paper,Evaluating the Performance of One-sided Communication on CPUs and GPUs,Nan Ding; Muhammad Haseeb; Taylor Groves; Samuel Williams,,p3hpc2023.txt
-5,2023,paper,Performance Portability of Programming Strategies for Nearest-Neighbor Communication with GPU-Aware MPI,James Buford White III,,p3hpc2023.txt
-5,2023,paper,MatRIS: Multi-level Math Library Abstraction for Heterogeneity and Performance Portability using IRIS Runtime,Mohammad Alaul Haque Monil; Narasinga Rao Miniskar; Keita Teranishi; Jeffrey S. Vetter; Pedro Valero-Lara,,p3hpc2023.txt
-5,2023,paper,CuPBoP-AMD: Extending CUDA to AMD Platforms,Jun Chen; Xule Zhou; Hyesoon Kim,,p3hpc2023.txt
-5,2023,paper,High-level GPU code: a case study examining JAX and OpenMP,Nestor Demeure; Theodore Kisner; Reijo Keskitalo; Rollin C. Thomas; Julian Borrill; Wahid Bhimji,,p3hpc2023.txt
-5,2023,paper,A Performance-Portable SYCL Implementation of CRK-HACC for Exascale,Esteban Miguel Rangel; Simon John Pennycook; Adrian Pope; Nicholas Frontiere; Zhiqiang Ma; Varsha Madananth,,p3hpc2023.txt
-5,2023,paper,Performance Evaluation of Heterogeneous GPU Programming Frameworks for Hemodynamic Simulations,Aristotle X. Martin; Geng Liu; William Ladd; Seyong Lee; John Gounley; Jeffrey S. Vetter; Saumil Patel; Silvio Rizzi; Victor A. Mateevitsi; Joseph A. Insley; Amanda Randles,,p3hpc2023.txt
-6,2024,paper,Performance Modeling and Analysis of a de Bruijn Graph Based Local Assembly Kernel on Multiple Vendor GPUs,LeAnn M. Lindsey; Nan Ding; Jack Deslippe; Muaaz Gul Awan,,p3hpc2024.txt
-6,2024,paper,Optimizing MILC-Dslash Performance on NVIDIA A100 GPU: Parallel Strategies using SYCL,Amanda S. Dufek; Steven A. Gottlieb; Muaaz Gul Awan; Douglas Adriano Augusto; Jack Deslippe; Brandon Cook,,p3hpc2024.txt
-6,2024,paper,Development of performance portable spline solver for exa-scale plasma turbulence simulation,Yuuichi Asahi; Baptiste Legouix; Emily Bourne; Thomas Padioleau; Julien Bigot; Virginie Grandgirard; Kevin Obrejan,,p3hpc2024.txt
-6,2024,paper,Autonomous Execution for Multi-GPU Systems: Compiler Support,Javid Baydamirli; Tal Ben-Nun; Didem Unat,,p3hpc2024.txt
-6,2024,paper,Performance Portable Optimizations of an Ice-sheet Modeling Code on GPU-supercomputers,Oscar Antepara; Samuel Williams; Max Carlson; Jerry Watkins,,p3hpc2024.txt
-6,2024,paper,"Performance portability via C++ PSTL, SYCL, OpenMP, and HIP: the Gaia AVU-GSR case study",Giulio Malenza; Valentina Cesare; Marco Edoardo Santimaria; Robert Birke; Alberto Vecchiato; Ugo Becciani; Marco Aldinucci,,p3hpc2024.txt
-6,2024,paper,Performance and Power: Systematic Evaluation of AI Workloads on Accelerators with CARAML,Chelsea Maria John; Stepan Nassyr; Carolin Penke; Andreas Herten,,p3hpc2024.txt
-6,2024,paper,"High-Performance, Scalable Geometric Multigrid via Fine-Grain Data Blocking for GPUs",Oscar Antepara; Samuel Williams; Hans Johansen; Mary W. Hall,,p3hpc2024.txt
-6,2024,paper,A Metric for HPC Programming Model Productivity,Wei-Chen Lin; Tom Deakin; Simon McIntosh-Smith,,p3hpc2024.txt
-6,2024,paper,RAJA Performance Suite: Performance Portability Analysis with Caliper and Thicket,Olga Pearce; Jason Burmark; Rich Hornung; Befikir Bogale; Ian Lumsden; Michael McKinsey; Dewi Yokelson; David Böhme; Stephanie Brink; Michela Taufer; Thomas R. W. Scogland,,p3hpc2024.txt
-7,2025,paper,Mixed-Precision Performance Portability of FFT-Based GPU-Accelerated Algorithms for Block-Triangular Toeplitz Matrices,Sreeram Venkat; Kasia Swirydowicz; Noah Wolfe; Omar Ghattas,,p3hpc2025.txt
-7,2025,paper,Performance portable batched linear algebra kernels for transport sweeps using Kokkos,Gabriel Suau; Thierry Gautier; Ansar Calloo; Rémi Baron; Romain Le Tellier,,p3hpc2025.txt
-7,2025,paper,Extending RAJA Parallel Programming Abstractions with Just-In-Time Optimization,John Bowen; Konstantinos Parasyris; David Beckingsale; Tal Ben-Nun; Thomas Stitt; Giorgis Georgakoudis,,p3hpc2025.txt
-7,2025,paper,Bridging Performance Portability and Scalability for Plasma Simulations on Heterogeneous Systems,Nigel Phillip Tan; Scott V. Luedtke; Michela Taufer; Brian J. Albright,,p3hpc2025.txt
-7,2025,paper,Energy-aware performance portability with OpenMP dynamic variants,Ayman Bourramouss el Maach; Adrian Munera; Sara Royuela,,p3hpc2025.txt
-7,2025,paper,Preserving CUDA Syntax for SYCL Portability: A Thin C++ Abstraction without Kernel Migration,Esteban Miguel Rangel; Humza Qureshi,,p3hpc2025.txt
-7,2025,paper,Roofline Analysis of Tightly-Coupled CPU-GPU Superchips: A Study on MI300A and GH200,Oscar Antepara; Leonid Oliker; Samuel Williams,,p3hpc2025.txt
-7,2025,paper,LAMMPS-KOKKOS: Performance Portable Molecular Dynamics Across Exascale Architectures,Anders Johansson; Evan Weinberg; Christian Robert Trott; Megan J. McCarthy; Stan G. Moore,,p3hpc2025.txt
-7,2025,paper,Development of a performance portable distributed FFT interface on top of the Kokkos ecosystem,Yuuichi Asahi; Trévis Morvany; Thomas Padioleau; Julien Bigot,,p3hpc2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Performance Portability across Diverse Computer Architectures,Tom Deakin; Simon McIntosh-Smith; James Price; Andrei Poenaru; Patrick Atkinson; Codrin Popa; Justin Salmon,,,p3hpc2019.txt
+1,2019,paper,Performance Portability of a Wilson Dslash Stencil Operator Mini-App Using Kokkos and SYCL,Bálint Joó; Thorsten Kurth; Michael A. Clark; Jeongnim Kim; Christian Robert Trott; Dan Ibanez; Daniel Sunderland; Jack Deslippe,,,p3hpc2019.txt
+1,2019,paper,Performance Portability of Multi-Material Kernels,István Z. Reguly,,,p3hpc2019.txt
+1,2019,paper,An Approach for Indirectly Adopting a Performance Portability Layer in Large Legacy Codes,John K. Holmen; Brad Peterson; Martin Berzins,,,p3hpc2019.txt
+1,2019,paper,On Applying Performance Portability Metrics,Daniela Ferreira Daniel; Jairo Panetta,,,p3hpc2019.txt
+1,2019,paper,mdspan in C++: A Case Study in the Integration of Performance Portable Features into International Language Standards,David S. Hollman; Bryce Lelbach; H. Carter Edwards; Mark Hoemmen; Daniel Sunderland; Christian Robert Trott,,,p3hpc2019.txt
+1,2019,paper,RAJA: Portable Performance for Large-Scale Scientific Applications,David Beckingsale; Thomas R. W. Scogland; Jason Burmark; Rich Hornung; Holger Jones; William Killian; Adam J. Kunen; Olga Pearce; Peter Robinson; Brian S. Ryujin,,,p3hpc2019.txt
+1,2019,paper,ClangJIT: Enhancing C++ with Just-in-Time Compilation,Hal Finkel; David Poliakoff; Jean-Sylvain Camier; David F. Richards,,,p3hpc2019.txt
+2,2020,paper,Tracking Performance Portability on the Yellow Brick Road to Exascale,Tom Deakin; Andrei Poenaru; Tom Lin; Simon McIntosh-Smith,,,p3hpc2020.txt
+2,2020,paper,Interpreting and Visualizing Performance Portability Metrics,Jason Sewall; Simon John Pennycook; Douglas Jacobsen; Tom Deakin; Simon McIntosh-Smith,,,p3hpc2020.txt
+2,2020,paper,Towards Cross-Platform Performance Portability of DNN Models using SYCL,Mehdi Goli; Kumudha Narasimhan; Ruymán Reyes; Ben Tracy; Daniel Soutar; Svetlozar Georgiev; Evarist M. Fomenko; Eugene Chereshnev,,,p3hpc2020.txt
+2,2020,paper,Performance Portability of Molecular Docking Miniapp On Leadership Computing Platforms,Mathialakan Thavappiragasam; Aaron Scheinberg; Wael R. Elwasif; Oscar R. Hernandez; Ada Sedova,,,p3hpc2020.txt
+2,2020,paper,Evaluating the Performance and Portability of Contemporary SYCL Implementations,Beau Johnston; Jeffrey S. Vetter; Josh Milthorpe,,,p3hpc2020.txt
+2,2020,paper,"Workflows are the New Applications: Challenges in Performance, Portability, and Productivity",Tal Ben-Nun; Todd Gamblin; Daisy S. Hollman; Hari Krishnan; Chris J. Newburn,,,p3hpc2020.txt
+3,2021,paper,Revisiting a Metric for Performance Portability,Simon John Pennycook; Jason Sewall,,,p3hpc2021.txt
+3,2021,paper,Mamba: Portable Array-based Abstractions for Heterogeneous High-Performance Systems,Tim Dykes; Clément Foyer; Harvey Richardson; Martin Svedin; Artur Podobas; Niclas Jansson; Stefano Markidis; Adrian Tate; Simon McIntosh-Smith,,,p3hpc2021.txt
+3,2021,paper,oneAPI Open-Source Math Library Interface,Mariia Krainiuk; Mehdi Goli; Vincent R. Pascuzzi,,,p3hpc2021.txt
+3,2021,paper,Analyzing Reduction Abstraction Capabilities,Tom Deakin; Simon McIntosh-Smith; Simon John Pennycook; Jason Sewall,,,p3hpc2021.txt
+3,2021,paper,"Evaluation of Performance Portability of Applications and Mini-Apps across AMD, Intel and NVIDIA GPUs",JaeHyuk Kwack; John R. Tramm; Colleen Bertoni; Yasaman Ghadar; Brian Homerding; Esteban Miguel Rangel; Christopher Knight; Scott Parker,,,p3hpc2021.txt
+3,2021,paper,"Case Study of Using Kokkos and SYCL as Performance-Portable Frameworks for Milc-Dslash Benchmark on NVIDIA, AMD and Intel GPUs",Amanda S. Dufek; Rahulkumar Gayatri; Neil A. Mehta; Douglas Doerfler; Brandon Cook; Yasaman Ghadar; Carleton DeTar,,,p3hpc2021.txt
+3,2021,paper,Evaluating Performance and Portability of a core bioinformatics kernel on multiple vendor GPUs,Muhammad Haseeb; Nan Ding; Jack Deslippe; Muaaz Gul Awan,,,p3hpc2021.txt
+3,2021,paper,Optimization strategy for a performance portable Vlasov code,Yuuichi Asahi; Guillaume Latu; Julien Bigot; Virginie Grandgirard,,,p3hpc2021.txt
+4,2022,paper,Heterogeneous Programming for the Homogeneous Majority,Tom Deakin; James Cownie; Wei-Chen Lin; Simon McIntosh-Smith,,,p3hpc2022.txt
+4,2022,paper,Leveraging Compiler-Based Translation to Evaluate a Diversity of Exascale Platforms,Jacob Lambert; Mohammad Alaul Haque Monil; Seyong Lee; Allen D. Malony; Jeffrey S. Vetter,,,p3hpc2022.txt
+4,2022,paper,Understanding Strong Scaling on GPUs Using Empirical Performance Saturation Size,David Eberius; Philip C. Roth; David M. Rogers,,,p3hpc2022.txt
+4,2022,paper,Portable and Efficient Dense Linear Algebra in the Beginning of the Exascale Era,Mark Gates; Asim YarKhan; Dalal Sukkari; Kadir Akbudak; Sébastien Cayrols; Daniel Bielich; Ahmad Abdelfattah; Mohammed A. Al Farhan; Jack J. Dongarra,,,p3hpc2022.txt
+4,2022,paper,Exploiting dynamic sparse matrices for performance portable linear algebra operations,Christodoulos Stylianou; Michèle Weiland,,,p3hpc2022.txt
+4,2022,paper,Performance Portability of Sparse Block Diagonal Matrix Multiple Vector Multiplications on GPUs,Khaled Z. Ibrahim; Chao Yang; Pieter Maris,,,p3hpc2022.txt
+4,2022,paper,Performance portable Vlasov code with C++ parallel algorithm,Yuuichi Asahi; Thomas Padioleau; Guillaume Latu; Julien Bigot; Virginie Grandgirard; Kevin Obrejan,,,p3hpc2022.txt
+4,2022,paper,Towards Cross-Platform Portability of Coupled-Cluster Methods with Perturbative Triples using SYCL,Abhishek Bagusetty; Ajay Panyala; Gordon Brown; Jack Kirk,,,p3hpc2022.txt
+4,2022,paper,From Task-Based GPU Work Aggregation to Stellar Mergers: Turning Fine-Grained CPU Tasks into Portable GPU Kernels,Gregor Daiß; Patrick Diehl; Dominic Marcello; Alireza Kheirkhahan; Hartmut Kaiser; Dirk Pflüger,,,p3hpc2022.txt
+4,2022,paper,Piper: Pipelining OpenMP Offloading Execution Through Compiler Optimization For Performance,Konstantinos Parasyris; Giorgis Georgakoudis; Johannes Doerfert; Ignacio Laguna; Thomas R. W. Scogland,,,p3hpc2022.txt
+4,2022,paper,Towards performance portability of AI graphs using SYCL,Kumudha Narasimhan; Ouadie El Farouki; Mehdi Goli; Muhammad Tanvir; Svetlozar Georgiev; Isaac Ault,,,p3hpc2022.txt
+4,2022,paper,ECP SOLLVE: Validation and Verification Testsuite Status Update and Compiler Insight for OpenMP,Thomas Huber; Swaroop Pophale; Nolan Baker; Michael Carr; Nikhil Rao; Jaydon Reap; Kristina Holsapple; Joshua Hoke Davis; Tobias Burnus; Seyong Lee; David E. Bernholdt; Sunita Chandrasekaran,,,p3hpc2022.txt
+5,2023,paper,Performance Portability Evaluation of Blocked Stencil Computations on GPUs,Oscar Antepara; Samuel Williams; Hans Johansen; Tuowen Zhao; Samantha Hirsch; Priya Goyal; Mary W. Hall,,,p3hpc2023.txt
+5,2023,paper,"Many Cores, Many Models: GPU Programming Model vs. Vendor Compatibility Overview",Andreas Herten,,,p3hpc2023.txt
+5,2023,paper,Benchmarking a portable lattice quantum chromodynamics kernel written in Kokkos and MPI,Simon Schlepphorst; Stefan Krieg,,,p3hpc2023.txt
+5,2023,paper,Evaluating the performance portability of SYCL across CPUs and GPUs on bandwidth-bound applications,István Z. Reguly,,,p3hpc2023.txt
+5,2023,paper,Porting Batched Iterative Solvers onto Intel GPUs with SYCL,Phuong Nguyen; Pratik Nayak; Hartwig Anzt,,,p3hpc2023.txt
+5,2023,paper,Evaluating the Performance of One-sided Communication on CPUs and GPUs,Nan Ding; Muhammad Haseeb; Taylor Groves; Samuel Williams,,,p3hpc2023.txt
+5,2023,paper,Performance Portability of Programming Strategies for Nearest-Neighbor Communication with GPU-Aware MPI,James Buford White III,,,p3hpc2023.txt
+5,2023,paper,MatRIS: Multi-level Math Library Abstraction for Heterogeneity and Performance Portability using IRIS Runtime,Mohammad Alaul Haque Monil; Narasinga Rao Miniskar; Keita Teranishi; Jeffrey S. Vetter; Pedro Valero-Lara,,,p3hpc2023.txt
+5,2023,paper,CuPBoP-AMD: Extending CUDA to AMD Platforms,Jun Chen; Xule Zhou; Hyesoon Kim,,,p3hpc2023.txt
+5,2023,paper,High-level GPU code: a case study examining JAX and OpenMP,Nestor Demeure; Theodore Kisner; Reijo Keskitalo; Rollin C. Thomas; Julian Borrill; Wahid Bhimji,,,p3hpc2023.txt
+5,2023,paper,A Performance-Portable SYCL Implementation of CRK-HACC for Exascale,Esteban Miguel Rangel; Simon John Pennycook; Adrian Pope; Nicholas Frontiere; Zhiqiang Ma; Varsha Madananth,,,p3hpc2023.txt
+5,2023,paper,Performance Evaluation of Heterogeneous GPU Programming Frameworks for Hemodynamic Simulations,Aristotle X. Martin; Geng Liu; William Ladd; Seyong Lee; John Gounley; Jeffrey S. Vetter; Saumil Patel; Silvio Rizzi; Victor A. Mateevitsi; Joseph A. Insley; Amanda Randles,,,p3hpc2023.txt
+6,2024,paper,Performance Modeling and Analysis of a de Bruijn Graph Based Local Assembly Kernel on Multiple Vendor GPUs,LeAnn M. Lindsey; Nan Ding; Jack Deslippe; Muaaz Gul Awan,,,p3hpc2024.txt
+6,2024,paper,Optimizing MILC-Dslash Performance on NVIDIA A100 GPU: Parallel Strategies using SYCL,Amanda S. Dufek; Steven A. Gottlieb; Muaaz Gul Awan; Douglas Adriano Augusto; Jack Deslippe; Brandon Cook,,,p3hpc2024.txt
+6,2024,paper,Development of performance portable spline solver for exa-scale plasma turbulence simulation,Yuuichi Asahi; Baptiste Legouix; Emily Bourne; Thomas Padioleau; Julien Bigot; Virginie Grandgirard; Kevin Obrejan,,,p3hpc2024.txt
+6,2024,paper,Autonomous Execution for Multi-GPU Systems: Compiler Support,Javid Baydamirli; Tal Ben-Nun; Didem Unat,,,p3hpc2024.txt
+6,2024,paper,Performance Portable Optimizations of an Ice-sheet Modeling Code on GPU-supercomputers,Oscar Antepara; Samuel Williams; Max Carlson; Jerry Watkins,,,p3hpc2024.txt
+6,2024,paper,"Performance portability via C++ PSTL, SYCL, OpenMP, and HIP: the Gaia AVU-GSR case study",Giulio Malenza; Valentina Cesare; Marco Edoardo Santimaria; Robert Birke; Alberto Vecchiato; Ugo Becciani; Marco Aldinucci,,,p3hpc2024.txt
+6,2024,paper,Performance and Power: Systematic Evaluation of AI Workloads on Accelerators with CARAML,Chelsea Maria John; Stepan Nassyr; Carolin Penke; Andreas Herten,,,p3hpc2024.txt
+6,2024,paper,"High-Performance, Scalable Geometric Multigrid via Fine-Grain Data Blocking for GPUs",Oscar Antepara; Samuel Williams; Hans Johansen; Mary W. Hall,,,p3hpc2024.txt
+6,2024,paper,A Metric for HPC Programming Model Productivity,Wei-Chen Lin; Tom Deakin; Simon McIntosh-Smith,,,p3hpc2024.txt
+6,2024,paper,RAJA Performance Suite: Performance Portability Analysis with Caliper and Thicket,Olga Pearce; Jason Burmark; Rich Hornung; Befikir Bogale; Ian Lumsden; Michael McKinsey; Dewi Yokelson; David Böhme; Stephanie Brink; Michela Taufer; Thomas R. W. Scogland,,,p3hpc2024.txt
+7,2025,paper,Mixed-Precision Performance Portability of FFT-Based GPU-Accelerated Algorithms for Block-Triangular Toeplitz Matrices,Sreeram Venkat; Kasia Swirydowicz; Noah Wolfe; Omar Ghattas,,,p3hpc2025.txt
+7,2025,paper,Performance portable batched linear algebra kernels for transport sweeps using Kokkos,Gabriel Suau; Thierry Gautier; Ansar Calloo; Rémi Baron; Romain Le Tellier,,,p3hpc2025.txt
+7,2025,paper,Extending RAJA Parallel Programming Abstractions with Just-In-Time Optimization,John Bowen; Konstantinos Parasyris; David Beckingsale; Tal Ben-Nun; Thomas Stitt; Giorgis Georgakoudis,,,p3hpc2025.txt
+7,2025,paper,Bridging Performance Portability and Scalability for Plasma Simulations on Heterogeneous Systems,Nigel Phillip Tan; Scott V. Luedtke; Michela Taufer; Brian J. Albright,,,p3hpc2025.txt
+7,2025,paper,Energy-aware performance portability with OpenMP dynamic variants,Ayman Bourramouss el Maach; Adrian Munera; Sara Royuela,,,p3hpc2025.txt
+7,2025,paper,Preserving CUDA Syntax for SYCL Portability: A Thin C++ Abstraction without Kernel Migration,Esteban Miguel Rangel; Humza Qureshi,,,p3hpc2025.txt
+7,2025,paper,Roofline Analysis of Tightly-Coupled CPU-GPU Superchips: A Study on MI300A and GH200,Oscar Antepara; Leonid Oliker; Samuel Williams,,,p3hpc2025.txt
+7,2025,paper,LAMMPS-KOKKOS: Performance Portable Molecular Dynamics Across Exascale Architectures,Anders Johansson; Evan Weinberg; Christian Robert Trott; Megan J. McCarthy; Stan G. Moore,,,p3hpc2025.txt
+7,2025,paper,Development of a performance portable distributed FFT interface on top of the Kokkos ecosystem,Yuuichi Asahi; Trévis Morvany; Thomas Padioleau; Julien Bigot,,,p3hpc2025.txt

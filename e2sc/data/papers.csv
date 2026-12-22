@@ -1,46 +1,46 @@
-edition,year,kind,title,people,session,programme
-1,2013,paper,Initial investigation of a scheme to use instantaneous CPU power consumption for energy savings format,Vaibhav Sundriyal; Masha Sosonkina,,e2sc2013.txt
-1,2013,paper,Toward application-specific memory reconfiguration for energy efficiency,Pietro Cicotti; Laura Carrington; Andrew A. Chien,,e2sc2013.txt
-1,2013,paper,Modeling the effects of DFS on power consumption in hybrid chip multiprocessors,Ami Marowka,,e2sc2013.txt
-1,2013,paper,Unified performance and power modeling of scientific workloads,Shuaiwen Leon Song; Kevin J. Barker; Darren J. Kerbyson,,e2sc2013.txt
-1,2013,paper,Leakage energy estimates for HPC applications,Aditya M. Deshpande; Jeffrey Draper,,e2sc2013.txt
-1,2013,paper,Evaluating energy savings for checkpoint/restart,Bryan N. Mills; Ryan E. Grant; Kurt B. Ferreira; Rolf Riesen,,e2sc2013.txt
-1,2013,paper,OpenMP and MPI application energy measurement variation,Allan Porterfield; Robert J. Fowler; Sridutt Bhalachandra; Wei Wang,,e2sc2013.txt
-2,2014,paper,HDEEM: high definition energy efficiency monitoring,Daniel Hackenberg; Thomas Ilsche; Joseph Schuchart; Robert Schöne; Wolfgang E. Nagel; Marc Simon; Yiannis Georgiou,,e2sc2014.txt
-2,2014,paper,Evaluating performance and power efficiency of scientific applications on multi-threaded systems,Roberto Gioiosa; Darren J. Kerbyson; Adolfy Hoisie,,e2sc2014.txt
-2,2014,paper,Simple power-aware scheduler to limit power consumption by HPC system within a budget,Deva Bodas; Justin J. Song; Murali Rajappa; Andy Hoffman,,e2sc2014.txt
-2,2014,paper,Energy-efficient stencil computations on distributed GPUs using dynamic parallelism and GPU-controlled communication,Lena Oden; Benjamin Klenk; Holger Fröning,,e2sc2014.txt
-2,2014,paper,Trapped capacity: scheduling under a power cap to maximize machine-room throughput,Ziming Zhang; Michael Lang; Scott Pakin; Song Fu,,e2sc2014.txt
-2,2014,paper,Measurement and interpretation of microbenchmark and application energy use on the cray XC30,Brian Austin; Nicholas J. Wright,,e2sc2014.txt
-2,2014,paper,On the feasibility of dynamic power steering,Kevin J. Barker; Darren J. Kerbyson; Eric Anger,,e2sc2014.txt
-2,2014,paper,Power signatures of high-performance computing workloads,Jacob Combs; Jolie Nazor; Rachelle Thysell; Fabian Santiago; Matthew Hardwick; Lowell Olson; Suzanne Rivoire; Chung-Hsing Hsu; Stephen W. Poole,,e2sc2014.txt
-2,2014,paper,Power and energy footprint of openMP programs using OpenMP runtime API,Anilkumar Nandamuri; Abid Muslim Malik; Ahmad Qawasmeh; Barbara M. Chapman,,e2sc2014.txt
-2,2014,paper,Instrumentation for accurate energy-to-solution measurements of a texas instruments TMS320C6678 digital signal processor and its DDR3 memory,Gilbert Netzer; S. Lennart Johnsson; Daniel Ahlin; Erwin Laure,,e2sc2014.txt
-3,2015,paper,Early experiences with node-level power capping on the Cray XC40 platform,Kevin T. Pedretti; Stephen L. Olivier; Kurt B. Ferreira; Galen M. Shipman; Wei Shu,,e2sc2015.txt
-3,2015,paper,Adaptive precision solvers for sparse linear systems,Hartwig Anzt; Jack J. Dongarra; Enrique S. Quintana-Ortí,,e2sc2015.txt
-3,2015,paper,Experimental design and comparative testing of a hybrid-cooled computer cluster,Amanda Bonnie,,e2sc2015.txt
-3,2015,paper,Towards the development of hierarchical data motion power cost models,Tiffany M. Mintz; Oluwatosin O. Alabi,,e2sc2015.txt
-3,2015,paper,Towards an application-specific thermal energy model of current processors,Vladimir Getov; Darren J. Kerbyson; Matt MacDuff; Adolfy Hoisie,,e2sc2015.txt
-3,2015,paper,Compute bottlenecks on the new 64-bit ARM,Adam Jundt; Allyson Cauble-Chantrenne; Ananta Tiwari; Joshua Peraza; Michael A. Laurenzano; Laura Carrington,,e2sc2015.txt
-3,2015,paper,Measurement and characterization of Haswell power and energy consumption,Song Huang; Michael Lang; Scott Pakin; Song Fu,,e2sc2015.txt
-4,2016,paper,Power-Constrained Performance Scheduling of Data Parallel Tasks,Eric Anger; Jeremiah J. Wilke; Sudhakar Yalamanchili,,e2sc2016.txt
-4,2016,paper,Economic Viability of Hardware Overprovisioning in Power-Constrained High Performance Computing,Tapasya Patki; David K. Lowenthal; Barry Rountree; Martin Schulz; Bronis R. de Supinski,,e2sc2016.txt
-4,2016,paper,Quantifying Energy Use in Dense Shared Memory HPC Node,Milos Puzovic; Srilatha Manne; Shay GalOn; Makoto Ono,,e2sc2016.txt
-4,2016,paper,A Unified Platform for Exploring Power Management Strategies,Daniel A. Ellsworth; Tapasya Patki; Martin Schulz; Barry Rountree; Allen D. Malony,,e2sc2016.txt
-4,2016,paper,An ECM-based Energy-Efficiency Optimization Approach for Bandwidth-Limited Streaming Kernels on Recent Intel Xeon Processors,Johannes Hofmann; Dietmar Fey,,e2sc2016.txt
-4,2016,paper,Runtime Power Limiting of Parallel Applications on Intel Xeon Phi Processors,Gary Lawson; Vaibhav Sundriyal; Masha Sosonkina; Yuzhong Shen,,e2sc2016.txt
-4,2016,paper,Characterizing Power and Performance of GPU Memory Access,Tyler N. Allen; Rong Ge,,e2sc2016.txt
-4,2016,paper,Preliminary Investigation of Mobile System Features Potentially Relevant to HPC,David D. Pruitt; Eric A. Freudenthal,,e2sc2016.txt
-4,2016,paper,Energy Aware Scheduling Study on BlueWonder,Vadim V. Elisseev; John Baker; Neil Morgan; Luigi Brochard; Terry Hewitt,,e2sc2016.txt
-4,2016,paper,Software Controlled Clock Modulation for Energy Efficiency Optimization on Intel Processors,Robert Schöne; Thomas Ilsche; Mario Bielert; Daniel Molka; Daniel Hackenberg,,e2sc2016.txt
-4,2016,paper,Neural Network-Based Task Scheduling with Preemptive Fan Control,Bilge Acun; Eun Kyung Lee; Yoonho Park; Laxmikant V. Kalé,,e2sc2016.txt
-5,2017,paper,Dynamic Application-aware Power Capping,Bo Wang; Dirk Schmidl; Christian Terboven; Matthias S. Müller,,e2sc2017.txt
-5,2017,paper,Simulating Power Scheduling at Scale,Daniel A. Ellsworth; Tapasya Patki; Martin Schulz; Barry Rountree; Allen D. Malony,,e2sc2017.txt
-5,2017,paper,Execution Phase Prediction Based on Phase Precursors and Locality,Saman Khoshbakht; Nikitas Dimopoulos,,e2sc2017.txt
-5,2017,paper,Performance and Power Characteristics and Optimizations of Hybrid MPI/OpenMP LULESH Miniapps under Various Workloads,Xingfu Wu; Valerie E. Taylor; Jeanine E. Cook; Tanner Juedeman,,e2sc2017.txt
-5,2017,paper,Adaptive Time-based Encoding for Energy-Efficient Large Cache Architectures,Payman Behnam; Naser Sedaghati; Mahdi Nazm Bojnordi,,e2sc2017.txt
-5,2017,paper,Improving Energy Efficiency in Memory-constrained Applications Using Core-specific Power Control,Sridutt Bhalachandra; Allan Porterfield; Stephen L. Olivier; Jan F. Prins; Robert J. Fowler,,e2sc2017.txt
-5,2017,paper,PoLiMEr: An Energy Monitoring and Power Limiting Interface for HPC Applications,Ivana Marincic; Venkatram Vishwanath; Henry Hoffmann,,e2sc2017.txt
-5,2017,paper,PANN: Power Allocation via Neural Networks Dynamic Bounded-Power Allocation in High Performance Computing,Will Whiteside; Shelby H. Funk; Aniruddha Marathe; Barry Rountree,,e2sc2017.txt
-5,2017,paper,An empirical survey of performance and energy efficiency variation on Intel processors,Aniruddha Marathe; Yijia Zhang; Grayson Blanks; Nirmal Kumbhare; Ghaleb Abdulla; Barry Rountree,,e2sc2017.txt
-5,2017,paper,Scalable performance bounding under multiple constrained renewable resources,Ramy Medhat; Shelby H. Funk; Barry Rountree,,e2sc2017.txt
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Initial investigation of a scheme to use instantaneous CPU power consumption for energy savings format,Vaibhav Sundriyal; Masha Sosonkina,,,e2sc2013.txt
+1,2013,paper,Toward application-specific memory reconfiguration for energy efficiency,Pietro Cicotti; Laura Carrington; Andrew A. Chien,,,e2sc2013.txt
+1,2013,paper,Modeling the effects of DFS on power consumption in hybrid chip multiprocessors,Ami Marowka,,,e2sc2013.txt
+1,2013,paper,Unified performance and power modeling of scientific workloads,Shuaiwen Leon Song; Kevin J. Barker; Darren J. Kerbyson,,,e2sc2013.txt
+1,2013,paper,Leakage energy estimates for HPC applications,Aditya M. Deshpande; Jeffrey Draper,,,e2sc2013.txt
+1,2013,paper,Evaluating energy savings for checkpoint/restart,Bryan N. Mills; Ryan E. Grant; Kurt B. Ferreira; Rolf Riesen,,,e2sc2013.txt
+1,2013,paper,OpenMP and MPI application energy measurement variation,Allan Porterfield; Robert J. Fowler; Sridutt Bhalachandra; Wei Wang,,,e2sc2013.txt
+2,2014,paper,HDEEM: high definition energy efficiency monitoring,Daniel Hackenberg; Thomas Ilsche; Joseph Schuchart; Robert Schöne; Wolfgang E. Nagel; Marc Simon; Yiannis Georgiou,,,e2sc2014.txt
+2,2014,paper,Evaluating performance and power efficiency of scientific applications on multi-threaded systems,Roberto Gioiosa; Darren J. Kerbyson; Adolfy Hoisie,,,e2sc2014.txt
+2,2014,paper,Simple power-aware scheduler to limit power consumption by HPC system within a budget,Deva Bodas; Justin J. Song; Murali Rajappa; Andy Hoffman,,,e2sc2014.txt
+2,2014,paper,Energy-efficient stencil computations on distributed GPUs using dynamic parallelism and GPU-controlled communication,Lena Oden; Benjamin Klenk; Holger Fröning,,,e2sc2014.txt
+2,2014,paper,Trapped capacity: scheduling under a power cap to maximize machine-room throughput,Ziming Zhang; Michael Lang; Scott Pakin; Song Fu,,,e2sc2014.txt
+2,2014,paper,Measurement and interpretation of microbenchmark and application energy use on the cray XC30,Brian Austin; Nicholas J. Wright,,,e2sc2014.txt
+2,2014,paper,On the feasibility of dynamic power steering,Kevin J. Barker; Darren J. Kerbyson; Eric Anger,,,e2sc2014.txt
+2,2014,paper,Power signatures of high-performance computing workloads,Jacob Combs; Jolie Nazor; Rachelle Thysell; Fabian Santiago; Matthew Hardwick; Lowell Olson; Suzanne Rivoire; Chung-Hsing Hsu; Stephen W. Poole,,,e2sc2014.txt
+2,2014,paper,Power and energy footprint of openMP programs using OpenMP runtime API,Anilkumar Nandamuri; Abid Muslim Malik; Ahmad Qawasmeh; Barbara M. Chapman,,,e2sc2014.txt
+2,2014,paper,Instrumentation for accurate energy-to-solution measurements of a texas instruments TMS320C6678 digital signal processor and its DDR3 memory,Gilbert Netzer; S. Lennart Johnsson; Daniel Ahlin; Erwin Laure,,,e2sc2014.txt
+3,2015,paper,Early experiences with node-level power capping on the Cray XC40 platform,Kevin T. Pedretti; Stephen L. Olivier; Kurt B. Ferreira; Galen M. Shipman; Wei Shu,,,e2sc2015.txt
+3,2015,paper,Adaptive precision solvers for sparse linear systems,Hartwig Anzt; Jack J. Dongarra; Enrique S. Quintana-Ortí,,,e2sc2015.txt
+3,2015,paper,Experimental design and comparative testing of a hybrid-cooled computer cluster,Amanda Bonnie,,,e2sc2015.txt
+3,2015,paper,Towards the development of hierarchical data motion power cost models,Tiffany M. Mintz; Oluwatosin O. Alabi,,,e2sc2015.txt
+3,2015,paper,Towards an application-specific thermal energy model of current processors,Vladimir Getov; Darren J. Kerbyson; Matt MacDuff; Adolfy Hoisie,,,e2sc2015.txt
+3,2015,paper,Compute bottlenecks on the new 64-bit ARM,Adam Jundt; Allyson Cauble-Chantrenne; Ananta Tiwari; Joshua Peraza; Michael A. Laurenzano; Laura Carrington,,,e2sc2015.txt
+3,2015,paper,Measurement and characterization of Haswell power and energy consumption,Song Huang; Michael Lang; Scott Pakin; Song Fu,,,e2sc2015.txt
+4,2016,paper,Power-Constrained Performance Scheduling of Data Parallel Tasks,Eric Anger; Jeremiah J. Wilke; Sudhakar Yalamanchili,,,e2sc2016.txt
+4,2016,paper,Economic Viability of Hardware Overprovisioning in Power-Constrained High Performance Computing,Tapasya Patki; David K. Lowenthal; Barry Rountree; Martin Schulz; Bronis R. de Supinski,,,e2sc2016.txt
+4,2016,paper,Quantifying Energy Use in Dense Shared Memory HPC Node,Milos Puzovic; Srilatha Manne; Shay GalOn; Makoto Ono,,,e2sc2016.txt
+4,2016,paper,A Unified Platform for Exploring Power Management Strategies,Daniel A. Ellsworth; Tapasya Patki; Martin Schulz; Barry Rountree; Allen D. Malony,,,e2sc2016.txt
+4,2016,paper,An ECM-based Energy-Efficiency Optimization Approach for Bandwidth-Limited Streaming Kernels on Recent Intel Xeon Processors,Johannes Hofmann; Dietmar Fey,,,e2sc2016.txt
+4,2016,paper,Runtime Power Limiting of Parallel Applications on Intel Xeon Phi Processors,Gary Lawson; Vaibhav Sundriyal; Masha Sosonkina; Yuzhong Shen,,,e2sc2016.txt
+4,2016,paper,Characterizing Power and Performance of GPU Memory Access,Tyler N. Allen; Rong Ge,,,e2sc2016.txt
+4,2016,paper,Preliminary Investigation of Mobile System Features Potentially Relevant to HPC,David D. Pruitt; Eric A. Freudenthal,,,e2sc2016.txt
+4,2016,paper,Energy Aware Scheduling Study on BlueWonder,Vadim V. Elisseev; John Baker; Neil Morgan; Luigi Brochard; Terry Hewitt,,,e2sc2016.txt
+4,2016,paper,Software Controlled Clock Modulation for Energy Efficiency Optimization on Intel Processors,Robert Schöne; Thomas Ilsche; Mario Bielert; Daniel Molka; Daniel Hackenberg,,,e2sc2016.txt
+4,2016,paper,Neural Network-Based Task Scheduling with Preemptive Fan Control,Bilge Acun; Eun Kyung Lee; Yoonho Park; Laxmikant V. Kalé,,,e2sc2016.txt
+5,2017,paper,Dynamic Application-aware Power Capping,Bo Wang; Dirk Schmidl; Christian Terboven; Matthias S. Müller,,,e2sc2017.txt
+5,2017,paper,Simulating Power Scheduling at Scale,Daniel A. Ellsworth; Tapasya Patki; Martin Schulz; Barry Rountree; Allen D. Malony,,,e2sc2017.txt
+5,2017,paper,Execution Phase Prediction Based on Phase Precursors and Locality,Saman Khoshbakht; Nikitas Dimopoulos,,,e2sc2017.txt
+5,2017,paper,Performance and Power Characteristics and Optimizations of Hybrid MPI/OpenMP LULESH Miniapps under Various Workloads,Xingfu Wu; Valerie E. Taylor; Jeanine E. Cook; Tanner Juedeman,,,e2sc2017.txt
+5,2017,paper,Adaptive Time-based Encoding for Energy-Efficient Large Cache Architectures,Payman Behnam; Naser Sedaghati; Mahdi Nazm Bojnordi,,,e2sc2017.txt
+5,2017,paper,Improving Energy Efficiency in Memory-constrained Applications Using Core-specific Power Control,Sridutt Bhalachandra; Allan Porterfield; Stephen L. Olivier; Jan F. Prins; Robert J. Fowler,,,e2sc2017.txt
+5,2017,paper,PoLiMEr: An Energy Monitoring and Power Limiting Interface for HPC Applications,Ivana Marincic; Venkatram Vishwanath; Henry Hoffmann,,,e2sc2017.txt
+5,2017,paper,PANN: Power Allocation via Neural Networks Dynamic Bounded-Power Allocation in High Performance Computing,Will Whiteside; Shelby H. Funk; Aniruddha Marathe; Barry Rountree,,,e2sc2017.txt
+5,2017,paper,An empirical survey of performance and energy efficiency variation on Intel processors,Aniruddha Marathe; Yijia Zhang; Grayson Blanks; Nirmal Kumbhare; Ghaleb Abdulla; Barry Rountree,,,e2sc2017.txt
+5,2017,paper,Scalable performance bounding under multiple constrained renewable resources,Ramy Medhat; Shelby H. Funk; Barry Rountree,,,e2sc2017.txt

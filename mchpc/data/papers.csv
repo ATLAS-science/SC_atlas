@@ -1,42 +1,42 @@
-edition,year,kind,title,people,session,programme
-1,2017,paper,Principles of Memory-Centric Programming for High Performance Computing,Yonghong Yan; Ron Brightwell; Xian-He Sun,,mchpc2017.txt
-1,2017,paper,Persistent Memory: The Value to HPC and the Challenges,Andy Rudoff,,mchpc2017.txt
-1,2017,paper,Bit Contiguous Memory Allocation for Processing In Memory,John D. Leidel,,mchpc2017.txt
-1,2017,paper,Beyond 16GB: Out-of-Core Stencil Computations,István Z. Reguly; Gihan R. Mudalige; Michael B. Giles,,mchpc2017.txt
-1,2017,paper,NUMA Distance for Heterogeneous Memory,Sean Williams; Latchesar Ionkov; Michael Lang,,mchpc2017.txt
-1,2017,paper,Evaluating GPGPU Memory Performance Through the C-AMAT Model,Ning Zhang; Chuntao Jiang; Xian-He Sun; Shuaiwen Leon Song,,mchpc2017.txt
-2,2018,paper,Challenges of High-Capacity DRAM Stacks and Potential Directions,Amin Farmahini Farahani; Sudhanva Gurumurthi; Gabriel H. Loh; Michael Ignatowski,,mchpc2018.txt
-2,2018,paper,Evaluation of Intel Memory Drive Technology Performance for Scientific Applications,Vladimir A. Mironov; Andrey Kudryavtsev; Yuri Alexeev; Alexander A. Moskovsky; Igor M. Kulikov; Igor G. Chernykh,,mchpc2018.txt
-2,2018,paper,"xBGAS: Toward a RISC-V ISA Extension for Global, Scalable Shared Memory",John D. Leidel; Xi Wang; Frank Conlon; Yong Chen; David Donofrio; Farzad Fatollahi-Fard; Kurt Keville,,mchpc2018.txt
-2,2018,paper,Understanding Application Recomputability without Crash Consistency in Non-Volatile Memory,Jie Ren; Kai Wu; Dong Li,,mchpc2018.txt
-2,2018,paper,A Preliminary Study of Compiler Transformations for Graph Applications on the Emu System,Prasanth Chatarasi; Vivek Sarkar,,mchpc2018.txt
-2,2018,paper,Data Placement Optimization in GPU Memory Hierarchy using Predictive Modeling,Larisa Stoltzfus; Murali Emani; Pei-Hung Lin; Chunhua Liao,,mchpc2018.txt
-2,2018,paper,On the Applicability of PEBS based Online Memory Access Tracking for Heterogeneous Memory Management at Scale,Aleix Roca Nonell; Balazs Gerofi; Leonardo Bautista-Gomez; Dominique Martinet; Vicenç Beltran Querol; Yutaka Ishikawa,,mchpc2018.txt
-2,2018,paper,Exploring Allocation Policies in Disaggregated Non-Volatile Memories,Vamsee Reddy Kommareddy; Amro Awad; Clayton Hughes; Simon David Hammond,,mchpc2018.txt
-2,2018,paper,Heterogeneous Memory and Arena-Based Heap Allocation,Sean Williams; Latchesar Ionkov; Michael Lang; Jason Lee,,mchpc2018.txt
-3,2019,paper,Performance Evaluation of the Intel Optane DC Memory With Scientific Benchmarks,Vladimir A. Mironov; Igor G. Chernykh; Igor M. Kulikov; Alexander A. Moskovsky; Evgeny Epifanovsky; Andrey Kudryavtsev,,mchpc2019.txt
-3,2019,paper,Optimizing Data Layouts for Irregular Applications on a Migratory Thread Architecture,Thomas B. Rolinger; Christopher D. Krieger; Alan Sussman,,mchpc2019.txt
-3,2019,paper,Optimizing Post-Copy Live Migration with System-Level Checkpoint Using Fabric-Attached Memory,Chih-Chieh Chou; Yuan Chen; Dejan S. Milojicic; A. L. Narasimha Reddy; Paul Gratz,,mchpc2019.txt
-3,2019,paper,Optimizing Memory Layout of Hyperplane Ordering for Vector Supercomputer SX-Aurora TSUBASA,Osamu Watanabe; Yuta Hougi; Kazuhiko Komatsu; Masayuki Sato; Akihiro Musa; Hiroaki Kobayashi,,mchpc2019.txt
-3,2019,paper,Generalized Sparse Matrix-Matrix Multiplication for Vector Engines and Graph Applications,Jiayu Li; Fugang Wang; Takuya Araki; Judy Qiu,,mchpc2019.txt
-3,2019,paper,A Distributed Deep Memory Hierarchy System for Content-based Image Retrieval of Big Whole Slide Image Datasets,Esma Yildirim; Shaohua Duan; Xin Qi,,mchpc2019.txt
-3,2019,paper,Performance Evaluation of Advanced Features in CUDA Unified Memory,Steven Wei Der Chien; Ivy Bo Peng; Stefano Markidis,,mchpc2019.txt
-3,2019,paper,Explicit Data Layout Management for Autotuning Exploration on Complex Memory Topologies,Swann Perarnau; Brice Videau; Nicolas Denoyelle; Florence Monna; Kamil Iskra; Peter H. Beckman,,mchpc2019.txt
-3,2019,paper,Machine Learning Guided Optimal Use of GPU Unified Memory,Hailu Xu; Murali Emani; Pei-Hung Lin; Liting Hu; Chunhua Liao,,mchpc2019.txt
-3,2019,paper,UMap: Enabling Application-driven Optimizations for Page Management,Ivy Bo Peng; Marty McFadden; Eric W. Green; Keita Iwabuchi; Kai Wu; Dong Li; Roger Pearce; Maya B. Gokhale,,mchpc2019.txt
-3,2019,paper,Extending OpenMP Map Clause to Bridge Storage and Device Memory,Kewei Yan; Anjia Wang; Xinyao Yi; Yonghong Yan,,mchpc2019.txt
-4,2020,paper,Persistent Memory Object Storage and Indexing for Scientific Computing,Awais Khan; Hyogi Sim; Sudharshan S. Vazhkudai; Jin-Suk Ma; Myeong-Hoon Oh; Youngjae Kim,,mchpc2020.txt
-4,2020,paper,Performance Potential of Mixed Data Management Modes for Heterogeneous Memory Systems,T. Chad Effler; Michael R. Jantz; Terry R. Jones,,mchpc2020.txt
-4,2020,paper,"Leveraging a Heterogeneous Memory System for a Legacy Fortran Code: The Interplay of Storage Class Memory, DRAM and OS",Steffen Christgau; Thomas Steinke,,mchpc2020.txt
-4,2020,paper,Architecting Heterogeneous Memory Systems with DRAM Technology Only: A Case Study on Relational Database,Yifan Qiao; Xubin Chen; Jingpeng Hao; Tong Zhang; Changsheng Xie; Fei Wu,,mchpc2020.txt
-4,2020,paper,"Hostile Cache Implications for Small, Dense Linear Solves",Tom Deakin; James Cownie; Simon McIntosh-Smith; Justin Lovegrove; Richard P. Smedley-Stevenson,,mchpc2020.txt
-4,2020,paper,Cache Oblivious Strategies to Exploit Multi-Level Memory on Manycore Systems,Neil A. Butcher; Stephen L. Olivier; Peter M. Kogge,,mchpc2020.txt
-4,2020,paper,Understanding the Impact of Memory Access Patterns in Intel Processors,Mohammad Alaul Haque Monil; Seyong Lee; Jeffrey S. Vetter; Allen D. Malony,,mchpc2020.txt
-5,2021,paper,FreeLunch: Compression-based GPU Memory Management for Convolutional Neural Networks,Shaurya Patel; Tongping Liu; Hui Guan,,mchpc2021.txt
-5,2021,paper,Using Bandwidth Throttling to Quantify Application Sensitivity to Heterogeneous Memory,Clément Foyer; Brice Goglin,,mchpc2021.txt
-5,2021,paper,Performance and Energy Improvement of ECP Proxy App SW4lite under Various Workloads,Xingfu Wu; Valerie Taylor; Zhiling Lan,,mchpc2021.txt
-5,2021,paper,Memory Optimizations for Sparse Linear Algebra on GPU Hardware,Aaron Walden; Mohammad Zubair; Christopher P. Stone; Eric J. Nielsen,,mchpc2021.txt
-6,2022,paper,Maximizing Performance Through Memory Hierarchy-Driven Data Layout Transformations,Benjamin Sepanski; Tuowen Zhao; Hans Johansen; Samuel Williams,,mchpc2022.txt
-6,2022,paper,Evaluating Emerging CXL-enabled Memory Pooling for HPC Systems,Jacob Wahlgren; Maya B. Gokhale; Ivy Bo Peng,,mchpc2022.txt
-6,2022,paper,Reducing Memory-Bus Energy Consumption of GPUs via Software-Based Bit-Flip Minimization,Alex Fallin; Martin Burtscher,,mchpc2022.txt
-6,2022,paper,Assessing the Memory Wall in Complex Codes,Galen M. Shipman; Jered Dominguez-Trujillo; Kevin Sheridan; Sriram Swaminarayan,,mchpc2022.txt
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Principles of Memory-Centric Programming for High Performance Computing,Yonghong Yan; Ron Brightwell; Xian-He Sun,,,mchpc2017.txt
+1,2017,paper,Persistent Memory: The Value to HPC and the Challenges,Andy Rudoff,,,mchpc2017.txt
+1,2017,paper,Bit Contiguous Memory Allocation for Processing In Memory,John D. Leidel,,,mchpc2017.txt
+1,2017,paper,Beyond 16GB: Out-of-Core Stencil Computations,István Z. Reguly; Gihan R. Mudalige; Michael B. Giles,,,mchpc2017.txt
+1,2017,paper,NUMA Distance for Heterogeneous Memory,Sean Williams; Latchesar Ionkov; Michael Lang,,,mchpc2017.txt
+1,2017,paper,Evaluating GPGPU Memory Performance Through the C-AMAT Model,Ning Zhang; Chuntao Jiang; Xian-He Sun; Shuaiwen Leon Song,,,mchpc2017.txt
+2,2018,paper,Challenges of High-Capacity DRAM Stacks and Potential Directions,Amin Farmahini Farahani; Sudhanva Gurumurthi; Gabriel H. Loh; Michael Ignatowski,,,mchpc2018.txt
+2,2018,paper,Evaluation of Intel Memory Drive Technology Performance for Scientific Applications,Vladimir A. Mironov; Andrey Kudryavtsev; Yuri Alexeev; Alexander A. Moskovsky; Igor M. Kulikov; Igor G. Chernykh,,,mchpc2018.txt
+2,2018,paper,"xBGAS: Toward a RISC-V ISA Extension for Global, Scalable Shared Memory",John D. Leidel; Xi Wang; Frank Conlon; Yong Chen; David Donofrio; Farzad Fatollahi-Fard; Kurt Keville,,,mchpc2018.txt
+2,2018,paper,Understanding Application Recomputability without Crash Consistency in Non-Volatile Memory,Jie Ren; Kai Wu; Dong Li,,,mchpc2018.txt
+2,2018,paper,A Preliminary Study of Compiler Transformations for Graph Applications on the Emu System,Prasanth Chatarasi; Vivek Sarkar,,,mchpc2018.txt
+2,2018,paper,Data Placement Optimization in GPU Memory Hierarchy using Predictive Modeling,Larisa Stoltzfus; Murali Emani; Pei-Hung Lin; Chunhua Liao,,,mchpc2018.txt
+2,2018,paper,On the Applicability of PEBS based Online Memory Access Tracking for Heterogeneous Memory Management at Scale,Aleix Roca Nonell; Balazs Gerofi; Leonardo Bautista-Gomez; Dominique Martinet; Vicenç Beltran Querol; Yutaka Ishikawa,,,mchpc2018.txt
+2,2018,paper,Exploring Allocation Policies in Disaggregated Non-Volatile Memories,Vamsee Reddy Kommareddy; Amro Awad; Clayton Hughes; Simon David Hammond,,,mchpc2018.txt
+2,2018,paper,Heterogeneous Memory and Arena-Based Heap Allocation,Sean Williams; Latchesar Ionkov; Michael Lang; Jason Lee,,,mchpc2018.txt
+3,2019,paper,Performance Evaluation of the Intel Optane DC Memory With Scientific Benchmarks,Vladimir A. Mironov; Igor G. Chernykh; Igor M. Kulikov; Alexander A. Moskovsky; Evgeny Epifanovsky; Andrey Kudryavtsev,,,mchpc2019.txt
+3,2019,paper,Optimizing Data Layouts for Irregular Applications on a Migratory Thread Architecture,Thomas B. Rolinger; Christopher D. Krieger; Alan Sussman,,,mchpc2019.txt
+3,2019,paper,Optimizing Post-Copy Live Migration with System-Level Checkpoint Using Fabric-Attached Memory,Chih-Chieh Chou; Yuan Chen; Dejan S. Milojicic; A. L. Narasimha Reddy; Paul Gratz,,,mchpc2019.txt
+3,2019,paper,Optimizing Memory Layout of Hyperplane Ordering for Vector Supercomputer SX-Aurora TSUBASA,Osamu Watanabe; Yuta Hougi; Kazuhiko Komatsu; Masayuki Sato; Akihiro Musa; Hiroaki Kobayashi,,,mchpc2019.txt
+3,2019,paper,Generalized Sparse Matrix-Matrix Multiplication for Vector Engines and Graph Applications,Jiayu Li; Fugang Wang; Takuya Araki; Judy Qiu,,,mchpc2019.txt
+3,2019,paper,A Distributed Deep Memory Hierarchy System for Content-based Image Retrieval of Big Whole Slide Image Datasets,Esma Yildirim; Shaohua Duan; Xin Qi,,,mchpc2019.txt
+3,2019,paper,Performance Evaluation of Advanced Features in CUDA Unified Memory,Steven Wei Der Chien; Ivy Bo Peng; Stefano Markidis,,,mchpc2019.txt
+3,2019,paper,Explicit Data Layout Management for Autotuning Exploration on Complex Memory Topologies,Swann Perarnau; Brice Videau; Nicolas Denoyelle; Florence Monna; Kamil Iskra; Peter H. Beckman,,,mchpc2019.txt
+3,2019,paper,Machine Learning Guided Optimal Use of GPU Unified Memory,Hailu Xu; Murali Emani; Pei-Hung Lin; Liting Hu; Chunhua Liao,,,mchpc2019.txt
+3,2019,paper,UMap: Enabling Application-driven Optimizations for Page Management,Ivy Bo Peng; Marty McFadden; Eric W. Green; Keita Iwabuchi; Kai Wu; Dong Li; Roger Pearce; Maya B. Gokhale,,,mchpc2019.txt
+3,2019,paper,Extending OpenMP Map Clause to Bridge Storage and Device Memory,Kewei Yan; Anjia Wang; Xinyao Yi; Yonghong Yan,,,mchpc2019.txt
+4,2020,paper,Persistent Memory Object Storage and Indexing for Scientific Computing,Awais Khan; Hyogi Sim; Sudharshan S. Vazhkudai; Jin-Suk Ma; Myeong-Hoon Oh; Youngjae Kim,,,mchpc2020.txt
+4,2020,paper,Performance Potential of Mixed Data Management Modes for Heterogeneous Memory Systems,T. Chad Effler; Michael R. Jantz; Terry R. Jones,,,mchpc2020.txt
+4,2020,paper,"Leveraging a Heterogeneous Memory System for a Legacy Fortran Code: The Interplay of Storage Class Memory, DRAM and OS",Steffen Christgau; Thomas Steinke,,,mchpc2020.txt
+4,2020,paper,Architecting Heterogeneous Memory Systems with DRAM Technology Only: A Case Study on Relational Database,Yifan Qiao; Xubin Chen; Jingpeng Hao; Tong Zhang; Changsheng Xie; Fei Wu,,,mchpc2020.txt
+4,2020,paper,"Hostile Cache Implications for Small, Dense Linear Solves",Tom Deakin; James Cownie; Simon McIntosh-Smith; Justin Lovegrove; Richard P. Smedley-Stevenson,,,mchpc2020.txt
+4,2020,paper,Cache Oblivious Strategies to Exploit Multi-Level Memory on Manycore Systems,Neil A. Butcher; Stephen L. Olivier; Peter M. Kogge,,,mchpc2020.txt
+4,2020,paper,Understanding the Impact of Memory Access Patterns in Intel Processors,Mohammad Alaul Haque Monil; Seyong Lee; Jeffrey S. Vetter; Allen D. Malony,,,mchpc2020.txt
+5,2021,paper,FreeLunch: Compression-based GPU Memory Management for Convolutional Neural Networks,Shaurya Patel; Tongping Liu; Hui Guan,,,mchpc2021.txt
+5,2021,paper,Using Bandwidth Throttling to Quantify Application Sensitivity to Heterogeneous Memory,Clément Foyer; Brice Goglin,,,mchpc2021.txt
+5,2021,paper,Performance and Energy Improvement of ECP Proxy App SW4lite under Various Workloads,Xingfu Wu; Valerie Taylor; Zhiling Lan,,,mchpc2021.txt
+5,2021,paper,Memory Optimizations for Sparse Linear Algebra on GPU Hardware,Aaron Walden; Mohammad Zubair; Christopher P. Stone; Eric J. Nielsen,,,mchpc2021.txt
+6,2022,paper,Maximizing Performance Through Memory Hierarchy-Driven Data Layout Transformations,Benjamin Sepanski; Tuowen Zhao; Hans Johansen; Samuel Williams,,,mchpc2022.txt
+6,2022,paper,Evaluating Emerging CXL-enabled Memory Pooling for HPC Systems,Jacob Wahlgren; Maya B. Gokhale; Ivy Bo Peng,,,mchpc2022.txt
+6,2022,paper,Reducing Memory-Bus Energy Consumption of GPUs via Software-Based Bit-Flip Minimization,Alex Fallin; Martin Burtscher,,,mchpc2022.txt
+6,2022,paper,Assessing the Memory Wall in Complex Codes,Galen M. Shipman; Jered Dominguez-Trujillo; Kevin Sheridan; Sriram Swaminarayan,,,mchpc2022.txt

@@ -1,13 +1,13 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:hiroshi-sasaki-dblpghxciagyb,Hiroshi Sasaki,,1,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
-name:huafeng-liu-dblpeixejfayb,Huafeng Liu,,1,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
-name:katsuki-fujisawa-dblpaexehii,Katsuki Fujisawa,,1,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
-name:kevin-beineke-dblpbcexghee,Kevin Beineke,,1,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
-name:koji-inoue-dblpgcxifc,Koji Inoue,,1,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
-name:liping-jing-dblpfexchha,Liping Jing,,1,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
-name:miaomiao-cheng-dblpfexcfdb,MiaoMiao Cheng,,1,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
-name:michael-schottner-dblpsxmschottner,Michael Schöttner,,1,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
-name:satoshi-imamura-dblpifxcbai,Satoshi Imamura,,1,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
-name:stefan-nothaas-dblpbjbxdage,Stefan Nothaas,,1,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
-name:takatsugu-ono-dblpbfxhcab,Takatsugu Ono,,1,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
-name:yuichiro-yasui-dblpbdjxecdf,Yuichiro Yasui,,1,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:hiroshi-sasaki-dblpghxciagyb,Hiroshi Sasaki,,1,0,0,0,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
+name:huafeng-liu-dblpeixejfayb,Huafeng Liu,,1,0,0,0,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
+name:katsuki-fujisawa-dblpaexehii,Katsuki Fujisawa,,1,0,0,0,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
+name:kevin-beineke-dblpbcexghee,Kevin Beineke,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:koji-inoue-dblpgcxifc,Koji Inoue,,1,0,0,0,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
+name:liping-jing-dblpfexchha,Liping Jing,,1,0,0,0,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
+name:miaomiao-cheng-dblpfexcfdb,MiaoMiao Cheng,,1,0,0,0,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
+name:michael-schottner-dblpsxmschottner,Michael Schöttner,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:satoshi-imamura-dblpifxcbai,Satoshi Imamura,,1,0,0,0,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
+name:stefan-nothaas-dblpbjbxdage,Stefan Nothaas,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:takatsugu-ono-dblpbfxhcab,Takatsugu Ono,,1,0,0,0,0,0,0,2016,2016,2016,5,0,high,one spelling of the name
+name:yuichiro-yasui-dblpbdjxecdf,Yuichiro Yasui,,1,0,0,0,0,0,0,2016,2016,2016,5,0,high,one spelling of the name

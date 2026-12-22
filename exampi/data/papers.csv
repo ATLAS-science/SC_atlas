@@ -1,43 +1,43 @@
-edition,year,kind,title,people,session,programme
-1,2014,paper,To INT_MAX... and beyond!: exploring large-count support in MPI,Jeff R. Hammond; Andreas Schäfer; Robert Latham,,exampi2014.txt
-1,2014,paper,Early experiences co-scheduling work and communication tasks for hybrid MPI+X applications,Dylan T. Stark; Richard F. Barrett; Ryan E. Grant; Stephen L. Olivier; Kevin T. Pedretti; Courtenay T. Vaughan,,exampi2014.txt
-1,2014,paper,Simplifying the recovery model of user-level failure mitigation,Wesley Bland; Ken Raffenetti; Pavan Balaji,,exampi2014.txt
-2,2015,paper,"Practical resilient cases for FA-MPI, a transactional fault-tolerant MPI",Amin Hassani; Anthony Skjellum; Purushotham V. Bangalore; Ron Brightwell,,exampi2015.txt
-2,2015,paper,A data streaming model in MPI,Ivy Bo Peng; Stefano Markidis; Erwin Laure; Daniel J. Holmes; Mark Bull,,exampi2015.txt
-2,2015,paper,Adaptive transport service selection for MPI with InfiniBand network,Masamichi Takagi; Norio Yamaguchi; Balazs Gerofi; Atsushi Hori; Yutaka Ishikawa,,exampi2015.txt
-2,2015,paper,Overtime: a tool for analyzing performance variation due to network interference,Ryan E. Grant; Kevin T. Pedretti; Ann C. Gentile,,exampi2015.txt
-2,2015,paper,Preparing for exascale: modeling MPI for many-core systems using fine-grain queues,Patrick G. Bridges; Matthew G. F. Dosanjh; Ryan E. Grant; Anthony Skjellum; Shane Farmer; Ron Brightwell,,exampi2015.txt
-5,2020,paper,Challenges of GPU-aware Communication in MPI,Nathan Hanford; Ramesh Pankajakshan; Edgar A. León; Ian Karlin,,exampi2020.txt
-5,2020,paper,Scalable MPI Collectives using SHARP: Large Scale Performance Evaluation on the TACC Frontera System,Bharath Ramesh; Kaushik Kandadi Suresh; Nick Sarkauskas; Mohammadreza Bayatpour; Jahanzeb Maqbool Hashmi; Hari Subramoni; Dhabaleswar K. Panda,,exampi2020.txt
-5,2020,paper,Implementing Flexible Threading Support in Open MPI,Noah Evans; Jan Ciesko; Stephen L. Olivier; Howard Pritchard; Shintaro Iwasaki; Ken Raffenetti; Pavan Balaji,,exampi2020.txt
-5,2020,paper,Design and Implementation Techniques for an MPI-Oriented AMT Runtime,Jonathan Lifflander; Phil Miller; Nicole Lemaster Slattengren; Nicolas M. Morales; Paul Stickney; Philippe P. Pébaÿ,,exampi2020.txt
-5,2020,paper,Integrating Inter-Node Communication with a Resilient Asynchronous Many-Task Runtime System,Sri Raj Paul; Akihiro Hayashi; Matthew Whitlock; Seonmyeong Bak; Keita Teranishi; Jackson R. Mayo; Max Grossman; Vivek Sarkar,,exampi2020.txt
-5,2020,paper,Extending the MPI Stages Model of Fault Tolerance,Derek Schafer; Ignacio Laguna; Anthony Skjellum; Nawrin Sultana; Kathryn Mohror,,exampi2020.txt
-6,2021,paper,Leveraging Interconnect QoS Capabilities for Congestion-Aware MPI Communication,Mikhail Khalilov; Aliaksei Slinka; Qingwei Zhang,,exampi2021.txt
-6,2021,paper,Partitioned Collective Communication,Daniel J. Holmes; Anthony Skjellum; Julien Jaeger; Ryan E. Grant; Purushotham V. Bangalore; Matthew G. F. Dosanjh; Amanda Bienz; Derek Schafer,,exampi2021.txt
-6,2021,paper,Overlapping Communication and Computation with ExaMPI's Strong Progress and Modern C++ Design,Derek Schafer; Thomas M. Hines; Evan Drake Suggs; Martin Rüfenacht; Anthony Skjellum,,exampi2021.txt
-6,2021,paper,Towards Modern C++ Language Support for MPI,Sayan Ghosh; Clara Alsobrooks; Martin Rüfenacht; Anthony Skjellum; Purushotham V. Bangalore; Andrew Lumsdaine,,exampi2021.txt
-6,2021,paper,A FACT-based Approach: Making Machine Learning Collective Autotuning Feasible on Exascale Systems,Michael Wilkins; Yanfei Guo; Rajeev Thakur; Nikos Hardavellas; Peter A. Dinda; Min Si,,exampi2021.txt
-6,2021,paper,Accelerating Multi - Process Communication for Parallel 3-D FFT,Alan Ayala; Stan Tomov; Miroslav Stoyanov; Azzam Haidar; Jack J. Dongarra,,exampi2021.txt
-7,2022,paper,Compiler-enabled optimization of persistent MPI Operations,Tim Jammer; Christian H. Bischof,,exampi2022.txt
-7,2022,paper,Improving Communication Asynchrony and Concurrency for Adaptive MPI Endpoints,Sam White; Laxmikant V. Kalé,,exampi2022.txt
-7,2022,paper,Accelerating Data Serialization/Deserialization Protocols with In-Network Compute,Shiyi Cao; Salvatore Di Girolamo; Torsten Hoefler,,exampi2022.txt
-7,2022,paper,IPMPI: Improved MPI Communication Logger,Tushar Agrawal; Preeti Malakar,,exampi2022.txt
-8,2023,paper,Using Mixed-Radix Decomposition to Enumerate Computational Resources of Deeply Hierarchical Architectures,Philippe Swartvagher; Sascha Hunold; Jesper Larsson Träff; Ioannis Vardas,,exampi2023.txt
-8,2023,paper,Efficient data redistribution for malleable applications,Iker Martín-Álvarez; José Ignacio Aliaga; Maribel Castillo; Sergio Iserte,,exampi2023.txt
-8,2023,paper,Optimizing Irregular Communication with Neighborhood Collectives and Locality-Aware Parallelism,Gerald Collom; Ruipeng Li; Amanda Bienz,,exampi2023.txt
-8,2023,paper,Embedding Rust within Open MPI,Jake Tronge; Howard Pritchard,,exampi2023.txt
-8,2023,paper,"OpenSHMEM Queues: An abstraction for enhancing message rate, bandwidth utilization, and reducing tail latency in OpenSHMEM Applications",Vishwanath Venkatesan; Manjunath Gorentla Venkata,,exampi2023.txt
-8,2023,paper,A Statistical Analysis of HPC Network Tuning,Donald A. Kruse; Whit Schonbein; Matthew G. F. Dosanjh,,exampi2023.txt
-9,2024,paper,"Modes, Persistence and Orthogonality: Blowing MPI Up",Jesper Larsson Träff; Ioannis Vardas; Sascha Hunold,,exampi2024.txt
-9,2024,paper,Improving MPI Language Support Through Custom Datatype Serialization,Jake Tronge; Joseph Schuchart; Lisandro Dalcín; Howard Pritchard,,exampi2024.txt
-9,2024,paper,MPI Progress For All,Hui Zhou; Robert Latham; Ken Raffenetti; Yanfei Guo; Rajeev Thakur,,exampi2024.txt
-9,2024,paper,Design and Implementation of MPI-Native GPU-Initiated MPI Partitioned Communication,Yiltan Hassan Temuçin; Whit Schonbein; Scott Levy; Amir Hossein Sojoodi; Ryan E. Grant; Ahmad Afsahi,,exampi2024.txt
-9,2024,paper,Beatnik: A Novel Global Communication Mini-Application,Jason R. Stewart; Patrick G. Bridges,,exampi2024.txt
-9,2024,paper,Offloaded MPI message matching: an optimistic approach,Jerónimo Sánchez García; Salvatore Di Girolamo; Sokol Kosta; J. J. Vegas Olmos; Rami Nudelman; Torsten Hoefler; Gil Bloch,,exampi2024.txt
-10,2025,paper,MPPI - Type safe C++ Datatypes for MPI,Mike Söhner; Christoph Niethammer,,exampi2025.txt
-10,2025,paper,Accelerating Intra-Node GPU Communication: A Performance Model for Multi-Path Transfers,Amir Hossein Sojoodi; Mohammad Akbari; Hamed Sharifian; Ali Farazdaghi; Ryan E. Grant; Ahmad Afsahi,,exampi2025.txt
-10,2025,paper,Large-Message All-to-All Communication at Frontier Scale,James Buford White,,exampi2025.txt
-10,2025,paper,MPI Collectives with Programmable Smart Switches,Thomas Erbesdobler; Amir Raoofy; Ehab Saleh; Josef Weidendorfer,,exampi2025.txt
-10,2025,paper,Scaling All-to-All Operations Across Emerging Many-Core Supercomputers,Shannon Gayle Kinkead; Jackson Wesley; Whit Schonbein; David Debonis; Matthew G. F. Dosanjh; Amanda Bienz,,exampi2025.txt
-10,2025,paper,On the integration of lightweight tasks with MPI using the C++26 std: : execution 'Senders' API,John Biddiscombe; Mikael Simberg; Auriane Reverdell; Raffaele Solcà; Alberto Invernizzi; Rocco Meli; Joseph Schuchart,,exampi2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,To INT_MAX... and beyond!: exploring large-count support in MPI,Jeff R. Hammond; Andreas Schäfer; Robert Latham,,,exampi2014.txt
+1,2014,paper,Early experiences co-scheduling work and communication tasks for hybrid MPI+X applications,Dylan T. Stark; Richard F. Barrett; Ryan E. Grant; Stephen L. Olivier; Kevin T. Pedretti; Courtenay T. Vaughan,,,exampi2014.txt
+1,2014,paper,Simplifying the recovery model of user-level failure mitigation,Wesley Bland; Ken Raffenetti; Pavan Balaji,,,exampi2014.txt
+2,2015,paper,"Practical resilient cases for FA-MPI, a transactional fault-tolerant MPI",Amin Hassani; Anthony Skjellum; Purushotham V. Bangalore; Ron Brightwell,,,exampi2015.txt
+2,2015,paper,A data streaming model in MPI,Ivy Bo Peng; Stefano Markidis; Erwin Laure; Daniel J. Holmes; Mark Bull,,,exampi2015.txt
+2,2015,paper,Adaptive transport service selection for MPI with InfiniBand network,Masamichi Takagi; Norio Yamaguchi; Balazs Gerofi; Atsushi Hori; Yutaka Ishikawa,,,exampi2015.txt
+2,2015,paper,Overtime: a tool for analyzing performance variation due to network interference,Ryan E. Grant; Kevin T. Pedretti; Ann C. Gentile,,,exampi2015.txt
+2,2015,paper,Preparing for exascale: modeling MPI for many-core systems using fine-grain queues,Patrick G. Bridges; Matthew G. F. Dosanjh; Ryan E. Grant; Anthony Skjellum; Shane Farmer; Ron Brightwell,,,exampi2015.txt
+5,2020,paper,Challenges of GPU-aware Communication in MPI,Nathan Hanford; Ramesh Pankajakshan; Edgar A. León; Ian Karlin,,,exampi2020.txt
+5,2020,paper,Scalable MPI Collectives using SHARP: Large Scale Performance Evaluation on the TACC Frontera System,Bharath Ramesh; Kaushik Kandadi Suresh; Nick Sarkauskas; Mohammadreza Bayatpour; Jahanzeb Maqbool Hashmi; Hari Subramoni; Dhabaleswar K. Panda,,,exampi2020.txt
+5,2020,paper,Implementing Flexible Threading Support in Open MPI,Noah Evans; Jan Ciesko; Stephen L. Olivier; Howard Pritchard; Shintaro Iwasaki; Ken Raffenetti; Pavan Balaji,,,exampi2020.txt
+5,2020,paper,Design and Implementation Techniques for an MPI-Oriented AMT Runtime,Jonathan Lifflander; Phil Miller; Nicole Lemaster Slattengren; Nicolas M. Morales; Paul Stickney; Philippe P. Pébaÿ,,,exampi2020.txt
+5,2020,paper,Integrating Inter-Node Communication with a Resilient Asynchronous Many-Task Runtime System,Sri Raj Paul; Akihiro Hayashi; Matthew Whitlock; Seonmyeong Bak; Keita Teranishi; Jackson R. Mayo; Max Grossman; Vivek Sarkar,,,exampi2020.txt
+5,2020,paper,Extending the MPI Stages Model of Fault Tolerance,Derek Schafer; Ignacio Laguna; Anthony Skjellum; Nawrin Sultana; Kathryn Mohror,,,exampi2020.txt
+6,2021,paper,Leveraging Interconnect QoS Capabilities for Congestion-Aware MPI Communication,Mikhail Khalilov; Aliaksei Slinka; Qingwei Zhang,,,exampi2021.txt
+6,2021,paper,Partitioned Collective Communication,Daniel J. Holmes; Anthony Skjellum; Julien Jaeger; Ryan E. Grant; Purushotham V. Bangalore; Matthew G. F. Dosanjh; Amanda Bienz; Derek Schafer,,,exampi2021.txt
+6,2021,paper,Overlapping Communication and Computation with ExaMPI's Strong Progress and Modern C++ Design,Derek Schafer; Thomas M. Hines; Evan Drake Suggs; Martin Rüfenacht; Anthony Skjellum,,,exampi2021.txt
+6,2021,paper,Towards Modern C++ Language Support for MPI,Sayan Ghosh; Clara Alsobrooks; Martin Rüfenacht; Anthony Skjellum; Purushotham V. Bangalore; Andrew Lumsdaine,,,exampi2021.txt
+6,2021,paper,A FACT-based Approach: Making Machine Learning Collective Autotuning Feasible on Exascale Systems,Michael Wilkins; Yanfei Guo; Rajeev Thakur; Nikos Hardavellas; Peter A. Dinda; Min Si,,,exampi2021.txt
+6,2021,paper,Accelerating Multi - Process Communication for Parallel 3-D FFT,Alan Ayala; Stan Tomov; Miroslav Stoyanov; Azzam Haidar; Jack J. Dongarra,,,exampi2021.txt
+7,2022,paper,Compiler-enabled optimization of persistent MPI Operations,Tim Jammer; Christian H. Bischof,,,exampi2022.txt
+7,2022,paper,Improving Communication Asynchrony and Concurrency for Adaptive MPI Endpoints,Sam White; Laxmikant V. Kalé,,,exampi2022.txt
+7,2022,paper,Accelerating Data Serialization/Deserialization Protocols with In-Network Compute,Shiyi Cao; Salvatore Di Girolamo; Torsten Hoefler,,,exampi2022.txt
+7,2022,paper,IPMPI: Improved MPI Communication Logger,Tushar Agrawal; Preeti Malakar,,,exampi2022.txt
+8,2023,paper,Using Mixed-Radix Decomposition to Enumerate Computational Resources of Deeply Hierarchical Architectures,Philippe Swartvagher; Sascha Hunold; Jesper Larsson Träff; Ioannis Vardas,,,exampi2023.txt
+8,2023,paper,Efficient data redistribution for malleable applications,Iker Martín-Álvarez; José Ignacio Aliaga; Maribel Castillo; Sergio Iserte,,,exampi2023.txt
+8,2023,paper,Optimizing Irregular Communication with Neighborhood Collectives and Locality-Aware Parallelism,Gerald Collom; Ruipeng Li; Amanda Bienz,,,exampi2023.txt
+8,2023,paper,Embedding Rust within Open MPI,Jake Tronge; Howard Pritchard,,,exampi2023.txt
+8,2023,paper,"OpenSHMEM Queues: An abstraction for enhancing message rate, bandwidth utilization, and reducing tail latency in OpenSHMEM Applications",Vishwanath Venkatesan; Manjunath Gorentla Venkata,,,exampi2023.txt
+8,2023,paper,A Statistical Analysis of HPC Network Tuning,Donald A. Kruse; Whit Schonbein; Matthew G. F. Dosanjh,,,exampi2023.txt
+9,2024,paper,"Modes, Persistence and Orthogonality: Blowing MPI Up",Jesper Larsson Träff; Ioannis Vardas; Sascha Hunold,,,exampi2024.txt
+9,2024,paper,Improving MPI Language Support Through Custom Datatype Serialization,Jake Tronge; Joseph Schuchart; Lisandro Dalcín; Howard Pritchard,,,exampi2024.txt
+9,2024,paper,MPI Progress For All,Hui Zhou; Robert Latham; Ken Raffenetti; Yanfei Guo; Rajeev Thakur,,,exampi2024.txt
+9,2024,paper,Design and Implementation of MPI-Native GPU-Initiated MPI Partitioned Communication,Yiltan Hassan Temuçin; Whit Schonbein; Scott Levy; Amir Hossein Sojoodi; Ryan E. Grant; Ahmad Afsahi,,,exampi2024.txt
+9,2024,paper,Beatnik: A Novel Global Communication Mini-Application,Jason R. Stewart; Patrick G. Bridges,,,exampi2024.txt
+9,2024,paper,Offloaded MPI message matching: an optimistic approach,Jerónimo Sánchez García; Salvatore Di Girolamo; Sokol Kosta; J. J. Vegas Olmos; Rami Nudelman; Torsten Hoefler; Gil Bloch,,,exampi2024.txt
+10,2025,paper,MPPI - Type safe C++ Datatypes for MPI,Mike Söhner; Christoph Niethammer,,,exampi2025.txt
+10,2025,paper,Accelerating Intra-Node GPU Communication: A Performance Model for Multi-Path Transfers,Amir Hossein Sojoodi; Mohammad Akbari; Hamed Sharifian; Ali Farazdaghi; Ryan E. Grant; Ahmad Afsahi,,,exampi2025.txt
+10,2025,paper,Large-Message All-to-All Communication at Frontier Scale,James Buford White,,,exampi2025.txt
+10,2025,paper,MPI Collectives with Programmable Smart Switches,Thomas Erbesdobler; Amir Raoofy; Ehab Saleh; Josef Weidendorfer,,,exampi2025.txt
+10,2025,paper,Scaling All-to-All Operations Across Emerging Many-Core Supercomputers,Shannon Gayle Kinkead; Jackson Wesley; Whit Schonbein; David Debonis; Matthew G. F. Dosanjh; Amanda Bienz,,,exampi2025.txt
+10,2025,paper,On the integration of lightweight tasks with MPI using the C++26 std: : execution 'Senders' API,John Biddiscombe; Mikael Simberg; Auriane Reverdell; Raffaele Solcà; Alberto Invernizzi; Rocco Meli; Joseph Schuchart,,,exampi2025.txt

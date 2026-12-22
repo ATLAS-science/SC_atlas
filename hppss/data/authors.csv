@@ -1,22 +1,22 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:pete-mendygral-dblpcbaxhfai,Peter Mendygral,Pete Mendygral,2,0,0,0,2023,2023,2023,5,1,high,one spelling of the name
-name:ben-clifford-dblpjcxghbg,Ben Clifford,,1,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
-name:christopher-nolting-dblpdgaxcjcc,Christopher Nolting,,1,0,0,0,2023,2023,2023,3,1,high,one spelling of the name
-name:corey-adams-dblpcebxgcbf,Corey Adams,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:douglas-thain-dblpidxbihb,Douglas Thain,,1,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
-name:janghaeng-lee-dblpfbxfehh,Janghaeng Lee,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:julius-donnert-dblpcefxhdeh,Julius Donnert,,1,0,0,0,2023,2023,2023,3,1,high,one spelling of the name
-name:kalyan-kumaran-dblpeaxhijd,Kalyan Kumaran,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:kent-lee-dblpbcxcfgb,Kent Lee,,1,0,0,0,2023,2023,2023,2,1,high,one spelling of the name
-name:khalid-hossain-dblphdxefbh,Khalid Hossain,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:koichi-yamada-dblphjxfbjc,Koichi Yamada,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:kyle-chard-dblpbaxgggb,Kyle Chard,,1,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
-name:lindsey-gordon-dblpdgaxdfaj,Lindsey Gordon,,1,0,0,0,2023,2023,2023,3,1,high,one spelling of the name
-name:nick-radcliffe-dblpbjbxfihj,Nick Radcliffe,,1,0,0,0,2023,2023,2023,2,1,high,one spelling of the name
-name:rebecca-ramer-dblpdgaxcjec,Rebecca Ramer,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:riccardo-balin-dblpdagxbeee,Riccardo Balin,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:subrata-goswami-dblpccixghcgyd,Subrata Goswami,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:tanima-dey-dblphbxbaadd,Tanima Dey,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:thanh-son-phung-dblpdajxighb,Thanh Son Phung,,1,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
-name:thomas-d-uram-dblpfexhcic,Thomas D. Uram,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
-name:venkatram-vishwanath-dblpdaxgdgj,Venkatram Vishwanath,,1,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:pete-mendygral-dblpcbaxhfai,Peter Mendygral,Pete Mendygral,2,0,0,0,0,0,0,2023,2023,2023,5,1,high,one spelling of the name
+name:ben-clifford-dblpjcxghbg,Ben Clifford,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:christopher-nolting-dblpdgaxcjcc,Christopher Nolting,,1,0,0,0,0,0,0,2023,2023,2023,3,1,high,one spelling of the name
+name:corey-adams-dblpcebxgcbf,Corey Adams,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:douglas-thain-dblpidxbihb,Douglas Thain,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:janghaeng-lee-dblpfbxfehh,Janghaeng Lee,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:julius-donnert-dblpcefxhdeh,Julius Donnert,,1,0,0,0,0,0,0,2023,2023,2023,3,1,high,one spelling of the name
+name:kalyan-kumaran-dblpeaxhijd,Kalyan Kumaran,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:kent-lee-dblpbcxcfgb,Kent Lee,,1,0,0,0,0,0,0,2023,2023,2023,2,1,high,one spelling of the name
+name:khalid-hossain-dblphdxefbh,Khalid Hossain,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:koichi-yamada-dblphjxfbjc,Koichi Yamada,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:kyle-chard-dblpbaxgggb,Kyle Chard,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:lindsey-gordon-dblpdgaxdfaj,Lindsey Gordon,,1,0,0,0,0,0,0,2023,2023,2023,3,1,high,one spelling of the name
+name:nick-radcliffe-dblpbjbxfihj,Nick Radcliffe,,1,0,0,0,0,0,0,2023,2023,2023,2,1,high,one spelling of the name
+name:rebecca-ramer-dblpdgaxcjec,Rebecca Ramer,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:riccardo-balin-dblpdagxbeee,Riccardo Balin,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:subrata-goswami-dblpccixghcgyd,Subrata Goswami,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:tanima-dey-dblphbxbaadd,Tanima Dey,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:thanh-son-phung-dblpdajxighb,Thanh Son Phung,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:thomas-d-uram-dblpfexhcic,Thomas D. Uram,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name
+name:venkatram-vishwanath-dblpdaxgdgj,Venkatram Vishwanath,,1,0,0,0,0,0,0,2023,2023,2023,10,0,high,one spelling of the name

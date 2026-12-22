@@ -1,33 +1,33 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:cong-xu-dblpehxeiae,Cong Xu,,2,0,0,0,2021,2021,2021,9,0,high,one spelling of the name
-name:ajitesh-srivastava-dblphhxjfci,Ajitesh Srivastava,,1,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
-name:daniel-dauwe-dblpbgjxbbcg,Daniel Dauwe,,1,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
-name:darel-emmot-dblpcfbxchfb,Darel Emmot,,1,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
-name:deming-chen-dblpdhxbcde,Deming Chen,,1,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
-name:hiroki-mikami-dblpbfxdief,Hiroki Mikami,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:hironori-kasahara-dblphbxicf,Hironori Kasahara,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:izzat-el-hajj-dblpbcdxhfgb,Izzat El Hajj,,1,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
-name:jacob-balma-dblpcdexhgjg,Jacob Balma,,1,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
-name:kazuki-fujita-dblpccfxgebh,Kazuki Fujita,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:kazuki-yamamoto-dblpcdxbaaai,Kazuki Yamamoto,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:kazutaka-morita-dblpbgxdihf,Kazutaka Morita,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:keiji-kimura-dblpjixdghc,Keiji Kimura,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:kirk-bresniker-dblpfjxbhfc,Kirk Bresniker,,1,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
-name:kun-wu-dblpgaxbhceyc,Kun Wu,,1,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
-name:naifeng-zhang-dblpcgbxdfhc,Naifeng Zhang,,1,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
-name:paolo-faraboschi-dblpjjxeibi,Paolo Faraboschi,,1,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
-name:philippe-thierry-dblpbbixaibb,Philippe Thierry,,1,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
-name:rajgopal-kannan-dblpggxcfdi,Rajgopal Kannan,,1,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
-name:robert-w-wisniewski-dblpabxgbdh,Robert W. Wisniewski,,1,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
-name:ryan-menhusen-dblpdajxefai,Ryan Menhusen,,1,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
-name:sai-rahul-chalamalasetti-dblpbfxggf,Sai Rahul Chalamalasetti,,1,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
-name:samantika-sury-dblpcdexdghf,Samantika Sury,,1,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
-name:sergey-serebryakov-dblpeaxcdja,Sergey Serebryakov,,1,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
-name:simon-j-pennycook-dblpjgxjega,Simon J. Pennycook,,1,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
-name:sitao-huang-dblpbcgxdeia,Sitao Huang,,1,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
-name:sreenivas-r-sukumar-dblpigxgdjg,Sreenivas R. Sukumar,,1,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
-name:tohma-kawasumi-dblpchexbhdc,Tohma Kawasumi,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:toshiaki-kitamura-dblpfexgbeh,Toshiaki Kitamura,,1,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
-name:viktor-k-prasanna-dblppxviktorkprasanna,Viktor K. Prasanna,,1,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
-name:vipin-kumar-kukkala-dblpcagxbbac,Vipin Kumar Kukkala,,1,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
-name:xinmin-tian-dblphjxfheb,Xinmin Tian,,1,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:cong-xu-dblpehxeiae,Cong Xu,,2,0,0,0,0,0,0,2021,2021,2021,9,0,high,one spelling of the name
+name:ajitesh-srivastava-dblphhxjfci,Ajitesh Srivastava,,1,0,0,0,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
+name:daniel-dauwe-dblpbgjxbbcg,Daniel Dauwe,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:darel-emmot-dblpcfbxchfb,Darel Emmot,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:deming-chen-dblpdhxbcde,Deming Chen,,1,0,0,0,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
+name:hiroki-mikami-dblpbfxdief,Hiroki Mikami,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:hironori-kasahara-dblphbxicf,Hironori Kasahara,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:izzat-el-hajj-dblpbcdxhfgb,Izzat El Hajj,,1,0,0,0,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
+name:jacob-balma-dblpcdexhgjg,Jacob Balma,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:kazuki-fujita-dblpccfxgebh,Kazuki Fujita,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:kazuki-yamamoto-dblpcdxbaaai,Kazuki Yamamoto,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:kazutaka-morita-dblpbgxdihf,Kazutaka Morita,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:keiji-kimura-dblpjixdghc,Keiji Kimura,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:kirk-bresniker-dblpfjxbhfc,Kirk Bresniker,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:kun-wu-dblpgaxbhceyc,Kun Wu,,1,0,0,0,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
+name:naifeng-zhang-dblpcgbxdfhc,Naifeng Zhang,,1,0,0,0,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
+name:paolo-faraboschi-dblpjjxeibi,Paolo Faraboschi,,1,0,0,0,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
+name:philippe-thierry-dblpbbixaibb,Philippe Thierry,,1,0,0,0,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
+name:rajgopal-kannan-dblpggxcfdi,Rajgopal Kannan,,1,0,0,0,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
+name:robert-w-wisniewski-dblpabxgbdh,Robert W. Wisniewski,,1,0,0,0,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
+name:ryan-menhusen-dblpdajxefai,Ryan Menhusen,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:sai-rahul-chalamalasetti-dblpbfxggf,Sai Rahul Chalamalasetti,,1,0,0,0,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
+name:samantika-sury-dblpcdexdghf,Samantika Sury,,1,0,0,0,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
+name:sergey-serebryakov-dblpeaxcdja,Sergey Serebryakov,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:simon-j-pennycook-dblpjgxjega,Simon J. Pennycook,,1,0,0,0,0,0,0,2021,2021,2021,4,3,high,one spelling of the name
+name:sitao-huang-dblpbcgxdeia,Sitao Huang,,1,0,0,0,0,0,0,2021,2021,2021,6,0,high,one spelling of the name
+name:sreenivas-r-sukumar-dblpigxgdjg,Sreenivas R. Sukumar,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:tohma-kawasumi-dblpchexbhdc,Tohma Kawasumi,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:toshiaki-kitamura-dblpfexgbeh,Toshiaki Kitamura,,1,0,0,0,0,0,0,2021,2021,2021,7,1,high,one spelling of the name
+name:viktor-k-prasanna-dblppxviktorkprasanna,Viktor K. Prasanna,,1,0,0,0,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
+name:vipin-kumar-kukkala-dblpcagxbbac,Vipin Kumar Kukkala,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:xinmin-tian-dblphjxfheb,Xinmin Tian,,1,0,0,0,0,0,0,2021,2021,2021,4,3,high,one spelling of the name

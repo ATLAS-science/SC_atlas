@@ -1,56 +1,56 @@
-edition,year,kind,title,people,session,programme
-1,2016,paper,Multi-scale CAFE Framework for Simulating Fracture in Heterogeneous Materials Implemented in Fortran Co-arrays and MPI,Anton Shterenlikht; Lee Margetts; Jose D. Arregui-Mena; Luis Cebamanos,,pawatm2016.txt
-1,2016,paper,OpenSHMEM Non-blocking Data Movement Operations with MVAPICH2-X: Early Experiences,Khaled Hamidouche; Jie Zhang; Dhabaleswar K. Panda; Karen Tomko,,pawatm2016.txt
-1,2016,paper,Experiences of Applying One-Sided Communication to Nearest-Neighbor Communication,Hongzhang Shan; Samuel Williams; Yili Zheng; Weiqun Zhang; Bei Wang; Stéphane Ethier; Zhengji Zhao,,pawatm2016.txt
-1,2016,paper,Optimizing PGAS Overhead in a Multi-locale Chapel Implementation of CoMD,Riyaz Haque; David F. Richards,,pawatm2016.txt
-1,2016,paper,Application of PGAS Programming to Power Grid Simulation,Bruce Palmer,,pawatm2016.txt
-2,2017,paper,Preliminary Performance Evaluation of Coarray-based Implementation of Fiber Miniapp Suite using XcalableMP PGAS Language,Hitoshi Murai; Masahiro Nakao; Hidetoshi Iwashita; Mitsuhisa Sato,,pawatm2017.txt
-2,2017,paper,Graph500 on OpenSHMEM: Using A Practical Survey of Past Work to Motivate Novel Algorithmic Developments,Max Grossman; Howard Pritchard; Zoran Budimlic; Vivek Sarkar,,pawatm2017.txt
-2,2017,paper,Cosmological Particle-Mesh Simulations in Chapel,Nikhil Padmanabhan; Ben Albrecht,,pawatm2017.txt
-2,2017,paper,Performance portability of an intermediate-complexity atmospheric research model in coarray Fortran,Damian W. I. Rouson; Ethan D. Gutmann; Alessandro Fanfarillo; Brian Friesen,,pawatm2017.txt
-2,2017,paper,MerBench: PGAS Benchmarks for High Performance Genome Assembly,Evangelos Georganas; Marquita Ellis; Rob Egan; Steven Hofmeyr; Aydin Buluç; Brandon Cook; Leonid Oliker; Katherine A. Yelick,,pawatm2017.txt
-2,2017,paper,Incremental caffeination of a terrestrial hydrological modeling framework using Fortran 2018 teams,Damian W. I. Rouson; James L. McCreight; Alessandro Fanfarillo,,pawatm2017.txt
-2,2017,paper,The UPC++ PGAS library for Exascale Computing,John D. Bachan; Dan Bonachea; Paul H. Hargrove; Steven Hofmeyr; Mathias Jacquelin; Amir Kamil; Brian van Straalen; Scott B. Baden,,pawatm2017.txt
-3,2018,paper,Efficient Algorithms for Collective Operations with Notified Communication in Shared Windows,Muhammed Abdullah Al Ahad; Christian Simmendinger; Roman Iakymchuk; Erwin Laure; Stefano Markidis,,pawatm2018.txt
-3,2018,paper,"Comparison of the HPC and Big Data Java Libraries Spark, PCJ and APGAS",Jonas Posner; Mia Reitz; Claudia Fohry,,pawatm2018.txt
-3,2018,paper,GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network,Paul H. Hargrove; Dan Bonachea,,pawatm2018.txt
-3,2018,paper,Chapel Aggregation Library (CAL),Louis Jenkins; Marcin Zalewski; Michael Ferguson,,pawatm2018.txt
-3,2018,paper,Semi-Static and Dynamic Load Balancing for Asynchronous Hurricane Storm Surge Simulations,Maximilian H. Bremer; John D. Bachan; Cy P. Chan,,pawatm2018.txt
-3,2018,paper,Distributed L-shaped Algorithms in Julia,Martin Biel; Mikael Johansson,,pawatm2018.txt
-4,2019,paper,Exploring the Use of Novel Programming Models in Land Surface Models,Ethan T. Coon; Wael R. Elwasif; Himanshu Pillai; Peter E. Thornton; Scott L. Painter,,pawatm2019.txt
-4,2019,paper,A UPC++ Actor Library and Its Evaluation On a Shallow Water Proxy Application,Alexander Pöppl; Scott Baden; Michael Bader,,pawatm2019.txt
-4,2019,paper,Evaluation of Programming Models to Address Load Imbalance on Distributed Multi-Core CPUs: A Case Study with Block Low-Rank Factorization,Yu Pei; George Bosilca; Ichitaro Yamazaki; Akihiro Ida; Jack J. Dongarra,,pawatm2019.txt
-4,2019,paper,"Designing, Implementing, and Evaluating the Upcoming OpenSHMEM Teams API",David Ozog; Md. Wasi-ur-Rahman; Gerard Taylor; James Dinan,,pawatm2019.txt
-4,2019,paper,Enabling Low-Overhead Communication in Multi-threaded OpenSHMEM Applications using Contexts,Wenbin Lu; Tony Curtis; Barbara M. Chapman,,pawatm2019.txt
-4,2019,paper,"Pygion: Flexible, Scalable Task-Based Parallelism with Python",Elliott Slaughter; Alex Aiken,,pawatm2019.txt
-5,2020,paper,Hedgehog: Understandable Scheduler-Free Heterogeneous Asynchronous Multithreaded Data-Flow Graphs,Alexandre Bardakoff; Bruno Bachelet; Timothy Blattner; Walid Keyrouz; Gerson C. Kroiz; Loïc Yon,,pawatm2020.txt
-5,2020,paper,TaskTorrent: a Lightweight Distributed Task-Based Runtime System in C++,Léopold Cambier; Yizhou Qian; Eric Darve,,pawatm2020.txt
-5,2020,paper,Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping,Martin Bogusz; Philipp Samfass; Alexander Pöppl; Jannis Klinkenberg; Michael Bader,,pawatm2020.txt
-5,2020,paper,An Implicitly Parallel Meshfree Solver in Regent,Rupanshu Soi; Nischay Ram Mamidi; Elliott Slaughter; Kumar Prasun; Anil Nemili; S. M. Deshpande,,pawatm2020.txt
-5,2020,paper,"HOOVER: Leveraging OpenSHMEM for High Performance, Flexible Streaming Graph Applications",Max Grossman; Howard Pritchard; Steve Poole; Vivek Sarkar,,pawatm2020.txt
-5,2020,paper,Exploring Hybrid MPI+Kokkos Tasks Programming Model,Samuel Khuvis; Karen Tomko; Jahanzeb Maqbool Hashmi; Dhabaleswar K. Panda,,pawatm2020.txt
-7,2022,paper,Extending OpenMP and OpenSHMEM for Efficient Heterogeneous Computing,Wenbin Lu; Shilei Tian; Tony Curtis; Barbara M. Chapman,,pawatm2022.txt
-7,2022,paper,Task Fusion in Distributed Runtimes,Shiv Sundram; Wonchan Lee; Alex Aiken,,pawatm2022.txt
-7,2022,paper,Composition of Algorithmic Building Blocks in Template Task Graphs,Thomas Hérault; Joseph Schuchart; Edward F. Valeev; George Bosilca,,pawatm2022.txt
-7,2022,paper,Asynchronous Workload Balancing through Persistent Work-Stealing and Offloading for a Distributed Actor Model Library,Yakup Budanaz; Mario Wille; Michael Bader,,pawatm2022.txt
-7,2022,paper,Design and Performance Evaluation of UCX for Tofu-D Interconnect with OpenSHMEM-UCX on Fugaku,Yutaka Watanabe; Mitsuhisa Sato; Miwako Tsuji; Hitoshi Murai; Taisuke Boku,,pawatm2022.txt
-8,2023,paper,Implementing scalable matrix-vector products for the exact diagonalization methods in quantum many-body physics,Tom Westerhout; Bradford L. Chamberlain,,pawatm2023.txt
-8,2023,paper,Design and Analysis of the Network Software Stack of an Asynchronous Many-task System - The LCI parcelport of HPX,Jiakun Yan; Hartmut Kaiser; Marc Snir,,pawatm2023.txt
-8,2023,paper,High-Performance Programming and Execution of a Coral Biodiversity Mapping Algorithm Using Chapel,Scott Bachman; Rebecca Green; Anna Bakker; Helen Fox; Sam Purkis; Ben Harshbarger,,pawatm2023.txt
-8,2023,paper,symPACK: A GPU-Capable Fan-Out Sparse Cholesky Solver,Julian Bellavita; Mathias Jacquelin; Esmond G. Ng; Dan Bonachea; Johnny Corbino; Paul H. Hargrove,,pawatm2023.txt
-8,2023,paper,shmem4py: High-Performance One-Sided Communication for Python Applications,Marcin Rogowski; Jeff R. Hammond; David E. Keyes; Lisandro Dalcín,,pawatm2023.txt
-9,2024,paper,Speeding-Up LULESH on HPX: Useful Tricks and Lessons Learned using a Many-Task-Based Approach,Torben Kalkhof; Andreas Koch,,pawatm2024.txt
-9,2024,paper,Lamellar: A Rust-based Asynchronous Tasking and PGAS Runtime for High Performance Computing,Ryan D. Friese; Roberto Gioiosa; Joseph Cottam; Erdal Mutlu; Gregory Roek; Polykarpos Thomadakis; Mark Raugas,,pawatm2024.txt
-9,2024,paper,Applying a Task-Based Approach to Distributed Machine Learning Workflows,Fernando Vázquez-Novoa; Daniele Lezzi; Francesc Lordan; Fatemeh Baghdadi; Davide Cirillo,,pawatm2024.txt
-9,2024,paper,Accelerating Multi-GPU Embedding Retrieval with PGAS-Style Communication for Deep Learning Recommendation Systems,Yuxin Chen; Aydin Buluç; Katherine A. Yelick; John D. Owens,,pawatm2024.txt
-9,2024,paper,Mitigating synchronization bottlenecks in high-performance actor-model-based software,Kyle Klenk; Mohammad Mahdi Moayeri; Junwei Guo; Martyn P. Clark; Raymond J. Spiteri,,pawatm2024.txt
-9,2024,paper,Intel® SHMEM: GPU-initiated OpenSHMEM using SYCL,Alex Brooks; Philip Marshall; David Ozog; Md. Wasi-ur-Rahman; Lawrence Stewart; Rithwik Tom,,pawatm2024.txt
-10,2025,paper,KVMSR+UDWeave: Extreme-Scaling with Fine-grained Parallelism on the UpDown Graph Supercomputer,Alexander Fell; Yuqing Wang; Tianshuo Su; Marziyeh Nourian; Wenyi Wang; Jose M. Monsalve Diaz; Andronicus Samsundar Rajasukumar; Jiya Su; Ruiqi Xu; Rajat Khandelwal; Tianchi Zhang; David F. Gleich; Yanjing Li; Hank Hoffmann; Andrew A. Chien,,pawatm2025.txt
-10,2025,paper,Comparing Distributed-Memory Programming Frameworks with Radix Sort,Michael P. Ferguson; Ryan D. Friese; Shreyas Khandekar; Matt Drozt,,pawatm2025.txt
-10,2025,paper,Slicing Is All You Need: Towards A Universal One-Sided Algorithm for Distributed Matrix Multiplication,Benjamin Brock; Renato Golin,,pawatm2025.txt
-10,2025,paper,DiOMP-Offloading: Toward Portable Distributed Heterogeneous OpenMP,Baodi Shan; Mauricio Araya-Polo; Barbara M. Chapman,,pawatm2025.txt
-10,2025,paper,Weak Scaling of NVSHMEM Applied To Hashed Distributed Structured Data,Andrew Davis; Hans Johansen; Xinfeng Gao; Stephen M. Guzik,,pawatm2025.txt
-10,2025,paper,Redesigning GROMACS Halo Exchange: Improving Strong Scaling with GPU-initiated NVSHMEM,Mahesh Doijade; Andrey Alekseenko; Ania Brown; Alan Gray; Szilárd Páll,,pawatm2025.txt
-10,2025,paper,Enhancing HPX with FleCSI: Automatic Detection of Implicit Task Dependencies,S. Davis Herring; Maxim Moraru; Scott Pakin; Julien Loiseau; Richard Berger; Philipp V. F. Edelmann; Ben Bergen,,pawatm2025.txt
-10,2025,paper,Stackless vs. Stackful Coroutines: A Comparative Study for RDMA-based Asynchronous Many-Task (AMT) Runtimes,Mia Reitz; Jonas Posner,,pawatm2025.txt
-10,2025,paper,"KDRSolvers: Scalable, Flexible, Task-Oriented Krylov Solvers",David Kai Zhang; Rohan Yadav; Alex Aiken; Fredrik Kjolstad; Sean Treichler,,pawatm2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Multi-scale CAFE Framework for Simulating Fracture in Heterogeneous Materials Implemented in Fortran Co-arrays and MPI,Anton Shterenlikht; Lee Margetts; Jose D. Arregui-Mena; Luis Cebamanos,,,pawatm2016.txt
+1,2016,paper,OpenSHMEM Non-blocking Data Movement Operations with MVAPICH2-X: Early Experiences,Khaled Hamidouche; Jie Zhang; Dhabaleswar K. Panda; Karen Tomko,,,pawatm2016.txt
+1,2016,paper,Experiences of Applying One-Sided Communication to Nearest-Neighbor Communication,Hongzhang Shan; Samuel Williams; Yili Zheng; Weiqun Zhang; Bei Wang; Stéphane Ethier; Zhengji Zhao,,,pawatm2016.txt
+1,2016,paper,Optimizing PGAS Overhead in a Multi-locale Chapel Implementation of CoMD,Riyaz Haque; David F. Richards,,,pawatm2016.txt
+1,2016,paper,Application of PGAS Programming to Power Grid Simulation,Bruce Palmer,,,pawatm2016.txt
+2,2017,paper,Preliminary Performance Evaluation of Coarray-based Implementation of Fiber Miniapp Suite using XcalableMP PGAS Language,Hitoshi Murai; Masahiro Nakao; Hidetoshi Iwashita; Mitsuhisa Sato,,,pawatm2017.txt
+2,2017,paper,Graph500 on OpenSHMEM: Using A Practical Survey of Past Work to Motivate Novel Algorithmic Developments,Max Grossman; Howard Pritchard; Zoran Budimlic; Vivek Sarkar,,,pawatm2017.txt
+2,2017,paper,Cosmological Particle-Mesh Simulations in Chapel,Nikhil Padmanabhan; Ben Albrecht,,,pawatm2017.txt
+2,2017,paper,Performance portability of an intermediate-complexity atmospheric research model in coarray Fortran,Damian W. I. Rouson; Ethan D. Gutmann; Alessandro Fanfarillo; Brian Friesen,,,pawatm2017.txt
+2,2017,paper,MerBench: PGAS Benchmarks for High Performance Genome Assembly,Evangelos Georganas; Marquita Ellis; Rob Egan; Steven Hofmeyr; Aydin Buluç; Brandon Cook; Leonid Oliker; Katherine A. Yelick,,,pawatm2017.txt
+2,2017,paper,Incremental caffeination of a terrestrial hydrological modeling framework using Fortran 2018 teams,Damian W. I. Rouson; James L. McCreight; Alessandro Fanfarillo,,,pawatm2017.txt
+2,2017,paper,The UPC++ PGAS library for Exascale Computing,John D. Bachan; Dan Bonachea; Paul H. Hargrove; Steven Hofmeyr; Mathias Jacquelin; Amir Kamil; Brian van Straalen; Scott B. Baden,,,pawatm2017.txt
+3,2018,paper,Efficient Algorithms for Collective Operations with Notified Communication in Shared Windows,Muhammed Abdullah Al Ahad; Christian Simmendinger; Roman Iakymchuk; Erwin Laure; Stefano Markidis,,,pawatm2018.txt
+3,2018,paper,"Comparison of the HPC and Big Data Java Libraries Spark, PCJ and APGAS",Jonas Posner; Mia Reitz; Claudia Fohry,,,pawatm2018.txt
+3,2018,paper,GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network,Paul H. Hargrove; Dan Bonachea,,,pawatm2018.txt
+3,2018,paper,Chapel Aggregation Library (CAL),Louis Jenkins; Marcin Zalewski; Michael Ferguson,,,pawatm2018.txt
+3,2018,paper,Semi-Static and Dynamic Load Balancing for Asynchronous Hurricane Storm Surge Simulations,Maximilian H. Bremer; John D. Bachan; Cy P. Chan,,,pawatm2018.txt
+3,2018,paper,Distributed L-shaped Algorithms in Julia,Martin Biel; Mikael Johansson,,,pawatm2018.txt
+4,2019,paper,Exploring the Use of Novel Programming Models in Land Surface Models,Ethan T. Coon; Wael R. Elwasif; Himanshu Pillai; Peter E. Thornton; Scott L. Painter,,,pawatm2019.txt
+4,2019,paper,A UPC++ Actor Library and Its Evaluation On a Shallow Water Proxy Application,Alexander Pöppl; Scott Baden; Michael Bader,,,pawatm2019.txt
+4,2019,paper,Evaluation of Programming Models to Address Load Imbalance on Distributed Multi-Core CPUs: A Case Study with Block Low-Rank Factorization,Yu Pei; George Bosilca; Ichitaro Yamazaki; Akihiro Ida; Jack J. Dongarra,,,pawatm2019.txt
+4,2019,paper,"Designing, Implementing, and Evaluating the Upcoming OpenSHMEM Teams API",David Ozog; Md. Wasi-ur-Rahman; Gerard Taylor; James Dinan,,,pawatm2019.txt
+4,2019,paper,Enabling Low-Overhead Communication in Multi-threaded OpenSHMEM Applications using Contexts,Wenbin Lu; Tony Curtis; Barbara M. Chapman,,,pawatm2019.txt
+4,2019,paper,"Pygion: Flexible, Scalable Task-Based Parallelism with Python",Elliott Slaughter; Alex Aiken,,,pawatm2019.txt
+5,2020,paper,Hedgehog: Understandable Scheduler-Free Heterogeneous Asynchronous Multithreaded Data-Flow Graphs,Alexandre Bardakoff; Bruno Bachelet; Timothy Blattner; Walid Keyrouz; Gerson C. Kroiz; Loïc Yon,,,pawatm2020.txt
+5,2020,paper,TaskTorrent: a Lightweight Distributed Task-Based Runtime System in C++,Léopold Cambier; Yizhou Qian; Eric Darve,,,pawatm2020.txt
+5,2020,paper,Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping,Martin Bogusz; Philipp Samfass; Alexander Pöppl; Jannis Klinkenberg; Michael Bader,,,pawatm2020.txt
+5,2020,paper,An Implicitly Parallel Meshfree Solver in Regent,Rupanshu Soi; Nischay Ram Mamidi; Elliott Slaughter; Kumar Prasun; Anil Nemili; S. M. Deshpande,,,pawatm2020.txt
+5,2020,paper,"HOOVER: Leveraging OpenSHMEM for High Performance, Flexible Streaming Graph Applications",Max Grossman; Howard Pritchard; Steve Poole; Vivek Sarkar,,,pawatm2020.txt
+5,2020,paper,Exploring Hybrid MPI+Kokkos Tasks Programming Model,Samuel Khuvis; Karen Tomko; Jahanzeb Maqbool Hashmi; Dhabaleswar K. Panda,,,pawatm2020.txt
+7,2022,paper,Extending OpenMP and OpenSHMEM for Efficient Heterogeneous Computing,Wenbin Lu; Shilei Tian; Tony Curtis; Barbara M. Chapman,,,pawatm2022.txt
+7,2022,paper,Task Fusion in Distributed Runtimes,Shiv Sundram; Wonchan Lee; Alex Aiken,,,pawatm2022.txt
+7,2022,paper,Composition of Algorithmic Building Blocks in Template Task Graphs,Thomas Hérault; Joseph Schuchart; Edward F. Valeev; George Bosilca,,,pawatm2022.txt
+7,2022,paper,Asynchronous Workload Balancing through Persistent Work-Stealing and Offloading for a Distributed Actor Model Library,Yakup Budanaz; Mario Wille; Michael Bader,,,pawatm2022.txt
+7,2022,paper,Design and Performance Evaluation of UCX for Tofu-D Interconnect with OpenSHMEM-UCX on Fugaku,Yutaka Watanabe; Mitsuhisa Sato; Miwako Tsuji; Hitoshi Murai; Taisuke Boku,,,pawatm2022.txt
+8,2023,paper,Implementing scalable matrix-vector products for the exact diagonalization methods in quantum many-body physics,Tom Westerhout; Bradford L. Chamberlain,,,pawatm2023.txt
+8,2023,paper,Design and Analysis of the Network Software Stack of an Asynchronous Many-task System - The LCI parcelport of HPX,Jiakun Yan; Hartmut Kaiser; Marc Snir,,,pawatm2023.txt
+8,2023,paper,High-Performance Programming and Execution of a Coral Biodiversity Mapping Algorithm Using Chapel,Scott Bachman; Rebecca Green; Anna Bakker; Helen Fox; Sam Purkis; Ben Harshbarger,,,pawatm2023.txt
+8,2023,paper,symPACK: A GPU-Capable Fan-Out Sparse Cholesky Solver,Julian Bellavita; Mathias Jacquelin; Esmond G. Ng; Dan Bonachea; Johnny Corbino; Paul H. Hargrove,,,pawatm2023.txt
+8,2023,paper,shmem4py: High-Performance One-Sided Communication for Python Applications,Marcin Rogowski; Jeff R. Hammond; David E. Keyes; Lisandro Dalcín,,,pawatm2023.txt
+9,2024,paper,Speeding-Up LULESH on HPX: Useful Tricks and Lessons Learned using a Many-Task-Based Approach,Torben Kalkhof; Andreas Koch,,,pawatm2024.txt
+9,2024,paper,Lamellar: A Rust-based Asynchronous Tasking and PGAS Runtime for High Performance Computing,Ryan D. Friese; Roberto Gioiosa; Joseph Cottam; Erdal Mutlu; Gregory Roek; Polykarpos Thomadakis; Mark Raugas,,,pawatm2024.txt
+9,2024,paper,Applying a Task-Based Approach to Distributed Machine Learning Workflows,Fernando Vázquez-Novoa; Daniele Lezzi; Francesc Lordan; Fatemeh Baghdadi; Davide Cirillo,,,pawatm2024.txt
+9,2024,paper,Accelerating Multi-GPU Embedding Retrieval with PGAS-Style Communication for Deep Learning Recommendation Systems,Yuxin Chen; Aydin Buluç; Katherine A. Yelick; John D. Owens,,,pawatm2024.txt
+9,2024,paper,Mitigating synchronization bottlenecks in high-performance actor-model-based software,Kyle Klenk; Mohammad Mahdi Moayeri; Junwei Guo; Martyn P. Clark; Raymond J. Spiteri,,,pawatm2024.txt
+9,2024,paper,Intel® SHMEM: GPU-initiated OpenSHMEM using SYCL,Alex Brooks; Philip Marshall; David Ozog; Md. Wasi-ur-Rahman; Lawrence Stewart; Rithwik Tom,,,pawatm2024.txt
+10,2025,paper,KVMSR+UDWeave: Extreme-Scaling with Fine-grained Parallelism on the UpDown Graph Supercomputer,Alexander Fell; Yuqing Wang; Tianshuo Su; Marziyeh Nourian; Wenyi Wang; Jose M. Monsalve Diaz; Andronicus Samsundar Rajasukumar; Jiya Su; Ruiqi Xu; Rajat Khandelwal; Tianchi Zhang; David F. Gleich; Yanjing Li; Hank Hoffmann; Andrew A. Chien,,,pawatm2025.txt
+10,2025,paper,Comparing Distributed-Memory Programming Frameworks with Radix Sort,Michael P. Ferguson; Ryan D. Friese; Shreyas Khandekar; Matt Drozt,,,pawatm2025.txt
+10,2025,paper,Slicing Is All You Need: Towards A Universal One-Sided Algorithm for Distributed Matrix Multiplication,Benjamin Brock; Renato Golin,,,pawatm2025.txt
+10,2025,paper,DiOMP-Offloading: Toward Portable Distributed Heterogeneous OpenMP,Baodi Shan; Mauricio Araya-Polo; Barbara M. Chapman,,,pawatm2025.txt
+10,2025,paper,Weak Scaling of NVSHMEM Applied To Hashed Distributed Structured Data,Andrew Davis; Hans Johansen; Xinfeng Gao; Stephen M. Guzik,,,pawatm2025.txt
+10,2025,paper,Redesigning GROMACS Halo Exchange: Improving Strong Scaling with GPU-initiated NVSHMEM,Mahesh Doijade; Andrey Alekseenko; Ania Brown; Alan Gray; Szilárd Páll,,,pawatm2025.txt
+10,2025,paper,Enhancing HPX with FleCSI: Automatic Detection of Implicit Task Dependencies,S. Davis Herring; Maxim Moraru; Scott Pakin; Julien Loiseau; Richard Berger; Philipp V. F. Edelmann; Ben Bergen,,,pawatm2025.txt
+10,2025,paper,Stackless vs. Stackful Coroutines: A Comparative Study for RDMA-based Asynchronous Many-Task (AMT) Runtimes,Mia Reitz; Jonas Posner,,,pawatm2025.txt
+10,2025,paper,"KDRSolvers: Scalable, Flexible, Task-Oriented Krylov Solvers",David Kai Zhang; Rohan Yadav; Alex Aiken; Fredrik Kjolstad; Sean Treichler,,,pawatm2025.txt

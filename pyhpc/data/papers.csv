@@ -1,36 +1,36 @@
-edition,year,kind,title,people,session,programme
-1,2012,paper,EasyBuild: Building Software with Ease,Kenneth Hoste; Jens Timmerman; Andy Georges; Stijn De Weirdt,,pyhpc2012.txt
-1,2012,paper,Efficient Dynamic Derived Field Generation on Many-Core Architectures Using Python,Cyrus Harrison; Paul A. Navrátil; Maysam Moussalem; Ming Jiang; Hank Childs,,pyhpc2012.txt
-1,2012,paper,"A Python HPC Framework: PyTrilinos, ODIN, and Seamless",K. W. Smith; William F. Spotz; S. Ross-Ross,,pyhpc2012.txt
-1,2012,paper,Mrs: MapReduce for Scientific Computing in Python,Andrew W. McNabb; Jeffrey Lund; Kevin D. Seppi,,pyhpc2012.txt
-2,2015,paper,"Python, performance, and natural language processing",Aleksandr Drozd; Anna Gladkova; Satoshi Matsuoka,,pyhpc2015.txt
-2,2015,paper,Performance and productivity of parallel python programming: a study with a CFD test case,Achim Basermann; Melven Röhrig-Zöllner; Joachim Illmer,,pyhpc2015.txt
-2,2015,paper,PeachPy meets Opcodes: direct machine code generation from Python,Marat Dukhan,,pyhpc2015.txt
-2,2015,paper,PyTACC: HPC Python at the texas advanced computing center,R. Todd Evans; Antonio Gómez-Iglesias; W. Cyrus Proctor,,pyhpc2015.txt
-2,2015,paper,Feature frequency profiles for automatic sample identification using PySpark,Gregory J. Zynda; Niall Gaffney; Mehmet M. Dalkilic; Matthew W. Vaughn,,pyhpc2015.txt
-2,2015,paper,dispel4py: a Python framework for data-intensive eScience,Amrey Krause; Rosa Filgueira; Malcolm P. Atkinson,,pyhpc2015.txt
-2,2015,paper,Solving large numerical optimization problems in HPC with Python,Antonio Gómez-Iglesias,,pyhpc2015.txt
-3,2016,paper,Dynamic Provisioning and Execution of HPC Workflows Using Python,Chris Harris; Patrick O'Leary; Michael Grauer; Aashish Chaudhary; Chris Kotfila; Robert M. O'Bara,,pyhpc2016.txt
-3,2016,paper,Migrating Legacy Fortran to Python While Retaining Fortran-Level Performance through Transpilation and Type Hints,Mateusz Bysiek; Aleksandr Drozd; Satoshi Matsuoka,,pyhpc2016.txt
-3,2016,paper,PALLADIO: A Parallel Framework for Robust Variable Selection in High-Dimensional Data,Matteo Barbieri; Samuele Fiorini; Federico Tomasi; Annalisa Barla,,pyhpc2016.txt
-3,2016,paper,High-Performance Python-C++ Bindings with PyPy and Cling,Wim T. L. P. Lavrijsen; Aditi Dutta,,pyhpc2016.txt
-3,2016,paper,A New Architecture for Optimization Modeling Frameworks,Matt Wytock; Steven Diamond; Felix Heide; Stephen P. Boyd,,pyhpc2016.txt
-3,2016,paper,Performance of MPI Codes Written in Python with NumPy and mpi4py,Ross Smith,,pyhpc2016.txt
-3,2016,paper,Boosting Python Performance on Intel Processors: A Case Study of Optimizing Music Recognition,Yuanzhe Li; Loren Schwiebert,,pyhpc2016.txt
-3,2016,paper,ePython: An Implementation of Python for the Many-Core Epiphany Co-processor,Nick Brown,,pyhpc2016.txt
-3,2016,paper,Devito: Towards a Generic Finite Difference DSL Using Symbolic Python,Michael Lange; Navjot Kukreja; Mathias Louboutin; Fabio Luporini; Felippe Vieira; Vincenzo Pandolfo; Paulius Velesko; Paulius Kazakas; Gerard Gorman,,pyhpc2016.txt
-3,2016,paper,Mrs: High Performance MapReduce for Iterative and Asynchronous Algorithms in Python,Jeffrey Lund; Chace Ashcraft; Andrew W. McNabb; Kevin D. Seppi,,pyhpc2016.txt
-4,2017,paper,Enabling Python to execute efficiently in heterogeneous distributed infrastructures with PyCOMPSs,Ramon Amela; Cristian Ramon-Cortes; Jorge Ejarque; Javier Conejero; Rosa M. Badia,,pyhpc2017.txt
-4,2017,paper,Efficient Pattern Matching in Python,Manuel Krebber; Henrik Barthels; Paolo Bientinesi,,pyhpc2017.txt
-4,2017,paper,Real-Time Financial Risk Measurement of Dynamic Complex Portfolios with Python and PyOpenCL,Javier Alejandro Varela; Norbert Wehn; Sascha Desmettre; Ralf Korn,,pyhpc2017.txt
-4,2017,paper,Python in the NERSC Exascale Science Applications Program for Data,Zahra Ronaghi; Rollin C. Thomas; Jack Deslippe; Stephen Bailey; Doga Gürsoy; Theodore Kisner; Reijo Keskitalo; Julian Borrill,,pyhpc2017.txt
-4,2017,paper,Real-time Thermal Medium-based Breathing Analysis with Python,Breawn Schoun; Shane Transue; Min-Hyung Choi,,pyhpc2017.txt
-4,2017,paper,GPUMap: A Transparently GPU-accelerated Python Map Function,Ivan Pachev; Chris Lupo,,pyhpc2017.txt
-4,2017,paper,nbodykit: A Python Toolkit for Cosmology Simulations and Data Analysis on Parallel HPC Systems,Nick Hand; Yu Feng,,pyhpc2017.txt
-4,2017,paper,Python and HPC for High Energy Physics Data Analyses,Saba Sehrish; James B. Kowalkowski; Marc F. Paterno; Chris Green,,pyhpc2017.txt
-6,2020,paper,Experiences in Developing a Distributed Agent-based Modeling Toolkit with Python,Nicholson T. Collier; Jonathan Ozik; Eric R. Tatara,,pyhpc2020.txt
-6,2020,paper,Data Engineering for HPC with Python,Vibhatha Abeykoon; Niranda Perera; Chathura Widanage; Supun Kamburugamuve; Thejaka Amila Kanewala; Hasara Maithree; Pulasthi Wickramasinghe; Ahmet Uyar; Geoffrey C. Fox,,pyhpc2020.txt
-6,2020,paper,Enabling System Wide Shared Memory for Performance Improvement in PyCOMPSs Applications,Clément Foyer; Javier Conejero; Jorge Ejarque; Rosa M. Badia; Adrian Tate; Simon McIntosh-Smith,,pyhpc2020.txt
-6,2020,paper,Python Workflows on HPC Systems,Dominik Straßel; Philipp Reusch; Janis Keuper,,pyhpc2020.txt
-6,2020,paper,Accelerating Microstructural Analytics with Dask for Volumetric X-ray Images,Daniela Ushizima; Matthew McCormick; Dilworth Parkinson,,pyhpc2020.txt
-6,2020,paper,Distributed Asynchronous Array Computing with the JetLag Environment,Steven R. Brandt; Bita Hasheminezhad; Nanmiao Wu; Sayef Azad Sakin; Alex R. Bigelow; Katherine E. Isaacs; Kevin A. Huck; Hartmut Kaiser,,pyhpc2020.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,EasyBuild: Building Software with Ease,Kenneth Hoste; Jens Timmerman; Andy Georges; Stijn De Weirdt,,,pyhpc2012.txt
+1,2012,paper,Efficient Dynamic Derived Field Generation on Many-Core Architectures Using Python,Cyrus Harrison; Paul A. Navrátil; Maysam Moussalem; Ming Jiang; Hank Childs,,,pyhpc2012.txt
+1,2012,paper,"A Python HPC Framework: PyTrilinos, ODIN, and Seamless",K. W. Smith; William F. Spotz; S. Ross-Ross,,,pyhpc2012.txt
+1,2012,paper,Mrs: MapReduce for Scientific Computing in Python,Andrew W. McNabb; Jeffrey Lund; Kevin D. Seppi,,,pyhpc2012.txt
+2,2015,paper,"Python, performance, and natural language processing",Aleksandr Drozd; Anna Gladkova; Satoshi Matsuoka,,,pyhpc2015.txt
+2,2015,paper,Performance and productivity of parallel python programming: a study with a CFD test case,Achim Basermann; Melven Röhrig-Zöllner; Joachim Illmer,,,pyhpc2015.txt
+2,2015,paper,PeachPy meets Opcodes: direct machine code generation from Python,Marat Dukhan,,,pyhpc2015.txt
+2,2015,paper,PyTACC: HPC Python at the texas advanced computing center,R. Todd Evans; Antonio Gómez-Iglesias; W. Cyrus Proctor,,,pyhpc2015.txt
+2,2015,paper,Feature frequency profiles for automatic sample identification using PySpark,Gregory J. Zynda; Niall Gaffney; Mehmet M. Dalkilic; Matthew W. Vaughn,,,pyhpc2015.txt
+2,2015,paper,dispel4py: a Python framework for data-intensive eScience,Amrey Krause; Rosa Filgueira; Malcolm P. Atkinson,,,pyhpc2015.txt
+2,2015,paper,Solving large numerical optimization problems in HPC with Python,Antonio Gómez-Iglesias,,,pyhpc2015.txt
+3,2016,paper,Dynamic Provisioning and Execution of HPC Workflows Using Python,Chris Harris; Patrick O'Leary; Michael Grauer; Aashish Chaudhary; Chris Kotfila; Robert M. O'Bara,,,pyhpc2016.txt
+3,2016,paper,Migrating Legacy Fortran to Python While Retaining Fortran-Level Performance through Transpilation and Type Hints,Mateusz Bysiek; Aleksandr Drozd; Satoshi Matsuoka,,,pyhpc2016.txt
+3,2016,paper,PALLADIO: A Parallel Framework for Robust Variable Selection in High-Dimensional Data,Matteo Barbieri; Samuele Fiorini; Federico Tomasi; Annalisa Barla,,,pyhpc2016.txt
+3,2016,paper,High-Performance Python-C++ Bindings with PyPy and Cling,Wim T. L. P. Lavrijsen; Aditi Dutta,,,pyhpc2016.txt
+3,2016,paper,A New Architecture for Optimization Modeling Frameworks,Matt Wytock; Steven Diamond; Felix Heide; Stephen P. Boyd,,,pyhpc2016.txt
+3,2016,paper,Performance of MPI Codes Written in Python with NumPy and mpi4py,Ross Smith,,,pyhpc2016.txt
+3,2016,paper,Boosting Python Performance on Intel Processors: A Case Study of Optimizing Music Recognition,Yuanzhe Li; Loren Schwiebert,,,pyhpc2016.txt
+3,2016,paper,ePython: An Implementation of Python for the Many-Core Epiphany Co-processor,Nick Brown,,,pyhpc2016.txt
+3,2016,paper,Devito: Towards a Generic Finite Difference DSL Using Symbolic Python,Michael Lange; Navjot Kukreja; Mathias Louboutin; Fabio Luporini; Felippe Vieira; Vincenzo Pandolfo; Paulius Velesko; Paulius Kazakas; Gerard Gorman,,,pyhpc2016.txt
+3,2016,paper,Mrs: High Performance MapReduce for Iterative and Asynchronous Algorithms in Python,Jeffrey Lund; Chace Ashcraft; Andrew W. McNabb; Kevin D. Seppi,,,pyhpc2016.txt
+4,2017,paper,Enabling Python to execute efficiently in heterogeneous distributed infrastructures with PyCOMPSs,Ramon Amela; Cristian Ramon-Cortes; Jorge Ejarque; Javier Conejero; Rosa M. Badia,,,pyhpc2017.txt
+4,2017,paper,Efficient Pattern Matching in Python,Manuel Krebber; Henrik Barthels; Paolo Bientinesi,,,pyhpc2017.txt
+4,2017,paper,Real-Time Financial Risk Measurement of Dynamic Complex Portfolios with Python and PyOpenCL,Javier Alejandro Varela; Norbert Wehn; Sascha Desmettre; Ralf Korn,,,pyhpc2017.txt
+4,2017,paper,Python in the NERSC Exascale Science Applications Program for Data,Zahra Ronaghi; Rollin C. Thomas; Jack Deslippe; Stephen Bailey; Doga Gürsoy; Theodore Kisner; Reijo Keskitalo; Julian Borrill,,,pyhpc2017.txt
+4,2017,paper,Real-time Thermal Medium-based Breathing Analysis with Python,Breawn Schoun; Shane Transue; Min-Hyung Choi,,,pyhpc2017.txt
+4,2017,paper,GPUMap: A Transparently GPU-accelerated Python Map Function,Ivan Pachev; Chris Lupo,,,pyhpc2017.txt
+4,2017,paper,nbodykit: A Python Toolkit for Cosmology Simulations and Data Analysis on Parallel HPC Systems,Nick Hand; Yu Feng,,,pyhpc2017.txt
+4,2017,paper,Python and HPC for High Energy Physics Data Analyses,Saba Sehrish; James B. Kowalkowski; Marc F. Paterno; Chris Green,,,pyhpc2017.txt
+6,2020,paper,Experiences in Developing a Distributed Agent-based Modeling Toolkit with Python,Nicholson T. Collier; Jonathan Ozik; Eric R. Tatara,,,pyhpc2020.txt
+6,2020,paper,Data Engineering for HPC with Python,Vibhatha Abeykoon; Niranda Perera; Chathura Widanage; Supun Kamburugamuve; Thejaka Amila Kanewala; Hasara Maithree; Pulasthi Wickramasinghe; Ahmet Uyar; Geoffrey C. Fox,,,pyhpc2020.txt
+6,2020,paper,Enabling System Wide Shared Memory for Performance Improvement in PyCOMPSs Applications,Clément Foyer; Javier Conejero; Jorge Ejarque; Rosa M. Badia; Adrian Tate; Simon McIntosh-Smith,,,pyhpc2020.txt
+6,2020,paper,Python Workflows on HPC Systems,Dominik Straßel; Philipp Reusch; Janis Keuper,,,pyhpc2020.txt
+6,2020,paper,Accelerating Microstructural Analytics with Dask for Volumetric X-ray Images,Daniela Ushizima; Matthew McCormick; Dilworth Parkinson,,,pyhpc2020.txt
+6,2020,paper,Distributed Asynchronous Array Computing with the JetLag Environment,Steven R. Brandt; Bita Hasheminezhad; Nanmiao Wu; Sayef Azad Sakin; Alex R. Bigelow; Katherine E. Isaacs; Kevin A. Huck; Hartmut Kaiser,,,pyhpc2020.txt

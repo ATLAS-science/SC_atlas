@@ -1,15 +1,15 @@
-edition,year,kind,title,people,session,programme
-1,2021,paper,Multi-accelerator Neural Network Inference in Diversely Heterogeneous Embedded Systems,Ismet Dagli; Mehmet E. Belviranli,,rsdha2021.txt
-1,2021,paper,Comparing LLC-Memory Traffic between CPU and GPU Architectures,Mohammad Alaul Haque Monil; Seyong Lee; Jeffrey S. Vetter; Allen D. Malony,,rsdha2021.txt
-1,2021,paper,Platform Agnostic Streaming Data Application Performance Models,Clayton J. Faber; Tom Plano; Samatha Kodali; Zhili Xiao; Abhishek Dwaraki; Jeremy D. Buhler; Roger D. Chamberlain; Anthony M. Cabrera,,rsdha2021.txt
-1,2021,paper,Distributed Training for High Resolution Images: A Domain and Spatial Decomposition Approach,Aristeidis Tsaris; Jacob D. Hinkle; Dalton D. Lunga; Philipe Ambrozio Dias,,rsdha2021.txt
-1,2021,paper,ELIχR: Eliminating Computation Redundancy in CNN-Based Video Processing,Jordan Schmerge; Daniel Mawhirter; Connor Holmes; Jedidiah McClurg; Bo Wu,,rsdha2021.txt
-1,2021,paper,Energy Efficient Task Graph Execution Using Compute Unit Masking in GPUs,Marcus Chow; Kiran Ranganath; Robert Lerias; Mika Shanela Carodan; Daniel Wong,,rsdha2021.txt
-2,2022,paper,DGSM: A GPU-Based Subgraph Isomorphism framework with DFS exploration,Wei Han; Connor Holmes; Bo Wu,,rsdha2022.txt
-2,2022,paper,LaRIS: Targeting Portability and Productivity for LAPACK Codes on Extreme Heterogeneous Systems by Using IRIS,Mohammad Alaul Haque Monil; Narasinga Rao Miniskar; Frank Y. Liu; Jeffrey S. Vetter; Pedro Valero-Lara,,rsdha2022.txt
-2,2022,paper,Neuromorphic Computing for Scientific Applications,Robert M. Patton; Prasanna Date; Shruti R. Kulkarni; Chathika Gunaratne; Seung-Hwan Lim; Guojing Cong; Steven R. Young; Mark Coletti; Thomas E. Potok; Catherine D. Schuman,,rsdha2022.txt
-3,2023,paper,"Vertical Scaling of Variational Multiscale Modeling for Fluid Dynamics: Successes, Challenges, and Opportunities",Christopher J. Coley,,rsdha2023.txt
-3,2023,paper,FFTX-IRIS: Towards Performance Portability and Heterogeneity for SPIRAL Generated Code,Sanil Rao; Mohammad Alaul Haque Monil; Het Mankad; Jeffrey S. Vetter; Franz Franchetti,,rsdha2023.txt
-3,2023,paper,Value-Based Resource Management at SoC Scale,Serhan Gener; Md Sahil Hassan; Ali Akoglu,,rsdha2023.txt
-3,2023,paper,CHARM-SYCL: New Unified Programming Environment for Multiple Accelerator Types,Norihisa Fujita; Beau Johnston; Ryohei Kobayashi; Keita Teranishi; Seyong Lee; Taisuke Boku; Jeffrey S. Vetter,,rsdha2023.txt
-3,2023,paper,Accelerator integration in a tile-based SoC: lessons learned with a hardware floating point compression engine,Xueyang Liu; Patricia Gonzalez-Guerrero; Ivy Peng; Ronald G. Minnich; Maya B. Gokhale,,rsdha2023.txt
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Multi-accelerator Neural Network Inference in Diversely Heterogeneous Embedded Systems,Ismet Dagli; Mehmet E. Belviranli,,,rsdha2021.txt
+1,2021,paper,Comparing LLC-Memory Traffic between CPU and GPU Architectures,Mohammad Alaul Haque Monil; Seyong Lee; Jeffrey S. Vetter; Allen D. Malony,,,rsdha2021.txt
+1,2021,paper,Platform Agnostic Streaming Data Application Performance Models,Clayton J. Faber; Tom Plano; Samatha Kodali; Zhili Xiao; Abhishek Dwaraki; Jeremy D. Buhler; Roger D. Chamberlain; Anthony M. Cabrera,,,rsdha2021.txt
+1,2021,paper,Distributed Training for High Resolution Images: A Domain and Spatial Decomposition Approach,Aristeidis Tsaris; Jacob D. Hinkle; Dalton D. Lunga; Philipe Ambrozio Dias,,,rsdha2021.txt
+1,2021,paper,ELIχR: Eliminating Computation Redundancy in CNN-Based Video Processing,Jordan Schmerge; Daniel Mawhirter; Connor Holmes; Jedidiah McClurg; Bo Wu,,,rsdha2021.txt
+1,2021,paper,Energy Efficient Task Graph Execution Using Compute Unit Masking in GPUs,Marcus Chow; Kiran Ranganath; Robert Lerias; Mika Shanela Carodan; Daniel Wong,,,rsdha2021.txt
+2,2022,paper,DGSM: A GPU-Based Subgraph Isomorphism framework with DFS exploration,Wei Han; Connor Holmes; Bo Wu,,,rsdha2022.txt
+2,2022,paper,LaRIS: Targeting Portability and Productivity for LAPACK Codes on Extreme Heterogeneous Systems by Using IRIS,Mohammad Alaul Haque Monil; Narasinga Rao Miniskar; Frank Y. Liu; Jeffrey S. Vetter; Pedro Valero-Lara,,,rsdha2022.txt
+2,2022,paper,Neuromorphic Computing for Scientific Applications,Robert M. Patton; Prasanna Date; Shruti R. Kulkarni; Chathika Gunaratne; Seung-Hwan Lim; Guojing Cong; Steven R. Young; Mark Coletti; Thomas E. Potok; Catherine D. Schuman,,,rsdha2022.txt
+3,2023,paper,"Vertical Scaling of Variational Multiscale Modeling for Fluid Dynamics: Successes, Challenges, and Opportunities",Christopher J. Coley,,,rsdha2023.txt
+3,2023,paper,FFTX-IRIS: Towards Performance Portability and Heterogeneity for SPIRAL Generated Code,Sanil Rao; Mohammad Alaul Haque Monil; Het Mankad; Jeffrey S. Vetter; Franz Franchetti,,,rsdha2023.txt
+3,2023,paper,Value-Based Resource Management at SoC Scale,Serhan Gener; Md Sahil Hassan; Ali Akoglu,,,rsdha2023.txt
+3,2023,paper,CHARM-SYCL: New Unified Programming Environment for Multiple Accelerator Types,Norihisa Fujita; Beau Johnston; Ryohei Kobayashi; Keita Teranishi; Seyong Lee; Taisuke Boku; Jeffrey S. Vetter,,,rsdha2023.txt
+3,2023,paper,Accelerator integration in a tile-based SoC: lessons learned with a hardware floating point compression engine,Xueyang Liu; Patricia Gonzalez-Guerrero; Ivy Peng; Ronald G. Minnich; Maya B. Gokhale,,,rsdha2023.txt
