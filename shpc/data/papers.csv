@@ -1,12 +1,12 @@
-edition,year,kind,title,people,session,programme
-1,2022,paper,Improving HPC Security with Targeted Syscall Fuzzing,Vincent M. Weaver,,shpc2022.txt
-1,2022,paper,SpackNVD: A Vulnerability Audit Tool for Spack Packages,Tre' R. Jeter; Matthew J. Bobbitt; Barry L. Rountree,,shpc2022.txt
-2,2023,paper,Analyzing the Performance Impact of HPC Workloads with Gramine+SGX on 3rd Generation Xeon Scalable Processors,Shinobu Miwa; Shin'ichiro Matsuo,,shpc2023.txt
-3,2024,paper,Federated Single Sign-On and Zero Trust Co-design for AI and HPC Digital Research Infrastructures,Sadaf R. Alam; Christopher J. Woods; Matt Williams; Dave Moore; Isaac Prior; Ethan Williams; Anna Price; James Womack; Simon McIntosh-Smith; Fan Yang-Turner; Matt Pryor; Ilja Livenson,,shpc2024.txt
-3,2024,paper,HPC with Enhanced User Separation,Andrew Prout; Albert Reuther; Michael Houle; Michael Jones; Peter Michaleas; LaToya Anderson; William Arcand; Bill Bergeron; David Bestor; Alex Bonn; Daniel Burrill; Chansup Byun; Vijay Gadepally; Matthew Hubbell; Hayden Jananthan; Piotr Luszczek; Lauren Milechin; Guillermo Morales; Julie Mullen; Antonio Rosa; Charles Yee; Jeremy Kepner,,shpc2024.txt
-3,2024,paper,Using Malware Detection Techniques for HPC Application Classification,Thomas Jakobsche; Florina M. Ciorba,,shpc2024.txt
-3,2024,paper,Security Testbed for Preempting Attacks against Supercomputing Infrastructure,Phuong Cao; Zbigniew T. Kalbarczyk; Ravishankar K. Iyer,,shpc2024.txt
-4,2025,paper,Securing HDF5 Plugins with Digital Signatures,Glenn Song; Michael Scot Breitenfeld; Suren Byna,,shpc2025.txt
-4,2025,paper,CASSE: Targeted Threat Modeling for Data Management Libraries,Keegan Sanchez; Suren Byna; Zhiqiang Lin; David Mattson,,shpc2025.txt
-4,2025,paper,Dynamic Factor Graphs for Attack Preemption,Phuong M. Cao; Zbigniew T. Kalbarczyk; Ravishankar K. Iyer,,shpc2025.txt
-4,2025,paper,Evaluating Trusted Execution Environment Performance for Genome Sequence Alignment: An AMD SEV Case Study,Robert Keßler; Lech Nieroda; Simon Volpert; Moritz Gräf; Viktor Achter; Laslo Hunhold; Stefan Wesner,,shpc2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Improving HPC Security with Targeted Syscall Fuzzing,Vincent M. Weaver,,,shpc2022.txt
+1,2022,paper,SpackNVD: A Vulnerability Audit Tool for Spack Packages,Tre' R. Jeter; Matthew J. Bobbitt; Barry L. Rountree,,,shpc2022.txt
+2,2023,paper,Analyzing the Performance Impact of HPC Workloads with Gramine+SGX on 3rd Generation Xeon Scalable Processors,Shinobu Miwa; Shin'ichiro Matsuo,,,shpc2023.txt
+3,2024,paper,Federated Single Sign-On and Zero Trust Co-design for AI and HPC Digital Research Infrastructures,Sadaf R. Alam; Christopher J. Woods; Matt Williams; Dave Moore; Isaac Prior; Ethan Williams; Anna Price; James Womack; Simon McIntosh-Smith; Fan Yang-Turner; Matt Pryor; Ilja Livenson,,,shpc2024.txt
+3,2024,paper,HPC with Enhanced User Separation,Andrew Prout; Albert Reuther; Michael Houle; Michael Jones; Peter Michaleas; LaToya Anderson; William Arcand; Bill Bergeron; David Bestor; Alex Bonn; Daniel Burrill; Chansup Byun; Vijay Gadepally; Matthew Hubbell; Hayden Jananthan; Piotr Luszczek; Lauren Milechin; Guillermo Morales; Julie Mullen; Antonio Rosa; Charles Yee; Jeremy Kepner,,,shpc2024.txt
+3,2024,paper,Using Malware Detection Techniques for HPC Application Classification,Thomas Jakobsche; Florina M. Ciorba,,,shpc2024.txt
+3,2024,paper,Security Testbed for Preempting Attacks against Supercomputing Infrastructure,Phuong Cao; Zbigniew T. Kalbarczyk; Ravishankar K. Iyer,,,shpc2024.txt
+4,2025,paper,Securing HDF5 Plugins with Digital Signatures,Glenn Song; Michael Scot Breitenfeld; Suren Byna,,,shpc2025.txt
+4,2025,paper,CASSE: Targeted Threat Modeling for Data Management Libraries,Keegan Sanchez; Suren Byna; Zhiqiang Lin; David Mattson,,,shpc2025.txt
+4,2025,paper,Dynamic Factor Graphs for Attack Preemption,Phuong M. Cao; Zbigniew T. Kalbarczyk; Ravishankar K. Iyer,,,shpc2025.txt
+4,2025,paper,Evaluating Trusted Execution Environment Performance for Genome Sequence Alignment: An AMD SEV Case Study,Robert Keßler; Lech Nieroda; Simon Volpert; Moritz Gräf; Viktor Achter; Laslo Hunhold; Stefan Wesner,,,shpc2025.txt

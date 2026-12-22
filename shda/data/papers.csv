@@ -1,5 +1,5 @@
-edition,year,kind,title,people,session,programme
-1,2023,paper,Benchmarking and In-depth Performance Study of Large Language Models on Habana Gaudi Processors,Chengming Zhang; Baixi Sun; Xiaodong Yu; Zhen Xie; Weijian Zheng; Kamil A. Iskra; Pete Beckman; Dingwen Tao,,shda2023.txt
-1,2023,paper,Pareto Optimization of CNN Models via Hardware-Aware Neural Architecture Search for Drainage Crossing Classification on Resource-Limited Devices,Yuke Li; Jiwon Baik; Md Marufi Rahman; Iraklis Anagnostopoulos; Ruopu Li; Tong Shu,,shda2023.txt
-1,2023,paper,Short Paper: Accelerating Hyperparameter Optimization Algorithms with Mixed Precision,Marcel Aach; Rakesh Sarma; Eray Inanc; Morris Riedel; Andreas Lintermann,,shda2023.txt
-1,2023,paper,Accuracy-Constrained Efficiency Optimization and GPU Profiling of CNN Inference for Detecting Drainage Crossing Locations,Yicheng Zhang; Dhroov Pandey; Di Wu; Turja Kundu; Ruopu Li; Tong Shu,,shda2023.txt
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Benchmarking and In-depth Performance Study of Large Language Models on Habana Gaudi Processors,Chengming Zhang; Baixi Sun; Xiaodong Yu; Zhen Xie; Weijian Zheng; Kamil A. Iskra; Pete Beckman; Dingwen Tao,,,shda2023.txt
+1,2023,paper,Pareto Optimization of CNN Models via Hardware-Aware Neural Architecture Search for Drainage Crossing Classification on Resource-Limited Devices,Yuke Li; Jiwon Baik; Md Marufi Rahman; Iraklis Anagnostopoulos; Ruopu Li; Tong Shu,,,shda2023.txt
+1,2023,paper,Short Paper: Accelerating Hyperparameter Optimization Algorithms with Mixed Precision,Marcel Aach; Rakesh Sarma; Eray Inanc; Morris Riedel; Andreas Lintermann,,,shda2023.txt
+1,2023,paper,Accuracy-Constrained Efficiency Optimization and GPU Profiling of CNN Inference for Detecting Drainage Crossing Locations,Yicheng Zhang; Dhroov Pandey; Di Wu; Turja Kundu; Ruopu Li; Tong Shu,,,shda2023.txt

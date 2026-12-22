@@ -1,5 +1,5 @@
-edition,year,kind,title,people,session,programme
-1,2025,paper,Enabling Unstructured Sparse Fine-Tuning and Inference for Foundation Models on Wafer-Scale Engine,Haoyu Zheng; Yifan Zeng; Linghao Song; Murali Emani; Wenqian Dong,,exhetai2025.txt
-1,2025,paper,WAGES: Workload-Aware GPU Sharing System for Energy-Efficient Serverless LLM Serving,Tianyu Wang; Gourav Rattihalli; Aditya Dhakal; Xulong Tang; Dejan S. Milojicic,,exhetai2025.txt
-1,2025,paper,OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC,Sahil Tyagi; Andrei Cozma; Olivera Kotevska; Feiyi Wang,,exhetai2025.txt
-1,2025,paper,Enhancing ChatPORT with CUDA-to-SYCL Kernel Translation Capability,Zheming Jin; Swaroop Pophale; Keita Teranishi,,exhetai2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Enabling Unstructured Sparse Fine-Tuning and Inference for Foundation Models on Wafer-Scale Engine,Haoyu Zheng; Yifan Zeng; Linghao Song; Murali Emani; Wenqian Dong,,,exhetai2025.txt
+1,2025,paper,WAGES: Workload-Aware GPU Sharing System for Energy-Efficient Serverless LLM Serving,Tianyu Wang; Gourav Rattihalli; Aditya Dhakal; Xulong Tang; Dejan S. Milojicic,,,exhetai2025.txt
+1,2025,paper,OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC,Sahil Tyagi; Andrei Cozma; Olivera Kotevska; Feiyi Wang,,,exhetai2025.txt
+1,2025,paper,Enhancing ChatPORT with CUDA-to-SYCL Kernel Translation Capability,Zheming Jin; Swaroop Pophale; Keita Teranishi,,,exhetai2025.txt

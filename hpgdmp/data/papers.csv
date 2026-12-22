@@ -1,4 +1,4 @@
-edition,year,kind,title,people,session,programme
-1,2016,paper,Distributed Multithreaded Breadth-First Search on Large Graphs Using DXGraph,Stefan Nothaas; Kevin Beineke; Michael Schöttner,,hpgdmp2016.txt
-1,2016,paper,An Efficient Parallel Trust-Based Recommendation Method on Multicores,Huafeng Liu; Liping Jing; MiaoMiao Cheng,,hpgdmp2016.txt
-1,2016,paper,Power-Efficient Breadth-First Search with DRAM Row Buffer Locality-Aware Address Mapping,Satoshi Imamura; Yuichiro Yasui; Koji Inoue; Takatsugu Ono; Hiroshi Sasaki; Katsuki Fujisawa,,hpgdmp2016.txt
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Distributed Multithreaded Breadth-First Search on Large Graphs Using DXGraph,Stefan Nothaas; Kevin Beineke; Michael Schöttner,,,hpgdmp2016.txt
+1,2016,paper,An Efficient Parallel Trust-Based Recommendation Method on Multicores,Huafeng Liu; Liping Jing; MiaoMiao Cheng,,,hpgdmp2016.txt
+1,2016,paper,Power-Efficient Breadth-First Search with DRAM Row Buffer Locality-Aware Address Mapping,Satoshi Imamura; Yuichiro Yasui; Koji Inoue; Takatsugu Ono; Hiroshi Sasaki; Katsuki Fujisawa,,,hpgdmp2016.txt

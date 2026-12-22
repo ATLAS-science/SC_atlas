@@ -1,7 +1,7 @@
-edition,year,kind,title,people,session,programme
-1,2021,paper,GenMAT: A General-Purpose Machine Learning-Driven Auto-Tuner for Heterogeneous Platforms,Naifeng Zhang; Ajitesh Srivastava; Rajgopal Kannan; Viktor K. Prasanna,,pehc2021.txt
-1,2021,paper,OSCAR Parallelizing and Power Reducing Compiler and API for Heterogeneous Multicores : (Invited Paper),Hironori Kasahara; Keiji Kimura; Toshiaki Kitamura; Hiroki Mikami; Kazutaka Morita; Kazuki Fujita; Kazuki Yamamoto; Tohma Kawasumi,,pehc2021.txt
-1,2021,paper,A Python-based High-Level Programming Flow for CPU-FPGA Heterogeneous Systems : (Invited Paper),Sitao Huang; Kun Wu; Sai Rahul Chalamalasetti; Izzat El Hajj; Cong Xu; Paolo Faraboschi; Deming Chen,,pehc2021.txt
-1,2021,paper,A Holistic Systems Approach to Leveraging Heterogeneity,Robert W. Wisniewski; Xinmin Tian; Philippe Thierry; Samantika Sury; Simon J. Pennycook,,pehc2021.txt
-1,2021,paper,Survival of the Fittest Amidst the Cambrian Explosion of Processor Architectures for Artificial Intelligence : Invited Paper,Sreenivas R. Sukumar; Jacob Balma; Cong Xu; Sergey Serebryakov,,pehc2021.txt
-1,2021,paper,Designing Heterogeneous Systems: Large Scale Architectural Exploration Via Simulation : Invited Paper,Darel Emmot; Ryan Menhusen; Daniel Dauwe; Vipin Kumar Kukkala; Kirk Bresniker,,pehc2021.txt
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,GenMAT: A General-Purpose Machine Learning-Driven Auto-Tuner for Heterogeneous Platforms,Naifeng Zhang; Ajitesh Srivastava; Rajgopal Kannan; Viktor K. Prasanna,,,pehc2021.txt
+1,2021,paper,OSCAR Parallelizing and Power Reducing Compiler and API for Heterogeneous Multicores : (Invited Paper),Hironori Kasahara; Keiji Kimura; Toshiaki Kitamura; Hiroki Mikami; Kazutaka Morita; Kazuki Fujita; Kazuki Yamamoto; Tohma Kawasumi,,,pehc2021.txt
+1,2021,paper,A Python-based High-Level Programming Flow for CPU-FPGA Heterogeneous Systems : (Invited Paper),Sitao Huang; Kun Wu; Sai Rahul Chalamalasetti; Izzat El Hajj; Cong Xu; Paolo Faraboschi; Deming Chen,,,pehc2021.txt
+1,2021,paper,A Holistic Systems Approach to Leveraging Heterogeneity,Robert W. Wisniewski; Xinmin Tian; Philippe Thierry; Samantika Sury; Simon J. Pennycook,,,pehc2021.txt
+1,2021,paper,Survival of the Fittest Amidst the Cambrian Explosion of Processor Architectures for Artificial Intelligence : Invited Paper,Sreenivas R. Sukumar; Jacob Balma; Cong Xu; Sergey Serebryakov,,,pehc2021.txt
+1,2021,paper,Designing Heterogeneous Systems: Large Scale Architectural Exploration Via Simulation : Invited Paper,Darel Emmot; Ryan Menhusen; Daniel Dauwe; Vipin Kumar Kukkala; Kirk Bresniker,,,pehc2021.txt

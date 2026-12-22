@@ -1,7 +1,7 @@
-edition,year,kind,title,people,session,programme
-1,2023,paper,Domain-Specific Energy Modeling for Drug Discovery and Magnetohydrodynamics Applications,Lorenzo Carpentieri; Marco D'Antonio; Kaijie Fan; Luigi Crisci; Biagio Cosenza; Federico Ficarelli; Daniele Cesarini; Gianmarco Accordi; Davide Gadioli; Gianluca Palermo; Peter Thoman; Philip Salzmann; Philipp Gschwandtner; Markus Wippler; Filippo Marchetti; Daniele Gregori; Andrea Rosario Beccari,,eshps2023.txt
-1,2023,paper,An End-to-End HPC Framework for Dynamic Power Objectives,Daniel C. Wilson; Fatih Acun; Siddhartha Jana; Federico Ardanaz; Jonathan M. Eastep; Ioannis Ch. Paschalidis; Ayse K. Coskun,,eshps2023.txt
-1,2023,paper,PM100: A Job Power Consumption Dataset of a Large-scale Production HPC System,Francesco Antici; Mohsen Seyedkazemi Ardebili; Andrea Bartolini; Zeynep Kiziltan,,eshps2023.txt
-1,2023,paper,Augmenting ML-based Predictive Modelling with NLP to Forecast a Job's Power Consumption,Francesco Antici; Keiji Yamamoto; Jens Domke; Zeynep Kiziltan,,eshps2023.txt
-1,2023,paper,Automatic Energy-Efficient Job Scheduling in HPC: A Novel SLURM Plugin Approach,Anders Aaen Springborg; Michele Albano; Samuel Xavier de Souza,,eshps2023.txt
-1,2023,paper,Energy consumption comparison of parallel linear systems solver algorithms on HPC infrastructure,Sofia Montebugnoli; Anna Ciampolini,,eshps2023.txt
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Domain-Specific Energy Modeling for Drug Discovery and Magnetohydrodynamics Applications,Lorenzo Carpentieri; Marco D'Antonio; Kaijie Fan; Luigi Crisci; Biagio Cosenza; Federico Ficarelli; Daniele Cesarini; Gianmarco Accordi; Davide Gadioli; Gianluca Palermo; Peter Thoman; Philip Salzmann; Philipp Gschwandtner; Markus Wippler; Filippo Marchetti; Daniele Gregori; Andrea Rosario Beccari,,,eshps2023.txt
+1,2023,paper,An End-to-End HPC Framework for Dynamic Power Objectives,Daniel C. Wilson; Fatih Acun; Siddhartha Jana; Federico Ardanaz; Jonathan M. Eastep; Ioannis Ch. Paschalidis; Ayse K. Coskun,,,eshps2023.txt
+1,2023,paper,PM100: A Job Power Consumption Dataset of a Large-scale Production HPC System,Francesco Antici; Mohsen Seyedkazemi Ardebili; Andrea Bartolini; Zeynep Kiziltan,,,eshps2023.txt
+1,2023,paper,Augmenting ML-based Predictive Modelling with NLP to Forecast a Job's Power Consumption,Francesco Antici; Keiji Yamamoto; Jens Domke; Zeynep Kiziltan,,,eshps2023.txt
+1,2023,paper,Automatic Energy-Efficient Job Scheduling in HPC: A Novel SLURM Plugin Approach,Anders Aaen Springborg; Michele Albano; Samuel Xavier de Souza,,,eshps2023.txt
+1,2023,paper,Energy consumption comparison of parallel linear systems solver algorithms on HPC infrastructure,Sofia Montebugnoli; Anna Ciampolini,,,eshps2023.txt

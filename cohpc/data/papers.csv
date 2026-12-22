@@ -1,20 +1,20 @@
-edition,year,kind,title,people,session,programme
-1,2014,paper,Design and analysis of a 32-bit embedded high-performance cluster optimized for energy and performance,Michael F. Cloutier; Chad Paradis; Vincent M. Weaver,,cohpc2014.txt
-1,2014,paper,Toward efficient programmer-managed two-level memory hierarchies in exascale computers,Mitesh R. Meswani; Gabriel H. Loh; Sergey Blagodurov; David Roberts; John Slice; Mike Ignatowski,,cohpc2014.txt
-1,2014,paper,Power profiling of a reduced data movement algorithm for neutron cross section data in Monte Carlo simulations,John R. Tramm; Kazutomo Yoshii; Andrew R. Siegel,,cohpc2014.txt
-1,2014,paper,Abstract machine models and proxy architectures for exascale computing,James A. Ang; Richard F. Barrett; R. E. Benner; D. Burke; C. Chan; Jeanine E. Cook; David Donofrio; Simon D. Hammond; Karl S. Hemmert; Suzanne M. Kelly; H. Le; Vitus J. Leung; David R. Resnick; Arun F. Rodrigues; John Shalf; Dylan T. Stark; Didem Unat; Nicholas J. Wright,,cohpc2014.txt
-1,2014,paper,"mPPM, viewed as a co-design effort",Paul R. Woodward; Jagan Jayaraj; Richard Barrett,,cohpc2014.txt
-1,2014,paper,An evaluation of threaded models for a classical MD proxy application,Pietro Cicotti; Susan M. Mniszewski; Laura Carrington,,cohpc2014.txt
-1,2014,paper,Performance and energy evaluation of CoMD on Intel Xeon Phi co-processors,Gary Lawson; Masha Sosonkina; Yuzhong Shen,,cohpc2014.txt
-1,2014,paper,Application characterization using Oxbow toolkit and PADS infrastructure,Sarat Sreepathi; M. L. Grodowitz; Robert V. Lim; Philip Taffet; Philip C. Roth; Jeremy S. Meredith; Seyong Lee; Dong Li; Jeffrey S. Vetter,,cohpc2014.txt
-1,2014,paper,Using a complementary emulation-simulation co-design approach to assess application readiness for processing-in-memory systems,George Stelle; Stephen L. Olivier; Dylan T. Stark; Arun F. Rodrigues; Karl S. Hemmert,,cohpc2014.txt
-1,2014,paper,An implementation of block conjugate gradient algorithm on CPU-GPU processors,Hao Ji; Masha Sosonkina; Yaohang Li,,cohpc2014.txt
-2,2015,paper,Performance and energy-efficiency analysis of ARM processors for HPC workloads,Laura Carrington,,cohpc2015.txt
-2,2015,paper,Trends in system cost and performance balances and implications for the future of HPC,John D. McCalpin,,cohpc2015.txt
-2,2015,paper,Accelerating dynamically typed languages with a virtual function cache,Lillian Pentecost; John A. Stratton,,cohpc2015.txt
-2,2015,paper,Database assisted distribution to improve fault tolerance for multiphysics applications,Robert S. Pavel; Allen L. McPherson; Timothy C. Germann; Christoph Junghans,,cohpc2015.txt
-2,2015,paper,GPU-accelerated co-design of induced dimension reduction: algorithmic fusion and kernel overlap,Hartwig Anzt; Eduardo Ponce; Gregory D. Peterson; Jack J. Dongarra,,cohpc2015.txt
-2,2015,paper,Lost in heterogeneity: architectural selection based on code features,Sameer AbuAsal; R. Tohid; J. Ramanujam,,cohpc2015.txt
-2,2015,paper,Modeling performance and energy for applications offloaded to Intel Xeon Phi,Gary Lawson; Vaibhav Sundriyal; Masha Sosonkina; Yuzhong Shen,,cohpc2015.txt
-2,2015,paper,Performance and energy efficiency analysis of 64-bit ARM using GAMESS,Ananta Tiwari; Kristopher Keipert; Adam Jundt; Joshua Peraza; Sarom S. Leang; Michael Laurenzano; Mark S. Gordon; Laura Carrington,,cohpc2015.txt
-2,2015,paper,"Tuning tasks, granularity, and scratchpad size for energy efficiency",Pietro Cicotti; Manu Shantharam; Laura Carrington,,cohpc2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Design and analysis of a 32-bit embedded high-performance cluster optimized for energy and performance,Michael F. Cloutier; Chad Paradis; Vincent M. Weaver,,,cohpc2014.txt
+1,2014,paper,Toward efficient programmer-managed two-level memory hierarchies in exascale computers,Mitesh R. Meswani; Gabriel H. Loh; Sergey Blagodurov; David Roberts; John Slice; Mike Ignatowski,,,cohpc2014.txt
+1,2014,paper,Power profiling of a reduced data movement algorithm for neutron cross section data in Monte Carlo simulations,John R. Tramm; Kazutomo Yoshii; Andrew R. Siegel,,,cohpc2014.txt
+1,2014,paper,Abstract machine models and proxy architectures for exascale computing,James A. Ang; Richard F. Barrett; R. E. Benner; D. Burke; C. Chan; Jeanine E. Cook; David Donofrio; Simon D. Hammond; Karl S. Hemmert; Suzanne M. Kelly; H. Le; Vitus J. Leung; David R. Resnick; Arun F. Rodrigues; John Shalf; Dylan T. Stark; Didem Unat; Nicholas J. Wright,,,cohpc2014.txt
+1,2014,paper,"mPPM, viewed as a co-design effort",Paul R. Woodward; Jagan Jayaraj; Richard Barrett,,,cohpc2014.txt
+1,2014,paper,An evaluation of threaded models for a classical MD proxy application,Pietro Cicotti; Susan M. Mniszewski; Laura Carrington,,,cohpc2014.txt
+1,2014,paper,Performance and energy evaluation of CoMD on Intel Xeon Phi co-processors,Gary Lawson; Masha Sosonkina; Yuzhong Shen,,,cohpc2014.txt
+1,2014,paper,Application characterization using Oxbow toolkit and PADS infrastructure,Sarat Sreepathi; M. L. Grodowitz; Robert V. Lim; Philip Taffet; Philip C. Roth; Jeremy S. Meredith; Seyong Lee; Dong Li; Jeffrey S. Vetter,,,cohpc2014.txt
+1,2014,paper,Using a complementary emulation-simulation co-design approach to assess application readiness for processing-in-memory systems,George Stelle; Stephen L. Olivier; Dylan T. Stark; Arun F. Rodrigues; Karl S. Hemmert,,,cohpc2014.txt
+1,2014,paper,An implementation of block conjugate gradient algorithm on CPU-GPU processors,Hao Ji; Masha Sosonkina; Yaohang Li,,,cohpc2014.txt
+2,2015,paper,Performance and energy-efficiency analysis of ARM processors for HPC workloads,Laura Carrington,,,cohpc2015.txt
+2,2015,paper,Trends in system cost and performance balances and implications for the future of HPC,John D. McCalpin,,,cohpc2015.txt
+2,2015,paper,Accelerating dynamically typed languages with a virtual function cache,Lillian Pentecost; John A. Stratton,,,cohpc2015.txt
+2,2015,paper,Database assisted distribution to improve fault tolerance for multiphysics applications,Robert S. Pavel; Allen L. McPherson; Timothy C. Germann; Christoph Junghans,,,cohpc2015.txt
+2,2015,paper,GPU-accelerated co-design of induced dimension reduction: algorithmic fusion and kernel overlap,Hartwig Anzt; Eduardo Ponce; Gregory D. Peterson; Jack J. Dongarra,,,cohpc2015.txt
+2,2015,paper,Lost in heterogeneity: architectural selection based on code features,Sameer AbuAsal; R. Tohid; J. Ramanujam,,,cohpc2015.txt
+2,2015,paper,Modeling performance and energy for applications offloaded to Intel Xeon Phi,Gary Lawson; Vaibhav Sundriyal; Masha Sosonkina; Yuzhong Shen,,,cohpc2015.txt
+2,2015,paper,Performance and energy efficiency analysis of 64-bit ARM using GAMESS,Ananta Tiwari; Kristopher Keipert; Adam Jundt; Joshua Peraza; Sarom S. Leang; Michael Laurenzano; Mark S. Gordon; Laura Carrington,,,cohpc2015.txt
+2,2015,paper,"Tuning tasks, granularity, and scratchpad size for energy efficiency",Pietro Cicotti; Manu Shantharam; Laura Carrington,,,cohpc2015.txt

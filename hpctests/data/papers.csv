@@ -1,14 +1,14 @@
-edition,year,kind,title,people,session,programme
-1,2023,paper,"Ramble: A flexible, extensible, and composable experimentation framework",Douglas Jacobsen; Robert F. Bird,,hpctests2023.txt
-1,2023,paper,Principles for Automated and Reproducible Benchmarking,Tuomas Koskela; Ilektra Christidi; Mosè Giordano; Emily Dubrovska; Jamie Quinn; Christopher M. Maynard; Dave Case; Kaan Olgu; Tom Deakin,,hpctests2023.txt
-1,2023,paper,Experiences Detecting Defective Hardware in Exascale Supercomputers,Nick Hagerty; Jordan Webb; Verónica G. Melesse Vergara; Matthew Ezell,,hpctests2023.txt
-1,2023,paper,Towards Collaborative Continuous Benchmarking for HPC,Olga Pearce; Alec Scott; Gregory Becker; Riyaz Haque; Nathan Hanford; Stephanie Brink; Doug Jacobsen; Heidi Poxon; Jens Domke; Todd Gamblin,,hpctests2023.txt
-2,2024,paper,Testing GPU Numerics: Finding Numerical Differences Between NVIDIA and AMD GPUs,Anwar Hossain Zahid; Ignacio Laguna; Wei Le,,hpctests2024.txt
-2,2024,paper,Performance Analysis of Scientific Applications on an NVIDIA Grace System,Amit Ruhela; John Cazes; John D. McCalpin; Carlos Del-Castillo-Negrete; Junjie Li; Hang Liu; Hanning Chen; Chun-Yaung Lu; Kent F. Milfeld; Wenyang Zhang; Ian Wang; Lars Koesterke; John DeSantis; Nic Lewis; Sean Hempel; Dan Stanzione,,hpctests2024.txt
-2,2024,paper,Understanding Data Movement in AMD Multi-GPU Systems with Infinity Fabric,Gabin Schieffer; Ruimin Shi; Stefano Markidis; Andreas Herten; Jennifer Faj; Ivy Peng,,hpctests2024.txt
-2,2024,paper,Testing the Unknown: A Framework for OpenMP Testing via Random Program Generation,Ignacio Laguna; Patrick J. Chapman; Konstantinos Parasyris; Giorgis Georgakoudis; Cindy Rubio-González,,hpctests2024.txt
-2,2024,paper,"Benchmarking and Continuous Performance Monitoring of Ookami, an ARM Fujitsu A64FX Testbed Cluster",Nikolay A. Simakov; Joseph P. White; Matthew D. Jones; Eva Siegmann; Daniel G. Wood; Firat Coskun; Robert J. Harrison,,hpctests2024.txt
-3,2025,paper,Aurora Acceptance: A Collaborative Exascale Test Harness,Brian Homerding; Longfei Gao; Ben Lenard; Eric Pershey; Kevin Harms; Doug Waldron; Susan Coghlan; Bill Allcock; Ti Leggett; Balazs Gerofi; Tom Musta,,hpctests2025.txt
-3,2025,paper,Experiences Integrating Database Support into the OLCF Test Harness,Nick Hagerty; Daniel Dietz,,hpctests2025.txt
-3,2025,paper,Testing and Benchmarking Emerging Supercomputers via the MFC Flow Solver,Benjamin Wilfong; Anand Radhakrishnan; Henry Le Berre; Tanush Prathi; Stephen Abbott; Spencer H. Bryngelson,,hpctests2025.txt
-3,2025,paper,Seeking Cost-Optimal Infrastructure Size for Distributed Filesystems: A Ceph Case Study,Niccolò Tosato; Isac Pasianotto; Ruggero Lot; Stefano Cozzini,,hpctests2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,"Ramble: A flexible, extensible, and composable experimentation framework",Douglas Jacobsen; Robert F. Bird,,,hpctests2023.txt
+1,2023,paper,Principles for Automated and Reproducible Benchmarking,Tuomas Koskela; Ilektra Christidi; Mosè Giordano; Emily Dubrovska; Jamie Quinn; Christopher M. Maynard; Dave Case; Kaan Olgu; Tom Deakin,,,hpctests2023.txt
+1,2023,paper,Experiences Detecting Defective Hardware in Exascale Supercomputers,Nick Hagerty; Jordan Webb; Verónica G. Melesse Vergara; Matthew Ezell,,,hpctests2023.txt
+1,2023,paper,Towards Collaborative Continuous Benchmarking for HPC,Olga Pearce; Alec Scott; Gregory Becker; Riyaz Haque; Nathan Hanford; Stephanie Brink; Doug Jacobsen; Heidi Poxon; Jens Domke; Todd Gamblin,,,hpctests2023.txt
+2,2024,paper,Testing GPU Numerics: Finding Numerical Differences Between NVIDIA and AMD GPUs,Anwar Hossain Zahid; Ignacio Laguna; Wei Le,,,hpctests2024.txt
+2,2024,paper,Performance Analysis of Scientific Applications on an NVIDIA Grace System,Amit Ruhela; John Cazes; John D. McCalpin; Carlos Del-Castillo-Negrete; Junjie Li; Hang Liu; Hanning Chen; Chun-Yaung Lu; Kent F. Milfeld; Wenyang Zhang; Ian Wang; Lars Koesterke; John DeSantis; Nic Lewis; Sean Hempel; Dan Stanzione,,,hpctests2024.txt
+2,2024,paper,Understanding Data Movement in AMD Multi-GPU Systems with Infinity Fabric,Gabin Schieffer; Ruimin Shi; Stefano Markidis; Andreas Herten; Jennifer Faj; Ivy Peng,,,hpctests2024.txt
+2,2024,paper,Testing the Unknown: A Framework for OpenMP Testing via Random Program Generation,Ignacio Laguna; Patrick J. Chapman; Konstantinos Parasyris; Giorgis Georgakoudis; Cindy Rubio-González,,,hpctests2024.txt
+2,2024,paper,"Benchmarking and Continuous Performance Monitoring of Ookami, an ARM Fujitsu A64FX Testbed Cluster",Nikolay A. Simakov; Joseph P. White; Matthew D. Jones; Eva Siegmann; Daniel G. Wood; Firat Coskun; Robert J. Harrison,,,hpctests2024.txt
+3,2025,paper,Aurora Acceptance: A Collaborative Exascale Test Harness,Brian Homerding; Longfei Gao; Ben Lenard; Eric Pershey; Kevin Harms; Doug Waldron; Susan Coghlan; Bill Allcock; Ti Leggett; Balazs Gerofi; Tom Musta,,,hpctests2025.txt
+3,2025,paper,Experiences Integrating Database Support into the OLCF Test Harness,Nick Hagerty; Daniel Dietz,,,hpctests2025.txt
+3,2025,paper,Testing and Benchmarking Emerging Supercomputers via the MFC Flow Solver,Benjamin Wilfong; Anand Radhakrishnan; Henry Le Berre; Tanush Prathi; Stephen Abbott; Spencer H. Bryngelson,,,hpctests2025.txt
+3,2025,paper,Seeking Cost-Optimal Infrastructure Size for Distributed Filesystems: A Ceph Case Study,Niccolò Tosato; Isac Pasianotto; Ruggero Lot; Stefano Cozzini,,,hpctests2025.txt

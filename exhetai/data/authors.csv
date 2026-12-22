@@ -1,18 +1,18 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:aditya-dhakal-dblpcajxiggf,Aditya Dhakal,,1,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
-name:andrei-cozma-dblpcbjxhggh,Andrei Cozma,,1,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
-name:dejan-s-milojicic-dblpfdxhcg,Dejan S. Milojicic,,1,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
-name:feiyi-wang-dblpijxbbba,Feiyi Wang,,1,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
-name:gourav-rattihalli-dblpbjdxhhhc,Gourav Rattihalli,,1,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
-name:haoyu-zheng-dblpdcjxfcad,Haoyu Zheng,,1,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
-name:keita-teranishi-dblpfjxjbd,Keita Teranishi,,1,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
-name:linghao-song-dblpbgdxdghd,Linghao Song,,1,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
-name:murali-emani-dblpbchxjfje,Murali Emani,,1,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
-name:olivera-kotevska-dblpbjbxjada,Olivera Kotevska,,1,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
-name:sahil-tyagi-dblpcagxhchh,Sahil Tyagi,,1,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
-name:swaroop-pophale-dblpbdaxccaj,Swaroop Pophale,,1,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
-name:tianyu-wang-dblpdfxidjh,Tianyu Wang,,1,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
-name:wenqian-dong-dblpbjexbebdyb,Wenqian Dong,,1,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
-name:xulong-tang-dblpggxbajfg,Xulong Tang,,1,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
-name:yifan-zeng-dblpdixhhga,Yifan Zeng,,1,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
-name:zheming-jin-dblpbcexjece,Zheming Jin,,1,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:aditya-dhakal-dblpcajxiggf,Aditya Dhakal,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
+name:andrei-cozma-dblpcbjxhggh,Andrei Cozma,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:dejan-s-milojicic-dblpfdxhcg,Dejan S. Milojicic,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
+name:feiyi-wang-dblpijxbbba,Feiyi Wang,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:gourav-rattihalli-dblpbjdxhhhc,Gourav Rattihalli,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
+name:haoyu-zheng-dblpdcjxfcad,Haoyu Zheng,,1,0,0,0,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
+name:keita-teranishi-dblpfjxjbd,Keita Teranishi,,1,0,0,0,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
+name:linghao-song-dblpbgdxdghd,Linghao Song,,1,0,0,0,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
+name:murali-emani-dblpbchxjfje,Murali Emani,,1,0,0,0,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
+name:olivera-kotevska-dblpbjbxjada,Olivera Kotevska,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:sahil-tyagi-dblpcagxhchh,Sahil Tyagi,,1,0,0,0,0,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:swaroop-pophale-dblpbdaxccaj,Swaroop Pophale,,1,0,0,0,0,0,0,2025,2025,2025,2,3,high,one spelling of the name
+name:tianyu-wang-dblpdfxidjh,Tianyu Wang,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
+name:wenqian-dong-dblpbjexbebdyb,Wenqian Dong,,1,0,0,0,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
+name:xulong-tang-dblpggxbajfg,Xulong Tang,,1,0,0,0,0,0,0,2025,2025,2025,4,0,high,one spelling of the name
+name:yifan-zeng-dblpdixhhga,Yifan Zeng,,1,0,0,0,0,0,0,2025,2025,2025,4,1,high,one spelling of the name
+name:zheming-jin-dblpbcexjece,Zheming Jin,,1,0,0,0,0,0,0,2025,2025,2025,2,3,high,one spelling of the name

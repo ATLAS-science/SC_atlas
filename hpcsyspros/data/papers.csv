@@ -1,6 +1,6 @@
-edition,year,kind,title,people,session,programme
-6,2023,paper,Report on Adaptable Open-Source Disaster Recovery Solution for Multi-Petabyte Storage Systems,Honwai Leong,,hpcsyspros2023.txt
-6,2023,paper,Self-service Monitoring of HPC and Openstack Jobs for Users,Simon Guilbault,,hpcsyspros2023.txt
-6,2023,paper,Heterogeneous Syslog Analysis: There Is Hope,Andres Quan; Leah Howell; Hugh Greenberg,,hpcsyspros2023.txt
-6,2023,paper,Overcoming Active Directory Woes with Plain Text Caches and Replacing Passwords,Jason St. John; Alex Younts,,hpcsyspros2023.txt
-6,2023,paper,ICE 2.0: Restructuring and Growing an Instructional HPC Cluster,J. Eric Coulter; Michael D. Weiner; Aaron Jezghani; Matthew Guidry; Rubén Lara; Fang (Cherry) Liu; Allan Metts; Ronald Rahaman; Kenneth J. Suda; Peter Wan; Gregory Willcox; Deirdre Womack; Dan Zhou,,hpcsyspros2023.txt
+edition,year,kind,title,people,session,track,programme
+6,2023,paper,Report on Adaptable Open-Source Disaster Recovery Solution for Multi-Petabyte Storage Systems,Honwai Leong,,,hpcsyspros2023.txt
+6,2023,paper,Self-service Monitoring of HPC and Openstack Jobs for Users,Simon Guilbault,,,hpcsyspros2023.txt
+6,2023,paper,Heterogeneous Syslog Analysis: There Is Hope,Andres Quan; Leah Howell; Hugh Greenberg,,,hpcsyspros2023.txt
+6,2023,paper,Overcoming Active Directory Woes with Plain Text Caches and Replacing Passwords,Jason St. John; Alex Younts,,,hpcsyspros2023.txt
+6,2023,paper,ICE 2.0: Restructuring and Growing an Instructional HPC Cluster,J. Eric Coulter; Michael D. Weiner; Aaron Jezghani; Matthew Guidry; Rubén Lara; Fang (Cherry) Liu; Allan Metts; Ronald Rahaman; Kenneth J. Suda; Peter Wan; Gregory Willcox; Deirdre Womack; Dan Zhou,,,hpcsyspros2023.txt

@@ -1,24 +1,24 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:ruopu-li-dblpbecxiefa,Ruopu Li,,2,0,0,0,2023,2023,2023,9,0,high,one spelling of the name
-name:tong-shu-dblpfdxfdih,Tong Shu,,2,0,0,0,2023,2023,2023,9,0,high,one spelling of the name
-name:andreas-lintermann-dblpbdhxffeh,Andreas Lintermann,,1,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
-name:baixi-sun-dblpddcxbfei,Baixi Sun,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
-name:chengming-zhang-dblphixfidgyg,Chengming Zhang,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
-name:dhroov-pandey-dblpdgaxdfhb,Dhroov Pandey,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:di-wu-dblpfcxdci,Di Wu,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:dingwen-tao-dblpbgcxaiac,Dingwen Tao,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
-name:eray-inanc-dblpdejxbeef,Eray Inanc,,1,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
-name:iraklis-anagnostopoulos-dblpbcxhjbe,Iraklis Anagnostopoulos,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:jiwon-baik-dblpdfbxicje,Jiwon Baik,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:kamil-a-iskra-dblphexggcc,Kamil A. Iskra,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
-name:marcel-aach-dblpcijxbhfc,Marcel Aach,,1,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
-name:md-marufi-rahman-dblpdaixdagf,Md Marufi Rahman,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:morris-riedel-dblpiaxgddb,Morris Riedel,,1,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
-name:pete-beckman-dblphfxcjii,Pete Beckman,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
-name:rakesh-sarma-dblpbhjxidga,Rakesh Sarma,,1,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
-name:turja-kundu-dblpdgaxcgba,Turja Kundu,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:weijian-zheng-dblpbjdxghba,Weijian Zheng,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
-name:xiaodong-yu-dblpjhxeeadyb,Xiaodong Yu,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
-name:yicheng-zhang-dblpbigxhfaeye,Yicheng Zhang,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:yuke-li-dblpbcixajchyd,Yuke Li,,1,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
-name:zhen-xie-dblpjaxedgg,Zhen Xie,,1,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:ruopu-li-dblpbecxiefa,Ruopu Li,,2,0,0,0,0,0,0,2023,2023,2023,9,0,high,one spelling of the name
+name:tong-shu-dblpfdxfdih,Tong Shu,,2,0,0,0,0,0,0,2023,2023,2023,9,0,high,one spelling of the name
+name:andreas-lintermann-dblpbdhxffeh,Andreas Lintermann,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:baixi-sun-dblpddcxbfei,Baixi Sun,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:chengming-zhang-dblphixfidgyg,Chengming Zhang,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:dhroov-pandey-dblpdgaxdfhb,Dhroov Pandey,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:di-wu-dblpfcxdci,Di Wu,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:dingwen-tao-dblpbgcxaiac,Dingwen Tao,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:eray-inanc-dblpdejxbeef,Eray Inanc,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:iraklis-anagnostopoulos-dblpbcxhjbe,Iraklis Anagnostopoulos,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:jiwon-baik-dblpdfbxicje,Jiwon Baik,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:kamil-a-iskra-dblphexggcc,Kamil A. Iskra,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:marcel-aach-dblpcijxbhfc,Marcel Aach,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:md-marufi-rahman-dblpdaixdagf,Md Marufi Rahman,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:morris-riedel-dblpiaxgddb,Morris Riedel,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:pete-beckman-dblphfxcjii,Pete Beckman,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:rakesh-sarma-dblpbhjxidga,Rakesh Sarma,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:turja-kundu-dblpdgaxcgba,Turja Kundu,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:weijian-zheng-dblpbjdxghba,Weijian Zheng,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:xiaodong-yu-dblpjhxeeadyb,Xiaodong Yu,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:yicheng-zhang-dblpbigxhfaeye,Yicheng Zhang,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:yuke-li-dblpbcixajchyd,Yuke Li,,1,0,0,0,0,0,0,2023,2023,2023,5,0,high,one spelling of the name
+name:zhen-xie-dblpjaxedgg,Zhen Xie,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name

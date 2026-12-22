@@ -1,46 +1,46 @@
-edition,year,kind,title,people,session,programme
-1,2015,paper,PPL: an abstract runtime system for hybrid parallel programming,Alex Brooks; Hoang-Vu Dang; Nikoli Dryden; Marc Snir,,espm22015.txt
-1,2015,paper,ACPdl: data-structure and global memory allocator library over a thin PGAS-layer,Yuichiro Ajima; Takafumi Nose; Kazushige Saga; Naoyuki Shida; Shinji Sumimoto,,espm22015.txt
-1,2015,paper,Fault tolerance features of a new multi-SPMD programming/execution environment,Miwako Tsuji; Serge G. Petiton; Mitsuhisa Sato,,espm22015.txt
-1,2015,paper,Higher-level parallelization for local and distributed asynchronous task-based programming,Hartmut Kaiser; Thomas Heller; Daniel Bourgeois; Dietmar Fey,,espm22015.txt
-1,2015,paper,The scalable petascale data-driven approach for the Cholesky factorization with multiple GPUs,Yuki Tsujita; Toshio Endo; Katsuki Fujisawa,,espm22015.txt
-1,2015,paper,Hyper-Q aware intranode MPI collectives on the GPU,Iman Faraji; Ahmad Afsahi,,espm22015.txt
-1,2015,paper,Task characterization-driven scheduling of multiple applications in a task-based runtime,Kavitha Chandrasekar; Bala Seshasayee; Ada Gavrilovska; Karsten Schwan,,espm22015.txt
-2,2016,keynote,The quantum step in parallel execution through dynamic adaptive runtime and programming strategies,Thomas L. Sterling,,espm22016.txt
-2,2016,paper,In-Staging Data Placement for Asynchronous Coupling of Task-Based Scientific Workflows,Qian Sun; Melissa Romanus; Tong Jin; Hongfeng Yu; Peer-Timo Bremer; Steve Petruzza; Scott Klasky; Manish Parashar,,espm22016.txt
-2,2016,paper,PGAS Communication Runtime for Extreme Large Data Computation,Ryo Matsumiya; Toshio Endo,,espm22016.txt
-2,2016,paper,A Scalable Task Parallelism Approach for LU Decomposition with Multicore CPUs,Verinder S. Rana; Meifeng Lin; Barbara M. Chapman,,espm22016.txt
-2,2016,paper,Metaprogramming-Enabled Parallel Execution of Apparently Sequential C++ Code,David S. Hollman; Janine C. Bennett; Hemanth Kolla; Jonathan Lifflander; Nicole Slattengren; Jeremiah J. Wilke,,espm22016.txt
-2,2016,paper,SWE-X10: Simulating Shallow Water Waves with Lazy Activation of Patches Using Actorx10,Alexander Pöppl; Michael Bader; Tobias Schwarzer; Michael Glaß,,espm22016.txt
-2,2016,paper,Runtime Coordinated Heterogeneous Tasks in Charm++,Michael P. Robson; Ronak Buch; Laxmikant V. Kalé,,espm22016.txt
-2,2016,paper,An Overview of Performance Portability in the Uintah Runtime System through the Use of Kokkos,Daniel Sunderland; Brad Peterson; John A. Schmidt; Alan Humphrey; Jeremy Thornock; Martin Berzins,,espm22016.txt
-3,2017,paper,Addressing Global Data Dependencies in Heterogeneous Asynchronous Runtime Systems on GPUs,Brad Peterson; Alan Humphrey; John A. Schmidt; Martin Berzins,,espm22017.txt
-3,2017,paper,Automatic Risk-based Selective Redundancy for Fault-tolerant Task-parallel HPC Applications,Omer Subasi; Osman S. Unsal; Sriram Krishnamoorthy,,espm22017.txt
-3,2017,paper,HPX Smart Executors,Zahra Khatami; Lukas Troska; Hartmut Kaiser; J. Ramanujam; Adrian Serio,,espm22017.txt
-3,2017,paper,Integrating OpenMP into the Charm++ Programming Model,Seonmyeong Bak; Harshitha Menon; Sam White; Matthias Diener; Laxmikant V. Kalé,,espm22017.txt
-3,2017,paper,Chapel-on-X: Exploring Tasking Runtimes for PGAS Languages,Akihiro Hayashi; Sri Raj Paul; Max Grossman; Jun Shirako; Vivek Sarkar,,espm22017.txt
-3,2017,paper,Verification of the Extended Roofline Model for Asynchronous Many Task Runtimes,Joshua Suetterlein; Joshua Landwehr; Andres Marquez; Joseph B. Manzano; Kevin J. Barker; Guang R. Gao,,espm22017.txt
-3,2017,paper,Extending the Open Community Runtime with External Application Support,Jirí Dokulil; Siegfried Benkner,,espm22017.txt
-4,2018,paper,"Distributed Memory Futures for Compile-Time, Deterministic-by-Default Concurrency in Distributed C++ Applications",Jeremiah J. Wilke; David S. Hollman; Cannada A. Lewis; Aram Markosyan; Nicolás Morales,,espm22018.txt
-4,2018,paper,Design of Data Management for Multi SPMD Workflow Programming Model,Thomas Dufaud; Miwako Tsuji; Mitsuhisa Sato,,espm22018.txt
-4,2018,paper,Integration of CUDA Processing within the C++ Library for Parallelism and Concurrency (HPX),Patrick Diehl; Madhavan Seshadri; Thomas Heller; Hartmut Kaiser,,espm22018.txt
-4,2018,paper,Automatic Generation of High-Order Finite-Difference Code with Temporal Blocking for Extreme-Scale Many-Core Systems,Hideyuki Tanaka; Youhei Ishihara; Ryo Sakamoto; Takashi Nakamura; Yasuyuki Kimura; Keigo Nitadori; Miyuki Tsubouchi; Jun Makino,,espm22018.txt
-4,2018,paper,Asynchronous Execution of Python Code on Task-Based Runtime Systems,R. Tohid; Bibek Wagle; Shahrzad Shirzad; Patrick Diehl; Adrian Serio; Alireza Kheirkhahan; Parsa Amini; Katy Williams; Kate Isaacs; Kevin A. Huck; Steven R. Brandt; Hartmut Kaiser,,espm22018.txt
-4,2018,paper,A Unified Runtime for PGAS and Event-Driven Programming,Sri Raj Paul; Kun Chen; Akihiro Hayashi; Max Grossman; Vivek Sarkar; Jason DeVinney; Bill Carlson,,espm22018.txt
-4,2018,paper,Portable and Reusable Deep Learning Infrastructure with Containers to Accelerate Cancer Studies,George F. Zaki; Justin M. Wozniak; Jonathan Ozik; Nicholson T. Collier; Thomas S. Brettin; Rick Stevens,,espm22018.txt
-4,2018,paper,Analysis of Explicit vs. Implicit Tasking in OpenMP Using Kripke,Charles Jin; Muthu Manikandan Baskaran,,espm22018.txt
-5,2020,paper,The Template Task Graph (TTG) - an emerging practical dataflow programming paradigm for scientific simulation at extreme scale,George Bosilca; Robert J. Harrison; Thomas Hérault; Mohammad Mahdi Javanmard; Poornima Nookala; Edward F. Valeev,,espm22020.txt
-5,2020,paper,Achieving Computation-Communication Overlap with Overdecomposition on GPU Systems,Jaemin Choi; David F. Richards; Laxmikant V. Kalé,,espm22020.txt
-5,2020,paper,Benesh: a Programming Model for Coupled Scientific Workflows,Philip E. Davis; Pradeep Subedi; Shaohua Duan; Lee F. Ricketson; Jeffrey A. F. Hittinger; Manish Parashar,,espm22020.txt
-5,2020,paper,Compiler Abstractions and Runtime for Extreme-scale SAR and CFD Workloads,Connor Imes; Alexei Colin; Naifeng Zhang; Ajitesh Srivastava; Viktor K. Prasanna; John Paul Walters,,espm22020.txt
-5,2020,paper,Refining Fortran Failed Images,Nathan T. Weeks; Glenn R. Luecke; Gurpur M. Prabhu,,espm22020.txt
-5,2020,paper,Deploying a Task-based Runtime System on Raspberry Pi Clusters,Nikunj Gupta; Steven R. Brandt; Bibek Wagle; Nanmiao Wu; Alireza Kheirkhahan; Patrick Diehl; Felix W. Baumann; Hartmut Kaiser,,espm22020.txt
-6,2021,paper,Scalable parallel algorithm for fast computation of Transitive Closure of Graphs on Shared Memory Architectures,Sarthak Patel; Bhrugu Dave; Smit Kumbhani; Mihir Desai; Sidharth Kumar; Bhaskar Chaudhury,,espm22021.txt
-6,2021,paper,Accelerating Messages by Avoiding Copies in an Asynchronous Task-based Programming Model,Nitin Bhat; Sam White; Evan Ramos; Laxmikant V. Kalé,,espm22021.txt
-6,2021,paper,Parallel SIMD - A Policy Based Solution for Free Speed-Up using C++ Data-Parallel Types,Srinivas Yadav Singanaboina; Nikunj Gupta; Auriane Reverdell; Hartmut Kaiser,,espm22021.txt
-6,2021,paper,Taskflow-San: Sanitizing Erroneous Control Flow in Taskflow Graphs,McKay Mower; Luke Majors; Tsung-Wei Huang,,espm22021.txt
-6,2021,paper,Performance Evaluation of Python Parallel Programming Models: and mpi4py,Zane Fink; Simeng Liu; Jaemin Choi; Matthias Diener; Laxmikant V. Kalé,,espm22021.txt
-6,2021,paper,Evaluation of Distributed Tasks in Stencil-based Application on GPUs,Eric Raut; Jonathon M. Anderson; Mauricio Araya-Polo; Jie Meng,,espm22021.txt
-7,2022,paper,A Selective Nesting Approach for the Sparse Multi-threaded Cholesky Factorization,Valentin Le Fèvre; Tetsuzo Usui; Marc Casas,,espm22022.txt
-7,2022,paper,"From Merging Frameworks to Merging Stars: Experiences using HPX, Kokkos and SIMD Types",Gregor Daiß; Srinivas Yadav Singanaboina; Patrick Diehl; Hartmut Kaiser; Dirk Pflüger,,espm22022.txt
-7,2022,paper,Broad Performance Measurement Support for Asynchronous Multi-Tasking with APEX,Kevin A. Huck,,espm22022.txt
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,PPL: an abstract runtime system for hybrid parallel programming,Alex Brooks; Hoang-Vu Dang; Nikoli Dryden; Marc Snir,,,espm22015.txt
+1,2015,paper,ACPdl: data-structure and global memory allocator library over a thin PGAS-layer,Yuichiro Ajima; Takafumi Nose; Kazushige Saga; Naoyuki Shida; Shinji Sumimoto,,,espm22015.txt
+1,2015,paper,Fault tolerance features of a new multi-SPMD programming/execution environment,Miwako Tsuji; Serge G. Petiton; Mitsuhisa Sato,,,espm22015.txt
+1,2015,paper,Higher-level parallelization for local and distributed asynchronous task-based programming,Hartmut Kaiser; Thomas Heller; Daniel Bourgeois; Dietmar Fey,,,espm22015.txt
+1,2015,paper,The scalable petascale data-driven approach for the Cholesky factorization with multiple GPUs,Yuki Tsujita; Toshio Endo; Katsuki Fujisawa,,,espm22015.txt
+1,2015,paper,Hyper-Q aware intranode MPI collectives on the GPU,Iman Faraji; Ahmad Afsahi,,,espm22015.txt
+1,2015,paper,Task characterization-driven scheduling of multiple applications in a task-based runtime,Kavitha Chandrasekar; Bala Seshasayee; Ada Gavrilovska; Karsten Schwan,,,espm22015.txt
+2,2016,keynote,The quantum step in parallel execution through dynamic adaptive runtime and programming strategies,Thomas L. Sterling,,,espm22016.txt
+2,2016,paper,In-Staging Data Placement for Asynchronous Coupling of Task-Based Scientific Workflows,Qian Sun; Melissa Romanus; Tong Jin; Hongfeng Yu; Peer-Timo Bremer; Steve Petruzza; Scott Klasky; Manish Parashar,,,espm22016.txt
+2,2016,paper,PGAS Communication Runtime for Extreme Large Data Computation,Ryo Matsumiya; Toshio Endo,,,espm22016.txt
+2,2016,paper,A Scalable Task Parallelism Approach for LU Decomposition with Multicore CPUs,Verinder S. Rana; Meifeng Lin; Barbara M. Chapman,,,espm22016.txt
+2,2016,paper,Metaprogramming-Enabled Parallel Execution of Apparently Sequential C++ Code,David S. Hollman; Janine C. Bennett; Hemanth Kolla; Jonathan Lifflander; Nicole Slattengren; Jeremiah J. Wilke,,,espm22016.txt
+2,2016,paper,SWE-X10: Simulating Shallow Water Waves with Lazy Activation of Patches Using Actorx10,Alexander Pöppl; Michael Bader; Tobias Schwarzer; Michael Glaß,,,espm22016.txt
+2,2016,paper,Runtime Coordinated Heterogeneous Tasks in Charm++,Michael P. Robson; Ronak Buch; Laxmikant V. Kalé,,,espm22016.txt
+2,2016,paper,An Overview of Performance Portability in the Uintah Runtime System through the Use of Kokkos,Daniel Sunderland; Brad Peterson; John A. Schmidt; Alan Humphrey; Jeremy Thornock; Martin Berzins,,,espm22016.txt
+3,2017,paper,Addressing Global Data Dependencies in Heterogeneous Asynchronous Runtime Systems on GPUs,Brad Peterson; Alan Humphrey; John A. Schmidt; Martin Berzins,,,espm22017.txt
+3,2017,paper,Automatic Risk-based Selective Redundancy for Fault-tolerant Task-parallel HPC Applications,Omer Subasi; Osman S. Unsal; Sriram Krishnamoorthy,,,espm22017.txt
+3,2017,paper,HPX Smart Executors,Zahra Khatami; Lukas Troska; Hartmut Kaiser; J. Ramanujam; Adrian Serio,,,espm22017.txt
+3,2017,paper,Integrating OpenMP into the Charm++ Programming Model,Seonmyeong Bak; Harshitha Menon; Sam White; Matthias Diener; Laxmikant V. Kalé,,,espm22017.txt
+3,2017,paper,Chapel-on-X: Exploring Tasking Runtimes for PGAS Languages,Akihiro Hayashi; Sri Raj Paul; Max Grossman; Jun Shirako; Vivek Sarkar,,,espm22017.txt
+3,2017,paper,Verification of the Extended Roofline Model for Asynchronous Many Task Runtimes,Joshua Suetterlein; Joshua Landwehr; Andres Marquez; Joseph B. Manzano; Kevin J. Barker; Guang R. Gao,,,espm22017.txt
+3,2017,paper,Extending the Open Community Runtime with External Application Support,Jirí Dokulil; Siegfried Benkner,,,espm22017.txt
+4,2018,paper,"Distributed Memory Futures for Compile-Time, Deterministic-by-Default Concurrency in Distributed C++ Applications",Jeremiah J. Wilke; David S. Hollman; Cannada A. Lewis; Aram Markosyan; Nicolás Morales,,,espm22018.txt
+4,2018,paper,Design of Data Management for Multi SPMD Workflow Programming Model,Thomas Dufaud; Miwako Tsuji; Mitsuhisa Sato,,,espm22018.txt
+4,2018,paper,Integration of CUDA Processing within the C++ Library for Parallelism and Concurrency (HPX),Patrick Diehl; Madhavan Seshadri; Thomas Heller; Hartmut Kaiser,,,espm22018.txt
+4,2018,paper,Automatic Generation of High-Order Finite-Difference Code with Temporal Blocking for Extreme-Scale Many-Core Systems,Hideyuki Tanaka; Youhei Ishihara; Ryo Sakamoto; Takashi Nakamura; Yasuyuki Kimura; Keigo Nitadori; Miyuki Tsubouchi; Jun Makino,,,espm22018.txt
+4,2018,paper,Asynchronous Execution of Python Code on Task-Based Runtime Systems,R. Tohid; Bibek Wagle; Shahrzad Shirzad; Patrick Diehl; Adrian Serio; Alireza Kheirkhahan; Parsa Amini; Katy Williams; Kate Isaacs; Kevin A. Huck; Steven R. Brandt; Hartmut Kaiser,,,espm22018.txt
+4,2018,paper,A Unified Runtime for PGAS and Event-Driven Programming,Sri Raj Paul; Kun Chen; Akihiro Hayashi; Max Grossman; Vivek Sarkar; Jason DeVinney; Bill Carlson,,,espm22018.txt
+4,2018,paper,Portable and Reusable Deep Learning Infrastructure with Containers to Accelerate Cancer Studies,George F. Zaki; Justin M. Wozniak; Jonathan Ozik; Nicholson T. Collier; Thomas S. Brettin; Rick Stevens,,,espm22018.txt
+4,2018,paper,Analysis of Explicit vs. Implicit Tasking in OpenMP Using Kripke,Charles Jin; Muthu Manikandan Baskaran,,,espm22018.txt
+5,2020,paper,The Template Task Graph (TTG) - an emerging practical dataflow programming paradigm for scientific simulation at extreme scale,George Bosilca; Robert J. Harrison; Thomas Hérault; Mohammad Mahdi Javanmard; Poornima Nookala; Edward F. Valeev,,,espm22020.txt
+5,2020,paper,Achieving Computation-Communication Overlap with Overdecomposition on GPU Systems,Jaemin Choi; David F. Richards; Laxmikant V. Kalé,,,espm22020.txt
+5,2020,paper,Benesh: a Programming Model for Coupled Scientific Workflows,Philip E. Davis; Pradeep Subedi; Shaohua Duan; Lee F. Ricketson; Jeffrey A. F. Hittinger; Manish Parashar,,,espm22020.txt
+5,2020,paper,Compiler Abstractions and Runtime for Extreme-scale SAR and CFD Workloads,Connor Imes; Alexei Colin; Naifeng Zhang; Ajitesh Srivastava; Viktor K. Prasanna; John Paul Walters,,,espm22020.txt
+5,2020,paper,Refining Fortran Failed Images,Nathan T. Weeks; Glenn R. Luecke; Gurpur M. Prabhu,,,espm22020.txt
+5,2020,paper,Deploying a Task-based Runtime System on Raspberry Pi Clusters,Nikunj Gupta; Steven R. Brandt; Bibek Wagle; Nanmiao Wu; Alireza Kheirkhahan; Patrick Diehl; Felix W. Baumann; Hartmut Kaiser,,,espm22020.txt
+6,2021,paper,Scalable parallel algorithm for fast computation of Transitive Closure of Graphs on Shared Memory Architectures,Sarthak Patel; Bhrugu Dave; Smit Kumbhani; Mihir Desai; Sidharth Kumar; Bhaskar Chaudhury,,,espm22021.txt
+6,2021,paper,Accelerating Messages by Avoiding Copies in an Asynchronous Task-based Programming Model,Nitin Bhat; Sam White; Evan Ramos; Laxmikant V. Kalé,,,espm22021.txt
+6,2021,paper,Parallel SIMD - A Policy Based Solution for Free Speed-Up using C++ Data-Parallel Types,Srinivas Yadav Singanaboina; Nikunj Gupta; Auriane Reverdell; Hartmut Kaiser,,,espm22021.txt
+6,2021,paper,Taskflow-San: Sanitizing Erroneous Control Flow in Taskflow Graphs,McKay Mower; Luke Majors; Tsung-Wei Huang,,,espm22021.txt
+6,2021,paper,Performance Evaluation of Python Parallel Programming Models: and mpi4py,Zane Fink; Simeng Liu; Jaemin Choi; Matthias Diener; Laxmikant V. Kalé,,,espm22021.txt
+6,2021,paper,Evaluation of Distributed Tasks in Stencil-based Application on GPUs,Eric Raut; Jonathon M. Anderson; Mauricio Araya-Polo; Jie Meng,,,espm22021.txt
+7,2022,paper,A Selective Nesting Approach for the Sparse Multi-threaded Cholesky Factorization,Valentin Le Fèvre; Tetsuzo Usui; Marc Casas,,,espm22022.txt
+7,2022,paper,"From Merging Frameworks to Merging Stars: Experiences using HPX, Kokkos and SIMD Types",Gregor Daiß; Srinivas Yadav Singanaboina; Patrick Diehl; Hartmut Kaiser; Dirk Pflüger,,,espm22022.txt
+7,2022,paper,Broad Performance Measurement Support for Asynchronous Multi-Tasking with APEX,Kevin A. Huck,,,espm22022.txt
