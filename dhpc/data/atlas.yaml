@@ -5,8 +5,8 @@ id: dhpc
 short: "D-HPC"
 name: "Workshop on Democratizing High-Performance Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/dhpc/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/dhpc/
 intro: >-
   Every circle is a person who gave a paper or a talk at D-HPC, the Workshop on Democratizing High-Performance Computing:
   a one-time workshop on opening supercomputing to more people.

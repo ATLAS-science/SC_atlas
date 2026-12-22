@@ -5,8 +5,8 @@ id: hpcsyspros
 short: "HPCSYSPROS"
 name: "HPC Systems Professionals Workshop"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/hpcsyspros/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/hpcsyspros/
 intro: >-
   Every circle is a person who gave a paper or a talk at HPCSYSPROS, the HPC Systems Professionals Workshop:
   a workshop for the people who build and run supercomputers.

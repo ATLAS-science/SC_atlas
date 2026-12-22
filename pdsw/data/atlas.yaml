@@ -5,8 +5,8 @@ id: pdsw
 short: "PDSW (PDSW-DISCS)"
 name: "International Parallel Data Systems Workshop (Petascale / Parallel Data Storage Workshop until 2015; joint PDSW-DISCS workshop with DISCS 2016-2018)"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/pdsw/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/pdsw/
 intro: >-
   Every circle is a person who gave a paper or a talk at PDSW, the International Parallel Data Systems Workshop:
   a workshop on storing and moving the very large data of supercomputers. It began as the Petascale Data Storage Workshop, joined the DISCS workshop (Data-Intensive Scalable Computing Systems) as PDSW-DISCS in 2016-2018 and is the Parallel Data Systems Workshop since 2019; the DISCS papers of 2013-2015 are shown here too.

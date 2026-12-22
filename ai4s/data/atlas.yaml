@@ -5,8 +5,8 @@ id: ai4s
 short: "AI4S (MLHPC)"
 name: "Workshop on Artificial Intelligence and Machine Learning for Scientific Applications (Workshop on Machine Learning in HPC Environments, MLHPC, until 2021)"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/ai4s/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/ai4s/
 intro: >-
   Every circle is a person who gave a paper or a talk at AI4S, the Workshop on Artificial Intelligence and Machine Learning for Scientific Applications:
   a workshop on machine learning for science on supercomputers. It began in 2015 as MLHPC (Machine Learning in HPC Environments); in 2020 MLHPC and the new AI4S met together, and AI4S goes on since 2022.

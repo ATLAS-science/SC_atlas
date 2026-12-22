@@ -5,8 +5,8 @@ id: shda
 short: "SHDA"
 name: "Workshop on Software and Hardware Co-Design of Deep Learning Systems in Accelerators"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/shda/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/shda/
 intro: >-
   Every circle is a person who gave a paper or a talk at SHDA, the Workshop on Software and Hardware Co-Design of Deep Learning Systems in Accelerators:
   a one-time workshop on designing deep learning hardware and software together.

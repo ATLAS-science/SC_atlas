@@ -5,8 +5,8 @@ id: correctness
 short: "Correctness"
 name: "International Workshop on Software Correctness for HPC Applications"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/correctness/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/correctness/
 intro: >-
   Every circle is a person who gave a paper or a talk at Correctness, the International Workshop on Software Correctness for HPC Applications:
   a workshop on finding and avoiding errors in supercomputer programs.

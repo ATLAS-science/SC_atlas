@@ -5,8 +5,8 @@ id: ndm
 short: "NDM"
 name: "International Workshop on Network-Aware Data Management"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/ndm/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/ndm/
 intro: >-
   Every circle is a person who gave a paper or a talk at NDM, the International Workshop on Network-Aware Data Management:
   a workshop on managing large data with the network in mind.

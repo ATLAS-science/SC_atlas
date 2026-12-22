@@ -5,8 +5,8 @@ id: pmbs
 short: "PMBS"
 name: "International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/pmbs/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/pmbs/
 intro: >-
   Every circle is a person who gave a paper or a talk at PMBS, the International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems:
   a workshop on predicting, measuring and simulating how fast supercomputers and their programs run.

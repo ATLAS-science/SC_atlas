@@ -5,8 +5,8 @@ id: comhpc
 short: "COMHPC"
 name: "International Workshop on Communication Optimizations in HPC"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/comhpc/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/comhpc/
 intro: >-
   Every circle is a person who gave a paper or a talk at COMHPC, the International Workshop on Communication Optimizations in HPC:
   a one-time workshop on faster communication between the parts of a supercomputer.

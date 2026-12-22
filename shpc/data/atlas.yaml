@@ -5,8 +5,8 @@ id: shpc
 short: "S-HPC"
 name: "International Workshop on Cyber Security in High Performance Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SC_atlas
-site: https://zebozebo702.github.io/SC_atlas/shpc/
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/shpc/
 intro: >-
   Every circle is a person who gave a paper or a talk at S-HPC, the International Workshop on Cyber Security in High Performance Computing:
   a workshop on the security of supercomputers.

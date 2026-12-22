@@ -1,6 +1,6 @@
 # SC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SC_atlas/**
+**Open the atlas: https://atlas-science.github.io/SC_atlas/**
 
 A map of the people of **SC, the International Conference for High Performance Computing, Networking,
 Storage and Analysis**: the largest yearly meeting on supercomputers, the machines with many thousands of
@@ -57,58 +57,58 @@ in other repositories.
 
 | Workshop | Full name | Years | Folder |
 |---|---|---|---|
-| [HPRCTA](https://zebozebo702.github.io/SC_atlas/hprcta/) | International Workshop on High-Performance Reconfigurable Computing Technology and Applications | 2007-2010 | [`hprcta/`](hprcta/) |
-| [PDSW (PDSW-DISCS)](https://zebozebo702.github.io/SC_atlas/pdsw/) | International Parallel Data Systems Workshop (Petascale / Parallel Data Storage Workshop until 2015; joint PDSW-DISCS workshop with DISCS 2016-2018) | 2007-2025 | [`pdsw/`](pdsw/) |
-| [WHPCF](https://zebozebo702.github.io/SC_atlas/whpcf/) | Workshop on High Performance Computational Finance | 2009-2015 | [`whpcf/`](whpcf/) |
-| [IA3](https://zebozebo702.github.io/SC_atlas/ia3/) | Workshop on Irregular Applications: Architectures and Algorithms | 2011-2025 | [`ia3/`](ia3/) |
-| [ScalAH (ScalA)](https://zebozebo702.github.io/SC_atlas/scalah/) | Workshop on Latest Advances in Scalable Algorithms for Large-Scale Heterogeneous Systems (… for Large-Scale Systems, ScalA, until 2021) | 2011-2025 | [`scalah/`](scalah/) |
-| [E2SC](https://zebozebo702.github.io/SC_atlas/e2sc/) | International Workshop on Energy Efficient Supercomputing | 2013-2017 | [`e2sc/`](e2sc/) |
-| [HiPCNA-PG](https://zebozebo702.github.io/SC_atlas/hipcnapg/) | International Workshop on High Performance Computing, Networking and Analytics for the Power Grid | 2013 | [`hipcnapg/`](hipcnapg/) |
-| [NDM](https://zebozebo702.github.io/SC_atlas/ndm/) | International Workshop on Network-Aware Data Management | 2013-2015 | [`ndm/`](ndm/) |
-| [PMBS](https://zebozebo702.github.io/SC_atlas/pmbs/) | International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems | 2013-2025 | [`pmbs/`](pmbs/) |
-| [SE-HPCCSE](https://zebozebo702.github.io/SC_atlas/sehpccse/) | International Workshop on Software Engineering for High Performance Computing in Computational Science and Engineering | 2013-2016 | [`sehpccse/`](sehpccse/) |
-| [UltraVis](https://zebozebo702.github.io/SC_atlas/ultravis/) | International Workshop on Ultrascale Visualization | 2013 | [`ultravis/`](ultravis/) |
-| [Co-HPC](https://zebozebo702.github.io/SC_atlas/cohpc/) | International Workshop on Hardware-Software Co-Design for High Performance Computing | 2014-2015 | [`cohpc/`](cohpc/) |
-| [EduHPC](https://zebozebo702.github.io/SC_atlas/eduhpc/) | Workshop on Education for High-Performance Computing | 2014-2025 | [`eduhpc/`](eduhpc/) |
-| [ExaMPI](https://zebozebo702.github.io/SC_atlas/exampi/) | Workshop on Exascale MPI | 2014-2025 | [`exampi/`](exampi/) |
-| [HPTCDL](https://zebozebo702.github.io/SC_atlas/hptcdl/) | Workshop for High Performance Technical Computing in Dynamic Languages | 2014 | [`hptcdl/`](hptcdl/) |
-| [HUST](https://zebozebo702.github.io/SC_atlas/hust/) | International Workshop on HPC User Support Tools | 2014-2025 | [`hust/`](hust/) |
-| [LLVM-HPC](https://zebozebo702.github.io/SC_atlas/llvmhpc/) | Workshop on the LLVM Compiler Infrastructure in HPC | 2014-2025 | [`llvmhpc/`](llvmhpc/) |
-| [ProTools (ESPT, VPA)](https://zebozebo702.github.io/SC_atlas/protools/) | Workshop on Programming and Performance Visualization Tools (joined from the Extreme-Scale Programming Tools workshop ESPT and the Visual Performance Analysis workshop VPA in 2019) | 2014-2025 | [`protools/`](protools/) |
-| [WACCPD](https://zebozebo702.github.io/SC_atlas/waccpd/) | Workshop on Accelerator Programming using Directives | 2014-2025 | [`waccpd/`](waccpd/) |
-| [AI4S (MLHPC)](https://zebozebo702.github.io/SC_atlas/ai4s/) | Workshop on Artificial Intelligence and Machine Learning for Scientific Applications (Workshop on Machine Learning in HPC Environments, MLHPC, until 2021) | 2015-2025 | [`ai4s/`](ai4s/) |
-| [ESPM2](https://zebozebo702.github.io/SC_atlas/espm2/) | International Workshop on Extreme Scale Programming Models and Middleware | 2015-2022 | [`espm2/`](espm2/) |
-| [INDIS](https://zebozebo702.github.io/SC_atlas/indis/) | International Workshop on Innovating the Network for Data-Intensive Science | 2015-2025 | [`indis/`](indis/) |
-| [ISAV](https://zebozebo702.github.io/SC_atlas/isav/) | Workshop on In Situ Infrastructures for Enabling Extreme-Scale Analysis and Visualization | 2015-2025 | [`isav/`](isav/) |
-| [PyHPC](https://zebozebo702.github.io/SC_atlas/pyhpc/) | Workshop on Python for High-Performance and Scientific Computing | 2015-2020 | [`pyhpc/`](pyhpc/) |
-| [COMHPC](https://zebozebo702.github.io/SC_atlas/comhpc/) | International Workshop on Communication Optimizations in HPC | 2016 | [`comhpc/`](comhpc/) |
-| [HPGDMP](https://zebozebo702.github.io/SC_atlas/hpgdmp/) | High Performance Graph Data Management and Processing Workshop | 2016 | [`hpgdmp/`](hpgdmp/) |
-| [PAW-ATM (PAW)](https://zebozebo702.github.io/SC_atlas/pawatm/) | Parallel Applications Workshop, Alternatives To MPI+X (PGAS Applications Workshop, PAW, until 2017) | 2016-2025 | [`pawatm/`](pawatm/) |
-| [Correctness](https://zebozebo702.github.io/SC_atlas/correctness/) | International Workshop on Software Correctness for HPC Applications | 2017-2025 | [`correctness/`](correctness/) |
-| [MCHPC](https://zebozebo702.github.io/SC_atlas/mchpc/) | Workshop on Memory Centric High Performance Computing | 2017-2022 | [`mchpc/`](mchpc/) |
-| [DLS](https://zebozebo702.github.io/SC_atlas/dls/) | Workshop on Deep Learning on Supercomputers | 2018-2020 | [`dls/`](dls/) |
-| [HPCSYSPROS](https://zebozebo702.github.io/SC_atlas/hpcsyspros/) | HPC Systems Professionals Workshop | 2018-2023 | [`hpcsyspros/`](hpcsyspros/) |
-| [P3HPC](https://zebozebo702.github.io/SC_atlas/p3hpc/) | International Workshop on Performance, Portability and Productivity in HPC | 2019-2025 | [`p3hpc/`](p3hpc/) |
-| [PHOTONICS](https://zebozebo702.github.io/SC_atlas/photonics/) | Workshop on Photonics-Optics Technology Oriented Networking, Information and Computing Systems | 2019 | [`photonics/`](photonics/) |
-| [UrgentHPC](https://zebozebo702.github.io/SC_atlas/urgenthpc/) | Workshop on HPC for Urgent Decision Making | 2019-2021 | [`urgenthpc/`](urgenthpc/) |
-| [XLOOP](https://zebozebo702.github.io/SC_atlas/xloop/) | Annual Workshop on Extreme-Scale Experiment-in-the-Loop Computing | 2019-2025 | [`xloop/`](xloop/) |
-| [CANOPIE-HPC](https://zebozebo702.github.io/SC_atlas/canopiehpc/) | International Workshop on Containers and New Orchestration Paradigms for Isolated Environments in HPC | 2020-2025 | [`canopiehpc/`](canopiehpc/) |
-| [PEHC](https://zebozebo702.github.io/SC_atlas/pehc/) | Workshop on Programming Environments for Heterogeneous Computing | 2021 | [`pehc/`](pehc/) |
-| [RSDHA](https://zebozebo702.github.io/SC_atlas/rsdha/) | Redefining Scalability for Diversely Heterogeneous Architectures Workshop | 2021-2023 | [`rsdha/`](rsdha/) |
-| [S-HPC](https://zebozebo702.github.io/SC_atlas/shpc/) | International Workshop on Cyber Security in High Performance Computing | 2022-2025 | [`shpc/`](shpc/) |
-| [AI4DEV](https://zebozebo702.github.io/SC_atlas/ai4dev/) | AI Assisted Software Development for HPC | 2023 | [`ai4dev/`](ai4dev/) |
-| [D-HPC](https://zebozebo702.github.io/SC_atlas/dhpc/) | Workshop on Democratizing High-Performance Computing | 2023 | [`dhpc/`](dhpc/) |
-| [EPSOUQ-HPC](https://zebozebo702.github.io/SC_atlas/epsouq/) | Workshop on Enabling Predictive Science with Optimization and Uncertainty Quantification in HPC | 2023-2024 | [`epsouq/`](epsouq/) |
-| [ESHPS](https://zebozebo702.github.io/SC_atlas/eshps/) | International Workshop on the Environmental Sustainability of High-Performance Software | 2023 | [`eshps/`](eshps/) |
-| [HPCTESTS](https://zebozebo702.github.io/SC_atlas/hpctests/) | International Workshop on HPC Testing and Evaluation of Systems, Tools, and Software | 2023-2025 | [`hpctests/`](hpctests/) |
-| [HPPSS](https://zebozebo702.github.io/SC_atlas/hppss/) | High Performance Python for Science at Scale | 2023 | [`hppss/`](hppss/) |
-| [ML with Graphs](https://zebozebo702.github.io/SC_atlas/mlg/) | Workshop on Machine Learning with Graphs in High Performance Computing Environments | 2023-2024 | [`mlg/`](mlg/) |
-| [Memory Technologies](https://zebozebo702.github.io/SC_atlas/memtsa/) | Workshop on Memory Technologies, Systems, and Applications | 2023 | [`memtsa/`](memtsa/) |
-| [SHDA](https://zebozebo702.github.io/SC_atlas/shda/) | Workshop on Software and Hardware Co-Design of Deep Learning Systems in Accelerators | 2023 | [`shda/`](shda/) |
-| [CIOS](https://zebozebo702.github.io/SC_atlas/cios/) | Communication, I/O, and Storage at Scale on Next-Generation Platforms | 2024 | [`cios/`](cios/) |
-| [ExHetAI](https://zebozebo702.github.io/SC_atlas/exhetai/) | Extreme Heterogeneity and AI Convergence in HPC | 2025 | [`exhetai/`](exhetai/) |
-| [Frontiers in Generative AI](https://zebozebo702.github.io/SC_atlas/genaihpc/) | Frontiers in Generative AI for HPC Science and Engineering | 2025 | [`genaihpc/`](genaihpc/) |
-| [Quantum-HPC Software Frameworks](https://zebozebo702.github.io/SC_atlas/qhpcsw/) | International Workshop for Software Frameworks and Workload Management on Quantum-HPC Ecosystems | 2025 | [`qhpcsw/`](qhpcsw/) |
+| [HPRCTA](https://atlas-science.github.io/SC_atlas/hprcta/) | International Workshop on High-Performance Reconfigurable Computing Technology and Applications | 2007-2010 | [`hprcta/`](hprcta/) |
+| [PDSW (PDSW-DISCS)](https://atlas-science.github.io/SC_atlas/pdsw/) | International Parallel Data Systems Workshop (Petascale / Parallel Data Storage Workshop until 2015; joint PDSW-DISCS workshop with DISCS 2016-2018) | 2007-2025 | [`pdsw/`](pdsw/) |
+| [WHPCF](https://atlas-science.github.io/SC_atlas/whpcf/) | Workshop on High Performance Computational Finance | 2009-2015 | [`whpcf/`](whpcf/) |
+| [IA3](https://atlas-science.github.io/SC_atlas/ia3/) | Workshop on Irregular Applications: Architectures and Algorithms | 2011-2025 | [`ia3/`](ia3/) |
+| [ScalAH (ScalA)](https://atlas-science.github.io/SC_atlas/scalah/) | Workshop on Latest Advances in Scalable Algorithms for Large-Scale Heterogeneous Systems (… for Large-Scale Systems, ScalA, until 2021) | 2011-2025 | [`scalah/`](scalah/) |
+| [E2SC](https://atlas-science.github.io/SC_atlas/e2sc/) | International Workshop on Energy Efficient Supercomputing | 2013-2017 | [`e2sc/`](e2sc/) |
+| [HiPCNA-PG](https://atlas-science.github.io/SC_atlas/hipcnapg/) | International Workshop on High Performance Computing, Networking and Analytics for the Power Grid | 2013 | [`hipcnapg/`](hipcnapg/) |
+| [NDM](https://atlas-science.github.io/SC_atlas/ndm/) | International Workshop on Network-Aware Data Management | 2013-2015 | [`ndm/`](ndm/) |
+| [PMBS](https://atlas-science.github.io/SC_atlas/pmbs/) | International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems | 2013-2025 | [`pmbs/`](pmbs/) |
+| [SE-HPCCSE](https://atlas-science.github.io/SC_atlas/sehpccse/) | International Workshop on Software Engineering for High Performance Computing in Computational Science and Engineering | 2013-2016 | [`sehpccse/`](sehpccse/) |
+| [UltraVis](https://atlas-science.github.io/SC_atlas/ultravis/) | International Workshop on Ultrascale Visualization | 2013 | [`ultravis/`](ultravis/) |
+| [Co-HPC](https://atlas-science.github.io/SC_atlas/cohpc/) | International Workshop on Hardware-Software Co-Design for High Performance Computing | 2014-2015 | [`cohpc/`](cohpc/) |
+| [EduHPC](https://atlas-science.github.io/SC_atlas/eduhpc/) | Workshop on Education for High-Performance Computing | 2014-2025 | [`eduhpc/`](eduhpc/) |
+| [ExaMPI](https://atlas-science.github.io/SC_atlas/exampi/) | Workshop on Exascale MPI | 2014-2025 | [`exampi/`](exampi/) |
+| [HPTCDL](https://atlas-science.github.io/SC_atlas/hptcdl/) | Workshop for High Performance Technical Computing in Dynamic Languages | 2014 | [`hptcdl/`](hptcdl/) |
+| [HUST](https://atlas-science.github.io/SC_atlas/hust/) | International Workshop on HPC User Support Tools | 2014-2025 | [`hust/`](hust/) |
+| [LLVM-HPC](https://atlas-science.github.io/SC_atlas/llvmhpc/) | Workshop on the LLVM Compiler Infrastructure in HPC | 2014-2025 | [`llvmhpc/`](llvmhpc/) |
+| [ProTools (ESPT, VPA)](https://atlas-science.github.io/SC_atlas/protools/) | Workshop on Programming and Performance Visualization Tools (joined from the Extreme-Scale Programming Tools workshop ESPT and the Visual Performance Analysis workshop VPA in 2019) | 2014-2025 | [`protools/`](protools/) |
+| [WACCPD](https://atlas-science.github.io/SC_atlas/waccpd/) | Workshop on Accelerator Programming using Directives | 2014-2025 | [`waccpd/`](waccpd/) |
+| [AI4S (MLHPC)](https://atlas-science.github.io/SC_atlas/ai4s/) | Workshop on Artificial Intelligence and Machine Learning for Scientific Applications (Workshop on Machine Learning in HPC Environments, MLHPC, until 2021) | 2015-2025 | [`ai4s/`](ai4s/) |
+| [ESPM2](https://atlas-science.github.io/SC_atlas/espm2/) | International Workshop on Extreme Scale Programming Models and Middleware | 2015-2022 | [`espm2/`](espm2/) |
+| [INDIS](https://atlas-science.github.io/SC_atlas/indis/) | International Workshop on Innovating the Network for Data-Intensive Science | 2015-2025 | [`indis/`](indis/) |
+| [ISAV](https://atlas-science.github.io/SC_atlas/isav/) | Workshop on In Situ Infrastructures for Enabling Extreme-Scale Analysis and Visualization | 2015-2025 | [`isav/`](isav/) |
+| [PyHPC](https://atlas-science.github.io/SC_atlas/pyhpc/) | Workshop on Python for High-Performance and Scientific Computing | 2015-2020 | [`pyhpc/`](pyhpc/) |
+| [COMHPC](https://atlas-science.github.io/SC_atlas/comhpc/) | International Workshop on Communication Optimizations in HPC | 2016 | [`comhpc/`](comhpc/) |
+| [HPGDMP](https://atlas-science.github.io/SC_atlas/hpgdmp/) | High Performance Graph Data Management and Processing Workshop | 2016 | [`hpgdmp/`](hpgdmp/) |
+| [PAW-ATM (PAW)](https://atlas-science.github.io/SC_atlas/pawatm/) | Parallel Applications Workshop, Alternatives To MPI+X (PGAS Applications Workshop, PAW, until 2017) | 2016-2025 | [`pawatm/`](pawatm/) |
+| [Correctness](https://atlas-science.github.io/SC_atlas/correctness/) | International Workshop on Software Correctness for HPC Applications | 2017-2025 | [`correctness/`](correctness/) |
+| [MCHPC](https://atlas-science.github.io/SC_atlas/mchpc/) | Workshop on Memory Centric High Performance Computing | 2017-2022 | [`mchpc/`](mchpc/) |
+| [DLS](https://atlas-science.github.io/SC_atlas/dls/) | Workshop on Deep Learning on Supercomputers | 2018-2020 | [`dls/`](dls/) |
+| [HPCSYSPROS](https://atlas-science.github.io/SC_atlas/hpcsyspros/) | HPC Systems Professionals Workshop | 2018-2023 | [`hpcsyspros/`](hpcsyspros/) |
+| [P3HPC](https://atlas-science.github.io/SC_atlas/p3hpc/) | International Workshop on Performance, Portability and Productivity in HPC | 2019-2025 | [`p3hpc/`](p3hpc/) |
+| [PHOTONICS](https://atlas-science.github.io/SC_atlas/photonics/) | Workshop on Photonics-Optics Technology Oriented Networking, Information and Computing Systems | 2019 | [`photonics/`](photonics/) |
+| [UrgentHPC](https://atlas-science.github.io/SC_atlas/urgenthpc/) | Workshop on HPC for Urgent Decision Making | 2019-2021 | [`urgenthpc/`](urgenthpc/) |
+| [XLOOP](https://atlas-science.github.io/SC_atlas/xloop/) | Annual Workshop on Extreme-Scale Experiment-in-the-Loop Computing | 2019-2025 | [`xloop/`](xloop/) |
+| [CANOPIE-HPC](https://atlas-science.github.io/SC_atlas/canopiehpc/) | International Workshop on Containers and New Orchestration Paradigms for Isolated Environments in HPC | 2020-2025 | [`canopiehpc/`](canopiehpc/) |
+| [PEHC](https://atlas-science.github.io/SC_atlas/pehc/) | Workshop on Programming Environments for Heterogeneous Computing | 2021 | [`pehc/`](pehc/) |
+| [RSDHA](https://atlas-science.github.io/SC_atlas/rsdha/) | Redefining Scalability for Diversely Heterogeneous Architectures Workshop | 2021-2023 | [`rsdha/`](rsdha/) |
+| [S-HPC](https://atlas-science.github.io/SC_atlas/shpc/) | International Workshop on Cyber Security in High Performance Computing | 2022-2025 | [`shpc/`](shpc/) |
+| [AI4DEV](https://atlas-science.github.io/SC_atlas/ai4dev/) | AI Assisted Software Development for HPC | 2023 | [`ai4dev/`](ai4dev/) |
+| [D-HPC](https://atlas-science.github.io/SC_atlas/dhpc/) | Workshop on Democratizing High-Performance Computing | 2023 | [`dhpc/`](dhpc/) |
+| [EPSOUQ-HPC](https://atlas-science.github.io/SC_atlas/epsouq/) | Workshop on Enabling Predictive Science with Optimization and Uncertainty Quantification in HPC | 2023-2024 | [`epsouq/`](epsouq/) |
+| [ESHPS](https://atlas-science.github.io/SC_atlas/eshps/) | International Workshop on the Environmental Sustainability of High-Performance Software | 2023 | [`eshps/`](eshps/) |
+| [HPCTESTS](https://atlas-science.github.io/SC_atlas/hpctests/) | International Workshop on HPC Testing and Evaluation of Systems, Tools, and Software | 2023-2025 | [`hpctests/`](hpctests/) |
+| [HPPSS](https://atlas-science.github.io/SC_atlas/hppss/) | High Performance Python for Science at Scale | 2023 | [`hppss/`](hppss/) |
+| [ML with Graphs](https://atlas-science.github.io/SC_atlas/mlg/) | Workshop on Machine Learning with Graphs in High Performance Computing Environments | 2023-2024 | [`mlg/`](mlg/) |
+| [Memory Technologies](https://atlas-science.github.io/SC_atlas/memtsa/) | Workshop on Memory Technologies, Systems, and Applications | 2023 | [`memtsa/`](memtsa/) |
+| [SHDA](https://atlas-science.github.io/SC_atlas/shda/) | Workshop on Software and Hardware Co-Design of Deep Learning Systems in Accelerators | 2023 | [`shda/`](shda/) |
+| [CIOS](https://atlas-science.github.io/SC_atlas/cios/) | Communication, I/O, and Storage at Scale on Next-Generation Platforms | 2024 | [`cios/`](cios/) |
+| [ExHetAI](https://atlas-science.github.io/SC_atlas/exhetai/) | Extreme Heterogeneity and AI Convergence in HPC | 2025 | [`exhetai/`](exhetai/) |
+| [Frontiers in Generative AI](https://atlas-science.github.io/SC_atlas/genaihpc/) | Frontiers in Generative AI for HPC Science and Engineering | 2025 | [`genaihpc/`](genaihpc/) |
+| [Quantum-HPC Software Frameworks](https://atlas-science.github.io/SC_atlas/qhpcsw/) | International Workshop for Software Frameworks and Workload Management on Quantum-HPC Ecosystems | 2025 | [`qhpcsw/`](qhpcsw/) |
 
 ## Where the data come from
 
