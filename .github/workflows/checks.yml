@@ -23,6 +23,7 @@ jobs:
           for d in */data/atlas.yaml; do
             [ -e "$d" ] || continue
             s="${d%%/*}"
+            if [ -e "$s/data/sources/items.tsv" ]; then ATLAS_SUB="$s" python3 tools/import_items.py; fi
             ATLAS_SUB="$s" python3 tools/check_atlas.py
             ATLAS_SUB="$s" python3 tools/build_atlas.py
           done

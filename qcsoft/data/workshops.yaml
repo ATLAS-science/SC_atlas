@@ -1,0 +1,18 @@
+# All Quantum Computing Software workshops. host = the bigger conference it was held together with: sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2020, dates: "November 11, 2020", place: "online (planned for Atlanta, Georgia), USA", web: "https://sc20.supercomputing.org/session/index-sess=sess194.html", program: "qcsoft2020.txt", checked: true, host: sc}   # 1st Quantum Computing Software
+- {n: 2, year: 2021, dates: "November 15, 2021", place: "St. Louis, Missouri, USA", web: "https://events.cels.anl.gov/event/27/timetable/?print=1&view=standard", program: "qcsoft2021.txt", checked: true, host: sc}   # 2nd Quantum Computing Software
+- {n: 3, year: 2022, dates: "November 13, 2022", place: "Dallas, Texas, USA", web: "https://events.cels.anl.gov/event/273/", program: "qcsoft2022.txt", checked: true, host: sc}   # 3rd Quantum Computing Software
+- {n: 4, year: 2023, dates: "November 13, 2023", place: "Denver, Colorado, USA", web: "https://sc23.conference-program.com/session/?sess=sess446", program: "qcsoft2023.txt", checked: true, host: sc}   # 4th Quantum Computing Software

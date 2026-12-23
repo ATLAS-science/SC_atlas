@@ -108,6 +108,7 @@ in other repositories.
 | [CIOS](https://atlas-science.github.io/SC_atlas/cios/) | Communication, I/O, and Storage at Scale on Next-Generation Platforms | 2024 | [`cios/`](cios/) |
 | [ExHetAI](https://atlas-science.github.io/SC_atlas/exhetai/) | Extreme Heterogeneity and AI Convergence in HPC | 2025 | [`exhetai/`](exhetai/) |
 | [Frontiers in Generative AI](https://atlas-science.github.io/SC_atlas/genaihpc/) | Frontiers in Generative AI for HPC Science and Engineering | 2025 | [`genaihpc/`](genaihpc/) |
+| [Quantum Computing Software](https://atlas-science.github.io/SC_atlas/qcsoft/) | International Workshop on Quantum Computing Software (QCS; not the ACM SIGARCH conference of the same letters) | 2020-2023 | [`qcsoft/`](qcsoft/) |
 | [Quantum-HPC Software Frameworks](https://atlas-science.github.io/SC_atlas/qhpcsw/) | International Workshop for Software Frameworks and Workload Management on Quantum-HPC Ecosystems | 2025 | [`qhpcsw/`](qhpcsw/) |
 
 ## Where the data come from

@@ -1,0 +1,6 @@
+# One row per edition of the workshop. Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2020	1	sc	November 11, 2020	online (planned for Atlanta, Georgia), USA	https://sc20.supercomputing.org/session/index-sess=sess194.html
+2	2021	2	sc	November 15, 2021	St. Louis, Missouri, USA	https://events.cels.anl.gov/event/27/timetable/?print=1&view=standard
+3	2022	3	sc	November 13, 2022	Dallas, Texas, USA	https://events.cels.anl.gov/event/273/
+4	2023	4	sc	November 13, 2023	Denver, Colorado, USA	https://sc23.conference-program.com/session/?sess=sess446
