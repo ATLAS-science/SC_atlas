@@ -1,0 +1,72 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Organizers,,,,qcsoft2020.txt
+1,2020,talk,Organizing committee,Yuri Alexeev (organizer); Travis S. Humble (organizer); Michael McGuigan (organizer); Scott Pakin (organizer); James Kowalkowski (organizer); Ojas Parekh (organizer); Wibe A. de Jong (organizer); Nathan Wiebe (organizer); Jonathan L. DuBois (organizer),Organizers,,qcsoft2020.txt
+1,2020,session,Papers and talks,,,,qcsoft2020.txt
+1,2020,invited,Quantum Algorithms for Quantum Software,Nathan Wiebe,Papers and talks,,qcsoft2020.txt
+1,2020,paper,LEAP: Scaling Numerical Optimization Based Synthesis Using an Incremental Approach,Ethan Smith; Marc G. Davis; Jeffrey Larson; Costin Iancu,Papers and talks,,qcsoft2020.txt
+1,2020,paper,XACC: A Service-Oriented Software Architecture for Quantum Computing,Daniel Claudino; Anthony Santana; Tyler Kharazi; Alexander McCaskey,Papers and talks,,qcsoft2020.txt
+1,2020,paper,Visualizing High-Level Quantum Programs,Megan Brown; Christopher Granade; Bettina Heim; Raphael Koh; Reem Larabi; Sarah Marshall; Andres Paz; Ryan Shaffer,Papers and talks,,qcsoft2020.txt
+1,2020,paper,Logic Formulas as Program Abstractions for Quantum Circuits: A Case Study in Noisy Variational Algorithm Simulation,Yipeng Huang; Steven Holtzen; Todd D. Millstein; Guy Van den Broeck; Margaret Martonosi,Papers and talks,,qcsoft2020.txt
+1,2020,paper,Large-Scale Parallel Tensor Network Quantum Simulator,Danylo Lykov; Roman Schutski; Valerii Vinokur; Yuri Alexeev,Papers and talks,,qcsoft2020.txt
+1,2020,paper,QubiC - Qubits Control Systems at LBNL,Gang Huang; Yilun Xu; Jan Balewski,Papers and talks,,qcsoft2020.txt
+1,2020,paper,JuQBox: A Quantum Optimal Control Toolbox In Julia,Fortino Garcia; N. Anders Petersson; Jonathan L. DuBois,Papers and talks,,qcsoft2020.txt
+1,2020,paper,ArQTiC: A Full-Stack Software Package for Dynamic Simulations of Materials on Quantum Computers,Lindsay Bassman Oftelie; Wibe A. de Jong; Connor Powers,Papers and talks,,qcsoft2020.txt
+1,2020,paper,A QUBO Formulation for Qubit Allocation,Bryan Dury; Olivia Di Matteo,Papers and talks,,qcsoft2020.txt
+1,2020,paper,Tensor Network Quantum Virtual Machine for Exascale Computing,Thien Nguyen; Dmitry Lyakh; Eugene F. Dumitrescu; Alexander McCaskey,Papers and talks,,qcsoft2020.txt
+1,2020,paper,QASMBench: An OpenQASM Benchmark Suite for NISQ Evaluation and Simulation,Ang Li; Bo Fang; Sriram Krishnamoorthy,Papers and talks,,qcsoft2020.txt
+1,2020,paper,Using Pygsti for Quantum Processor Characterization and Benchmarking,Erik Nielsen; Timothy Proctor; Kenneth Rudinger; Kevin Young; Robin Blume-Kohout,Papers and talks,,qcsoft2020.txt
+1,2020,paper,Quantum Control Infrastructure Software for Lab and Cloud-Based Quantum Computers,Michael J. Biercuk; Harrison Ball; Andre R. R. Carvalho; Michael R. Hush; Harry Slatyer; Yuval Baum; Sean Howell,Papers and talks,,qcsoft2020.txt
+2,2021,session,Organizers,,,,qcsoft2021.txt
+2,2021,talk,Organizing committee,Yuri Alexeev (organizer); Wibe A. de Jong (organizer); Travis S. Humble (organizer); Hausi A. Müller (organizer),Organizers,,qcsoft2021.txt
+2,2021,session,Papers and talks,,,,qcsoft2021.txt
+2,2021,paper,RosneT: A Block Tensor Algebra Library for Out-of-Core Quantum Computing Simulation,Sergio Sanchez-Ramirez; Javier Conejero; Francesc Lordan; Anna Queralt; Toni Cortes; Rosa M. Badia; Artur Garcia-Saez,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Quantum Algorithms and Simulation for Parallel and Distributed Quantum Computing,Rhea Parekh; Andrea Ricciardi; Ahmed Darwish; Stephen DiAdamo,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Tensor Network Circuit Simulation at Exascale,John Brennan; Momme Allalen; David Brayford; Kenneth Hanley; Luigi Iapichino; Lee J. O'Riordan; Myles Doyle; Niall Moran,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Performance Evaluation and Acceleration of the QTensor Quantum Circuit Simulator on GPUs,Danylo Lykov; Angela Chen; Huaxuan Chen; Kristopher Keipert; Zheng Zhang; Tom Gibbs; Yuri Alexeev,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Illinois Express Quantum Network for Distributing and Controlling Entanglement on Metro-Scale,Wenji Wu; Joaquin Chung; Gregory Kanter; Nikolai Lauk; Raju Valivarthi; Russell R. Ceballos; Cristian Pena; Neil Sinclair; Jordan M. Thomas; Ely M. Eastman; Si Xie; Rajkumar Kettimuthu; Prem Kumar; Panagiotis Spentzouris; Maria Spiropulu,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Exploring Affine Abstractions for Qubit Mapping,Blake Gerard; Martin Kong,Papers and talks,,qcsoft2021.txt
+2,2021,paper,QuantumCircuitOpt: An Open-source Framework for Provably Optimal Quantum Circuit Design,Harsha Nagarajan; Owen Lockwood; Carleton Coffrin,Papers and talks,,qcsoft2021.txt
+2,2021,paper,"QAOAKit: A Toolkit for Reproducible Study, Application, and Verification of the QAOA",Ruslan Shaydulin; Kunal Marwaha; Jonathan Wurtz; Phillip C. Lotshaw,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Large scale multi-node simulations of Z2 gauge theory quantum circuits using Google Cloud Platform,Erik Gustafson; Burt Holzman; James Kowalkowski; Henry Lamm; Andy C. Y. Li; Gabriel N. Perdue; Sergei V. Isakov; Orion Martin; Ross Thomson; Jackson Beall; Martin Ganahl; Guifré Vidal; Evan Peters,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Scalable Programming Workflows for Validation of Quantum Computers,Thien Nguyen; Lindsay Bassman Oftelie; Dmitry Lyakh; Phillip C. Lotshaw; Alexander McCaskey; Ryan S. Bennink; Vicente Leyton-Ortega; Raphael C. Pooser; Travis S. Humble; Wibe A. de Jong,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Quandary: An open-source C++ package for high-performance optimal control of open quantum systems,Stefanie Günther; N. Anders Petersson; Jonathan L. DuBois,Papers and talks,,qcsoft2021.txt
+2,2021,paper,HybridQ: A Hybrid Simulator for Quantum Circuits,Salvatore Mandrà; Jeffrey Marshall; Eleanor G. Rieffel; Rupak Biswas,Papers and talks,,qcsoft2021.txt
+2,2021,paper,Mapping Constraint Problems onto Quantum Gate and Annealing Devices,Ellis Wilson; Frank Mueller; Scott Pakin,Papers and talks,,qcsoft2021.txt
+2,2021,talk,Boulder Opal: quantum control software to improve and automate quantum computer hardware,Andre R. R. Carvalho; Michael R. Hush; Michael J. Biercuk,Papers and talks,,qcsoft2021.txt
+3,2022,session,Organizers,,,,qcsoft2022.txt
+3,2022,talk,Organizing committee,Yuri Alexeev (organizer); Travis S. Humble (organizer); Wibe A. de Jong (organizer); Dmitry Lyakh (organizer); Hausi A. Müller (organizer); N. Anders Petersson (organizer),Organizers,,qcsoft2022.txt
+3,2022,session,Papers and talks,,,,qcsoft2022.txt
+3,2022,keynote,Keynote (the title is not known),Fred Chong,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Wide Quantum Circuit Optimization with Topology Aware Synthesis,Mathias Weiden; Justin Kalloor; John Kubiatowicz; Ed Younis; Costin Iancu,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Tierkreis: a Dataflow Framework for Hybrid Quantum-Classical Computing,Seyon Sivarajah; Lukas Heidemann; Alan Lawrence; Ross Duncan,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Automated Quantum Memory Compilation with Improved Dynamic Range,Aviraj Sinha; Elena R. Henderson; Jessie M. Henderson; Mitchell A. Thornton,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Exploring Non-Linear Programming Formulations in QuantumCircuitOpt for Optimal Circuit Design,Elena R. Henderson; Harsha Nagarajan; Carleton Coffrin,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Neural network accelerator for quantum control,David Xu; A. Baris Ozguler; Giuseppe Di Guglielmo; Nhan Tran; Gabriel N. Perdue; Luca P. Carloni; Farah Fahim,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Rotation-inspired circuit cut optimization,Gideon Uchehara; Tor M. Aamodt; Olivia Di Matteo,Papers and talks,,qcsoft2022.txt
+3,2022,paper,A compiler for universal photonic quantum computers,Felix Zilk; Korbinian Staudacher; Tobias Guggemos; Karl Fürlinger; Dieter Kranzlmüller; Philip Walther,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Predicting the Optimizability for Workflow Decisions,Burak Mete; Martin Schulz; Martin Ruefenacht,Papers and talks,,qcsoft2022.txt
+3,2022,paper,A Q# Implementation of a Quantum Lookup Table for Quantum Arithmetic Functions,Rajiv Krishnakumar; Mathias Soeken; Martin Roetteler; William J. Zeng,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Automated quantum error mitigation based on probabilistic error reduction,Benjamin McDonough; Andrea Mari; Nathan Shammah; Nathaniel T. Stemen; Misty Wahl; William J. Zeng; Peter P. Orth,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Memory-Efficient Differentiable Programming for Quantum Optimal Control of Discrete Lattices,Xian Wang; Paul Kairys; Sri Hari Krishna Narayanan; Jan Hückelheim; Paul D. Hovland,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Exploiting In-Constraint Energy in Constrained Variational Quantum Optimization,Tianyi Hao; Ruslan Shaydulin; Marco Pistoia; Jeffrey Larson,Papers and talks,,qcsoft2022.txt
+3,2022,paper,Stochastic Approach for Simulating Quantum Noise Using Tensor Networks,William Berquist; Danylo Lykov; Minzhao Liu; Yuri Alexeev,Papers and talks,,qcsoft2022.txt
+4,2023,session,Organizers,,,,qcsoft2023.txt
+4,2023,talk,Organizing committee,Yuri Alexeev (organizer); Travis S. Humble (organizer); Wibe A. de Jong (organizer); Dmitry Lyakh (organizer); Ojas Parekh (organizer); Hausi A. Müller (organizer),Organizers,,qcsoft2023.txt
+4,2023,session,Papers and talks,,,,qcsoft2023.txt
+4,2023,paper,Fast Simulation of High-Depth QAOA Circuits,Danylo Lykov; Ruslan Shaydulin; Yue Sun; Yuri Alexeev; Marco Pistoia,Papers and talks,,qcsoft2023.txt
+4,2023,paper,Prototype of a Batched Quantum Circuit Simulator for the Vector Engine,Keichi Takahashi; Toshio Mori; Hiroyuki Takizawa,Papers and talks,,qcsoft2023.txt
+4,2023,paper,Enabling Quantum Computer Simulations on AMD GPUs: a HIP Backend for Google's qsim,Stefano Markidis,Papers and talks,,qcsoft2023.txt
+4,2023,paper,Enabling Scalable VQE Simulation on Leading HPC Systems,Meng Wang; Fei Hua; Chenxu Liu; Nicholas P. Bauman; Karol Kowalski; Daniel Claudino; Travis S. Humble; Prashant J. Nair; Ang Li,Papers and talks,,qcsoft2023.txt
+4,2023,paper,MEMQSim: Highly Memory-Efficient and Modularized Quantum State-Vector Simulation,Boyuan Zhang; Bo Fang; Qiang Guan; Ang Li; Dingwen Tao,Papers and talks,,qcsoft2023.txt
+4,2023,paper,BGLS: A Python Package for the Gate-by-Gate Sampling Algorithm to Simulate Quantum Circuits,Alex Shapiro; Ryan LaRose,Papers and talks,,qcsoft2023.txt
+4,2023,paper,TISCC: A Surface Code Compiler and Resource Estimator for Trapped-Ion Processors,Tyler LeBlond; Ryan S. Bennink; Justin G. Lietz; Christopher M. Seck,Papers and talks,,qcsoft2023.txt
+4,2023,paper,"JuliQAOA: Fast, Flexible QAOA Simulation",John Golden; Andreas Bärtschi; Dan O'Malley; Elijah Pelofske; Stephan J. Eidenbenz,Papers and talks,,qcsoft2023.txt
+4,2023,paper,Using Azure Quantum Resource Estimator for Assessing Performance of Fault Tolerant Quantum Computation,Wim van Dam; Mariia Mykhailova; Mathias Soeken,Papers and talks,,qcsoft2023.txt
+4,2023,paper,QASMTrans: A QASM Quantum Transpiler Framework for NISQ Devices,Fei Hua; Meng Wang; Gushu Li; Bo Peng; Chenxu Liu; Muqing Zheng; Samuel A. Stein; Yufei Ding; Eddy Z. Zhang; Travis S. Humble; Ang Li,Papers and talks,,qcsoft2023.txt
+4,2023,paper,QArchSearch: A Scalable Quantum Architecture Search Package,Ankit Kulshrestha; Ilya Safro; Yuri Alexeev,Papers and talks,,qcsoft2023.txt
+4,2023,paper,An Ising-based Model for Qubit Mapping,Hayato Ushijima-Mwesigwa; Xiaoyuan Liu,Papers and talks,,qcsoft2023.txt
+4,2023,paper,A Reference Implementation for a Quantum Message Passing Interface,Yue Shi; Tommy Nguyen; Samuel A. Stein; Tim Stavenger; Marvin Warner; Martin Roetteler; Torsten Hoefler; Ang Li,Papers and talks,,qcsoft2023.txt
+4,2023,talk,SimuQ: A Domain-Specific Language for Quantum Simulation with Analog Compilation,Yuxiang Peng; Jacob Young; Pengyu Liu; Xiaodi Wu,Papers and talks,,qcsoft2023.txt
+4,2023,talk,Making QIR Executable,Elaine Wong; Sharmin Afrose; Meenambika Gowrishankar; Daniel Claudino; Vicente Leyton-Ortega; Seth Johnson; Travis S. Humble,Papers and talks,,qcsoft2023.txt
+4,2023,talk,Towards an Expressive Python-Native Interface for Quantum Program Development,Lauren Capelluto; Yi-Ting Chen; Ryan Shaffer; Aaron Berdy; Kshitij Chhabra; Jean-Christophe Jaskula; Eric Kessler; Yunong Shi,Papers and talks,,qcsoft2023.txt
+4,2023,talk,"Distributing Circuits Over Heterogeneous, Modular Quantum Computing Network Architectures",Daniel Mills,Papers and talks,,qcsoft2023.txt

@@ -11,7 +11,9 @@ Not made here:
   SuperCompCloud, VHPC, Women in HPC, RISC-V for HPC, Interactive HPC, OpenSuCo, HMEM, SuperCheck):
   they get repositories of their own;
 - workshops still to be checked (ATIP China HPC, MTAGS, GCE, DataCloud, DAAC, H2RC, HiPar, RESDIS, MEMO,
-  RSE-HPC, CAFCW, Quantum Computing Software, Sustainable Supercomputing, SE-HER, ...);
+  RSE-HPC, CAFCW, Sustainable Supercomputing, SE-HER, ...);
+- the International Workshop on Quantum Computing Software (qcsoft/): its papers of 2020-2022 were not in our dblp
+  files, so it is made by tools/import_items.py from its own tables in qcsoft/data/sources/;
 - workshops whose papers are in no bibliography yet (only talks known): for example the SC Workshop on
   Best Practices for HPC Training and Education and the Symposium on Quantitative Co-Design of
   Supercomputers.

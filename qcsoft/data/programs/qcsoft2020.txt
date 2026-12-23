@@ -1,0 +1,20 @@
+# Quantum Computing Software 2020 (1st Quantum Computing Software), held with SC 2020
+# source: https://sc20.supercomputing.org/session/index-sess=sess194.html (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yuri Alexeev {Yuri Alexeev Dblpgfxcfcd} [organizer]; Travis S. Humble {Travis S. Humble Dblpbdexfchi} [organizer]; Michael McGuigan {Michael McGuigan Dblpcfixbjce} [organizer]; Scott Pakin {Scott Pakin Dblpabxdjh} [organizer]; James Kowalkowski {James Kowalkowski Dblpdbjxgjeg} [organizer]; Ojas Parekh {Ojas Parekh Dblpbexcaia} [organizer]; Wibe A. de Jong {Wibe A. de Jong Dblpbdbxhdjd} [organizer]; Nathan Wiebe {Nathan Wiebe Dblpcaxgbgi} [organizer]; Jonathan L. DuBois {Jonathan L. DuBois Dblpdgdxedae} [organizer]
+@session Papers and talks | 
+@invited Quantum Algorithms for Quantum Software | Nathan Wiebe {Nathan Wiebe Dblpcaxgbgi}
+LEAP: Scaling Numerical Optimization Based Synthesis Using an Incremental Approach | Ethan Smith; Marc G. Davis; Jeffrey Larson {Jeffrey Larson Dblpbcixfehd}; Costin Iancu {Costin Iancu Dblpjhxggc}
+XACC: A Service-Oriented Software Architecture for Quantum Computing | Daniel Claudino {Daniel Claudino Dblpchgxbdhj}; Anthony Santana {Anthony Santana Dblpchgxbdfi}; Tyler Kharazi {Tyler Kharazi Dblpchgxaeib}; Alexander McCaskey {Alexander McCaskey Dblpbidxgbjj}
+Visualizing High-Level Quantum Programs | Megan Brown; Christopher Granade {Christopher Granade Dblpbbhxdghb}; Bettina Heim {Bettina Heim Dblpicxiadd}; Raphael Koh; Reem Larabi {Reem Larabi Dblpchfxgiif}; Sarah Marshall; Andres Paz; Ryan Shaffer {Ryan Shaffer Dblpcbgxjegg}
+Logic Formulas as Program Abstractions for Quantum Circuits: A Case Study in Noisy Variational Algorithm Simulation | Yipeng Huang {Yipeng Huang Dblpbgixbjfd}; Steven Holtzen {Steven Holtzen Dblpbjaxifac}; Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}
+Large-Scale Parallel Tensor Network Quantum Simulator | Danylo Lykov {Danylo Lykov Dblpcjgxbhac}; Roman Schutski {Roman Schutski Dblpcfbxdceb}; Valerii Vinokur {Valerii Vinokur Dblpdbgxgihd}; Yuri Alexeev {Yuri Alexeev Dblpgfxcfcd}
+QubiC - Qubits Control Systems at LBNL | Gang Huang; Yilun Xu {Yilun Xu Dblpcebxjfif}; Jan Balewski {Jan Balewski Dblpchbxajie}
+JuQBox: A Quantum Optimal Control Toolbox In Julia | Fortino Garcia {Fortino Garcia Dblpcfbxffbg}; N. Anders Petersson {N. Anders Petersson Dblpghxcihc}; Jonathan L. DuBois {Jonathan L. DuBois Dblpdgdxedae}
+ArQTiC: A Full-Stack Software Package for Dynamic Simulations of Materials on Quantum Computers | Lindsay Bassman Oftelie {Lindsay Bassman Oftelie Dblpcibxffjc}; Wibe A. de Jong {Wibe A. de Jong Dblpbdbxhdjd}; Connor Powers {Connor Powers Dblpdcixdaii}
+A QUBO Formulation for Qubit Allocation | Bryan Dury; Olivia Di Matteo {Olivia Di Matteo Dblpbijxbfhf}
+Tensor Network Quantum Virtual Machine for Exascale Computing | Thien Nguyen {Thien Nguyen Dblphgxeicjyb}; Dmitry Lyakh {Dmitry Lyakh Dblpeefxhhgd}; Eugene F. Dumitrescu {Eugene F. Dumitrescu Dblpbifxaejc}; Alexander McCaskey {Alexander McCaskey Dblpbidxgbjj}
+QASMBench: An OpenQASM Benchmark Suite for NISQ Evaluation and Simulation | Ang Li {Ang Li Dblpddxciafyg}; Bo Fang {Bo Fang Dblpigxdiiyc}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}
+Using Pygsti for Quantum Processor Characterization and Benchmarking | Erik Nielsen {Erik Nielsen Dblpcjgxgfji}; Timothy Proctor {Timothy Proctor Dblpcjgxgddh}; Kenneth Rudinger {Kenneth Rudinger Dblpcjgxggif}; Kevin Young; Robin Blume-Kohout {Robin Blume-Kohout Dblpbeaxiifi}
+Quantum Control Infrastructure Software for Lab and Cloud-Based Quantum Computers | Michael J. Biercuk {Michael J. Biercuk Dblpagxbabaf}; Harrison Ball; Andre R. R. Carvalho; Michael R. Hush {Michael R. Hush Dblpbggxdgea}; Harry Slatyer; Yuval Baum {Yuval Baum Dblpdhgxeijc}; Sean Howell

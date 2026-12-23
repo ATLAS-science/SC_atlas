@@ -1,0 +1,25 @@
+# Settings of the Quantum Computing Software atlas. The workshop was held only together with SC, so it has no repository
+# of its own: it lives in the folder qcsoft/ of the SC atlas, and its page is docs/qcsoft/ (build: ATLAS_SUB=qcsoft).
+id: qcsoft
+short: "Quantum Computing Software"
+name: "International Workshop on Quantum Computing Software (QCS)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SC_atlas
+site: https://atlas-science.github.io/SC_atlas/qcsoft/
+intro: >-
+  Every circle is a person who took part in the International Workshop on Quantum Computing Software:
+  a workshop on the programs around quantum computers: languages, compilers, simulators and tools that find errors.
+  It was held together with SC, the International Conference for High Performance Computing, Networking, Storage and
+  Analysis, every year from 2020 to 2023, and had its own organizers and programme committee. It is also called QCS,
+  but it is not the ACM SIGARCH conference QCS (Quantum Computing and Systems), which has an atlas of its own.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  A dashed line joins people who gave a talk or organized the workshop together.
+  Where we could, the people are matched with dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the title of the keynote of 2022 and who took part in the panel of 2022.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”. The papers of 2020 come from the programme: we found no printed proceedings of that year.
